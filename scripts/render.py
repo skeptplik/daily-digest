@@ -37,6 +37,7 @@ OUT = ROOT / "out"
 NO_NET = os.environ.get("NO_NETWORK") == "1"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+BOT_UA = "Mozilla/5.0 (compatible; DailyDigestBot/1.0; +https://github.com)"  # запасной, как в collect.py
 
 # id -> (название, эмодзи, цвет 1, цвет 2)
 TOPICS = {
@@ -108,11 +109,12 @@ def is_public(url):
 
 def fetch(url, max_bytes, timeout=8, referer=None, prefix_ok=False):
     """Скачивает url, вручную проходя редиректы и проверяя каждый адрес."""
-    for _ in range(4):
+    ua = UA
+    for _ in range(5):
         if not is_public(url):
             return None
         try:
-            r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "en,ru;q=0.8",
+            r = requests.get(url, headers={"User-Agent": ua, "Accept-Language": "en,ru;q=0.8",
                                            "Accept": "text/html,image/avif,image/webp,image/*;q=0.8,*/*;q=0.5",
                                            **({"Referer": referer} if referer else {})},
                              timeout=timeout, stream=True, allow_redirects=False)
@@ -121,6 +123,12 @@ def fetch(url, max_bytes, timeout=8, referer=None, prefix_ok=False):
         if r.status_code in (301, 302, 303, 307, 308):
             url = urljoin(url, r.headers.get("Location", ""))
             r.close()
+            continue
+        if r.status_code == 403 and ua == UA:
+            # The Guardian отвечает 403 на браузерный UA из requests и 200 боту (как в collect.py):
+            # без этого og:image и доп. фото Guardian не брались
+            r.close()
+            ua = BOT_UA
             continue
         if r.status_code != 200:
             r.close()
@@ -246,7 +254,10 @@ def load_rss_images():
             for r in rows:
                 if r.get("image"):
                     # BBC отдаёт в RSS значок 240 px; та же картинка шириной 800 доступна по тому же пути
-                    RSS_IMAGES[r["link"]] = re.sub(r"(ichef\.bbci\.co\.uk/ace/standard/)\d+/", r"\g<1>800/", r["image"])
+                    img = re.sub(r"(ichef\.bbci\.co\.uk/ace/standard/)\d+/", r"\g<1>800/", r["image"])
+                    # GameSpot (WordPress) даёт ?w=300; размер задаётся параметром, подписи нет
+                    img = re.sub(r"(gamespot\.com/wp-content/uploads/[^?#]+\?(?:.*&)?)w=\d+", r"\g<1>w=800", img)
+                    RSS_IMAGES[r["link"]] = img
     except Exception:
         pass
 

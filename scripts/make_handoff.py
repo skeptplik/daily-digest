@@ -25,7 +25,13 @@ def section(first, last):
 rules = section("2. ПРАВИЛА ДОСТОВЕРНОСТИ", "3. ТЕМЫ")
 fire = rp[rp.index("- importance: 3 = "):rp.index("6. ЗАПИСЬ")].rstrip() if "- importance: 3 = " in rp else ""
 fmt = section("6. ЗАПИСЬ", "7. ПРОВЕРКА")
-rules = rules + "\n" + fire + "\n\n" + fmt
+# главное внутри темы и правило politics (Россия и Украина впереди, внутренняя политика США не больше 1+1):
+# без них другие ИИ ставили политику США первой. Если абзацев нет, запрос собирается без них.
+topic_rules = ""
+if "ГЛАВНОЕ СЧИТАЕТСЯ ВНУТРИ ТЕМЫ" in rp and "Тема curious всегда последняя" in rp:
+    topic_rules = rp[rp.index("ГЛАВНОЕ СЧИТАЕТСЯ ВНУТРИ ТЕМЫ"):rp.index("Тема curious всегда последняя")].rstrip()
+    topic_rules = topic_rules.replace("субагент темы", "ты").replace(", скрипт страницы его не меняет", "")
+rules = rules + "\n\n" + topic_rules + "\n" + fire + "\n\n" + fmt
 rules = rules.replace("data/candidates.json", "блока ЗАГОЛОВКИ").replace("candidates.json", "блоке ЗАГОЛОВКИ")
 rules = re.sub(r"6\. ЗАПИСЬ\nЗапиши файл data/digest\.json \(UTF-8\) строго такой структуры:",
                "ФОРМАТ ОТВЕТА\nВерни JSON строго такой структуры:", rules)

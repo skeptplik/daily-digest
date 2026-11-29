@@ -5,14 +5,14 @@
     {"outlet": "Ars Technica", "url": "https://arstechnica.com/ai/feed/"},
     {"outlet": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"},
     {"outlet": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"},
-    {"outlet": "Wired", "url": "https://www.wired.com/feed/tag/ai/latest/rss"}
+    {"outlet": "Wired", "url": "https://www.wired.com/feed/tag/ai/latest/rss"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss"}
   ],
   "health": [
     {"outlet": "BBC", "url": "https://feeds.bbci.co.uk/news/health/rss.xml"},
     {"outlet": "STAT", "url": "https://www.statnews.com/feed/"},
     {"outlet": "The Guardian", "url": "https://www.theguardian.com/society/health/rss"},
-    {"outlet": "NPR", "url": "https://feeds.npr.org/1128/rss.xml"},
-    {"outlet": "ВОЗ", "url": "https://www.who.int/rss-feeds/news-english.xml"}
+    {"outlet": "NPR", "url": "https://feeds.npr.org/1128/rss.xml"}
   ],
   "science": [
     {"outlet": "Nature", "url": "https://www.nature.com/nature.rss"},
@@ -26,7 +26,7 @@
   "space": [
     {"outlet": "NASA", "url": "https://www.nasa.gov/feed/"},
     {"outlet": "Space.com", "url": "https://www.space.com/feeds/all"},
-    {"outlet": "ESA", "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News"},
+    {"outlet": "ESA", "url": "https://www.esa.int/rss/latest-news-homepage.rss"},
     {"outlet": "The Guardian", "url": "https://www.theguardian.com/science/space/rss"},
     {"outlet": "JPL", "url": "https://www.jpl.nasa.gov/feeds/news"}
   ],
@@ -79,7 +79,7 @@
   "fashion": [
     {"outlet": "Vogue", "url": "https://www.vogue.com/feed/rss"},
     {"outlet": "Dezeen", "url": "https://www.dezeen.com/feed/"},
-    {"outlet": "The Guardian", "url": "https://www.theguardian.com/fashion/rss"},
+    {"outlet": "The Guardian", "url": "https://www.theguardian.com/fashion/rss"},
     {"outlet": "WWD", "url": "https://wwd.com/feed/"},
     {"outlet": "Fashionista", "url": "https://fashionista.com/.rss/excerpt/"},
     {"outlet": "Harper's Bazaar", "url": "https://www.harpersbazaar.com/rss/all.xml/"}

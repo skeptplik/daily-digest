@@ -84,6 +84,7 @@ def parse_feed(xml_bytes: bytes):
             continue
         row = {"title": "", "link": "", "date": None, "summary": "", "image": "", "feed_html": ""}
         media, thumb, enclosure, inline = "", "", "", ""
+        media_w = 0
         for ch in node:
             name = local(ch.tag)
             if name == "title":
@@ -100,9 +101,17 @@ def parse_feed(xml_bytes: bytes):
                 if not inline:
                     m = IMG_RE.search(html.unescape(ch.text or ""))
                     inline = abs_img(m.group(1)) if m else ""
-            elif ch.tag.startswith(MEDIA_NS) and name == "content" and not media:
+            elif ch.tag.startswith(MEDIA_NS) and name == "content":
+                # из нескольких media:content берём самую широкую: The Guardian даёт 140, 460 и 700 px,
+                # и первая (140) меньше порога render.py (240), поэтому у новостей Guardian не было обложки
                 if (ch.get("medium") == "image") or (ch.get("type") or "").startswith("image") or re.search(r"\.(jpe?g|png|webp)(\?|$)", ch.get("url") or "", re.I):
-                    media = abs_img(ch.get("url"))
+                    try:
+                        w = int(ch.get("width") or 0)
+                    except ValueError:
+                        w = 0
+                    u = abs_img(ch.get("url"))
+                    if u and (not media or w > media_w):
+                        media, media_w = u, w
             elif ch.tag.startswith(MEDIA_NS) and name == "thumbnail" and not thumb:
                 thumb = abs_img(ch.get("url"))
             elif name == "enclosure" and not enclosure and (ch.get("type") or "").startswith("image"):
@@ -168,6 +177,35 @@ ROUNDUP_TITLE_RE = re.compile(
     r"|(?<!now )\blive(?: updates| blog| results)?:|(?<!watch it )\blive(?: updates| blog)?\s*$|\blive (?:blog|updates)\b"
     r"|as it happened|^главное (?:за|к)\b|^коротко:|^итоги (?:дня|недели)", re.I)
 ROUNDUP_LINK_RE = re.compile(r"newsletter|/live/|/live-\d|/liveblog/|live-updates|/\d{8}-live-|-live-blog", re.I)
+
+
+# мусор до LLM: подборки скидок, промокоды, гайды по прохождению, обзоры товаров, списки «лучших», «как смотреть».
+# Промпт и так велит их пропускать, но они занимали места под потолком темы (tech 24% строк, games 11%, fashion 8%)
+# и токены субагентов. Только в темах JUNK_TOPICS: в health, politics, security «Black Friday» и «review» бывают
+# новостями (скидки на опасные операции, «head of review»). Проверено на сырье 28 октября - 29 ноября:
+# 743 из 16221 строк, в опубликованные дайджесты из этих тем не попадала ни одна.
+JUNK_TOPICS = {"tech", "games", "fashion", "space"}
+JUNK_TITLE_RE = re.compile(
+    r"^(the )?(\d+ )?best\b|\b\d+ best\b"
+    r"|\bdeals?\b.{0,40}\b(to shop|you can (still )?(shop|get|buy)|right now|this week(end)?|of the (day|week))\b"
+    r"|\b(early|best|top|biggest|black friday|cyber monday|prime day|boxing day|holiday|christmas)\b.{0,30}\b(deals?|sales?)\b"
+    r"(?!.{0,25}\b(scam|fraud|ban|probe|investigat|criticis|warn))"
+    r"|\b(save|get) (up to )?\$\d|\$\d+(\.\d\d)? off\b|\blowest price\b|\bprice (drop|cut)s? on\b|\bpromo codes?\b|\bcoupon\b"
+    r"|\b\d+ ?(%|percent) off\b|\bdiscount codes?\b|\bfor (just|only) \$\d|\bgrab (this|these|a|an|the)\b.{0,60}\$\d"
+    r"|\bthe cheapest\b.{0,40}\b(black friday|deal|price|around)\b"
+    r"|\bsale is (here|live|on)\b"
+    r"|(?<!week in )(?<!year in )(?<!under )(?<!independent )(?<!code )\breview\s*(:|$)|^review:|\breview roundup\b"
+    r"|\bhands-on( preview)?:"
+    r"|^how to (get|find|unlock|beat|solve|complete|catch|farm|craft|build|make|watch|stream|buy|choose|style|wear|clean|play)\b"
+    r"|\b(walkthrough|tier list|loadouts?|best builds?|where to (find|buy|get)|all .{0,30} locations|beginner'?s guide"
+    r"|gift guide|stocking stuffers?|gifts? (for|under|ideas)\b)"
+    r"|\bguide\s*$|\b(wordle|connections|strands|crossword|mini crossword)\b.{0,40}\b(hints?|answers?|clues?)\b|\bredeem codes\b"
+    r"|\bcodes \((january|february|march|april|may|june|july|august|september|october|november|december)"
+    r"|\bhoroscope|\(20\d\d\)\s*$", re.I)
+
+
+def is_junk(topic, title) -> bool:
+    return topic in JUNK_TOPICS and bool(JUNK_TITLE_RE.search(title or ""))
 
 
 def is_roundup(row) -> bool:
@@ -396,6 +434,7 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     since = now - timedelta(hours=WINDOW_HOURS)
     topics, ok, failed = {}, 0, []
+    junk = {}
     for tid, lst in feeds.items():
         if tid.startswith("_"):
             continue
@@ -413,6 +452,9 @@ def main() -> int:
                     if not it["date"] or it["date"] < since or it["date"] > now + timedelta(hours=2):
                         continue
                     if not is_trusted(it["link"]):
+                        continue
+                    if is_junk(tid, it["title"]):  # скидки, гайды, обзоры товаров: не тратим на них место и токены
+                        junk[tid] = junk.get(tid, 0) + 1
                         continue
                     rows.append({"outlet": f["outlet"], "title": it["title"], "link": it["link"],
                                  "published": it["date"].strftime("%Y-%m-%d %H:%M"), "summary": it["summary"],
@@ -435,14 +477,25 @@ def main() -> int:
             i += 1
         topics[tid] = picked
 
+    if junk:
+        print("Отсеяно скидок, гайдов и обзоров товаров:", ", ".join(f"{t} {n}" for t, n in sorted(junk.items())))
     rows_all = [r for v in topics.values() for r in v]
     for r in rows_all:
         r["id"] = article_id(r["link"])
     ARTICLES_DIR.mkdir(exist_ok=True)
     for old in ARTICLES_DIR.glob("*.txt"):  # вчерашние тексты не копим
         old.unlink()
+    def fetch_safe(row):
+        # одна статья с неожиданной ошибкой не должна ронять весь сбор (шаг Collect headlines упал 5 раз
+        # за 15-22 ноября через 35-75 с после старта; журнал без входа не читается, причина не доказана)
+        try:
+            return fetch_text(row)
+        except Exception as e:
+            note_fail(row["outlet"], "ошибка " + type(e).__name__)
+            return False
+
     with ThreadPoolExecutor(8) as ex:
-        got = list(ex.map(fetch_text, rows_all))
+        got = list(ex.map(fetch_safe, rows_all))
     for r, ok_ in zip(rows_all, got):
         r["has_text"] = bool(ok_)
     print(f"Тексты статей: сохранено {sum(got)} из {len(rows_all)}; с картинкой {sum(bool(r.get('image')) for r in rows_all)}")
