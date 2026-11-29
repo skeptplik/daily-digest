@@ -15,7 +15,15 @@ He added: "What is needed a lot of the time is quite boring investment in upgrad
 "It doesn't make for great headlines but there is an awful lot of investment that's required on a digital estate as large as the government's or the NHS's to keep it strong and resilient."
 The DWP makes around 2.5 million payments every day and is the primary source of income for millions of people.
 Some benefits claimants have reported delays in receiving their money and said they fear being penalised for not submitting information to the DWP on time.
-However, it is understood the department does not believe those delays are linked to the cyber incident, and it has moved to assure claimants their funds would be "paid as normal".
+Jacob Dwight, 21, from Stockport, is concerned he could lose quarter of his income as he has been unable to access his Universal Credit account to explain why he missed a meeting.
+"If this persists, I'll lose my claim altogether," he said.
+Dwight, a design graduate, said he would not be able to buy any Christmas presents if his claim was fully voided.
+"More importantly, UC is essentially paying my heating bill at the moment," he added.
+Benyamin Abdollahi, 19, a part-time university student and full-time carer for his mother, said he was facing financial worries this weekend.
+"Alongside Universal Credit, I get Carer's Allowance, which hasn't landed in my account yet, resulting in me having to borrow off my friends until this whole 'cyber incident' gets sorted," said Abdollahi, from Birmingham.
+"I now have to go a weekend without any pay, with the risk of all my payments bouncing.
+"I also risk not being able to get to university as I need this money for petrol. I'm stressed and I do not know what to do."
+It is understood the DWP does not believe delays are linked to the cyber incident, and it has moved to assure claimants their funds would be "paid as normal".
 A DWP spokesperson said: "Anyone experiencing delays or other issues with payments should call our helplines in the usual way.
 "As we work to safely get our services back online, customers directly affected by this incident will not face sanctions."
 The government also said on Friday that it did not believe any personal information had been lost or stolen.
@@ -27,4 +35,4 @@ The PCS trade union, which represents some civil servants working at the departm
 On Friday the government insisted it was investing in strengthening cyber security, pointing towards a Â£210m cyber action plan.
 Shadow AI minister Ben Spencer said the DWP incident was "deeply concerning", saying the government cannot "demand higher standards of cyber security from others without demonstrating that government are taking the necessary action to protect their own systems".
 It is the latest in a run of global cyber incidents impacting government and major organisations, which have been variously triggered by hackers, faulty tech or botched upgrades.
-Additional reporting by Jacob Phillips
+Additional reporting by James Kelly and Jacob Phillips

@@ -1,0 +1,23 @@
+Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.
+According to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally signed using a certificate issued to their legitimate developer.
+Q-Dir is a file manager promoted as a free, more powerful alternative to Windows File Explorer, while DesktopOK is a desktop icon-saving tool useful for when switching monitors or changing screen resolution.
+Nenad Hrg developed both tools and distributes them through the SoftwareOK website. While neither is a mainstream tool, they are used by IT professionals, power users, and system administrators.
+Following user complaints dating back two weeks, AhnLab’s Security Intelligence Center (ASEC) confirmed that the installers for the two tools were compromised, affecting both new downloads and the updates for existing installations.
+“Some Q-Dir and DesktopOK installation files distributed on the official SoftwareOK website had been tampered with to contain malicious files,” ASEC notes in their report.
+“Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed legitimate programs.”
+ASEC lists the following release versions as impacted:
+- Q-Dir versions 12.83.0.0, 12.84.0.0, and 12.85.0.0
+- DesktopOK version 12.82.0.0 and 12.85.0.0
+The security researchers said that not all listed versions were infected and shared SHA-256 hashes to help users distinguish legitimate from malicious installers.
+However, ASEC warned that users who recently installed or updated one of the two trojanized tools should treat their system as potentially compromised, regardless of the version they use.
+The researchers found that the Python RAT fetched by the malicious installers registers a scheduled task to help it persist on infected devices.
+It supports shell command and Python code execution, file transfer, and can take screenshots. It also collects system information, including a list of security products active on the device.
+ASEC says the malware contains a list of 1,206 processes matching various antivirus and endpoint detection and response (EDR) tools, both Korean and international, including AhnLab V3, CrowdStrike Falcon, SentinelOne, rend Micro, Avast, McAfee, ESET, Symantec, Kaspersky, Bitdefender, Sophos, Fortinet, Elastic Security, Malwarebytes, and FireEye.
+This information is relayed to the command and control (C2) server to help malware operators plan their next actions without getting detected.
+ASEC could not determine how the installers were replaced or establish the timeframe during which the malicious versions were distributed.
+Users are advised to check their downloads against the SHA-256 published on the official download page.
+The researchers also say that removing a trojanized version of Q-Dir and DesktopOK does not ensure the elimination of the Python RAT, and users should check for suspicious Python execution environments and scheduled tasks along with traces of external network communication.
+BleepingComputer has contacted Nenad Hrg to ask about the incident, but we have not received a response as of publication.
+Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
+See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
+Start your free email security scan.

@@ -1,0 +1,8 @@
+Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it. The code is part of Samsung’s Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:
+Samsung is testing a feature that changes the angle of photos you’ve already taken
+A new AI Recompose feature for One UI could let you reframe photos in 3D.
+Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.
+And:
+Move this slider to make background objects appear closer or farther away.
+The Photo Assistant’s move and erase settings also say you can “change the angle and perspective of your photos.”
+Android Authority says that the feature works by using a separate Spatial Core app to turn the photo into a 3D rendering using a depth map. Users can then change the perspective in 3D before Photo Editor sends the image to the cloud, where generative AI would be used to fill in the missing parts of the image.

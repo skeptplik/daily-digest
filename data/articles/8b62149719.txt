@@ -1,3 +1,4 @@
+Update about released security fix added to the end of the article.
 A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers.
 The exploit, dubbed "4HTTP2SHELL" (previously 4HTTP2ROOT), was published on Thanksgiving Day by a cybersecurity researcher known as ek0ms savi0r from the Church of Malware, who demonstrated how the vulnerability can be exploited using just four HTTP requests.
 Cacti is an open-source network monitoring and graphing tool used to monitor the performance of servers, routers, switches, firewalls, and other network infrastructure.
@@ -19,6 +20,10 @@ In an Instagram post announcing the Cacti exploit, the researcher shared a video
 Until a patch is released, administrators are advised to deactivate the Cacti guest account and restrict access to the application's web interface to trusted networks.
 Administrators should also review poller configurations for unexpected commands and examine application logs for warnings involving non-numeric values in graph display settings, which could indicate attempted exploitation.
 As of November 27, there have been no reports of the vulnerability being exploited in attacks.
+Update November 28, 2026: Cacti developer Sean Mancini contacted BleepingComputer to confirm that the vulnerability has been patched, with a security fix merged into the Cacti 1.2.31 maintenance branch today.
+The patch prevents guest users from saving profile or graph display preferences and introduces additional validation of graph settings.
+Administrators running Cacti 1.2.31 can manually apply the patch to secure their installations.
+However, the Cacti team recommends testing the patch in a lab environment for potential issues before deploying it to production systems.
 Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
 See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
 Start your free email security scan.

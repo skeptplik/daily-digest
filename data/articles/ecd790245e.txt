@@ -42,8 +42,8 @@ In an interview with The Wall Street Journal, external, the chief executive of T
 However, Zelnick also reportedly told an investor Q&A that the company was "utterly focused on enhancing our technical defences and... legal activities appropriately".
 When asked about the legality of reverse-engineering code, Dr Tommy Thompson, an AI consultant who presents the AI and Games YouTube channel, said the practice of decompilation exists in a "grey area" - until it "reaches a point where copyright and intellectual property [IP] are infringed upon".
 He added that decompiling code could be legal within limits, such as for educational purposes, but "as soon as you attempt to use it to redistribute or repackage existing software", then this is "largely illegal".
-"In most cases, decompiling or recompiling code is likely to involve unauthorised use of the game IP," said Aaron Treble, a UK intellectual property lawyer for Lewis Silkin.
-Anyone who releases or sells a clone "will almost certainly be infringing [on copyright]", Treble added, though he said the law on AI companies' own responsibility is still evolving.
+"In most cases, decompiling or recompiling code is likely to involve unauthorised use of the game IP," said Aaron Trebble, a UK intellectual property lawyer for Lewis Silkin.
+Anyone who releases or sells a clone "will almost certainly be infringing [on copyright]", Trebble added, though he said the law on AI companies' own responsibility is still evolving.
 Anthropic has reportedly since told Claude Code to steer away from recreating specific existing games, external, saying this would breach its usage policy.
 Despite this, people are continuing to work on an unofficial PC game, hoping to make it playable before Rockstar releases the official version.
 "Seeing as this has already affected industry giants with very deep pockets, the proverbial bear has been poked," said Brown.
