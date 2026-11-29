@@ -10,3 +10,10 @@ Jowi Morales is a tech enthusiast with years of experience working in the indust
 - 
 DingusDog said:Even if prices drop significantly everyone who's been waiting it out will rush to buy making stock sparse and prices will go up again.It's going to be a gradual decline over months or over a year, with more people willing to pay the price at each step down.
 The new CPU launches will also spark some demand. Paying e.g. $350 for 32 GB doesn't feel good, but some people will do it to have a 24-core Zen 6 or 52-core Nova Lake system. Reply
+- 
+Something has to give. If the RAM/SSD shortage is projected to last another 3-4 years, nations should declare an emergency, seize and give the tech to other companies, or force them to license it under very liberal terms, to build up competition.
+In the meantime, people should shift to leaner operating systems and software. Reply
+- 
+Rex Sceleratorum said:...nations should declare an emergency, seize and give the tech to other companies, or force them to license it under very liberal terms, to build up competition.Leaving aside your desire to steal from successful, innovative, companies, how do you think "licensing" hardware tech would help in any way???
+If you, for example, get the license to make RAM/SSDs "under very liberal terms," why do you think that would help???
+Where will you get the $50 BILLION to build your own fab (which take a few years to build and start producing)? That's how much Micron is spending on the first phase of their expansion in Boise, Idaho. Reply
