@@ -76,6 +76,8 @@
 26. Статус GitHub без входа: публичный API `api.github.com/repos/skeptplik/daily-digest/actions/runs` и `/runs/<id>/jobs` (успех Publish и шага Telegram); `gh` на ПК нет. Регулярки в `.py` править только инструментом Edit (`\b` через `sed`/heredoc ломается).
 27. cron GitHub систематически опаздывает на 3,5–8 ч (21:47→~01:17, 01:23→~07:16, 03:07→~09:56 UTC, Check 06:13→12:53), сменой минуты не лечится; дайджест держится на одном запуске 21:47. Сообщение о сбое от Check приходит только днём (подробности в `docs/DECISIONS.md`).
 28. Регрессия validate/render на старых дайджестах: брать дайджест и `<коммит>^:data/candidates.json`, задавать `VALIDATE_NOW=<ISO UTC>` (иначе сырьё «старше 30 ч» и ссылки не сверяются). `show_item.py` локально: `--parts <папка>` или `--digest`. Пуш `data/run_status.json` шлёт настоящее сообщение владельцу.
+29. Недельный лимит подписки общий для облачной задачи и ручных сессий. При 429 `rate_limit: rejected (seven_day)` задача умирает до шага 8, `run_status.json` не пишется, сигнал даёт только `check.yml` (днём); пока лимит исчерпан, `list_runs` не показывает запусков вовсе. При пропуске дайджеста первым делом искать в `get_run_log` строку `rate_limit`.
+30. `RemoteTrigger` в основном диалоге загружается через ToolSearch `select:RemoteTrigger`; субагенту он может быть недоступен, поэтому журналы задачи (`list_runs`, `get_run_log`) читает основной диалог, а не субагент.
 ## Локальная проверка (Python 3.12, `pip install -r requirements.txt`)
 ```
 python -m py_compile scripts/*.py
