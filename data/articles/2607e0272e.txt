@@ -1,10 +1,24 @@
+Story updated with additional information from cybersecurity researchers who initially discovered the attack.
 Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.
-According to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally signed using a certificate issued to their legitimate developer.
+According to researchers at cybersecurity company AhnLab, the trojanized installers contain legitimate, digitally signed Q-Dir or DesktopOK executables that are launched while malware is downloaded and deployed on users' devices.
 Q-Dir is a file manager promoted as a free, more powerful alternative to Windows File Explorer, while DesktopOK is a desktop icon-saving tool useful for when switching monitors or changing screen resolution.
 Nenad Hrg developed both tools and distributes them through the SoftwareOK website. While neither is a mainstream tool, they are used by IT professionals, power users, and system administrators.
-Following user complaints dating back two weeks, AhnLab’s Security Intelligence Center (ASEC) confirmed that the installers for the two tools were compromised, affecting both new downloads and the updates for existing installations.
-“Some Q-Dir and DesktopOK installation files distributed on the official SoftwareOK website had been tampered with to contain malicious files,” ASEC notes in their report.
-“Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed legitimate programs.”
+The Q-Dir supply chain attacks were first publicly reported on November 12 by cybersecurity researcher Bert de Jong of HOB ICT Security, who discovered that a Q-Dir 12.83 installer distributed through a software catalog deployed a Python RAT running with SYSTEM privileges.
+While the installer available on the official SoftwareOK website initially appeared clean, the site later confirmed to de Jong that the trojanized installer had been downloaded from the official website, where it had been distributed for a period before being replaced with a clean version.
+De Jong reported that the malicious installer was unsigned and approximately twice the size of the legitimate installer. It also dropped and executed a genuine, digitally signed Q-Dir installer as a decoy.
+Users also began reporting infections as early as November 14 on MajorGeeks, but the site's administrators said they were unable to reproduce the findings despite testing the software on multiple machines and operating systems.
+On November 16, cybersecurity researcher Aura disclosed further evidence of a supply-chain attack after Microsoft Defender for Endpoint began flagging malicious binaries dropped by Q-Dir on November 9.
+The researcher, who was assisted by another researcher known as sudo_Rem, found that a legitimate Q-Dir 12.77 executable launched a malicious Q-Dir_AutoUpdate.exe executable.
+The malicious updater downloaded an archive containing a Python-based malware and extracted it to C:\ProgramData\Microsoft\DeviceSync\b2.
+According to Aura, the developer released Q-Dir 12.84 to address what was described as a Windows Defender false positive, claiming that "no virus was actually present."
+In additional research published on November 16, cybersecurity researcher Kostas shared findings from Thrunting Labs showing that the malware also established persistence through a Windows Registry Run entry named DeviceSyncUpdate_b2.
+Kostas also reported what appeared to be hands-on reconnaissance following an infection, including commands to gather system and network information and to check whether the ToDesk remote access software was running.
+On November 23, Aura warned that the supply chain attack was still ongoing after the developer released Q-Dir 12.85 on November 21.
+After being alerted by cybersecurity researcher MalwareHunterTeam to DesktopOK's involvement in the attack, Aura shared further findings linking the utility to the same malicious infrastructure.
+Aura suspects that the software's update infrastructure was compromised, although the exact mechanism remains unknown.
+AhnLab’s Security Intelligence Center (ASEC) has now confirmed the earlier findings, identifying additional malicious installers for both utilities and detailing the capabilities of the Python RAT.
+"Some Q-Dir and DesktopOK installation files distributed on the official SoftwareOK website had been tampered with to contain malicious files," ASEC notes in their report.
+"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed legitimate programs."
 ASEC lists the following release versions as impacted:
 - Q-Dir versions 12.83.0.0, 12.84.0.0, and 12.85.0.0
 - DesktopOK version 12.82.0.0 and 12.85.0.0
@@ -12,12 +26,13 @@ The security researchers said that not all listed versions were infected and sha
 However, ASEC warned that users who recently installed or updated one of the two trojanized tools should treat their system as potentially compromised, regardless of the version they use.
 The researchers found that the Python RAT fetched by the malicious installers registers a scheduled task to help it persist on infected devices.
 It supports shell command and Python code execution, file transfer, and can take screenshots. It also collects system information, including a list of security products active on the device.
-ASEC says the malware contains a list of 1,206 processes matching various antivirus and endpoint detection and response (EDR) tools, both Korean and international, including AhnLab V3, CrowdStrike Falcon, SentinelOne, rend Micro, Avast, McAfee, ESET, Symantec, Kaspersky, Bitdefender, Sophos, Fortinet, Elastic Security, Malwarebytes, and FireEye.
+ASEC says the malware contains a list of 1,206 processes matching various antivirus and endpoint detection and response (EDR) tools, both Korean and international, including AhnLab V3, CrowdStrike Falcon, SentinelOne, Trend Micro, Avast, McAfee, ESET, Symantec, Kaspersky, Bitdefender, Sophos, Fortinet, Elastic Security, Malwarebytes, and FireEye.
 This information is relayed to the command and control (C2) server to help malware operators plan their next actions without getting detected.
 ASEC could not determine how the installers were replaced or establish the timeframe during which the malicious versions were distributed.
 Users are advised to check their downloads against the SHA-256 published on the official download page.
-The researchers also say that removing a trojanized version of Q-Dir and DesktopOK does not ensure the elimination of the Python RAT, and users should check for suspicious Python execution environments and scheduled tasks along with traces of external network communication.
+The researchers also warn that removing a trojanized version of Q-Dir or DesktopOK does not ensure the elimination of the Python RAT, and users should check for suspicious Python execution environments, Registry "Run" entries, scheduled tasks, and traces of external network communication.
 BleepingComputer has contacted Nenad Hrg to ask about the incident, but we have not received a response as of publication.
+Update 11/29/26: Updated the article to credit earlier research by Bert de Jong, Aura, sudo_Rem, Kostas of Thrunting Labs, and MalwareHunterTeam, and to include their additional findings and a more complete timeline of the supply chain attack. Also corrected the article to clarify that the legitimate executables embedded within the malicious installers were digitally signed, rather than the malicious installers themselves.
 Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
 See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
 Start your free email security scan.
