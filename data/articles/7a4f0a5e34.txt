@@ -1,0 +1,144 @@
+UPDATE: Rockstar has released the official patch notes for GTA 6's second post-launch update.
+The patch notes, below, reveal a long list of fixes that kill various exploits players had made use of in GTA 6's first week. Other highlights include a further fix for the weather (I haven't seen the weather change at all, so hopefully now I'll get some rain and maybe even a thunderstorm!), and the patch killing the first-person glitch.
+GTA 6 Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)
+Headline Fixes:
+- Fixed a significant number of issues across all chapters that were blocking progress
+- Fixed issues that could result in optional mission progress becoming stuck or blocked
+- Fixed multiple issues that resulted in story missions not being available
+- Made an improvement where rebooting the game resolves an issue with the mission ‘Catering Truck’ that can cause the mission to appear twice and prevent mission completion
+- Fixed an issue in Chapter 3 that resulted in the player being unable to switch characters after completing the mission ‘Missing Tourists’
+- Fixed an issue that resulted in the blip for ‘It’s a Date’ disappearing from the map
+- Fixed issues that resulted in Jason sometimes losing the bag containing Lucia’s clothes
+- Fixed multiple weather-related issues which resulted in weather progression being stuck or transitioning very rapidly
+- Fixed an issue in Chapter 2 that resulted in the time of day not progressing
+- Fixed multiple issues that resulted in the player being stuck on a black screen
+- Fixed a significant number of issues that were causing the game to crash
+- Fixed multiple issues that would result in missing or out of sync game audio
+- Fixed multiple issues that caused the ‘unable to autosave’ warning to display incorrectly
+- Fixed an issue that resulted in incorrect framerate on XBOX Series X and S consoles after resuming the game
+- Fixed an issue that resulted in the player being stuck in a first-person view after using the in-game phone
+- Fixed multiple issues with the in-game GPS including the audio announcing upcoming turns too early, incorrect destinations being shown, and directional line not displaying on the mini map
+- Fixed an issue with some Ultimate Edition content at in-game stores and businesses not appearing
+- Fixed multiple issues with certain tiles on the in-game Store Menu not displaying correctly
+- Fixed an issue that resulted in unrealistic vehicle damage while using the ‘reduced vehicle damage’ setting
+- Fixed an issue that resulted in interest payments being blocked for BuckMe account balances
+- Fixed various collision and map boundary issues
+Player Behavior Fixes
+- Fixed multiple issues that resulted in the player being warped across the map
+- Fixed an issue that resulted in the player getting stuck permanently sweaty
+- Fixed an issue that resulted in the temporary loss of player control
+- Fixed an issue that resulted in the player appearing sunk into the ground or floating in the air
+- Fixed an issue that resulted in the player becoming stuck inside various stores, garages, and elevators
+- Fixed an issue that resulted in the player being forced out of a car when inside a Pay ‘n’ Spray
+- Fixed an issue that resulted in player attacks not causing damage if shooting from a long distance
+- Fixed an issue that resulted in the player being unable to pick up Stash Bags after holding an exploded dye pack
+- Fixed various animation issues, including limbs moving erratically and arms clipping through the player body, along with issues when using weapons, engaging in combat, or engaging in activities with both hands while holding items
+- Fixed an issue that resulted in contorted player animations or jittering when performing certain actions
+- Fixed multiple issues that resulted in weapons becoming invisible or floating
+- Fixed multiple issues that resulted in held items becoming stuck to the player’s hand, clipping through the player and other items, or becoming invisible
+- Fixed multiple issues that resulted in the player being unable to equip or use certain weapons or in certain situations
+- Fixed an issue that resulted in not being able to take custom weapons into missions
+- Fixed multiple issues with throwing arcs while in cover
+- Fixed multiple issues with throwing knives behaving incorrectly
+- Fixed multiple issues that could result in the player or partner becoming invisible
+- Fixed an issue that resulted in the player being unable to take out their phone
+- Fixed multiple issues with the in-game phone camera animations, including the phone clipping into the player’s body, some animation pops when looking at the phone after shifting from walking to crouching, and being unable to put the phone away
+- Fixed multiple issues with the game camera, including the camera turning incorrectly, clipping through walls, clipping through the player, and disconnecting from the player
+- Fixed an issue that resulted in paired takedowns not triggering correctly during unarmed melee combat
+Partner Behavior Fixes
+- Fixed multiple issues with handing weapons between partners
+- Fixed multiple issues that resulted in weapon swap animations not playing or playing too quickly
+- Fixed issues that occasionally resulted in the partner warping during gameplay or following character swaps
+- Fixed an issue that resulted in the character swap being forced incorrectly
+- Fixed an issue that resulted in the player dying on character swap
+- Fixed an issue that resulted in character swaps being blocked
+- Fixed multiple issues that resulted in unintended partner behavior, including:
+  - Getting stuck when walking
+  - Crashing when driving
+  - Incorrect dialogue
+  - Repetitive animations
+  - Erratic behavior in stores
+  - Not entering combat
+  - Not seeking cover when being attacked
+Ambient Population and NPC Behavior Fixes
+- Fixed an issue that resulted in NPCs standing still and never moving
+- Fixed an issue that resulted in ambient NPCs spawning in front of the player
+- Fixed multiple issues that resulted in NPCs not reacting correctly in response to player behavior
+- Fixed an issue with NPCs that resulted in them not reacting during robberies
+- Fixed an issue that resulted in NPCs in kayaks fleeing at very high speeds
+- Fixed an issue that resulted in ambient NPCs entering animations for drawing weapons when unarmed
+- Fixed multiple issues that resulted in various NPCs appearing dead when they should be alive; and alive when they should be dead
+- Fixed multiple issues that resulted in incorrect pathing for ambient NPCs, enemies, friendly mission NPCs, and buddies
+- Fixed an issue that resulted in an enemy helicopter not attacking
+- Fixed an issue that resulted in whistling not attracting enemies
+- Fixed multiple issues with friendly mission NPCs, including attacking the player, warping to the player when stuck, dropping through the ground, and running away when spooked or because player gained a Wanted level
+- Fixed multiple issues that resulted in ambient NPCs clipping through the player or environment
+- Fixed an issue that resulted in bars or clubs being not being enterable or appearing empty
+- Fixed an issue that resulted in cranes not behaving correctly
+- Fixed multiple issues with enemy animations that resulted in erratic movements or sudden shifts into different stances
+- Fixed multiple issues that resulted in threatened or attacked NPCs shifting into standing positions
+- Fixed an issue that resulted in unconscious NPCs clipping and falling through boats
+- Fixed issues that resulted in animals standing still and not moving
+- Fixed issues that resulted in fish floating above the water, or disappearing in front of the player
+Police Behavior and Wanted System Fixes
+- Fixed an issue that resulted in incorrect police behavior and dialogue
+- Fixed multiple issues causing Wanted Levels to not work correctly, including players being marked as Wanted incorrectly, levels increasing/decreasing incorrectly or not at all, and levels being applied despite no witnesses being present
+- Fixed an issue that resulted in alarms not sounding after opening an impound lot
+- Fixed an issue that resulted in alarm and CCTV destruction not working correctly
+Stores and Clothing Fixes
+- Fixed multiple issues that resulted in store clerks not appearing
+- Fixed an issue with stores where after being robbed they were either closing for too long or not closing at all
+- Fixed an issue that resulted in Pay ‘n’ Sprays not being available
+- Fixed multiple issues that resulted in the player not being able to purchase specific weapons
+- Fixed an issue that resulted in some store prices appearing incorrectly
+- Fixed multiple issues that resulted in owned clothing items disappearing from the wardrobe
+- Fixed an issue that resulted in some temporary clothing items persisting on the player longer than intended
+Gameplay Fixes:
+- Fixed an issue that resulted in Stunt Jumps registering incorrectly, preventing the reward from unlocking after completing them all
+- Fixed multiple issues that resulted in Progress Menu entries being incorrect or not updating correctly
+- Fixed multiple issues with in-game Activities, including shooting range targets reappearing, aiming behavior not working correctly while playing Pool and Mini Golf, and the player falling off the boat while Fishing
+- Fixed multiple issues with the games available on the JoySystem in-game console
+- Fixed an issue that resulted in the player running out of oxygen despite wearing scuba gear
+- Fixed an issue that resulted in the player having unlimited Zombix during a mission
+Graphical and Visual Fixes:
+- Fixed multiple texture issues
+- Fixed issue that resulted in graphical corruption when previewing weapons
+- Fixed multiple issues that resulted in incorrect or unexpected reflections
+- Fixed multiple issues that resulted in incorrect occlusions
+- Fixed multiple issues that resulted in incorrect anti-aliasing
+- Fixed a series of issues that resulted in incorrect shadow behavior, including graphical corruption, pixilation, flickering, or popping
+- Fixed multiple graphical corruption issues including ghosting and blocky or jagged corruption artifacts appearing around the player and NPCs
+- Fixed multiple issues that resulted in incorrect deflation behavior for inflated props
+- Fixed multiple graphical issues with Focus Mode
+- Fixed multiple graphical issues with the binoculars and aiming down weapon sights
+- Fixed multiple streaming issues with lighting popping in incorrectly
+- Fixed multiple issues with grass and water that resulted in them popping in incorrectly
+- Fixed an issue with HDR behavior that could result in directional audio indicators appearing static
+- Fixed an issue with the threat indicator that resulted in graphical corruption
+- Fixed an issue with road textures that caused them to appear blurry
+- Fixed an issue with the WAiNK app that resulted in a brief flash while being used
+- Fixed multiple issues with vehicles that resulted in them appearing with a low level of detail and exhibiting LOD pop-ins
+Vehicle Physics and Behavior Fixes
+- Fixed multiple issues with vehicles that would result in them appearing suddenly or clipping into each other
+- Fixed an issue with vehicles that resulted in them having incorrect weight
+- Fixed multiple issues with vehicles that resulted in them disappearing in front of the player
+- Fixed multiple issues with vehicles that resulted in them falling through the ground
+- Fixed an issue with ambient vehicles that resulted in the bumpers detaching too easily
+- Fixed an issue with vehicle trailers in ambient traffic that resulted in the trailers displaying erratic behavior
+- Fixed multiple issues with ambient traffic behavior that resulted in incorrect driving speeds
+- Fixed multiple issues with mounted machine guns that resulted in them moving erratically
+- Fixed an issue with planes that resulted in incorrect behavior after crashing
+UI and Display Fixes
+- Fixed an issue that resulted in prompts becoming unavailable after character swaps
+- Fixed an issue that resulted in all mission blips being removed from map
+- Fixed an issue that resulted in the region UI not appearing correctly
+- Fixed an issue with the hot tub that resulted in the ‘sit’ prompt not being available
+- Fixed an issue with the in-game phone that resulted in all the apps displaying as ‘unavailable’
+- Fixed an issue that resulted in the photo gallery displaying as full when using the Camera app on the in-game phone
+ORIGINAL STORY: GTA 6’s second post-launch update is rolling out now, although Rockstar has yet to release patch notes.
+Update 01.003.000, which weighs in at 1.178 GB on PS5 and 2.3 GB on Xbox Series X and S, is being made available to download. It follows hot on the heels of GTA 6’s first post-launch update, 01.002.002, which made a short number of fixes, including to weather not changing for extended periods. We expect Rockstar to post the patch notes for this latest patch later today, and we’ll update the article here when the studio does so.
+Some players have said that the GTA 6 visuals were “downgraded” with the release of the latest patch, although there’s no firm evidence for it. There are lots of other claims catching on across social media, including consoles reportedly struggling to cope with the game, varied weather effects continuing to fail to kick in, and the odd bug here and there.
+There are also various glitches that players have been using to either make loads of money (breaking the in-game economy in the process), go into first-person view, or to see Jason and Lucia naked. It will be interesting to see if the patch addresses any of these apparent issues, if at all.
+And there remains the ongoing issue with security, where Rockstar Games and parent company Take-Two face an uphill battle against vibecoded PC ports, some of which are reportedly nearing release. There are also concerns around the security of the PS5 itself, in terms of a jailbreak potentially being made available for the firmware GTA 6 requires to run.
+Either way, we’ll have the patch notes ready for you as soon as they’re available. While you wait to find out, check out Rockstar’s explanation for why darts didn’t make it into GTA 6, why Jason has such a lowkey personality, and much more.
+We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5, guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1? Check out our Beginner's Guide - 67 Tips and Tricks, and make a note of the Best Free Weapons to Find Early. If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map.

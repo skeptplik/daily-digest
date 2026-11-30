@@ -1,0 +1,54 @@
+After ChatGPT burst onto the scene in late 2022, Adam Green and a group of fellow neuroscientists in the United States set out to answer a question with far-reaching implications.
+Green, an expert in human creativity at Georgetown University in Washington, DC, and his colleagues wanted to test how widespread AI use was affecting people’s ability to think for themselves.
+Green and his collaborators examined more than 370,000 university admission essays to compare the originality of thinking in submissions before and after the arrival of ChatGPT.
+The findings, though not peer-reviewed, were striking.
+Essays submitted after ChatGPT’s launch featured a greater diversity of words, but contained fewer genuinely original ideas. Post-ChatGPT essays were also rated as more creative by human evaluators, the result of what Green describes as a “language trick” that obscured their conceptual sameness.
+“When we interact with AI, we’re no longer generating our own ideas nearly as much,” Green told Al Jazeera.
+“We’re relying on AI’s ideas, and as we do that, the ideas and even the thoughts we’re thinking in our heads are becoming more similar to each other.”
+That’s concerning, say experts, because research shows that human thinking is in general not only more distinct, but also often as effective or more effective than AI, Green said.
+“Everybody’s concerned, rightly, that this homogenisation is going to diminish human innovation,” Green said. “Without a diversity of ideas, we’re much less likely to come up with the next truly good idea, truly revolutionary idea.”
+Green is at the forefront of a growing body of scientific research dedicated to understanding the impact of AI on the human mind as the frontier technology becomes increasingly interwoven with everyday life.
+While discussions about the risks of AI often focus on labour displacement and cybersecurity, some of its most profound implications could apply to human cognition.
+The human brain is defined by a paradoxical relationship to effort: it is primed to take shortcuts when faced with difficult tasks, but also atrophies if not confronted with challenges.
+Humans adapted to delegate challenging mental tasks to external tools where possible, a process known as “cognitive offloading”.
+Cognitive offloading is advantageous from an evolutionary perspective, much in the same way as a high-calorie, sedentary lifestyle.
+In unforgiving prehistoric environments, our early ancestors relied on the offloading of mental tasks to focus their limited cognitive resources towards immediate survival.
+But just as our tendency to crave high-calorie foods and avoid physical exertion has fuelled a global epidemic of obesity, cognitive offloading is a double-edged sword.
+It has long been established that cognitive fitness, like physical fitness, can decline through lack of effort.
+In one study of 3,433 British civil servants published in the European Journal of Epidemiology, verbal memory was found to deteriorate 38 percent faster after retirement, after taking into account age-related decline.
+Studies showing negative effects
+While AI models have only been in widespread use for several years, a growing number of studies suggest they may already be having a negative impact on people’s cognitive abilities.
+A study by McGraw Hill and the University of California, Irvine, published in May, found that while college students and high-schoolers spent up to 31 percent less time on mathematics assignments after ChatGPT’s release, they scored worse on in-person exams.
+In a 2025 study at MIT, researchers found that participants who used large language models to help them with essay writing “consistently underperformed” on the neural, linguistic and behavioural levels, compared with those who relied on their mind alone.
+In another study in The Lancet, also published last year, doctors who used AI to detect polyps during colonoscopies suffered a 6-percentage-point drop in their detection rate after they went back to working unassisted.
+Sina Rismanchian, a co-author of the McGraw Hill study, said AI’s potential impact on cognition is most concerning for younger people who are yet to develop in-depth knowledge and skills.
+“I am more fearful of the negative impacts of AI usage on students, as it can lead to issues such as deskilling and loss of critical thinking, which in the long term can lead to catastrophic problems for society,” Rismanchian, a PhD candidate in education at the University of California, Irvine, told Al Jazeera.
+“The problem is that, even to be able to use AI, you’d need background knowledge to be able to scrutinise AI’s output,” Rismanchian added.
+“Otherwise, it is really challenging to understand AI’s output or to be able to critically evaluate it.”
+For neuroscientists such as Green, the concern is that AI offers a “Faustian bargain” that people will struggle to resist as models become increasingly adept at handling everyday tasks.
+“I think everything about the history of human technology adoption tells us that we will do the easier thing; that certainly the great overwhelming majority of people will do the easier thing,” Green said.
+While research on the impact of AI on humans’ critical thinking skills is still in its nascent stages, there is evidence that much may depend on how people use the technology.
+In an experiment last year, Vivienne Ming, a theoretical neuroscientist, tracked a group of UC Berkeley students as they made predictions about future events, such as oil prices, with the help of AI models.
+Ming found that participants who engaged with AI to bolster their own thinking – such as by asking their model follow-up questions and pushing back against its conclusions – far outperformed those who used it to simply produce a prediction or confirm their prior conclusions.
+Ming said the way most people use AI at present risks exacerbating inequalities across society.
+“Substitution isn’t the only trend in the data, but it is the overwhelming one: letting the machine think so I don’t have to,” Ming told Al Jazeera, describing AI as a “multiplier of existing advantage.
+“Because some flourish with AI – the highly experienced and those high in human capital – this sets the stage for a noticeably K-shaped labour future,” Ming said, referring to a labour market where the lower-paid see their earnings decline, while those at the top thrive.
+“People with deep expertise and strong foundational skills, such as curiosity, intellectual humility, perspective-taking and the ability to reason under uncertainty, use AI to accelerate across their whole range of work,” Ming added.
+“For most everyone else, it removes the productive friction that learning requires.”
+Not all experts on human learning and reasoning see cause for alarm.
+John Sweller, a psychologist known for developing cognitive load theory, which describes how humans learn in the context of their limited working memory, said humans should maintain their critical thinking skills as long as we continue to learn.
+“Processing complex tasks is critically dependent on humans’ gigantic long-term memories,” Sweller told Al Jazeera.
+“Currently, the amount we hold in long-term memory does not seem to be decreasing. If that continues, there will not be a problem.”
+Experts also say that AI’s effects on human cognition will depend in large part on actions taken on both the individual and institutional levels.
+Rismanchian said the ways AI is likely to change society call for a major rethink of higher education, particularly its focus on equipping young people for employment.
+“That premise is being undermined by the uncertainties in the labour market due to AI, and many different ways that students can bypass real learning for the certification,” he said.
+“One way to think about this is to promote values such as intellectual virtues, or valuing learning for learning per se, rather than only as a tool for the labour market.”
+Green said he expects workplaces and universities to increasingly shift towards screening processes that prioritise distinct ideas to distinguish candidates in the AI era.
+“I really believe that where all this points is that value will now be more about the distinctness of an idea than it is even about the sort of superficial quality of the idea,” Green said.
+“If you’re the only one who has it, that’s likely to be far more valuable,” he added.
+In the meantime, the individual AI user need not feel powerless.
+Indeed, public awareness of the risks of relying too much on AI appears to be growing.
+In a survey carried out by Rand in December last year, 67 percent of students agreed that greater use of AI for schoolwork is likely to harm their critical thinking skills, up more than 10 percentage points from February.
+“Tell your favourite agents to act as your nemesis, not your buddy,” said Ming.
+“Make it surface every mistake you’ve made. Don’t ask it to tell you why you’re right; ask it to tell you why you’re wrong,” she said.
+“And if you’re a parent, teacher, or leader, reward interesting questions, not just ‘right’ answers, in your kids, your students and your teams.”

@@ -19,3 +19,5 @@ Enthusiast tries cooling a 16-core mini-PC by dunking it in 5 liters of baby oil
 This almost seems the youtube channel that these articles have been based on is somehow pay toms to post them. This is one of the many articles that discusses things that were done years and years ago. Just repeating old stupid things to do and pretending it is something new.Reply
 - 
 I like that he tried but the heatsinks on that motherboard are meant to have the cooling media blown through the radiators, not blown at it. My guess is very little coolant was flowing through those radiators and with a custom 3printed shroud to direct the flow through the fins he would see an improvement.Reply
+- 
+I honestly don't know what they were expecting :D Sure, oil can absorb heat, but if there's no proper way to cool it down, it's eventually going to heat up anyway. It's a fun experiment for YouTube, but I definitely wouldn't want to deal with something like this at home. Just imagining having to clean five liters of oil off a mini PC is enough to put me off :D I'd rather spend the money on decent cooling and avoid the mess. Still, at least it's something a bit different to watchReply

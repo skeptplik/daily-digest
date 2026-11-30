@@ -1,0 +1,29 @@
+Linux kernel rewrites its security bug reporting rules
+Linus Torvalds merged an update to the Linux kernel’s security bug reporting guide ahead of Linux 7.4-rc5. The update explains where to send reports, when to follow up, and why fixes for bugs found with AI tools are handled publicly.
+Willy Tarreau, who prepared the update, wrote that earlier revisions had left “certain topics being discussed in a somewhat inconsistent way at different places in the document.” The revised guide brings those instructions together.
+Which bugs qualify for private reporting?
+The kernel security list is reserved for urgent bugs that are easy to exploit, give attackers capabilities they should not have on a correctly configured production system, and pose an imminent threat to a large number of users. Most reports that reach the list, the guide notes, are ordinary bugs sent by people unfamiliar with the kernel’s threat model.
+Those unsure whether an issue qualifies are still encouraged to report it privately, since the security team “would rather triage a borderline report than miss a real vulnerability.”
+Bugs outside the threat model go through the usual reporting process, though their reproduction code and exploit details stay private when users’ security could be affected. Bugs in files untouched for more than a year and handled by a single maintainer, such as drivers for very old hardware, need no private report at all.
+How the kernel handles bugs found with AI
+The update expands an existing rule for bugs identified with AI assistance. Their fixes and descriptions go through the public patch process, with exploit details kept out of the commit message, while the report and reproducer go privately to maintainers along with a reference to the public patch.
+The security team’s experience shows that bugs discovered this way “systematically surface simultaneously across multiple researchers, often on the same day.”
+“Keeping it private would protect nobody, while handling it publicly lets everyone fix it quickly without wasting time in a needless embargo,” the document states, adding that reporters who follow this procedure “will never be blamed for it.”
+What to include in a report
+Every report must list the affected kernel versions by exact version or commit ID, describe the problem and its impact, include a reproducer and identify what triggers the bug. Reports that only mention “latest mainline” or a distro kernel will not be processed. A suspected location, a proposed fix or a mitigation are welcome additions.
+AI-assisted findings get extra scrutiny. Reporters are expected to stick to verifiable facts, test the reproducer and proposed patch, and follow the kernel’s patch submission rules, including a Fixes: tag identifying the commit that introduced the bug.
+“If the reproducer does not work, or if the tool cannot produce one, the validity of the report should be seriously questioned,” the guide warns.
+Who should receive the report?
+Reports go to the maintainers responsible for the affected code. The security team should be copied on a reporter’s first report, on a submission they were asked to revise, or when two or fewer maintainers are receiving it.
+Reporters can bring in the team when they need help assessing impact or have another specific request, and can write to it directly if they cannot identify the maintainers. The team should never be copied on messages sent to public mailing lists.
+How to send a report and patch
+Reports must be plain-text emails. Reproduction code too large for the message body can be attached as plain-text source files, while archives, binaries and PDFs are prohibited. Issues in different parts of the kernel need separate emails, unless the same maintainers oversee closely related code and one commit is expected to fix it.
+First-time reporters should send one report and wait for confirmation that it’s in the right format before sending more.
+Patches should come with a commit message and in a format maintainers can apply with git am. For private patches, the guide recommends git send-email --suppress-cc=all to prevent Git from automatically copying public mailing lists. 
+When to follow up
+A report that gets no reply can be resent after a week, with the security team in copy, marked as a resend and without attachments. Reporters are expected to answer questions and run tests promptly, since a report whose requests go unanswered for seven days will most likely be dropped.
+How maintainers should handle reports
+“The wording of AI-generated reports these days tends to sound scary, but just stick to technical facts and proceed like you would with any other bug report,” the guide tells maintainers.
+They can share a report with other maintainers who can help, as long as they mention it’s private, and turn to the security team when they need help assessing an issue, handling a difficult exchange or dealing with an accidental public disclosure.
+How to request a CVE ID
+Reporters can ask the kernel’s CVE assignment team for an ID once the issue is confirmed. A CVE ID is optional for reporting or fixing a bug.

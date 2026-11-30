@@ -1,0 +1,22 @@
+Czechia suspends government portals, digital ID service after cyberattack
+Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.
+Czechia’s Digital and Information Agency (DIA) said it detected an attempted cyberattack on the country’s Citizen Portal on Saturday morning. As a precaution, authorities took the portal offline, along with two other government services — the Public Administration Portal and the eDoklady digital identity app.
+All three services remained offline as of Monday morning. Authorities said an initial investigation found no evidence of a data leak.
+In an update on Sunday, the agency said it had determined how the attack was carried out and assessed potential security risks. Although all three services were technically ready to resume operations, officials were taking additional security measures before bringing them back online.
+Czechia’s National Cyber and Information Security Agency (NCISA) told local media that it was actively addressing the issue.
+“Due to security and operational reasons, we cannot provide further information at this time,” agency spokesperson Jakub Nescivera said.
+The Citizen Portal allows residents to access official records, manage electronic government mailboxes, submit applications and renew documents such as driver’s licenses, while the Public Administration Portal provides information about government services and administrative procedures. The app eDoklady lets Czech citizens verify their identity using a smartphone instead of a physical national identity card.
+Attacks across Europe
+Citizen Portal’s webpage header was reportedly altered to display the message “Hacked by Gothic Panda enterprises” — the same message that appeared in several other cyberattacks targeting European institutions in recent weeks.
+Also known as APT3, Gothic Panda is a Chinese state-sponsored cyber-espionage group linked to the country’s Ministry of State Security. The group has previously targeted government agencies and research organizations in the U.S., Europe and Hong Kong.
+However, the group is primarily known for sophisticated espionage operations involving custom malware, phishing campaigns and the exploitation of previously undisclosed software vulnerabilities, rather than public website defacements.
+Czech authorities have not attributed the incident to China or any specific hacking group, and there is no confirmed evidence linking the attackers to APT3.
+On Saturday, hackers defaced the website of Andorra’s national police, replacing its content with an image of a pig dressed in a police uniform and the same message purportedly from Gothic Panda hackers.
+Police said the incident had not compromised internal databases or citizens’ personal information and appeared to be limited to the publicly accessible website.
+Andorran authorities also took several other government websites offline as a precaution after detecting what officials described as an unsuccessful attempt to gain unauthorized access. Several of those websites, including the government’s main portal, remained unavailable as of Monday morning.
+Hackers using the same name also targeted one of Andorra’s leading newspapers, Diari d’Andorra, altering headlines and images on its website. The newspaper restored its website about three hours after the incident.
+Earlier this month, similar defacements targeted websites belonging to the municipal government of Porto, Portugal’s second-largest city, and the country’s Public Prosecutor’s Office.
+Porto officials said the incident was limited to the municipality’s public-facing website and that no personal data had been compromised. The attack was reported to Portugal’s national cybersecurity authority.
+It remains unclear whether the incidents in Czechia, Andorra and Portugal were carried out by the same attackers or whether any state-sponsored hacking group was involved.
+Daryna Antoniuk
+is a reporter for Recorded Future News based in Ukraine. She writes about cybersecurity startups, cyberattacks in Eastern Europe and the state of the cyberwar between Ukraine and Russia. She previously was a tech reporter for Forbes Ukraine. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.

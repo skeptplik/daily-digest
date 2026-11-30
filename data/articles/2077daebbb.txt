@@ -1,0 +1,11 @@
+Ghana's central bank has temporarily limited how much money customers can withdraw from banks, as well as mobile money wallets, following cyber-attacks targeting financial service providers over the weekend.
+The bank and the cyber-security authority say they are assessing the situation and working to restore services. Banks have been asked to extend their opening hours to ease pressure on financial institutions.
+This follows days of disruption to digital payments due to cyber-attacks, with many customers unable to access their accounts.
+The bank said no customers' money had been tampered with, and banks were closely monitoring all transactions.
+The Bank of Ghana instructed financial institutions to immediately implement smart fraud-monitoring tools to detect and instantly block suspicious transactions.
+The central bank and other financial agencies are working jointly "to assess the situation, contain the incidents, restore services, and safeguard the integrity and stability of the financial system,'' according to a statement.
+The bank said protecting customers' funds was a top priority. It also urged customers not to disclose their bank details to anyone.
+Commercial banks have also been directed to be transparent with their customers Some had told customers the disruption was due to system maintenance and other technical issues.
+The Cyber-Security Authority (CSA) says it is working to ensure that banks comply with cyber-security standards and has urged all customers to remain vigilant.
+The central bank said these measures would be reviewed once the situation changed and would be communicated to the public.
+The authorities believe the incident was caused by ''agent swarm'' cyber-attacks, a type of digital attack which involves multiple artificial intelligence agents.

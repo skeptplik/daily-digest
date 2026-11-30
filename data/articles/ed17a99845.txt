@@ -1,0 +1,16 @@
+RuneScape maker Jagex confirms breach, resets authentication tokens
+Jagex, the studio behind the popular fantasy multiplayer game RuneScape and the Old School RuneScape version, confirmed that users’ account information may have been accessed by attackers.
+More specifically, the potentially accessed information includes email addresses, hashed passwords, and authenticator token information (for those who use it for multi-factor authentication).
+“Our initial investigations indicate that no game information, payment details or other sensitive data has been exposed,” the company said on Saturday, but did not say how many accounts may have been affected.
+What should players do?
+Late last week, RuneScape players reported having trouble logging into their Jagex Account, to which users with legacy RuneScape and Old School RuneScape accounts were recently required to upgrade.
+Jagex started an investigation and very quickly confirmed that it detected unauthorized access to some of its systems.
+It then took login servers temporarily offline as a precaution, reset all authentication tokens, and launched a full investigation while strengthening security controls.
+“Next time you log in, your verification code will be in your email for your associated Jagex Account email address,” the company informed users, and told them to expect delays in receiving verification codes.
+“We are aware there are issues with how long it is taking for emails to be sent out with verification codes. This will improve over time, and whilst we’re investigating, we have increased the time allowed before the code expires. You may still find the code has expired by the time it reaches you – for this, at the moment we can only apologise,” the company added.
+Players have been advised to:
+- Change their password on their Jagex Account (and on other accounts, if they used the same password)
+- Log in and enable/set up multi-factor authentication again
+- Be on the lookout for phishing attempts
+Jagex promised to make amends for the disruption and said more information would follow later this week.
+The company did not say whether it will be sharing more information about how the attacker gained access to its systems. We’ve reached out to Jagex with questions about the incident and will update this article when we hear back from them.
