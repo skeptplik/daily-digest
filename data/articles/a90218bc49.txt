@@ -1,0 +1,38 @@
+From Ireland to Finland, residents are protesting new developments over concerns about energy and waste use, pollution and the impact on their neighbourhoods, as demand for AI infrastructure grows.
+From her back garden in the Irish town of Naas, Louise Finnegan looks out onto green fields where US tech giant Microsoft wants to build a data centre.
+"My main concern is for the health and safety of my children," the 46-year-old mother of two told AFP, fearing years of construction work followed by noise and environmental harm.
+"Data centres and AI have been shoved down our throats. We're not having a choice in it."
+Across Europe, the rapid expansion of data centres to meet the artificial intelligence boom is facing opposition from communities concerned about heavy electricity and water consumption, pollution and land use.
+Still largely localised, the opposition is bringing together campaigners from several countries demanding a halt to new developments.
+In Ireland, data centres accounted for 23 percent of the country's metered electricity consumption last year, up from five percent in 2015, according to official figures.
+In Naas, southwest of Dublin, residents are fighting plans for two large data centre developments.
+One has received planning permission but faces appeals, while Microsoft has yet to submit an application to develop land already zoned for data centres.
+Businesswoman Krystle Foley, of campaign group Data Centre Awareness Kildare, said the boundary of the Microsoft site was just 130 metres (about 140 yards) from family homes.
+Foley said the group was not opposed to data centres in principle but questioned the need for further developments in Ireland, calling for a moratorium on new projects.
+"We have too much. We don't want any more," she told AFP.
+'Springing up'
+Campaigners across Europe staged coordinated demonstrations in November under the banner "Stop Dirty Data Centres".
+In Finland, where the cool climate and relatively cheap, low-carbon electricity have attracted a surge in investment, about 3,000 people demonstrated nationwide, according to organisers.
+Some 160 data centre projects are at various stages of planning across the Nordic country, with construction underway at 31, according to the Confederation of Finnish Industries.
+Google announced a 13-billion-euro ($15 billion) investment in Finland in September, its biggest in Europe.
+But Finnish authorities temporarily halted work at two planned sites after forests were illegally cleared and mandatory environmental impact assessments were found to be missing.
+A citizens' initiative demanding stricter regulation of data centres gathered the 50,000 signatures required for parliamentary consideration in just three days in September. It has since attracted more than 100,000 backers.
+"The Finnish attitude has turned more critical quite quickly recently," Sandra Hagman, one of the initiative's organisers, told AFP.
+Authorities in Belgium have also halted a Google development after months of legal disputes. The US tech titan announced Saturday that it had halted construction of a data centre near Charleroi after local authorities ruled it lacked proper planning permission.
+Data centres in Greece are also being challenged in the country's courts.
+In France, the mayor and four municipal councillors in Etrechet, near Chateauroux, resigned in September in protest over Google's plans to build its first French data centre.
+A French parliament report in July recommended a moratorium on non-European data centres, warning they risked monopolising electricity production.
+Data centres make it possible to question "who these infrastructures serve, who makes money", Lou Welgryn, secretary-general of the French association Data For Good, told AFP.
+In Germany, where protests remain largely localised, particularly around Frankfurt, environmental group Green League is also calling for a nationwide moratorium.
+"Citizens' initiatives are springing up all over the country," its director Daniel Griffon told AFP.
+'In our back gardens'
+In Britain, residents are fighting several proposed developments in Scotland, while campaigners in east London's Brick Lane neighbourhood argue that housing and the preservation of local heritage should take priority over a planned data centre.
+The backlash is stronger in the United States, where concerns over rising electricity bills and the environmental impact of data centres became a significant issue in this month's midterm elections.
+US President Donald Trump recently threatened "tremendous penalties" against American companies building data centres abroad.
+The European Union, meanwhile, wants to triple its data centre capacity over seven years and has proposed environmental efficiency ratings for the facilities.
+Contacted by AFP, Microsoft and Google did not respond.
+In Naas, Finnegan, whose children are aged eight and 11, recalled attending a Microsoft information event with her neighbours around three years ago.
+She said they left without answers to their questions about noise, pollution and the potential impact on the value of their homes.
+"We felt like they were just testing the waters," she said.
+Standing in her garden, Finnegan pulled up a site map on her phone to show how the proposed development would back onto the housing estate.
+Later, looking out of her living room window towards the fields beyond her garden hedge, she added: "The data centres are literally in our back gardens."

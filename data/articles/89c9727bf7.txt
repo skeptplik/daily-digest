@@ -9,3 +9,5 @@ Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Mark Tyson is a news editor at Tom's Hardware. He enjoys covering the full breadth of PC tech; from business and semiconductor design to products approaching the edge of reason.
 - 
 Indeed. If this was outside the computer, UL standards would apply, and these connectors (and cables) are WAY under the required size for the amount of power they are carrying to meet UL standards. UL standards are why you don't have your (outside the computer) power connectors, wall outlets, etc. melting and burning (there are margins built in so when people do have it happen, they are generally overloading the outlet (like plug in a space heater and an iron) AND the outlet is worn so it doesn't grip the 'prongs' as tighhtly as it should AND the item isn't plugged in fully, even 1 or 2 of those alone and no melty.)Reply
+- 
+I don't have much sympathy for people who have these at this point. You saw how Nvidia responded to the 4090. Nothing changed with the 5090 except people showed just how desperate they are for Nvidia (ie £3000). At this point I'm just like, next article.Reply

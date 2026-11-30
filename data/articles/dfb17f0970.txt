@@ -1,4 +1,4 @@
-The NHS is trialling a special cancer-finding blood test for patients with baffling cases of the disease.
+The NHS is offering a special cancer-finding blood test for patients with baffling cases of the disease.
 Around 4,000 patients in England each year are diagnosed with cancer, but doctors are unable to identify where in the body the disease first started, even after scans and biopsies.
 The new test analyses tiny fragments of tumour DNA circulating in the bloodstream, looking for clues that could help pinpoint the cancer's origin and guide treatment.
 Experts say it could help some patients receive targeted drugs more quickly or gain faster access to clinical trials.
@@ -24,7 +24,7 @@ Prof Natalie Cook, an expert at The Christie NHS Foundation Trust, which has alr
 "For patients with these cancers, having so little information about their cancer can make treatment incredibly difficult," she adds.
 "Genomic testing gives us much more information to work with and can open up treatment options that would otherwise not have been obvious."
 Testing is arranged by a patient's cancer doctor after their case has been discussed by a specialist team.
-Similar blood testing is also being trialled elsewhere in the UK.
+Similar blood testing is also being offered elsewhere in the UK.
 Wales has the QuicDNA Max-CUP study, while Edinburgh and Belfast are listed as sites for TARGET-National, a broader study using genomic blood testing to help match patients with advanced cancers to experimental treatments.
 Dr Catherine Elliott from Cancer Research UK said: "It's exciting to see these advances being made available through the NHS in England.
 "More research is needed however to better understand how these cancers start and how we can find them earlier."
