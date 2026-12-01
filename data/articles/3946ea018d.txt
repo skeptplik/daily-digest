@@ -1,0 +1,20 @@
+GitHub Copilot brings multiple AI reviewers to the same code change
+GitHub Copilot now gives the same code change to several AI reviewers, then combines their findings into one review. Each reviewer works independently, so one might catch a bug another misses. The company has updated its Lite and Balanced code review tiers and added a more thorough tier called Max.
+Separate runs of the same model can spot different bugs, and models from different providers can pick up issues their peers miss. GitHub tested GPT-6.1 Sol and Claude Opus 5.5 using ReviewBench, a benchmark built around 219 proposed changes from open-source projects.
+At a benchmark budget of $3 per review, the two models together caught 66.2% of critical bugs. The best setup using one model caught 61.3%. GitHub used ReviewBench and live experiments to develop the three tiers.
+How Copilot filters findings
+Lite uses four reviewers and filters their findings by voting. Copilot groups reports about the same issue and publishes a comment when enough reviewers flag it. A bug spotted by one reviewer can fall below the threshold.
+Balanced uses three reviewers and an additional AI reviewer to check their findings. Max uses eight reviewers across three models, with an additional reviewer to check and combine their findings.
+The additional reviewer can inspect files outside the proposed change. In one example from GitHub, a reviewer warned that the app could crash when a product was missing. A separate file showed that the app already handled missing products, giving Copilot a reason to drop the warning.
+How the tiers performed
+GitHub’s Lite and Balanced experiments covered 1.4 million pull requests, including external ones. The company tested Max on 30,000 internal reviews at GitHub and Microsoft.
+Finding outcomes by severity (Source: GitHub)
+Balanced had the highest share of comments that pointed to real issues, at 75%. GitHub estimated that Max caught 67% of issues in its tests, followed by Balanced at 61% and Lite at 57%. Max left about two findings per review on average. Lite and Balanced each left just over one.
+The median review time was about four minutes for Lite and Balanced and 12 minutes for Max. Median costs per review in GitHub’s tests were $0.19 for Lite, $1.18 for Balanced and $7.90 for Max. GitHub designed Lite for checks during development and Max for a final pass before changes are merged.
+AI in vulnerability research
+Researchers are using AI to look for security flaws in existing software. In August, Palo Alto Networks’ Unit 42 reported that its NOVA system found access control flaws in open-source projects. These flaws can let users take actions without the required permissions, even when the software appears to work normally.
+In a Forescout study of networking software, researchers confirmed 99 vulnerabilities after testing and reviewing 312 distinct candidates. Automated analysis took about 10 hours, and validation took about 80 more.
+AI can introduce flaws when it writes code. Sonar security specialist Silviu Asandei said generated code can include hardcoded secrets or outdated dependencies. He called for human oversight alongside automated security checks.
+GitHub is working on a way to assign models to different parts of a proposed change based on the complexity of the code.
+“The goal remains one useful review: more chances to catch important issues, without handing the work of sorting through findings back to you,” Alejandro Carderera de Diego and Timothée Defoin, said.
+Sweet Security: Proactive runtime security for cloud and AI

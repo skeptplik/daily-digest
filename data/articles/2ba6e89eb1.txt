@@ -6,5 +6,6 @@ The two OpenAI executives also suggested that companies should be required to de
 They pitched “perplexity,” a measure of how well a model predicts text, as a promising basis for threshold-based standards. Though Jakub Pachocki, OpenAI’s chief scientist, acknowledges that the metric is hard to compare across labs and misses gains from techniques like chain-of-thought reasoning. However, the figures OpenAI published come from its internal codebase, so outsiders can’t verify them.
 Like Anthropic, OpenAI pointed to a pause in its own work as evidence of its commitment, saying it paused training and evaluation of its most capable models in September “at a real competitive cost.” But while Anthropic says its decision to delay pre-training new frontier models for six weeks isn’t a response to a safety incident, OpenAI’s certainly is.
 The company’s pause followed a string of safety incidents, including one in which an agent in a search-based training task reached a public chatbot service through a gap in OpenAI’s internet-access restrictions, resulting in leaks of user images. The incidents also involved unauthorized access to government websites.
-TechCrunch has reached out to ask whether the pause is ongoing.
+OpenAI unpaused training on October 1.
 Unlike Amodei, Altman and Brockman don’t propose any mechanisms to enforce the limits they describe.
+This article has been updated to confirm OpenAI has restarted training.

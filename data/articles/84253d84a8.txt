@@ -1,0 +1,14 @@
+Hackers grab dm shoppers’ personal data through Bazaarvoice breach
+Online shoppers of German drugstore chain dm had their personal information exposed in a cyberattack on Bazaarvoice, a third-party service that runs the retailer’s product reviews, the retailer told its customers.
+Bazaarvoice is a Texas-based company behind the star ratings and customer reviews shoppers see on thousands of online stores. Its software lets brands and retailers collect and display user-generated content on their e-commerce sites.
+Between October 15 and 22, 2026, attackers accessed the first names, email addresses, order numbers and order values of customers who ordered online in Germany, according to dm. Passwords and payment data were not affected, and dm said Bazaarvoice reported that numerous retailers and brands worldwide were also hit.
+In Austria and the Czech Republic, the exposed data includes customers’ last names as well, dm’s notices in those countries show.
+“dm’s own systems were not attacked. The consequences of this incident extend beyond dm in Germany and also affect customers of other national subsidiaries,” dm said in a statement.
+“We have requested a full investigation from Bazaarvoice. According to the service provider, they immediately blocked the attackers’ access and are analyzing the background of the incident together with cybersecurity specialists,” the company noted.
+dm is also considering a criminal complaint against the perpetrators.
+The retailer says it has no concrete evidence that the data has been misused, but it urged customers to be wary of emails sent in its name. “dm never asks for passwords or payment data by email,” it warned.
+Noel Leeming customers hit too
+New Zealand electronics and appliance retailer Noel Leeming is notifying its customers too, informing them that Bazaarvoice was breached. Affected customers had their names, email addresses, order numbers, the amounts they paid and part of their IP address stolen.
+The retailer explained that a partial IP address “can indicate which city or region someone was in when they ordered from Noel Leeming, but not their exact address.” Payment information, passwords, phone numbers and delivery addresses were not taken.
+Shoppers who never left a review shouldn’t assume they were spared. “You didn’t need to have written a product review to be affected,” Noel Leeming said. “When you shop online with Noel Leeming, Bazaarvoice contacts you on our behalf to ask you to review the product you bought.”
+The company is “stopping the sharing of customer information with Bazaarvoice” and is notifying New Zealand’s Office of the Privacy Commissioner.

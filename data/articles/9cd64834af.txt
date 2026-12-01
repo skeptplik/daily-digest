@@ -1,0 +1,42 @@
+Summary
+Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings.
+The following versions of WAGO OS Linux are affected:
+- custom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850)
+- custom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850)
+- custom wago_os_linux <4.10.0 (70) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850)
+- custom wago_os_linux <4.10.0 (70) installed on PFC200 G2 0750-821x-xxx-xxx (CVE-2026-80466, CVE-2026-88850)
+- custom wago_os_linux <4.10.0 (70) installed on TP600 0762-420x-8000-000x, 0762-430x-8000-000x, 0762-520x-8000-000x, 0762-530x-8000-000x, 0762-620x-8000-000x, 0762-630x-8000-000x (CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850)
+- custom wago_os_linux <4.10.0 (70) installed on WP400 0762-340x (CVE-2026-80466, CVE-2026-88850)
+- wago_os_linux <4.10.0 (FW32) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850)
+- wago_os_linux <4.10.0 (FW32) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850)
+- wago_os_linux <4.10.0 (FW32) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850)
+- wago_os_linux <4.10.0 (FW32) installed on PFC200 G2 0750-821x-xxx-xxx (CVE-2026-80466, CVE-2026-88850)
+- wago_os_linux <4.10.0 (FW32) installed on TP600 0762-420x-8000-000x, 0762-430x-8000-000x, 0762-520x-8000-000x, 0762-530x-8000-000x, 0762-620x-8000-000x, 0762-630x-8000-000x (CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850)
+- wago_os_linux <4.10.0 (FW32) installed on WP400 0762-340x (CVE-2026-80466, CVE-2026-88850)
+Background
+- Critical Infrastructure Sectors: Chemical, Critical Manufacturing, Commercial Facilities, Energy, Transportation Systems, Water and Wastewater Systems
+- Countries/Areas Deployed: Worldwide
+- Company Headquarters Location: Germany
+Vulnerabilities
+Acknowledgments
+- Ievgen Bondarenko reported these vulnerabilities to CISA.
+- CERT@VDE coordinated with WAGO.
+Recommended Practices
+CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.
+- Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet.
+- Locate control system networks and remote devices behind firewalls and isolating them from business networks.
+- When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.
+CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.
+CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies.
+CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets.
+Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies.
+Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.
+CISA also recommends users take the following measures to protect themselves from social engineering attacks:
+- Do not click web links or open attachments in unsolicited email messages.
+- Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks.
+No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.
+Revision History
+- Initial Release Date: 2026-12-01
+Legal Notice and Terms of Use
+Vendor
+- WAGO

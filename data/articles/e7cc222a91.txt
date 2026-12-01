@@ -1,0 +1,14 @@
+Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.
+The new control gives you more choice over how Google uses your activity across Search services, including Google Search, Maps, Shopping, Flights, Hotels, Translate, and News.
+"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models," Google explained in a blog post.
+The setting will roll out globally over the coming months, so it might not appear in your Google Account immediately.
+Google has separate controls for saved media and AI training
+For those unaware, Google also lets you control whether images, files, audio, and video recordings saved to Search Services History can be reviewed by humans to improve its AI models.
+For example, trained reviewers can check whether Google Lens correctly identified objects in your images or whether its voice search accurately understood your recordings.
+However, turning off human review doesn't necessarily stop Google from using your saved media for AI training.
+Google explicitly explains that "future media saved to your Search Services History may still be used to train Google's generative AI models, but won't be reviewed by humans."
+This new model-training control finally gives you a separate way to opt out of future AI training while keeping your Search history enabled.
+You can manage your existing settings through Google Search Services History, but the feature will become available globally over the coming months.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

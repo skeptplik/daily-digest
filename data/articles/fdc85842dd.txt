@@ -1,0 +1,11 @@
+Eve Online developer Fenris Creations has announced layoffs to put itself on "sustainable footing" amidst continued uncertainty in the games industry.
+The Reykjavik studio team will be reduced, with similar plans proposed for London.
+Fenris clarified that "the proposed changes in London are subject to consultation, and no final decisions have been made." The Shanghai studio remains unaffected.
+In a statement on social media, the developer attributed the decision to changing business conditions in the games industry.
+"These decisions affect people we care about, and we don't take that lightly. We're grateful for everything our colleagues have built, committed to supporting those affected, and confident that the team staying can deliver what's ahead."
+Fenris clarified that its plans for Eve Online, Eve Frontier, and Eve Vanguard have not changed.
+Eve Online, which launched in 2003, will "continue to evolve" while Eve Frontier will move to an open beta followed by a full launch; and Eve Vanguard is planned to enter Steam Early Access.
+Earlier this year, Fenris rebranded from CCP Games following its $120 million sale by Pearl Abyss.
+At the time, the developer stated its leadership team, studios, products, and roadmap would remain unchanged, with no restructuring or layoffs planned.
+As part of the transition, Fenris formed a research partnership with Google DeepMind, with Google acquiring a minority stake in the studio. In August, former Icelandic minister Áslaug Arna Sigurbjörnsdóttir joined to lead new AI partnerships.
+Most recently, the developer added a rendering technique to its open-source Carbon engine, enabling more accurate shading and greater depth at a lower rendering cost.

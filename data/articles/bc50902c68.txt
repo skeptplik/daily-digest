@@ -1,0 +1,26 @@
+ARTEX, Cairn and friends: How to defend against agentic offensive frameworks
+The US Cybersecurity and Infrastructure Security Agency (CISA) has joined other national cybersecurity agencies in advising organizations on how to defend themselves against attackers using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI.
+“As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations,” the agency said, and urged organizations to:
+- Limit and secure internet-facing assets
+- Implement effective patch management
+- Use phishing-resistant multifactor authentication (MFA)
+- Follow the principle of least privilege, and
+- Segment networks to limit attackers’ reach.
+None of these defenses is enough on its own: they should be layered to achieve defense-in-depth, CISA noted.
+And, in addition to this, organizations should improve detections for automated intrusions (e.g., high-volume bursts of activity), centralize security and operational logs, and develop and practice incident response plans.
+Why speed is the problem
+Since 2023, the number of AI-powered cyber attacks has grown year on year. The number of attacks executed with the help of agentic offensive frameworks (AOFs) has also exploded in the last year or so.
+AOFs are used by state-sponsored hacking groups and extortion gangs, and are rapidly changing the speed and scale of intrusions.
+The good news is that, for now, these tools trade stealth for speed. The bad news is that speed is the problem: an intrusion that goes from foothold to data theft in minutes leaves no time for a human-only response.
+That gap, the agents’ adaptability, and the sheer amount of scrutiny they bring, is why Florian Roth, Head of Research at Nextron Systems, believes there will be a need for “defensive minimalism”: cutting what attackers can reach down to the smallest set of capabilities people actually need to do their jobs.
+His argument is that AOFs change who gets an attacker’s close attention. Skilled human attackers used to be scarce, so they focused on high-value targets, and everyone else only got the uniform noise of automated scanning. Agents remove that limit, because compute is cheap, and they can afford to comb through an organization’s custom apps, old APIs, forgotten subdomains, repositories’ commit history, and even archived versions of its website.
+Being obscure or unique therefore no longer offers protection, and detection doesn’t close the gap either. “An alert can arrive in seconds. The decision to take a production system offline can still take an hour,” he noted.
+Roth’s answer is to shrink the attack surface. Every port, plugin, feature, dependency, long-lived credential and vendor integration should have to justify its existence, and some services should be withdrawn entirely. (Though, he stresses, this doesn’t replace the basics, such as phishing-resistant MFA, software allowlisting, faster patching and offline backups.)
+Cybersecurity basics matter now more than ever
+In the last month, a number of cybersecurity agencies have laid out guidance for organizations looking to mitigate the risk of getting hit by AOFs. Most of their advice has been echoed by CISA.
+Beyond that advice, Switzerland’s National Cyber Security Centre (NCSC) also advised performing regular penetration tests of the organization’s IT infrastructure. NCSC Ireland advised limiting account creation, employing bot detection technology, monitoring for automated reconnaissance and API abuse at scale, and deploying deception.
+“Agentic Offensive Frameworks are fast and methodical. Their current preference for speed over stealth means they will likely interact with honeypots, tarpits and tripwires,” the NCSC noted.
+In the most recent (draft) strategy briefing document released by the Cloud Security Alliance, though, the contributors warned that deception techniques must change in step with AOFs.
+The document is based in part on information learned at a private briefing with more than 800 CISOs, some of whom had already been compromised by attackers wielding AOFs, and presents the most up-to-date insight into what works and what doesn’t against these attacks, and what organizations need to change in how their security programs are structured and run.
+“The hardest gaps on the defending side are organizational: response teams built for one incident facing attacks across several sites at once, approval chains that still require human sign-off, and buying processes that cannot adopt a new defense within 2-4 weeks,” the CSA noted.
+“Closing these gaps means making decisions about authority, budget, and process, and which of these can be delegated to agents. That work belongs to business leadership alongside the security organization,” it concluded.

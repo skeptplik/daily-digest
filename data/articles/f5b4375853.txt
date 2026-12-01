@@ -1,0 +1,20 @@
+The boss of the UK’s financial regulator has likened the growing threat from cyber-attacks to 1939 when MPs, including Winston Churchill, told the government it must prepare faster for war.
+Nikhil Rathi, the chief executive of the Financial Conduct Authority, said he was concerned that public authorities and banks had delayed building sophisticated defensive walls against cyber-attacks, endangering the UK’s financial sector.
+There was a tendency among senior executives to delay investment in cybersecurity until the threat was clear, he added.
+Speaking at the UK’s first defence investment summit in London, Rathi said attempts to war game cyber-attacks on City institutions and public bodies had shown that many had developed their advanced defence capabilities in isolation, leaving them vulnerable to raids by criminal gangs and state actors.
+He said the situation in 2026 was similar to 1939, when Nazi Germany was preparing to attack France and Britain.
+Rathi highlighted the role of Sir John Anderson, a prominent Scottish backbench MP before the second world war who, along with Churchill, urged the government to take the threat more seriously.
+“No one in Britain was certain when or if an attack would come,” Rathi said.
+“Nevertheless, Anderson said: ‘I am most anxious that no time should be lost in pressing forward with our preparations’. Four months later, his office posted the civil defence pamphlet through the letterbox of every British business and household.
+“In it, his message was more urgent: ‘No one can tell when or how an attack might begin, but the period of warning might be very short. There would be no time then to begin to think what you ought to do’.
+“Almost 90 years later, we’d do well to remind ourselves of Anderson’s advice.”
+Andy Burnham has called for international safeguards against artificial intelligence after saying the technology was reaching a tipping point where it could soon create “significant harm”.
+The prime minister said it was time to “draw a line in the sand” and called for global action to make clear “humans have to remain in control of this technology”.
+In a sign of growing disquiet about the capabilities of quantum computing and frontier AI, the boss of the Prudential Regulation Authority (PRA) also said banks and insurers should develop contingency plans to protect their encryption systems.
+Katharine Braddick told MPs on Tuesday she was “very concerned” about potential vulnerabilities in cryptography, the technology underpinning the security of the global financial system.
+Cryptography secures sensitive digital information ranging from online banking to electronic signatures.
+In its latest Financial Stability Report, the Bank of England said banks must move faster towards even more secure, so-called post-quantum cryptography, calling it an “immediate financial stability priority”.
+Rathi said he was concerned that a lack of coordination between public bodies and the financial sector could allow bad actors using AI to breach encrypted security codes, undermining the UK’s financial stability.
+“As technological breakthroughs come faster than ever, it would be shortsighted to wait before we invest,” he said.
+“A financial system which prioritises investment in new defence capabilities … means a country with more skilled jobs, stronger armed forces and better technologies to export.”
+He added: “This is how security, growth and market integrity can reinforce one another.”

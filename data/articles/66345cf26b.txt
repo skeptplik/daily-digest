@@ -1,0 +1,26 @@
+Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments
+Spectro Cloud has announced PaletteAI Agent Launchpad for running and governing AI agents, including disconnected, air-gapped and sovereign environments. Agent Launchpad is available now in early preview.
+Agents are reaching production faster than the controls to govern them. An agent that calls tools, spends tokens and reaches into systems of record is both an identity and a budget line, and most organizations are running them as neither. For federal agencies and regulated enterprises, the prompts, context and tool calls that make an agent useful are the same material that can’t leave the environment.
+PaletteAI Agent Launchpad
+Spectro Cloud PaletteAI Agent Launchpad applies the model Spectro Cloud used for inference to the agent layer: a single bootable image that turns a standard compute node into a governed agent platform, with no stack to assemble. Agent supervision is a CPU workload, so it runs on x86_64 or Arm-based servers, including NVIDIA Vera CPU systems, with no GPU required.
+It implements NVIDIA OpenShell Reference Architecture and Kata Containers: every run gets its own microVM, and the supervisor, decision service and real credentials stay outside it, so the agent never holds a key. It gives platform teams:
+- An identity and permission boundary for every agent, so each one runs as a known principal with a defined blast radius
+- Policy controls on which tools, data sources and models an agent can reach
+- A choice of isolation per agent type, from Kata Containers and microVMs through to standard containers where the risk profile allows it
+- Support for any agent harness, with integrations to common enterprise data sources and coding tools
+- Token metering and quotas per agent, team and workload
+- A full audit record of agent actions, retained inside the customer’s environment
+- An OCSF-compatible audit trail that exports to Microsoft Sentinel, Splunk, or other SIEM
+- An interactive, visual replay capability for troubleshooting
+- Operation in connected, disconnected and air-gapped deployments
+“Agents are the fastest-moving workload we’ve seen reach production, and in most organizations nobody can answer the basic questions about them: which agent did that, on whose behalf, with what data, at what cost,” said Tenry Fu, CEO of Spectro Cloud. “Agent Launchpad gives platform teams those answers on day one, on hardware they already own, inside a boundary they already control.”
+Policy enforced in silicon with NVIDIA Sentry on BlueField
+Spectro Cloud is extending PaletteAI Agent Launchpad to the infrastructure layer of NVIDIA’s OpenShell Reference Architecture: NVIDIA Sentry on NVIDIA BlueField DPUs. OpenShell sets each agent’s policy and NVIDIA Sentry enforces it in-silicon from outside the host, watching agent traffic and runtime behavior and stopping an agent that steps outside its boundary, even if it escapes its sandbox.
+PaletteAI provisions the BlueField, deploys NVIDIA Sentry alongside OpenShell and keeps both in step with the cluster, so one policy applies in software and in hardware, with no separate stack to operate.
+“Enterprises need agents that can do complex work while keeping sensitive data and security under their control,” said John Fanelli, VP of enterprise software at NVIDIA. “From software to silicon, NVIDIA’s OpenShell Reference Architecture contains agents, monitors their behavior and enforces the boundaries they operate within. Spectro Cloud has packaged that architecture into something a platform team can stand up on hardware they already have.”
+Confidential AI with end-to-end attestation from Fortanix
+With Spectro Cloud and Fortanix Confidential AI, regulated organizations can innovate with frontier AI while sensitive data stays in their environment. PaletteAI provisions the cluster and installs the confidential container runtime. Fortanix Confidential Computing Manager attests the CPU, GPU, firmware, BIOS and container image, and Fortanix Data Security Manager releases the workload decryption key only to verified workloads.
+Model vendors can ship encrypted weights into a customer’s data center, so the customer’s data never leaves, and the model IP stay protected. Even in air-gapped sites, key release stays inside the boundary.
+“Encryption protects data at rest and in transit, but not while a model is running on it. Confidential AI closes that gap by keeping data and models protected in use. Together with Spectro Cloud, enterprises can safely use their sensitive and regulated data in AI, with proof of what ran and on what hardware. Model owners can also deploy encrypted weights into data centers they don’t control without exposing their IP,” said Anuj Jaiswal, Chief Product Officer, Fortanix.
+A path from appliance to platform
+Agent Launchpad ships as an appliance because that is the fastest way into production. As an organization’s AI practice matures, the same governed workloads move onto the full PaletteAI platform, which adds multi-tenancy, AI VMs, MIG partitioning, tenant network isolation and distributed inference across a fleet. The identity model, the policies and the audit configuration carry over.

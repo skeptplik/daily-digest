@@ -1,0 +1,17 @@
+After rumors of a major encryption attack, Anthropic released research on an AI-discovered quantum attack against the math behind NIST’s main post-quantum cryptography (PQC) standards. However, cryptographers who reviewed the findings said the attack is nowhere near a practical threat.
+The research came after days of online speculation that an AI lab had broken widely used encryption. On X, Elon Musk replied to a claim that a frontier lab had cracked 2048-bit RSA by saying he had heard it “from a few people.”
+In addition, Reuters reported that Anthropic had been preparing an announcement related to PQC security. The publication noted that the formation of the Cryptography Incident Review Group (CIRG), a new group of prominent cryptographers, and its teaser of a “forthcoming statement” also fueled speculation. 
+[ Read: Quantum and Cybersecurity – Everything You Wanted to Know ]
+Anthropic’s research does not involve RSA. The AI giant has released four research papers on lattice math and its use in cryptography. The results come from an internal research Claude model.
+Lattice-based cryptography leverages math problems involving grids of points in hundreds of dimensions. These problems are believed to resist both classical and quantum computers, which is why NIST built its main post-quantum standards, ML-KEM and ML-DSA, on lattices.
+Anthropic’s main paper describes a theoretical quantum algorithm that can solve certain lattice problems underlying ML-KEM and ML-DSA faster than previously known methods, but only when those problems are scaled in a particular way.
+The algorithm exploits the built-in structure that makes these standards efficient. In contrast, the other three papers from Anthropic strengthen the mathematical case for the security of lattice schemes that lack that structure.
+The CIRG published an assessment of Anthropic’s findings on Monday. Against ML-KEM and ML-DSA, the experts said, the new attack is significantly more expensive compared to existing methods.
+“Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic,” the experts commented. “Moreover, the attack requires large-scale quantum computation, which is far more costly to carry out than classical computation of comparable scale.”
+The CIRG did warn, however, that the attack is likely to get better.
+“It is reasonable to expect that the attack will be improved in the near future. A key question is whether such improvements will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems,” the group noted.
+On the other hand, Anthropic reported finding no better classical attacks on any widely used lattice system, and no better quantum attacks against schemes without the built-in structure. The CIRG sees that as a vote of confidence in the latter.
+The group’s main advice is for organizations to continue migrating to PQC. It also recommends using the strongest security level each application can handle, combining algorithms based on different types of math, and designing systems that can swap out a scheme quickly if one is weakened.
+Related: EU Quantum Act
+Related: Enterprises Struggle to Prepare for AI and Quantum Threats
+Related: IonQ Targets Quantum Error-Correction Bottleneck With Single-CPU Decoder

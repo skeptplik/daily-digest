@@ -1,6 +1,0 @@
-In the version of this article initially published, the “iDISCO” section of Methods incorrectly referred to dichloromethane instead of dibenzyl ether in the descriptions of the final incubation and imaging steps. Due to the age of the article, the Methods cannot be updated directly. This notice serves to clarify the text.
-About this article
-Cite this article
-Birey, F., Andersen, J., Makinson, C.D. et al. Author Correction: Assembly of functionally integrated human forebrain spheroids. Nature (2026). https://doi.org/10.1038/s41586-026-11472-w
-- Version of record:
-- DOI: https://doi.org/10.1038/s41586-026-11472-w
