@@ -1,0 +1,17 @@
+Russia’s VK sneaks back onto App Store disguised as an app for dog owners
+Russia’s largest social network has found an unusual way back onto Apple’s App Store: masquerading as an app for pet owners.
+VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store under the name “Vkusnyashka,” which roughly translates to “Yummy Snack,” months after Apple removed the platform to comply with sanctions.
+While the app is advertised as a social networking service for pet owners, users who download it are greeted by a redesigned version of VKontakte’s familiar platform.
+The app’s developer is listed as Art ain Concrete Ltd., rather than VK. In a statement on Tuesday, the Russian tech giant described the release as its “biggest update yet,” urging users to download the app “while it is still available.”
+Apple has not responded to a request for comment.
+VK made no mention of the disguise in its announcement. In response to questions from users, the company confirmed that it was recommending the app and reassured users that they could safely log in using their existing VK credentials.
+The disguised app has received a mixed reception from Russian users, some of whom have complained about its redesigned interface and reported difficulties sending messages and uploading photos.
+It is the first known instance of VK releasing an app disguised as an unrelated service, according to independent Russian news outlet Meduza. Sanctioned Russian banks have previously used similar tactics to make their mobile banking services available to iPhone users before Apple removes the apps.
+The European Union sanctioned VK this summer, accusing the company of helping Russian authorities monitor internet users, suppress political dissent and restrict access to independent information.
+In June, Apple removed a range of VK-owned applications from its App Store, including VKontakte, VK Music, VK Messenger, VK Video, the social network Odnoklassniki and several Mail.ru services, including its email app.
+Russian authorities denounced the removals as an act of “political censorship,” and suggested Apple could not be trusted.
+VK said its apps had been removed without prior warning or explanation, calling the decision “unmotivated and unacceptable.” The company said at the time that it was not subject to sanctions and had repeatedly provided Apple with legal opinions supporting that position.
+It was not the first time Apple had removed the Russian tech giant’s apps. In September 2022, Apple removed VK’s applications following British sanctions against senior company executives, only to restore them less than a month later.
+In October, Apple announced stricter App Store rules targeting developers who misrepresent their apps’ functionality during the review process or introduce undisclosed features after receiving approval. It is unclear whether those rules were applied during the review of VK’s new app.
+Daryna Antoniuk
+is a reporter for Recorded Future News based in Ukraine. She writes about cybersecurity startups, cyberattacks in Eastern Europe and the state of the cyberwar between Ukraine and Russia. She previously was a tech reporter for Forbes Ukraine. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.

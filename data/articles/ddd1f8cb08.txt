@@ -1,5 +1,0 @@
-Hong Kong Adventist Hospital hack exposes data of 1,244 patients and individuals
-Hospital says external portal breach did not touch medical files or payment information amid wider health sector alerts
-Hong Kong Adventist Hospital has become the second private hospital in a week to report a data breach amid a spate of cyberattacks in the city, with health authorities demanding an investigation report in four weeks and suspending the hospital’s connection to the government’s eHealth system.
-The Department of Health said on Tuesday it would also review whether Adventist Hospital breached the Private Healthcare Facilities Ordinance or the relevant code of practice, and take regulatory action as necessary, on top of demanding a detailed investigation report within four weeks.
-The Health Bureau also said the hospital’s web portal involved in the data breach was not directly connected to eHealth, the electronic records platform developed by the government. Yet, it would still suspend the hospital’s link to the system based on “the principles of prudence and risk management”.

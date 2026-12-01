@@ -1,0 +1,17 @@
+Tech startup founders get FBI warning about emerging crypto theft scam
+The robust technology startup market’s growth is a sign of the times — and one that can be a boon for thieves, whose latest long con could be the premise for a heist film.
+The FBI on Tuesday warned about a new fraud tactic in which criminals pose as investors seeking to fund technology startups, cultivate victims over many months and then dupe them into sharing cryptocurrency private keys and wallets before disappearing with stolen money.
+The emerging trend, which the FBI said has singled out tech startups nationwide, is sophisticated, with fraudsters using public data gleaned from investment conferences and websites to find victims.
+The perpetrators typically pose as European venture capitalists and proactively send targets emails claiming they are interested in financially backing the tech companies, according to the bureau.
+From there, the con artists spend several months negotiating with victims, creating an air of legitimacy by asking for signatures on non-disclosure agreements, contracts, letters of intent, or convertible notes, the FBI said.
+Victims are asked to travel to Europe — typically Amsterdam or Barcelona — to finalize the agreements. Once the meeting has happened and a relationship has been carefully nurtured, targets are typically asked to provide proof of collateral in cryptocurrency at a rate of at least 10% of investment.
+Startup founders are then told they must validate their cryptocurrency collateral by turning over private keys, transferring the crypto funds to a wallet the con artists manage or linking their wallets to malicious sites.
+The criminals then empty the crypto accounts and vanish, the FBI said.
+Investors should be wary of unsolicited emails offering to invest even when they are detailed and professionally written in a tone that matches venture capitalist vernacular.
+The startup community should also closely explore so-called investment company websites if they do engage with potential investors, looking for dummy partnerships and awards as well as more generic content than would be expected from a legitimate venture fund.
+To play it safe, proof of funds should come from investors and not startups, the FBI said. Startups that choose to send funds should be on the lookout for false markings appended to the end of the crypto wallet address.
+The FBI recommends that founders do significant research into potential investors who reach out unsolicited and remain skeptical even when investors use authentic looking letterhead and email addresses.
+Never meet investors in a private location and recognize that it is odd for investors to ask for proof of funds to set up interest prepayments or escrow accounts, the agency warned.
+“Be wary if a potential investor claims their unfamiliar process or requests are ‘just the way it is done’ in Europe,” the notice said. “Be wary of people who only want to work in cryptocurrency instead of traditional banking methods. Legitimate investors will offer alternative funding methods.”
+Suzanne Smalley
+is a reporter covering digital privacy, surveillance technologies and cybersecurity policy for The Record. She was previously a cybersecurity reporter at CyberScoop. Earlier in her career Suzanne covered the Boston Police Department for the Boston Globe and two presidential campaign cycles for Newsweek. She lives in Washington with her husband and three children.

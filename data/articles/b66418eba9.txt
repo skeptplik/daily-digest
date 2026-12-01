@@ -1,0 +1,20 @@
+Government systems in Illinois, Alabama taken down after cybersecurity incidents
+Critical government platforms in Illinois and Alabama were taken offline over the Thanksgiving weekend after cyberattacks in both states.
+Illinois’ Cook County, the second-most-populous county in the country, said systems used by its Circuit Court system were disrupted after a cyberattack on Thanksgiving.
+A spokesperson for the Circuit Court said the office transitioned to paper-only operations on Monday in an effort to maintain essential court services.
+Litigants and attorneys were forced to submit paper filings at courthouse locations and all court hearings will proceed as scheduled.
+"We understand the inconvenience this disruption may cause and are committed to maintaining essential services for the public while our teams work to restore full system functionality," said Clerk Mariyana Spyropoulos.
+Spyropoulos said the cyberattack impacted the CCC Portal — which is the county’s case management lookup system — as well as the Enterprise Justice (Odyssey) platform, which handles court filings, case records and other data. An emergency administrative order was filed allowing the courts to accept paper filings.
+Cook County officials claimed there is no indication that personal information was stolen as of Monday.
+The county’s more than 5.1 million residents, many of whom live in Chicago, should expect longer wait times and processing delays at circuit courts because everything has to be done manually.
+The county said on Monday evening that the investigation was continuing and that both platforms are still offline.
+The incident affecting Cook County took place just weeks after University of Illinois Chicago dealt with a ransomware attack on its College of Medicine.
+Alabama state pension site offline
+Alabama’s state government also dealt with a cyberattack this weekend impacting the organization, which runs public retirement pensions for state workers.
+The Retirement Systems of Alabama published a public notice on Monday warning that it “identified an attempted cyberattack on its systems.”
+“As a precaution, RSA has temporarily taken its system offline while security measures are implemented to protect our systems and information,” the organization said. “RSA is actively addressing this situation and working to restore system availability as soon as it is safe to do so.”
+The organization manages retirement plans for state employees, police, teachers and more as well as health insurance for current state workers. RSA also invests state funds to cover the pensions, managing $42.3 billion. Nearly 400,000 state residents are members, about 7% of the total state population.
+The agency warned members not to answer any emails asking them to reset their passwords, click links or take any other action.
+The state government did not respond to requests for comment about the nature of the incident.
+Jonathan Greig
+is a Breaking News Reporter at Recorded Future News. Jonathan has worked across the globe as a journalist since 2014. Before moving back to New York City, he worked for news outlets in South Africa, Jordan and Cambodia. He previously covered cybersecurity at ZDNet and TechRepublic.

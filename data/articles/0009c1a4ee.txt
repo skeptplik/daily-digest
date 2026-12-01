@@ -1,7 +1,7 @@
-World·New
+World
 FAA chief defends Trump's multi-billion dollar call to modernize air-traffic control system
 Bryan Bedford testifies on Capitol Hill in wake of countrywide ground stop
-The head of the U.S. Federal Aviation Agency is defending President Donald Trump's call for $50 billion US to modernize the air-traffic control system in the wake of the ground stop that triggered the cancellation of thousands of flights across the country last month.
+The head of the U.S. Federal Aviation Administration is defending President Donald Trump's call for $50 billion US to modernize the air-traffic control system in the wake of the ground stop that triggered the cancellation of thousands of flights across the country last month.
 FAA administrator Bryan Bedford told lawmakers on Capitol Hill on Tuesday that repeated independent studies have shown the air-traffic control system's aged infrastructure to be unsustainable.
 "This is an urgent national security priority. So let's just fix it," Bedford told a hearing of the House subcommittee on aviation.
 Congress approved $12.5 billion US in 2025 for upgrading the system, an amount that Bedford described Tuesday as just a down payment on the repairs that are needed.
@@ -11,7 +11,12 @@ He said he was surprised that what he called the "routine replacement" of IT equ
 The White House had previously asked Congress for $30 billion US to modernize the system. The call for $50 billion US came just minutes after the ground stop was lifted, during a White House news briefing by Transportation Secretary Sean Duffy.
 'Throwing darts'
 Democrats on the subcommittee expressed skepticism that the incident justifies the increase. Rep. Rick Larsen of Washington called it a "whiplash inducing" change.
-The call for additional funding "raised concerns about whether the administration, in fact has a comprehensive safety-driven strategy or they're just throwing darts at the dartboard," Larsen told the hearing.
+The call for additional funding "raised concerns about whether the administration in fact has a comprehensive, safety-driven strategy or they're just throwing darts at the dartboard," Larsen told the hearing.
+Other Democrats repeatedly questioned why the administration so quickly and so dramatically boosted its demand for funding for the upgrades.
+"Why should Congress write another cheque before the department demonstrates that it can get the first phase correct?" asked Congressman Greg Stanton of Arizona.
+Airplanes are parked on the tarmac of Ronald Reagan Washington National Airport in Arlington, Va. after the U.S. Federal Aviation Administration issued a national ground stop on Nov. 13. (Jonathan Ernst/Reuters)
+Bedford said it's hard to bring a system built on old technology into the 21st century.
+"What we're talking about is historic. It is like an Apollo moonshot," he said. "We all know it needs to be done and it's going to cost money to do it."
 The government contractor that maintains the FAA's telecommunications systems blamed the technical glitch on the incompatibility of two different types of routers.
 - FAA halts installation of new routers linked to Friday's airport ground stop until root of problem found
 - Trump breaks silence on FAA's nationwide ground stop, demands more money for air traffic control

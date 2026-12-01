@@ -9,3 +9,12 @@ Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Mark Tyson is a news editor at Tom's Hardware. He enjoys covering the full breadth of PC tech; from business and semiconductor design to products approaching the edge of reason.
 - 
 This is just a local NAS, not quite a "data center". Now if they had actually built local infrastructure, which is possibly nowadays with older COTS PC components, then it would be a mini-datacenter.Reply
+- 
+palladin9479 said:This is just a local NAS, not quite a "data center". Now if they had actually built local infrastructure, which is possibly nowadays with older COTS PC components, then it would be a mini-datacenter.Meh, it's a "data center" because it has quite a few processing options and has about 96GB of RAM. It's not just a NAS with 2-4 celeron cores or whatever.
+Now, it could be virtualized and the dudes concerns about the Ryzen 9 power draw can be easily corrected with some power step tweaks.
+But stop gatekeeping, this is far more than a simple NAS and is a very solid setup that's only bad because we all know better options. But this dude just made a step most people don't of localizing and getting away from exploitative cloud services. This box will only get better from here, and most people 10 years ago would have only dreamed for a home lab this powerful.
+Yeah, this is nothing to my 144GB 380 g10 proliant with 48/96 cores and 112TB raw, 90TB Raid6 array. So what? I'm happy to see people refuse to use scummy and expensive companies that only get worse and demonstrate their incompetence in even just running infrastructure. Reply
+- 
+KaiserTom said:Meh, it's a "data center" because it has quite a few processing options and has about 96GB of RAM. It's not just a NAS with 2-4 celeron cores or whatever.
+It's just a NAS as thats all the owner built it as.
+And if your not using 4 PB of RAM, what are you really doing with your life? Reply

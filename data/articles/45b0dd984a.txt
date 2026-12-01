@@ -1,0 +1,28 @@
+Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption.
+The company published four theoretical research papers on lattice cryptography Monday night, confirming that the findings have no pressing consequences for today's security systems.
+The research, conducted using unreleased Claude models, focuses on mathematical problems for post-quantum cryptographic standards, which are designed to protect information against attacks by future quantum computers.
+One paper describes a theoretical algorithm that could solve some of the mathematical problems behind the ML-KEM (Kyber) and ML-DSA post-quantum cryptography (PQC) standards more efficiently than previously known methods, but only for key sizes much larger than those used in practice.
+"For real-world key sizes, the method is still dramatically slower than the methods that already exist," Anthropic explained in its announcement.
+Anthropic shared its findings with a group of independent cryptographers on November 16 and with the US government ahead of the public release.
+In its assessment of Anthropic's research, the Cryptography Incident Review Group (CIRG) described the computational resources required to carry out the theoretical attack against existing cryptographic standards as "galactic," putting it even further out of reach than previously known attacks.
+The group recommends continuing the transition to post-quantum cryptography, warning that delaying it would prolong reliance on existing cryptographic systems that are more vulnerable to future quantum computers.
+A cybersecurity crisis where none exists
+Over the past several days, speculation about a potentially catastrophic cryptographic breakthrough spread across social media after the launch of a website for the newly formed Cryptography Incident Review Group (CIRG), which consists of 21 prominent cryptographers.
+"The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances," the group's website reads.
+"We advise on how to disclose a break, communicate with those affected, and plan for cryptographic resilience."
+The website also indicated that a statement was forthcoming, fueling speculation that a major cryptographic breakthrough was about to be disclosed.
+People on social media claimed to have insider knowledge and began spreading rumors that Anthropic had cracked RSA-2048, a widely used cryptographic algorithm relied upon by numerous communication and authentication systems.
+Even Elon Musk amplified the speculation, claiming to have heard from multiple people that RSA had been broken.
+As the rumors spread, people began discussing emergency changes to their infrastructure, while others suggested rehearsing emergency communications and stockpiling food, water, and other supplies in anticipation of widespread economic disruption.
+The rumors even prompted government cybersecurity officials to investigate, with Germany's Federal Office for Information Security (BSI) telling Reuters on Monday that its cryptography experts were reviewing the unsubstantiated RSA claims.
+Despite the speculation and the potential for organizations to incur unnecessary expenses preparing for a cryptographic crisis that did not exist, neither Anthropic nor CIRG issued an official statement dispelling the RSA rumors ahead of the publication.
+However, individual cryptography experts attempted to alleviate concerns in posts to X.
+"There’s lately been a steady stream of speculation on social media about AI labs breaking cryptography. Some are blown up, others flat out wrong," wrote MIT cryptography professor Vinod Vaikuntanathan.
+Following Monday's announcement, both organizations faced criticism for how they handled the disclosure.
+"This is so poorly communicated. Teams were scrambling over the weekend in case of a catastrophic cryptographic breakthrough," one person wrote on X.
+"You hyped up this paper for almost 2 weeks and let people think you had broken RSA or something like that, and in the end there are 0 practical consequences to it. What you are doing is irresponsible," another wrote.
+While the coordinated disclosure of potentially significant vulnerabilities, including cryptographic discoveries, is critical, the lack of clear communication allowed rumors to turn into fears of a global cybersecurity crisis.
+Ironically, what we saw play out this week is the same communication challenges the newly formed CIRG was established to help address.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question
