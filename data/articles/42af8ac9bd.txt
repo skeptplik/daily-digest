@@ -11,3 +11,11 @@ One thing to keep in mind is that flash announcements don’t always correspond 
 Samsung reportedly began trial production early this year on chips with varying layer counts — including a 576-layer chip — with yields of about 30%. A product, likely its V11, could arrive as early as next year.
 TrendForce has predicted NAND bit supply to grow 25% to 30% in 2027 with first-quarter contract prices down as much as 5% from the previous quarter. Some NAND spot prices, meanwhile, have fallen more than 20% recently. Reducing the cost per bit is one of the best ways for flash manufacturers to scale, and denser dies are needed for larger drives. Full details on the new flash will be revealed at ISSCC next year.
 Follow Tom’s Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
+- 
+hotaru251 said:normally would be interested in this but given pricing of nand i have little interest as it'll cost a fortunedas_stig said:Not that us normal mortals will ever see it or reduced prices anytime soon.NAND density increases are why we ever had cheap SSDs in the first place. Reply
+- 
+usertests said:hadexactly my point.
+again in any other time frame i'd love this just not now when its unaffordable/impossible to get due to corpo sucking it up and driving price up due to high demand. Reply
+- 
+usertests said:NAND density increases are why we ever had cheap SSDs in the first place.This is not particularly true in more recent times, but definitely drove the industry to the point we were at. 2TB packages were quite the price premium over 1TB for a while after hitting the market. Manufacturing cost has become enough of an issue to skew what used to be universal benefit as NAND advanced. For around 4 years or so consumer has been constrained by drive format more than anything else when it comes to prices.
+At this point I just hope by the time demand starts to taper off these newer NAND technologies will have good price ratios. Having high demand cycling through is only good for buyers if the end product doesn't cost more to make than what it's replacing. Reply

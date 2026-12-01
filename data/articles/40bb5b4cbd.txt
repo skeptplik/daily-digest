@@ -1,0 +1,32 @@
+Nvidia’s beleaguered CEO Jensen Huang is set to testify before the United States Congress this week as questions swirl about his extramarital affair with a suspected Chinese intelligence asset and ties to President Donald Trump.
+It will be the first appearance at Capitol Hill for Huang since he was ousted and then reinstated as CEO of the multitrillion-dollar technology firm last month.
+Nvidia had no clear succession plan for his replacement and Huang is viewed by industry analysts as integral to the success of Nvidia, the world’s most valuable semiconductor company whose products are helping propel an AI industry boom.
+But he faces scrutiny in Washington over whether China, the US’s main competitor in a global race to develop AI, has gained access to the firm’s cutting-edge technology.
+Here’s what to expect from Huang’s trip to Washington:
+When will he testify?
+Huang will meet privately with representatives of the House of Representatives’ Foreign Affairs Committee and Select Committee on China on Tuesday, at 9am (14:00 GMT).
+He will then take part in a public hearing before the Senate Banking Committee on Thursday at 10am (15:00 GMT). That event will be broadcast live.
+Separately, Nvidia’s general counsel, Tim Teter, will meet with the House’s Foreign Affairs Committee and Select Committee on China on Wednesday.
+What questions will Huang face about China?
+Many of the questions will likely relate to what Huang knew about a potential Chinese intelligence operation to access Nvidia’s technology, and what the firm is doing to address US national security concerns.
+That will tie into Huang’s reported affair with Chinese technology executive Alice Huang, who is no relation.
+Alice Huang previously headed a Singapore-based tech firm that was a big Nvidia customer – Megaspeed. US investigators suspect Megaspeed bought Nvidia chips and transferred them to China in breach of US regulations, and has now been blacklisted in the US.
+According to sources quoted by Reuters, Washington has intelligence linking Alice Huang to people associated with China’s top intelligence agency, but US officials are divided on the likelihood of her being an asset.
+Republican committee chairmen issued a joint statement saying a brief internal review carried out by Nvidia had not resolved all national security questions.
+“We remain committed to getting answers on the mass smuggling of NVIDIA products, their diversion for Chinese military purposes, and their key role in advancing our foremost adversary’s AI capabilities,” said the statement.
+Ro Khanna, the top Democratic member of the House’s select committee on China, said “The issue is not Jensen’s personal conduct [but] did China steal our most advanced chips?”
+Huang’s ties to US President Donald Trump, who personally appealed to Nvidia’s board to restore Huang as CEO, are also expected to come under scrutiny.
+Trump has defended Huang as a “great patriot” and “genius”, arguing that losing his “brainpower” would be a greater threat than allowing him to resume his role.
+But the US president holds millions of dollars of Nvidia shares, while his sons, Eric Trump and Donald Trump Jr, hold roles at companies that co-invest with Nvidia in several ventures. Nvidia donated $25m to Trump’s White House ballroom project.
+After Huang was forced to step down from the board of Nvidia, the shares tanked by 27.7 percent, taking Nvidia’s market valuation to a November 20 low of $3.04 trillion. Following his reinstatement, shares rebounded, propelling the company back to a valuation of close to $4 trillion.
+Trump has said that the US has no evidence that Huang did anything unlawful or that his return poses a national security threat.
+The White House said: “We need to protect our geniuses.”
+Greg Meeks, a ranking Democratic member of the House Foreign Affairs Committee, told Axios: “We need to know why Trump put his thumb on the scale to have Jensen reinstated as CEO and why his administration failed to restrict the PRC’s [People’s Republic of China’s] access to our most sensitive technology.”
+What has Nvidia said?
+Ahead of Huang’s congressional hearings, Nvidia released a statement saying it was ramping up its national security and export control programmes, including by hiring new compliance officers.
+“Protecting US national security and advancing US technological leadership are core priorities for Nvidia,” said Huang in a statement published by the company. “We are expanding our compliance programmes and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead.”
+How could this affect US-China relations?
+The Huang saga is further complicating the US’s China calculations at a sensitive time when Trump is pursuing both diplomatic engagement with and economic pressure against Beijing.
+Last week, the US slapped new tariffs on China, which threaten to ramp up even higher if negotiations for a new trade deal do not come to fruition before a January 10 deadline. There are also calls in Congress, fuelled by the Huang scandal, to tighten export restrictions for China, especially of AI chips.
+Trump, who shared a friendly embrace with China’s President Xi Jinping during a visit to Shenzhen in China for the Asia-Pacific Economic Cooperation (APEC) summit last month, has said the US wants to maintain good relations with China, but also stay ahead in AI development.
+“Whoever wins that race wins,” Trump told CBS News’s Ross Douthat last month. “The level of power of winning that race is very important.”

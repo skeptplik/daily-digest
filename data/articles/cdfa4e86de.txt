@@ -1,0 +1,26 @@
+Update from Google added to the end of the article.
+A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts.
+The issues began after Google released Authenticator version 5.2.2 on the Apple App Store today, with users reporting that the app briefly displays its logo before crashing back to the iPhone's home screen.
+BleepingComputer confirmed that the updated Google Authenticator app launched normally on an iPhone running iOS 26 but began crashing immediately after the device was upgraded to iOS 27.
+In two Google support topics, users report experiencing the crashes across various iPhone models running iOS 27.0, iOS 27.2.1, and the iOS 27.3 beta.
+Affected users report that restarting their devices, offloading and reinstalling the app, and attempting to launch it offline have not fixed the issue.
+At the time of writing, over 300 users had reported the same issue in one of the Google support topics.
+The crashes are disruptive because Google Authenticator is used to generate two-factor authentication codes required to sign in to online accounts, corporate applications, and other services.
+Without access to these codes, users without alternative authentication methods cannot sign in to their accounts.
+"I am a business owner, and I can no longer access several important business accounts and servers because my two-factor authentication codes are inaccessible," one user wrote in Google's support forums.
+"This is not a minor inconvenience. It is seriously affecting my business operations."
+"People rely on this app for 2FA on banks, government services and work accounts, and right now many of us are locked out," another user commented.
+One user who analyzed an iOS crash report said it appeared to be a possible compatibility issue with Apple's UIScene lifecycle requirements. However, Google has not confirmed the cause of the crashes.
+The issue is particularly concerning for those who store their authentication codes locally on their devices rather than syncing them to their Google accounts.
+One affected user reported having approximately 50 unsynced authentication codes that they can no longer access or export because of the crashes.
+Users having the issue should avoid deleting the Google Authenticator app, as doing so could result in the loss of locally stored and unsynced 2FA codes.
+Until a fix is available, affected users may need to use previously saved backup codes (if available), different authentication methods, or another device with access to their 2FA codes to sign in.
+Those who have not yet installed Google Authenticator 5.2.2 should hold off on updating until the issue is resolved.
+BleepingComputer contacted Google about the crashes and will update the story if we receive a response.
+Update November 30: Google confirmed to BleepingComputer that a bug in Google Authenticator 5.2.2 caused the issue and that a fix is now rolling out through the Apple App Store.
+The company says the bug affected a small subset of users running iOS 27 and confirmed that users' authentication codes will remain intact after updating to version 5.2.3.
+"This should be fixed very soon. There was a bug in the latest update to the Google Authenticator app (v5.2.2) which affected a small set of iOS users, limited to iOS 27," Google told BleepingComputer.
+"We halted the rollout of the update for a few hours to fix the code and a fix is now rolling out in the App Store. Your Google Authenticator codes will be intact once you update to the new version (v5.2.3). We're very sorry for the inconvenience."
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

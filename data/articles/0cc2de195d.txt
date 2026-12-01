@@ -1,0 +1,25 @@
+Anthropic says that one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology.
+The AI firm said the breakthrough posed no practical threat for "today's security systems" but did undermine its long-term confidence in the tech which underpins encryption, known as lattices.
+Encryption is fundamental to the security of the internet and communications, vital for keeping information private, from bank transfers to diplomatic cables.
+The discovery comes as UK Prime Minister Andy Burnham announced on Monday that AI was now reaching a "tipping point", where it could cause "significant harm".
+Anthropic, the company behind the chatbot Claude, said in a statement on X that it undertook the exercise "as part of our ongoing work on evaluating our models and on making cryptographic security harder to attack."
+Experts say it raises important questions about the future of online security.
+"I think in the near term, no concern. The question longer term is what direction does this go?", said Prof Chris Peikert, from the University of Michigan.
+"This will require further research [with] techniques and additional ideas that we haven't yet discovered," he told the Today programme of BBC Radio 4.
+Gold standard
+The forms of encryption the latest model of Claude has found flaws in are known as ML-KEM and ML-DSA.
+Promoted by the US government, they are considered the gold standard in encryption and have been regarded as being unbreakable, even by quantum computers.
+Anthropic says it used an algorithm that "in theory" solves some of the maths problems behind ML-KEM and ML-DSA, but it did so at a rate that, when used in real-world applications, would still be "dramatically slower than the methods that already exist."
+"We tested whether it could be extended to pose a practical threat to widely-deployed security schemes â it could not," it said.
+But the company added that the "results do, however, lower our long-term confidence in structured lattices," and were a "limited signal that weaknesses in structured lattices could be found in the future."
+Anthropic shared the results with the US government, and said that the exercise was performed by an unreleased Claude model.
+It recommends "continuing the transition to post-quantum cryptography," referring to encryption methods designed to withstand the abilities of quantum computing.
+The quantum challenge
+Quantum computing could in theory be powerful enough to crack the maths problems that underwrite encryption. The technology is unlikely to be available for at least the next decade, but experts are preparing for the potential that it could break encryption.
+"For decades, these algorithms have proved strong enough to defend against attacks using conventional computers that attempt to defeat the encryption," the US government's National Institutes of Standards and Technology says on a page on its website dedicated to explaining post-quantum cryptography.
+"However, a new type of device under development called a quantum computer could break these algorithms, rendering our electronic secrets vulnerable to discovery."
+Experts say many more breakthroughs would be needed before these encryption were jeopardised - but, this once again shows how AI has the potential to reshape online security.
+Anthropic's announcement comes after Burnham announced that he will push for world leaders to agree new AI safeguards next year.
+Speaking after he told MPs that a cyber attack on the Department for Work and Pensions (DWP) was likely carried out using AI tools, he said there were "more AI-assisted cyber attacks reported to the National Cyber Security Centre in November alone, than in the previous six months combined".
+He shared expert advice saying the prospect of AI tools developing without human involvement has "come a lot closer in recent months".
+Meanwhile Canada said on Monday that it had detected unauthorised activity on its digital networks in recent weeks, by hackers suspected of using AI-enabled tools. Some public-facing web pages may be taken offline as a precaution, the government said.

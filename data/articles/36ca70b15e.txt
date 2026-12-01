@@ -1,0 +1,17 @@
+College Board says ‘sophisticated AI tools’ used to breach user accounts
+The nonprofit behind the SAT and AP exams said it suffered a cyberattack last week involving hackers using “sophisticated AI tools.”
+College Board released multiple statements over the weekend warning that user accounts and some of their products were impacted by a recent cybersecurity incident.
+“Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,” the organization said. “While our investigation is ongoing, we have determined that the activity involved access to the systems students and professionals use to create new College Board accounts and to submit CSS Profile [College Scholarship Service] applications for financial aid.”
+The hackers gained access to basic information about users and the ability to reset passwords.
+Federal law enforcement has been contacted about the incident but the College Board reiterated that there is no evidence showing the hackers accessed their repository of test scores or content.
+College Board has existed since 1899 and now runs the SAT college entrance exam as well as the AP exams. According to ProPublica, the organization reported $1.17 billion in revenue in 2024.
+New College Board accounts cannot currently be created due to the attack but existing accounts can be accessed. The accounts that were accessed were proactively disabled and users were urged to contact College Board for assistance.
+The organization plans to contact all users affected by the incident, and an extra authentication step was added to the login process for current users.
+The organization is in communication with universities since students use their products to apply for financial aid. “We are communicating directly with all institutions that use CSS Profile, including those with upcoming financial aid deadlines, and are encouraging them to provide applicants with flexibility,” College Board said.
+The organization did not respond to requests for comment about the nature of the attacks or the attackers. A spokesperson told NPR that the incident “has the markings of being facilitated by ARTEX,” an AI-powered platform that can automate multiple phases of cyber intrusions at machine speed.
+The tool has been used to cause several international incidents in Japan and South Korea, prompting urgent warnings from Microsoft, Amazon and the FBI, as well as in Europe.
+This is the latest incident to affect educational testing companies after more than 1.4 million people had information leaked after a cyberattack on Kaplan, which specializes in SAT preparation.
+Another cyberattack on the testing contractor for California’s Department of Education exposed troves of sensitive information on all children enrolled in public schools in the state over the last three years.
+Over the weekend, one of the largest school districts in Connecticut was attacked by hackers, causing a range of issues at dozens of schools.
+Jonathan Greig
+is a Breaking News Reporter at Recorded Future News. Jonathan has worked across the globe as a journalist since 2014. Before moving back to New York City, he worked for news outlets in South Africa, Jordan and Cambodia. He previously covered cybersecurity at ZDNet and TechRepublic.

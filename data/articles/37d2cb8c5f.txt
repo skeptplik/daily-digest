@@ -13,3 +13,5 @@ Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android.
 For more Cyber Monday savings, check out our Best PC Hardware deals overall, or dive deeper into specialized SSD and Storage Deals, Hard Drive deals, Gaming Monitor deals, CPU deals, Gaming PC deals, RAM combo deals, 3D printer deals, RAM deals, Gaming laptop deals, Wi-Fi Router deals, GPU deals, and Gaming chair deals pages.
 * The listed previous prices can vary based on retailer, as many use different metrics, like 90-day rolling averages or ‘estimated value’ due to ongoing shortages and price hikes.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+- 
+It's still $300 over priced for what it is, an inefficient and very hot running part that had reliability issues on an EOL socket that generally does not beat either the Ryzen 7 7800X3D or the Ryzen 7 9800X3D outside of multicore workloads, and Intel's current 270K plus was selling for $199 at Micro CenterReply

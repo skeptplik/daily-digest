@@ -8,6 +8,6 @@ The RuneScape dev team has brought login servers back online and restored game a
 RuneScape players are also advised to watch for phishing attempts that may target email addresses exposed in the breach.
 This isn't the first time RuneScape players have been targeted in a phishing campaign, with previous attacks using fake login pages to steal credentials and send them to attackers through a Discord Webhook.
 "Email addresses were exposed so don't take anything at face value. If you have any doubt, go direct to our website and manage your account there," Jagex added. "We appreciate your patience while we worked through resolving this. We'll be back in touch during the week to provide more details on our Make Good.
-Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
-See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
-Start your free email security scan.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

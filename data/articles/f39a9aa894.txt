@@ -1,0 +1,20 @@
+Xerox is replacing service labels on certain printers in the UK after a legacy web domain referenced by QR codes on the devices expired and became unaffiliated with the company.
+Readers who emailed BleepingComputer last week claimed that QR codes attached to Xerox printers in their organisations were redirecting users to an adult website.
+Old QR code domains seen redirecting to adult sites
+According to one reader who emailed BleepingComputer, their organisation, which operates "a couple hundred" Xerox printers, was told by a Xerox engineer that QR codes on the devices had been affected and were directing users to an adult website.
+The QR codes are printed on service labels attached to printers and are intended to help customers quickly access support or raise service tickets.
+The reader said their organisation had been advised to remove the labels from its printers and claimed the issue could affect Xerox devices nationwide, including printers deployed in schools.
+While BleepingComputer has not independently verified the QR code redirects, we found that an older Arena Group support domain, arenagroupservice[.]net, referenced in several legacy PDF manuals, currently displays Chinese-language adult content.
+Public WHOIS records show that the domain was registered on October 12, 2026, with the registrant's identity masked by a privacy service.
+Archived versions of the website show that the domain was previously used by Arena Group to promote its electronic document management solutions and provide customer resources, including support services and downloads [1, 2, 3].
+Xerox acquired Arena Group in 2020, making the legacy web address part of infrastructure associated with the company's historical operations in the UK.
+BleepingComputer found that arenagroupservice[.]net had previously redirected to Arena Group's official website, arenagroup.net (via an HTTP 301 redirect). The legacy domain was subsequently allowed to expire and was registered by a new owner in October 2026.
+Xerox warns customers against using legacy QR codes
+Xerox confirmed to BleepingComputer that it had identified an issue involving a legacy Arena Group web address referenced on service labels attached to certain Xerox devices in the UK.
+A Xerox spokesperson told BleepingComputer in a statement:
+"We recently identified an issue involving a legacy Arena Group web address referenced on service labels attached to certain Xerox devices in the UK. The legacy domain expired and is no longer associated with Xerox or its services. This was not the result of a compromise of Xerox systems or accounts. We are advising affected customers not to use the QR code on these legacy labels and have initiated a replacement-label program. Customers can continue to access support through Xerox’s standard service channels."
+While we have previously reported on QR code abuse by phishing actors, including traffic violation scams that use QR codes in phishing texts, this incident highlights the risks of legitimate domains expiring and potentially falling into the hands of new owners.
+Organisations with printers previously serviced by Arena should check their labels and use Xerox's standard support channels until replacements arrive.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

@@ -1,0 +1,37 @@
+Sponsored
+Provided byGreater Zurich Area
+Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI.
+That is where Greater Zurich comes in.
+Many regions do robotics research, but few close the loop. In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a precision workshop, and out to a factory or an Alpine slope, with experts nearby for every step.
+That loop spans more than just Switzerland's biggest city. The Greater Zurich Area stretches from Schaffhausen on the German border to Ticino south of the Alps, across ten administrative divisions, or cantons (Aargau, Glarus, Graubünden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug, and Zurich). The density is remarkable. This area is home to 68 of Switzerland's 109 core robotics companies, 57 of them in the canton of Zurich alone, according to Raiffeisen Economic Research.
+Even Hollywood comes to Greater Zurich. Disney taught its robotic Olaf character to walk like its animated self for Disneyland Paris using Newton, a physics engine co-developed by Disney Research, NVIDIA, and Google DeepMind—all three groups have research teams in Greater Zurich.
+Learn: Teaching machines in the lab
+Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza's Robotics and Perception Group built Swift, an AI drone that beat world-champion human pilots. Next door, at ETH Zurich, the four-legged robot ANYmal taught itself to hike up a mountain. And consider ZHAW's HERCULES (Humanoid Robots for Cleaning and Sterilization of Medical Equipment) project. It trains humanoids for work in hospital sterilization units, with machine learning and applied AI added to the workflow from the Lucerne University of Applied Sciences and Arts in Zug and the Dalle Molle Institute for Artificial Intelligence in Ticino, a pioneer of AI and machine learning for decades.
+Breakthroughs from these labs increasingly turn into startups. Swiss robotics startups have raised $1.1 billion in venture capital since 2020, with a peak of $419 million in 2025. Dealroom ranks ETH Zurich first in Europe for robotics spinout value: 32 spinouts worth a combined $2.9 billion. Since 2020, ETH alumni have founded 192 VC-backed deep tech startups, more than graduates of MIT or Stanford University. Among these startups are ANYbotics, RIVR—later acquired by Amazon—and the unicorn Gravis Robotics. Zurich-based Flexion, founded by former NVIDIA researchers and backed in part by NVIDIA’s venture capital arm NVentures, has raised $50 million to build the “AI brain” for humanoids.
+Build: Where intelligence meets precision
+Once a robot has learned a task, it needs a body that can repeat it a million times, safely. That is where the depth of the Swiss industrial sector pays off.
+Consider Hexagon Robotics's AEON humanoid, which is designed, engineered, and assembled in Greater Zurich. After validation programs with BMW Group and Schaeffler, the German supplier plans to put at least 1,000 AEONs to work in its factories worldwide by 2032. AEON draws on the same precision culture that made Stäubli in Schwyz a global name in industrial robots and brought mobile robots into ETA's watch factories in Solothurn.
+“When you look specifically at this combination of robotics and physical AI, Greater Zurich is truly one of the core epicenters in the world, not just in Europe,” says Arnaud Robert, president and CEO of Hexagon Robotics.
+Test: Where machines meet the unpredictable
+The hardest test for physical AI takes place in the world outside the lab. In Aargau, MESH brings robots onto construction sites, where no two days look alike. ANAVIA's unmanned helicopters train in the open alpine valleys of Glarus. In Uri, Graubünden, and Ticino, the Alpine Drone Consortium is creating test zones with steep terrain and fast-changing weather. And in Schaffhausen, Empa's Competence Centre for Sustainability Robotics, tests machines built for sustainability goals. A machine that copes here can cope almost anywhere.
+Why global tech leaders build here
+Many of the world's biggest tech companies recognized this region's potential long ago. Google opened its Zurich engineering site, its largest outside the U.S., more than two decades ago; Disney Research, NVIDIA, Apple, Meta, Microsoft, Anthropic, OpenAI, and MistralAI followed. Newer arrivals come for physical AI itself: Chinese robot maker Estun Automation, which chose Zug as its gateway to Europe, and German humanoid maker NEURA Robotics, whose founder and CEO David Reger calls Greater Zurich “the ideal place to advance the next generation of humanoid systems.”
+The talent is here to match. Switzerland continues to top IMD's World Talent Ranking, Zurich ranks third in Europe for the number of AI engineers and second for their density, and QS World University Ranking named ETH Zurich the best university in Europe in 2025. Roland Siegwart, head of the university’s Autonomous Systems Lab, estimates that ETH trains as many robotics students and doctoral candidates as the Bay Area's leading universities. One in three robotics leaders here comes from outside the region, yet the market is “still underserved,” says Enact Intelligence founder and CEO Manuel Galliker. For companies hiring now, the window is open.
+Add political stability, predictable regulation, and strong intellectual property protection, which make the region a safe place to build, and it is no surprise that Switzerland tops WIPO's 2026 Global Innovation Index, and that the Greater Zurich region has become a place where long-term R&D bets pay off.
+The United States is known for the capital. China is known for the speed. Greater Zurich is now known for the labs where physical AI is built and tested. For companies looking toward the future, the question is not only what to build, it is where.
+For R&D leaders weighing their next location, Greater Zurich Area offers a confidential introduction to research partners, test environments, and talent across the region. Start the conversation.
+This content was produced by the Greater Zurich Area. It was not written by MIT Technology Review’s editorial staff.
+Deep Dive
+Artificial intelligence
+Don’t be fooled—LLMs don’t reason
+Ten years after AlphaGo’s match against Go champion Lee Sedol, today’s AI still isn’t tapping into the machinery that made that win possible.
+“We were looking at it wrong”: The explosive claim that’s upended the AI world
+An exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.
+The agentic web is here
+With the rise of personal AI assistants, the internet isn't just for humans anymore.
+I watched a humanoid robot clean my apartment. It felt like a taste of the future.
+The startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.
+Stay connected
+Get the latest updates from
+MIT Technology Review
+Discover special offers, top stories, upcoming events, and more.

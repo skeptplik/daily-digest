@@ -1,7 +1,0 @@
-Building a SOC team that stays means giving analysts a career path
-In this Help Net Security video, Doron Davidson, General Manager of CyberProof, explains how to build a SOC team people stay on. He says retention is not mainly an HR problem. Analysts leave when they stop learning, stop growing, or lose trust in management.
-Davidson describes three stages. First, in traditional SOCs, give people a career path with routes into threat hunting, detection engineering, DFIR, and consulting. CyberProof sees attrition of 8% to 16%, and none in its L3 team over two years.
-Second, in an agentic SOC, the L1, L2, and L3 tiers give way to two roles: security operator and security expert. About 10% of agentic investigations get human review. Attrition has been zero for 18 months.
-Third, if autonomous resolution nears 99.9% in 2027, operators will manage agents and experts will advise customers.
-His advice: give people a career, automate the toil, and keep changing the job.
-Strategies: CISSP exam prep with ISC2 experts

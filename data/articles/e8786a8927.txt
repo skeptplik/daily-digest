@@ -26,6 +26,6 @@ CloudSEK also found that the attacker planted an SSH key on compromised environm
 CloudSEK recommends that companies patch affected systems, rotate exposed credentials, audit cloud identity and AI-platform usage, and check for unauthorized SSH keys.
 Stolen credentials and planted SSH access can remain usable after the flaw is patched, so additional action is required to revoke exposed secrets and remove SSH keys from compromised environments.
 An online tool from CloudSEK can help organizations check their exposure to the React2Shell campaign.
-Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
-See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
-Start your free email security scan.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

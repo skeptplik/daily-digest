@@ -1,0 +1,32 @@
+Researchers use seabirds as spies to learn how many are being killed by fishing boats
+Fishing vessels attract a lot of attention from seabirds looking for a meal. Such encounters can be fatal for the birds. researchers have revealed the level of risk by enlisting birds to eavesdrop.
+SACHA PFEIFFER, HOST:
+Fishing vessels out at sea attract a lot of attention from hungry seabirds. They may flock in by the hundreds for a meal, and that can be dangerous for the birds. In fact, researchers have now revealed just how much this risk may have been underestimated, and they've done that by enlisting seabirds as eavesdroppers. Ari Daniel has the story.
+ARI DANIEL, BYLINE: Seabirds treat fishing vessels like a maritime buffet, but approaching one of these rigs and its gear can snag a bird and kill it. In fact, it can kill lots of birds.
+JONATHAN RUTTER: And that can drive populations down.
+DANIEL: Jonathan Rutter is a marine biologist at the University of Oxford. He wanted to understand how seabirds behave to help lower the risks of this kind of accidental death called bycatch. But there was a problem. Not all boats have the standard-issue system that broadcasts vessel location and identity. Sometimes it's intentionally disabled.
+RUTTER: We don't know where most of the vessels are.
+DANIEL: So, he says...
+RUTTER: Right away, I was kind of looking for creative ways to overcome this problem.
+DANIEL: So he decided to mount tiny audio recorders to the seabirds to listen for boat noise. He had his doubts. After some testing, Rutter put one on a critically endangered Balearic shearwater.
+RUTTER: It's the rarest seabird in Europe, and the reason for that is bycatch.
+DANIEL: Rutter traveled to Mallorca, off the coast of Spain, with his lab.
+RUTTER: And so we kind of climbed around the rocks, and you can kind of gently take them off the nest.
+DANIEL: They placed a tag, a combination audio recorder and GPS tracker, on a single bird that then sailed out to sea to forage for a few days.
+RUTTER: I was really excited but also distressed. It came back later than we expected. I think we were literally leaving the next morning.
+DANIEL: Rutter immediately popped the memory card into his computer. When he listened, he heard this.
+(SOUNDBITE OF BOAT NOISE)
+DANIEL: Boat noise.
+RUTTER: It was exciting.
+DANIEL: This boat was probably a ferry, but he says other boats on the recordings of what became a total of four shearwater birds, a single Westland petrel in New Zealand and seven Northern gannets off the U.K. and the Celtic Sea were likely fishing boats.
+RUTTER: Once again, the vessel was just unmistakable in the audio, and that was really cool.
+DANIEL: He and his colleagues captured the wind noise of flight and the sounds of other seabirds nearby. But when Rutter mapped where the vessel audio had been recorded and superimposed that on public GPS data of vessel tracks, he found numerous boats showing up in the audio that didn't match the tracks.
+RUTTER: There was way more than we expected. I thought I'd made a mistake at first.
+DANIEL: Suggesting to Rutter that the risk of seabird death by bycatch may be considerably higher than previously thought. He stresses he's not advocating for seabirds to be used as a surveillance or law enforcement tool, but as a new way of assessing risk.
+RUTTER: It's showing the extent of what we're not seeing.
+DANIEL: The results are published in the journal Science Advances. Tanya Berger-Wolf is a computational ecologist at the Ohio State University who wasn't involved in the research.
+TANYA BERGER-WOLF: The sea and the oceans are vast. And what I really like is that they're using birds themselves to understand what's out there.
+DANIEL: She would have liked to have had a visual confirmation of the results, but she's excited to imagine feeding lots of acoustic data like this into an AI model to help make sense of bird-vessel dynamics. As for Jonathan Rutter, he sees audio recorders as powerful conservation tools, a point that hit home while in the field with the shearwaters.
+RUTTER: You can see them out at sea every day, but here you are holding one, and you can literally make eye contact with them. It's incredibly special. You're holding something that's rare and that's threatened and that's precious.
+DANIEL: For NPR News, I'm Ari Daniel.
+Copyright © 2026 NPR. All rights reserved. Visit our website terms of use and permissions pages at www.npr.org for further information.

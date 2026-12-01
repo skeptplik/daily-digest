@@ -1,0 +1,11 @@
+The Canadian government said on Monday it has detected suspected cyberattacks involving artificial intelligence (AI) tools and warned that some public websites and services may be temporarily taken offline as a precaution.
+Foreign Minister Anita Anand said in a statement that "unauthorized activity" detected within Government of Canada networks "appears to be the result of malicious cyber threat actors using AI-enabled tools."
+Cybersecurity threat detected over several weeks
+The Office of the Chief Information Officer said on Monday the activity was detected over several weeks, adding that security patches would be installed to protect government systems.
+Anand's statement said a breach was discovered on November 25 in an online system used to issue export permits. The system was temporarily shut down and restored on November 28.
+Officials are now contacting affected users and investigating the incident. The government has not identified the attackers or confirmed whether any information was stolen.
+Cases of AI-assisted cyberattacks increasing
+The disclosure comes amid growing concerns about AI-assisted cyberattacks on public institutions.
+The European Commission reported a similar attack in October, while Britain's pensions department recently took some services offline following a cyberattack.
+British Prime Minister Andy Burnham has called for international safeguards on AI, an initiative backed by Canadian Prime Minister Mark Carney.
+On Monday, the AI company Anthropic said its models had identified a new theoretical weakness in two major encryption standards designed to protect data against threats from future quantum computers. The company also said it had delayed the training of its latest Claude model by at least six weeks to ensure it meets safety standards

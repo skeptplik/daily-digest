@@ -1,0 +1,13 @@
+Chip startup Nuvacore, co-founded by former Apple engineers, has raised more than $200 million in a Series A round, led by Coatue, that values the company above $2.2 billion.
+The startup was founded just eight months ago by Gerard Williams, John Bruno, and Ram Srinivasan, who sold their previous startup, Nuvia, to Qualcomm for $1.4 billion in 2021.
+Nuvacore plans to build an energy-efficient CPU, and is currently “very early in the chip design phase,” co-founder and CEO Gerard Williams told TechCrunch.
+While GPUs have dominated the AI boom, the growing popularity of AI agents, which can perform processing-intensive tasks like searching the web and executing code, is driving demand for CPUs as well.
+Williams said he believes demand for CPUs could eventually surpass GPUs as more AI inference workloads get handled by general-purpose processors. “CPU is going to come back into the limelight,” he said.
+Nuvacore has an ambitious goal: To bring its first chip to market within a few years and eventually become a market leader. That means competing with industry giants such as Intel and Arm. The latter, interestingly, is also a strategic investor in Nuvacore.
+“We don’t want to be number two or number three, and that means going against all the incumbents,” Williams said. “There aren’t many teams around the industry that can do that, and I believe we have one here,” he added.
+The deal is an unusual one for Coatue, which has largely avoided leading early-stage rounds in recent years. In a sign of the firm’s conviction in the startup, Coatue co-founder Thomas Laffont, who rarely takes seats at portfolio companies, has joined the startup’s board.
+Williams said Laffont was drawn to Nuvacore’s technology and the founding team’s track record, which gave him confidence in their ability to take on the notoriously difficult task of building a new chip. “I believe you guys have the stamina to do this,” Williams recalled Laffont telling him.
+Nuvacore’s seed round, which closed just months earlier, was led by Sequoia Capital.
+The startup has about 140 employees across four offices, including locations in Silicon Valley and Austin.
+Amid the AI boom, chip startups have attracted massive amounts of venture capital, often raising hundreds of millions of dollars before bringing a product to market. But many of these startups, including Etched, last valued at $21 billion, and d-Matrix, which is reportedly raising capital at a $5 billion valuation, are building specialized AI inference chips rather than general-purpose CPUs.
+Nuvacore and its investors are betting that a shift in AI inference workloads toward CPUs will create an opening for a new entrant building power-efficient chips.
