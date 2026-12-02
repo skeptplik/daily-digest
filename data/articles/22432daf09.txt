@@ -1,0 +1,8 @@
+Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
+This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience:
+- Identify key stakeholders across defense, federal, state, local and private sector organizations;
+- Map mission dependencies and identify interdependencies and potential single points of failure;
+- Establish durable relationships and information-sharing forums before a crisis occurs;
+- Build resilience plans that document roles, escalation processes, fallback procedures and recovery priorities;
+- Exercise and validate plans through tabletop, functional and full-scale exercises.
+The guide supports an all-hazards approach to preparedness and emphasizes the importance of communication, mutual-aid agreements, coordinated planning and recurring exercises to help prepare for and recover from disruptions.

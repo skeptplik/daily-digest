@@ -15,7 +15,7 @@ In general appearance the final Hera looks similar to other ESA interplanetary m
 Ingo comments: “You can think of it in the same way that passenger aircraft since the 1960s largely look the same, because the technology is set and the design has converged to an optimal point. So all these spacecraft have the same kind of chemical propulsion, solar arrays and so on – but actually we worked through many iterations, trying to optimise for the mission.
 Media modal
 “For instance we had one very low budget design possessing just a single non-steerable solar array, but it would only have been able to image one side of the asteroid. And later, our analysis found it to be unacceptable because the slight but steady push of sunlight – called solar radiation pressure – would have induced an ongoing turning force or ‘torque’ that would have wasted a lot of propellant to overcome.
-“So symmetrical solar arrays turned out to be best, and adding ‘solar array drive mechanisms’ – allowing us to rotate the solar arrays – allowed much more orbital flexibility around the asteroid. With these iterations then, although we initially proposed a more innovative spacecraft design, we eventually converged to a traditional ‘cube’, like Rosetta.”
+“So symmetrical solar arrays turned out to be best, and adding ‘solar array drive mechanisms’ – allowing us to rotate the solar arrays – permitted much more orbital flexibility around the asteroid. With these iterations then, although we initially proposed a more innovative spacecraft design, we eventually converged to a more traditional ‘cube’, like Rosetta.”
 Deciding on SADMs also enabled a later mission quirk. “To save time we ordered two absolutely identical solar arrays. Normally we’d order two mirror images of each other. What this meant in practice is that on unfurling, we had one array facing the Sun and the other array facing away from it. We had not initially considered this design aspect, but to remedy that all we needed to do was have its SADM make a single rotation after launch!”
 Media modal
 3. The mission needed a strong backbone
@@ -55,8 +55,5 @@ Meanwhile on the ground Hera already has an important legacy. Its design has bee
 Media modal
 Media modal
 Ingo reflects: “As well as all carrying two other small spacecraft inside them, the trio are extremely similar, with comparable mechanical architecture. In the case of Ramses, which we are having to build and test on an even faster schedule, just three and a half years, our Hera experience is helping us to do what we have to do to reach our deadline: assemble the spacecraft quickly and without mistakes!”
-10. Hera’s design has inspired new missions
-Having already performed exceptionally well throughout its two-year cruise phase through deep space, Hera made scientific history when it imaged the first asteroid transformed by human action in November, and is now preparing to fly even closer.
-Meanwhile on the ground Hera already has an important legacy. Its design has been borrowed for two further ESA missions: Comet Interceptor, a probe to rendezvous with an as-yet-undiscovered comet and Ramses, a mission partnering with Japanese space agency JAXA to intercept the Apophis asteroid on Friday 13 April 2029 as it passes less than 32 000 km away from Earth.
 Media modal
 stay updated

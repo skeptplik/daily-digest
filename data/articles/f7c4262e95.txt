@@ -1,0 +1,14 @@
+Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws.
+Networking COP is built for organizations that cannot or choose not to use public cloud management because of regulatory compliance, strict security, or data sovereignty requirements. This network management platform is also often used in locations with limited or no internet connectivity or in air-gapped or highly secure environments.
+Tracked as CVE-2026-137285 and CVE-2026-137286, the two hard-coded credentials security issues enable unauthenticated remote attackers to gain admin control after logging in over SSH or access sensitive info on vulnerable systems.
+As HPE explained in a Monday advisory, threat actors can exploit both vulnerabilities in low-complexity attacks that don't require user interaction.
+The company warned admins to patch the flaws as soon as possible even though it found no evidence of in-the-wild abuse, and provided mitigation measures, including restricting access to web management interfaces.
+"As of the release date of this advisory, HPE Networking is not aware of any public discussion or exploit code targeting the internally identified vulnerabilities. Customers are strongly urged to patch their instances due to the complexity, breadth, and impact of these vulnerabilities," it said.
+"To minimize the likelihood of an attacker exploiting these vulnerabilities, HPE Networking recommends that the CLI and web-based management interfaces be restricted to a dedicated layer 2 segment/VLAN and/or controlled by firewall policies at layer 3 and above along with accounting controls for tracking and logging user activities and resource usage."
+On Monday, HPE also patched multiple critical security flaws, the most severe allowing attackers with low privileges to inject malicious commands (CVE-2026-137288) and gain administrative access to unpatched systems (CVE-2026-137287).
+Earlier this year, it also warned of critical flaws allowing admin password resets and remote code execution on unpatched AOS-CX devices.
+More recently, in October, the company addressed eight maximum-severity authentication bypass and code execution issues in the Aruba Operating System (ArubaOS), which powers Aruba Networking enterprise wireless infrastructure, including access points, controllers, mobility conductors, and gateway devices.
+HPE has over 61,000 employees and provides services and products to more than 55,000 enterprise customers worldwide, including 90% of Fortune 500 companies.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

@@ -1,0 +1,14 @@
+Healthcare provider Proliance Surgeons and insurer Omni Insurance Company have each disclosed data breaches affecting more than one million individuals.
+The companies separately reported the incidents to the Oregon Department of Justice over the past week.
+Proliance Surgeons, a Seattle, Washington-based provider of surgical and specialty healthcare services, discovered unauthorized activity on its network on September 2. Regulatory filings indicate that the breach dates back to July 30.
+In a data breach notice, the company said threat actors may have obtained information belonging to patients, employees, and contractors.
+Exposed information includes names, dates of birth, demographic details, healthcare provider data, medical record numbers, clinical and diagnostic information, insurance information and, for some individuals, Social Security numbers.
+Proliance told authorities in Oregon on Monday that the data breach affects 1,689,801 individuals. It publicly disclosed the incident on November 7 and began notifying affected individuals on November 10.
+Payouts King, a ransomware group that emerged in April 2025 and is believed to be operated by former BlackBasta affiliates, took credit for an attack on Proliance Surgeons on August 18, roughly two weeks before the healthcare organization became aware of the breach.
+The hackers claimed they stole more than 6 TB of data, including patient records, employee information, and financial and audit documents. The listing indicates that the stolen data has been published.
+Proliance previously suffered a ransomware attack in 2023 that affected more than 437,000 individuals and resulted in a $4.45 million settlement.
+Significantly less information is available on the Omni Insurance breach. The incident was detected on October 10, and the company’s investigation showed that the intrusion occurred between October 8 and October 11.
+Omni told the Oregon Department of Justice that 1,491,437 people were affected, but the disclosure does not specify what types of information were compromised or the nature of the incident.
+SecurityWeek has not seen any known cybercrime group taking credit for the Omni Insurance hack.
+Related: Osaic Wealth Data Breach Affects 3.3 Million Individuals
+Related: SAP Confirms Cyberattack, Source Code Reportedly Compromised

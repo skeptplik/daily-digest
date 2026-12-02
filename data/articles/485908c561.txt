@@ -1,6 +1,0 @@
-Threads will now allow you to suggest new communities on the platform. Once you’ve picked a topic, you can share your idea with other users, who will vote on making it a community.
-Threads will let you suggest and vote for new communities
-You can also now limit replies to your posts to other community members.
-Threads first began testing communities last year as a way to connect people with similar interests. It started by creating dedicated spaces for select topics like professional basketball, K-pop, books, TV shows, and AI, but now Threads is giving users the ability to establish communities based on the topics of their choice.
-Topics are also eligible to become a community when “engagement reaches a critical mass,” according to Meta. In June, Meta said communities on Threads played a big role in pushing the platform to more than 500 million monthly active users. X moved away from communities in May, even as platforms like Threads and Bluesky embrace them.
-As part of this update, Threads is also making it easier to find new communities by showing ones related to your interests on its For You page and Search. It will also give you the ability to limit replies to your posts to members of your community and create a shareable card to highlight your interests.

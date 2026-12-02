@@ -1,0 +1,22 @@
+Intel has dropped a teaser for its upcoming Core Ultra 4 processors. That's Nova Lake to you or I, as the architecture is set to span both mobile and desktop chips in the coming year. Sooner rather than later by the looks of things.
+Intel posted a teaser trailer to its X account. It's just a countdown to 4, with the words "arriving soon" at the end. The text on the post itself confirms the Core Ultra Series 4 branding.
+Nova Lake is set to span both mobile and desktop, with existing Core Ultra Series 3 (mobile - Panther Lake) and Core Ultra Series 2 (desktop - Arrow Lake) in line for an upgrade at some point. Intel doesn't make the distinction between the two in its teaser trailer.
+We should expect more to come at CES 2027—the Las Vegas tech show that kicks off in early January. Intel has already confirmed its attendance at the show, and is hosting a "global flagship event" taking on January 5 with keynotes from top execs.
+Nova Lake is said to utilise the 18A-P node, according to CEO Lip-Bu Tan. This process node delivers 9% higher performance at iso power or 18% lower power at iso performance compared to Intel 18A, which itself delivers some big benefits over older processes. Importantly for Intel, it's also the company's own manufacturing process—Arrow Lake's compute tile is built by rival TSMC. Nova Lake may still use external foundry for some tiles, as the exact processes haven't been confirmed and are subject to quite a bit of rumour.
+MSI has also teased Z990 motherboards for a CES reveal, which suggests we'll see some movement on the desktop side of things at the show.
+Nova Lake could be surprisingly tasty for gamers, as we've long heard about Intel rolling out a big Last Level Cache (bLLC) to offer something similar in function as AMD's X3D chips to accelerate gaming performance. Chips with the extra cache are rumoured to carry the name 'BFC'.
+The PC Gamer Circuit Breaker newsletter breaks down the latest PC gaming tech, and finds you the best deals on the best products
+Big ******* cache?
+1. Best overall: 
+AMD Ryzen 7 9800X3D
+2. Best budget: 
+AMD Ryzen 5 5500
+3. Best mid-range: 
+Intel Core Ultra 5 250K Plus
+4. Best high-end: 
+AMD Ryzen 9 9950X3D
+5. Best AM4 upgrade: 
+AMD Ryzen 7 5700X3D
+6. Best CPU graphics: 
+AMD Ryzen 7 8700G
+Jacob has been writing about PC hardware and technology for over eight years. He earned his first byline at PCGamesN before joining PC Gamer. He spends most of his time building PCs, running benchmarks, and trying his best to learn Linux.

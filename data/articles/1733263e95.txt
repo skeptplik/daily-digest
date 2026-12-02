@@ -1,0 +1,17 @@
+Thousands of patients in England are to be offered a world-first AI test that can predict the risk of heart attacks a decade in advance.
+Guidance published on Wednesday by the National Institute for Health and Care Excellence (Nice) recommends the use of the AI tool, CaRi-Heart, for everyone who undergoes a cardiac CT scan after experiencing chest pain.
+Experts say the NHS rollout of the test could prevent thousands of avoidable heart attacks, strokes and deaths.
+It works by detecting “hidden” signs of inflammation in the fat surrounding the coronary arteries, an indicator of an increased risk of heart attack.
+Data from the University of Oxford suggests there could be 129 fewer cardiac deaths, 96 fewer heart attacks, 22 fewer strokes and 68 fewer cases of heart failure for every 5,000 people whose CT scans are analysed using CaRi-Heart.
+With about 300,000 scans carried out in England each year, this could translate to 7,740 fewer cardiac deaths, 5,760 fewer heart attacks, 1,320 fewer strokes and 4,080 fewer cases of heart failure.
+Cardiac CT scans check for narrowed or blocked arteries and in about 80% of cases reveal no significant narrowing. However, experts know that 3% of these patients will go on to have a heart attack.
+This is where CaRi-Heart can make a substantial difference by providing a personalised risk score, according to experts.
+It measures hidden changes in perivascular adipose tissue – the fat surrounding the coronary arteries. This fat changes appearance on scans when the arteries are inflamed.
+Patients deemed to be at higher risk can then be prescribed cholesterol-lowering statins or have their existing dose increased. They can also be given tailored advice on diet and exercise.
+An NHS England study of 1,600 peoplewhose scans were analysed using CaRi-Heart found that about half were prescribed a statin for the first time or had their dose increased to reduce the risk strokes and heart attacks.
+Charalambos Antoniades, a British Heart Foundation (BHF) professor of cardiovascular medicine at the University of Oxford, led the team that developed and trialled the technology.
+He said: “A heart attack can strike seemingly without warning. CaRi-Heart can help us to find hidden warning signs where previously they were invisible. It has taken 15 years of work and a huge team effort to get here.
+“Together, we’ve uncovered a link between coronary artery inflammation, heart attacks and changes in the fat that surrounds our hearts, opening up a new understanding of cardiovascular disease.
+“CaRi-Heart has the potential to change the future for thousands of people, giving doctors the opportunity to intervene much earlier. That could mean more people receiving preventative treatment when they need it, fewer people suffering a devastating heart attack, and more lives saved.”
+Prof Bryan Williams, the chief scientific and medical officer at the BHF, which helped fund research into the tool, said the technology was “hugely exciting”.
+The National Institute for Health and Care Research biomedical research centres also backed studies of the test, while Caristo Diagnostics, a University of Oxford spinout company, used the research to develop the AI tool.

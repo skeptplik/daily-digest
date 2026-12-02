@@ -1,0 +1,25 @@
+A top Republican lawmaker accused Nvidia chief Jensen Huang of “willful blindness” to national security on Tuesday (December 1, 2026), after a marathon closed-door session in which the CEO denied giving away secrets during an affair with a suspected Chinese spy.
+Brian Mast, chairman of the House Foreign Affairs Committee, told reporters after the session that Mr. Huang had shown “a willful blindness to the crossroads of national security and his chips very specifically, which he has the purview over.”
+“I think there’s a very willful blindness based upon all of the testimonies today,” Mr. Mast said.
+John Moolenaar, the Republican chairman of the House select committee on China, said Mr. Huang had been “very naive about the Chinese Communist Party.”
+Mr. Moolenaar also cited “the role of Chinese national security laws” and “the leverage that that would have in the situation that he put himself.”
+The comments from the two Republican committee chairmen contrasted with the stance of President Donald Trump, who has stood by Mr. Huang throughout the crisis.
+Mr. Huang entered the U.S. Capitol through a scrum of reporters and did not respond to shouted questions. He left the building some 12 hours later, also without responding to questions.
+In an opening statement to lawmakers, released ahead of the hearing, the 63-year-old insisted he had not damaged U.S. security interests during the affair with Alice Huang, who is not a relative.
+“I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else,” he said, adding he “did not believe she was a Chinese intelligence asset or a spy.”
+He also said Nvidia “has not sold restricted chips to any customer it believed was diverting or would divert chips to China,” and that the company had complied with all export control laws.
+He said Megaspeed, the Singapore-based company formerly led by Alice Huang, had not diverted chips to China “to the best of my knowledge.”
+Mr. Huang also apologized for his other extramarital affairs.
+“I made serious mistakes in my personal life. I was unfaithful to my wife. My actions hurt her, our children, and our families,” he said.
+Nvidia’s board reinstated Huang just 11 days after he resigned over the sex scandals.
+His return was decided following a controversial pressure campaign from Trump, despite what even Republicans say appears to have been a major national security breach. That has prompted calls from both parties for tougher export controls on powerful AI chips.
+On Tuesday (December 1, 2026), Mr. Trump told reporters that Mr. Huang’s opening statement “sounded to me to be a very truthful statement” and “assuming everything’s OK, we have to let him get back to business.”
+The closed-door interview was conducted by the top Republican and the top Democrat on the House Foreign Affairs Committee and on the select committee on China.
+Nvidia general counsel Tim Teter faces the same panels on Wednesday. On Thursday, Huang is set to appear at a public hearing before the Senate Banking Committee.
+‘Looked the other way’
+Gregory Meeks, the top Democrat on the Foreign Affairs Committee and one of the four lawmakers in the room, said the administration “either looked the other way or opened the door for chips to be sold into China.”
+Mr. Trump holds millions of dollars in Nvidia shares. The company reportedly gave $25 million toward Mr. Trump’s White House ballroom project.
+At the heart of the scandal are allegations that Nvidia’s advanced AI chips were diverted to China through Megaspeed.
+U.S. intelligence reportedly suspects Alice Huang of working for Beijing, which has denied the allegations.
+On Monday (November 30, 2026), Nvidia announced an overhaul of its export control policy, including a requirement that some overseas cloud customers track the location of its powerful AI chips.
+More investigations are expected after Democrats take control of both chambers of Congress in January.

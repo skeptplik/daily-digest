@@ -1,0 +1,20 @@
+Canada’s defense minister said Tuesday that data was stolen in a cyberattack on government networks, as Prime Minister Mark Carney warned that advances in artificial intelligence posed a growing threat to national security and called for international cooperation.
+Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach of the foreign ministry’s online export permit system. She said the ministry had notified all of the roughly 4,600 people and organizations it had identified as affected by the breach.
+Defense Minister David McGuinty said several websites had been temporarily shut down, including a military recruitment site. He did not say whether recruitment data had been stolen. Authorities have not identified the attackers.
+The Canadian government said Monday evening it had detected unauthorized activity in its networks over the past several weeks. Anand said the activity appeared to involve attackers using AI-enabled tools.
+The foreign ministry discovered the export permit system breach Nov. 25, Anand said. The system was temporarily shut down and restored Saturday.
+“This type of a threat to our national security, to our security, is only going to increase because of the developments in AI,” Carney said.
+McGuinty cited similar incidents in Europe and the United States. He said the Communications Security Establishment, Canada’s electronic intelligence and cybersecurity agency, was working with domestic and international partners to investigate and apply security patches.
+Officials warned Monday that some public websites and services could temporarily go offline while the patches were installed.
+“The vulnerabilities worldwide to cyberattacks necessitate a series of patches and fixes. Countries, Canada very much at the forefront, are doing those patches and fixes,” Carney said. “While that happens, it often leads to some denial of service or suspension of service as those are being put in place because the speed in which you have to act is much faster than it was in the past.”
+Anand said she would discuss a joint response to cyber and hybrid threats with other NATO foreign ministers on Wednesday.
+Carney backed Britain’s plans to prioritize AI safeguards during its Group of 20 presidency next year.
+“This is something that Canada has been pushing,” Carney said. “I’m very pleased to see that, and we look forward to working with them.”
+British Prime Minister Andy Burnham said Monday that AI tools had enabled an attack that disrupted his government’s welfare and pensions department, forcing some services offline last week. He warned that AI capabilities could outpace the ability to oversee and control them.
+Canada’s Artificial Intelligence Minister Evan Solomon pointed to Carney’s proposal for a technology stability board modeled on the international Financial Stability Board, which Carney chaired from 2011 to 2018. The proposed board would help countries coordinate how they test and evaluate advanced AI systems, determine when they’re safe to release and report safety incidents.
+“We’re well aware of this uptick in cyber attacks, some of them AI-enabled. AI is being used to help find faults in systems,” Solomon said.
+The Canadian Centre for Cyber Security said automated and AI-enabled tools increasingly allow attackers to connect and repeat stages of an attack across many targets.
+The European Commission said last month that it had been dealing with an AI-assisted attack first detected Oct. 22. Several applications were temporarily shut down, although most had been restored by Nov. 19.
+Related: Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance
+Related: UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round
+Related: Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC

@@ -1,0 +1,19 @@
+With 2026 being the year of Linux and all, it feels like Epic has been leaving a lot on the table by not letting its cash cow (Fortnite) into less Windows-friendly pastures (Linux). Well, today that changes. You can now beat up Lil Uzi as Hatsune Miku or whatever even on Bazzite.
+Epic has launched Easy Anti-Cheat for Linux V2, a new version of the company's anti-cheat software designed for Linux operating systems. It says this has been made possible in part to support from "the maintainers of Bazzite, CachyOS, Fedora, Nobara, Omarchy, and Ubuntu, who provided valuable feedback."
+So one might assume that the Steam Deck or Steam Machine, both Linux-powered devices, would be able to play the game. That's not the case.
+"Steam Deck and Steam Machine do not currently support the Secure Boot features that Easy Anti-Cheat v2 relies on. Fortnite will support Steam’s devices if they support Secure Boot in their BIOS settings and sign SteamOS, or help deliver an alternate solution to Linux anticheat. The ball is in Valve's court."
+We actually reached out to Valve back in October, when Epic first announced Fortnite would be coming to Linux. At the time, Epic said "the Steam Deck does not have the required features to support EAC Linux v2," so we asked for clarification on what is getting in the way, but Valve did not respond.
+Now, publicly stating the lack of Secure Boot is the problem puts the onus of support (or a workaround for Secure Boot) onto Valve. If other Linux distros can enable Secure Boot to run the game, one must wonder what it is about that function that Valve does not want to enable. Or why it has not done so yet. Or perhaps there's more to it?
+Epic previously listed many requirements for Easy Anti-Cheat for Linux V2, including:
+- Signed Kernel & Kernel Modules
+- TPM 2.0
+- Secure Boot
+- Measured Boot
+- IOMMU
+- Kernel Lockdown Integrity Mode
+- Kexec Disabled
+- Linux Security Module BPF
+Easy Anti-Cheat v2 does not need to run a kernel-level driver, and can operate using existing kernel security features. Epic says it pairs these features with its own eBPF logic to make an anti-cheat system that only runs while Fortnite (or another EAC Linux v2 game) does.
+Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
+Linux gamers cannot yet enter Fortnite tournaments, however, as those have "special integrity requirements that are not yet supported." Well, that's our competitive dreams out the Windows.
+James is a more recent PC gaming convert, often admiring graphics cards, cases, and motherboards from afar. It was not until 2019, after just finishing a degree in law and media, that they decided to throw out the last few years of education, build their PC, and start writing about gaming instead. In that time, he has covered the latest doodads, contraptions, and gismos, and loved every second of it. Hey, it’s better than writing case briefs.

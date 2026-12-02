@@ -1,0 +1,6 @@
+Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device.
+Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. In addition to voice commands, users can adjust a number of settings, including the speed and make of the model animating the chatbot, as well as its language and voice.
+Meanwhile, the watch’s screen will tell a user whether Claude is listening, thinking, or talking, Anthropic says, and the chatbot is also given access to the user’s reminders, location, and calendar. Users can adjust the app’s access to this information in the watch’s settings.
+Users will need a watch that runs watchOS 26, and functionality also requires that the user have a paired iPhone with the latest version of Claude on it, the company says.
+This is something that many Claude users have been wanting for awhile. The internet is littered with explainers concerning informal ways to connect the chatbot to a user’s watch, most of which are through third-party apps.
+AI integrations for wearables are growing in popularity — as the debut of Meta’s AI pendant Muse Charm this week shows. OpenAI, Anthropic’s chief competitor, is also working on some sort of AI device for ChatGPT, and Apple, itself, is said to be developing a line of AI wearables.

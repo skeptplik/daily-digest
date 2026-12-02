@@ -1,0 +1,11 @@
+Digital distribution platform Itch.io is launching a festival for new games and demos following the cancellation of February's Steam Next Fest.
+The 'New games, demos, and more festival' will take place shortly after submissions close on February 15, 2027.
+First-time releases or major updates to released projects are eligible, including early access milestones and 1.0 launches. Submissions must be new games, not existing releases that launched elsewhere but are new to Itch.io.
+The platform also allows games in draft or restricted status, enabling developers to submit early, update their projects, and publish them in time for the event. If the submission deadline is missed, draft and restricted pages will not be published and will not appear as participants.
+Submitted games must be playable at the start of the event and have a project page with a description, screenshots, and a trailer if available.
+Developers also have to follow Itch.io's content creator quality guidelines and provide AI disclosure. The platform stated that if a page "is not otherwise eligible for our search and browse pages, then it will not be eligible for promotion through this festival."
+Itch.io will review submissions for eligibility and specified that "low effort, spammy pages, [and] bulk submissions are not allowed."
+The platform's debut festival follows Valve's cancellation of its February Steam Next Fest, citing a "substantial increase in games and their associated content" that led to "significant delays" in the review process.
+GamesIndustry.biz asked leading indie publishers and developers for their perspectives.
+No More Robots CEO Mike Rose described it as a "classic" move by Valve, "seeing an issue and dealing with it in a way that just confounds everyone."
+"They've got a shitload of AI slop cementing up their pipeline, so what do they do? They cut off everyone else's legs instead of dealing with the actual problem. Notice that their blog post doesn't even mention the slop. They're just in full denial over the problem."

@@ -1,0 +1,16 @@
+iPhones running older iOS versions are being hacked at scale, and users should immediately update their devices, Telegram and WhatsApp warn.
+Vulnerabilities in outdated iOS versions are being exploited to compromise devices and infect them with malware, the two communication platforms say.
+“iPhone users are being hacked on a massive scale. If your iOS is even slightly outdated, all your data is at risk. Just opening a website can be enough to get you hacked,” Telegram founder and CEO Pavel Durov warned over the weekend.
+Telegram’s iPhone users running older iOS iterations are receiving a warning on their devices urging them to update to a newer platform release.
+WhatsApp is doing the same, and then some more: it is logging users out of their WhatsApp accounts when detecting signs that their accounts might have been compromised. Users will be asked to update their iOS version before WhatsApp lets them sign back in.
+“A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at risk. Please update your iOS today,” said global head of WhatsApp Kunal Shah.
+WhatsApp will start by showing an in-app warning to all iPhone users running a vulnerable iOS iteration, and then require them to update.
+“Over the coming weeks, all users running a vulnerable iOS version will be required to update, even if we haven’t detected signs of an attack. New account registrations will also require an updated and secure iOS version,” the Meta-owned communication platform says.
+Starting November 30, 2026, WhatsApp supports only iPhone and iPad devices running iOS 15.5 or newer releases. The previous baseline requirement was iOS 15.1.
+Neither Telegram nor WhatsApp has shared details on the observed malicious activity, but their warnings come weeks after Optimizely patched a flaw that allowed threat actors to serve malware to the visitors of major websites.
+iPhone users were served the Coruna and DarkSword iOS exploit kits, which exploit bugs in older iOS iterations for malware infection. Patches for the DarkSword flaws were included in iOS versions 26.3.1 and 18.7.6.
+The Russian state-sponsored threat actor Midnight Blizzard was also seen targeting iOS users with DarkSword exploits as part of a large-scale watering hole campaign.
+Related: Typo3 CMS Vulnerability Exploited in Attacks
+Related: Critical WordPress WP Rocket Vulnerability Exploited Days After Patching
+Related: pCloud Says Hackers Accessed Encrypted Password Manager Data
+Related: Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask
