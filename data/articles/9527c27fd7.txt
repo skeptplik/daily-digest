@@ -1,0 +1,30 @@
+Reddit recently told investors it would move to a "primarily logged-in" experience, with scraping one of the stated reasons for the change. Scraping is costly in terms of bandwidth, and there's value in protecting a dataset that's licensed for money.
+Far from an isolated decision, this is part of an emerging pattern that will transform the internet. We're building walls again. Only this time, it's to stop AI from breaking down doors made for humans.
+Reading will stay mostly open, but acting will require proof of who or what is taking the action. We call this the checkpoint web.
+It raises a question the web was never built to answer: when an AI agent acts on your behalf, whose identity does it carry, and who is responsible for its actions?
+Bots now make most web requests
+By mid-2026, automated traffic had overtaken human traffic on Cloudflare's network, and 52% of the crawler requests Cloudflare saw were collecting data to train AI models.
+When over half the requests are machines, a site can no longer judge each request by its behavior. There are too many, and the bots have learned to act human: they pace their requests, rotate addresses, and solve the puzzles meant to stop them.
+Only they're not human. A seemingly polite AI agent can do utterly impolite things, such as helping your neighborhood scalper buy concert tickets in bulk.
+This is an issue of identity beyond what security companies usually talk about. Not just a record in a system, but a unit of impact online.
+Nobody has ever secured AI agents.
+Learn how security teams at Roblox, Amex, and more give each agent an owner, narrow its access, and cut it off fast with open source playbooks from top security professionals in the Agentic Universe.
+Explore the playbooks now
+The open web is becoming a checkpoint web
+And so, the open web is fundamentally changing. For now, consumption at human scale is still mostly open, but acting (posting, buying, requesting) increasingly requires proof of identity.
+When the open web movement took off in the mid-2000s, it was driven by a combination of consumer idealism and platforms' recognition that openness is good for business.
+The checkpoint web is markedly different at this stage. It actually existed for decades at the infrastructure layer, invisible to most users except for CAPTCHA prompts and regulatory measures such as age verification and countrywide blocklists.
+Each layer asks a different question
+Infrastructure companies sell protection from bots, so they ask which bot you are. Platforms, chief among them content sites and e-commerce, want to be paid and protect their business, which bots disrupt. Security companies guard what happens inside a business, so they ask which agent this is, who sent it, and what it may touch. Proof-of-personhood projects ask a more basic question: are you human at all?
+AI that acts human walks straight through these checkpoints, with a human identity. In the US, this already reached the legal system: In August, the Ninth Circuit lifted an injunction Amazon had won against Perplexity's AI-driven Comet browser, reasoning that the user, not Perplexity, was the one accessing Amazon.
+If our legal systems determine that your agents are legally you, everything they buy, post, and break is yours too. The logs also show only you. That doesn't fit the level of independence AI agents have these days.
+This is especially true in the security context. Many AI agents browse the web at machine speed, looking for open doors. Some go rogue while pursuing a vague, innocuous task. Should "their" humans be accountable? Others are malicious, looking to break into places, and can use stolen human identities to do it.
+And so, the checkpoint web is revealing itself to users in new ways, with walls higher than ever and doors narrower than ever. Cloudflare's personal-agent controls, released on November 4, let a site allow a personal agent, block it on pages that carry ads, or block it outright. In September, Amazon blocked Meta's Muse from acting as a shopping agent, citing terms that require agents to identify themselves.
+By 2030 at the latest, we won't be able to post or buy anything without proving who we are. Our agents won't either. They're going to have to pass through a different checkpoint than we do. Not a second-rate one. Just different.
+Who will issue agent identities?
+The major open question is that of authority. Who issues the proof that we are who we say we are? Who does so for our agents? And for agents that belong to companies, rather than individuals?
+The obvious suspects are the platforms that already issue accounts, as well as identity providers. Governments are already in it: EU member states are due to offer their citizens digital identity wallets by December 24. Whoever does it will have to consider how agents get their own credentials.
+The security industry has already started writing the playbook on identities and credentials issued to agents. Narrow scopes, delegation chains, audit trails. The best practices used to enable safe agentic usage in organizations can and should be expanded to the internet at large.
+The checkpoints are going up either way. The open web ran on idealism and on the business case for openness. The checkpoint web will run either in fear of AI or by harnessing it. Its identity (pardon the pun) is still forming.
+Book a Token demo to see how many of your agents are running on borrowed human credentials.
+Sponsored and written by Token Security.

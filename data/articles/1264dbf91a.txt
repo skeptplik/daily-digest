@@ -1,0 +1,22 @@
+Accenture, Foxconn confirm breaches after ransomware groups claim attacks
+The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches on Wednesday following claims made by two ransomware gangs about stolen data.
+Foxconn, a Taiwanese electronics manufacturing giant, said it is aware of recent dark web claims of stolen data but told Recorded Future News that “no instances of malicious encryption of host systems have been detected.”
+“The [company’s] IT system services continue to operate normally. [The IT teams] have secured the compromised servers and patched the relevant security vulnerabilities,” a spokesperson said. “The team will continue to conduct thorough inspections and strengthen security protection measures. The company's operations remain normal, with no material impact on its finances or business.”
+Foxconn is the largest tech manufacturer in the world, reporting $245.57 billion in earnings last year from its work making Apple devices, Kindles, PlayStations, Google Pixels, Xbox consoles and more.
+The company dealt with another ransomware attack earlier this year that impacted production at factories in North America. Its semiconductor segment was attacked by the LockBit ransomware gang in 2024 and some factories were targeted by ransomware gangs in 2022 and 2020.
+Foxconn was recently listed on the leak site of WhiteArmor, a ransomware gang that emerged last month.
+The group claimed on Monday that it stole 12 gigabytes of data on Foxconn employees, suppliers, factories, and more. They demanded a $15 million ransom. Earlier this month, the ransomware gang took credit for an attack on Maersk, one of the largest shipping companies in the world.
+Accenture incident
+In addition to the attack on Foxconn, technology consulting firm Accenture confirmed that it is dealing with a recent data breach.
+A spokesperson said the company is aware of claims made by the INC ransomware gang and are investigating the incident.
+“At this time, the matter is limited to a single environment and there is no evidence of widespread impact to Accenture or client systems,” the spokesperson said.
+The INC group said on Wednesday it took 35 gigabytes of data about employees and network infrastructure.
+Accenture is a massive consulting firm that helps corporations incorporate new technology, reporting more than $74 billion in revenue in 2026.
+The company previously dealt with a ransomware attack in 2021 and was recently at the center of a controversy involving a breach of FBI systems.
+The INC ransomware gang has continued to target large organizations since 2024, attacking a prominent Michigan healthcare system, the Dutch conglomerate behind several major U.S. supermarket brands, the State Bar of Texas, Yamaha Motor and printer manufacturer Xerox.
+Cybersecurity research firm Comparitech released a report on Wednesday finding that ransomware attacks hit an all-time high in November, with a total of 1,122 incidents. The company tracked significant increases in attacks on the healthcare, finance, legal, and retail industries.
+Credit: Comparitech
+“Groups are able to exploit vulnerabilities, find leaked credentials, and send phishing emails in next to no time,” said Rebecca Moody, head of data research at Comparitech.
+“As we head into the final month of the year, we already know that 2026 is going to be a record-breaking year for ransomware, but by just how big a margin remains to be seen. In just over a day, December has already seen over 120 claims from ransomware groups.”
+Jonathan Greig
+is a Breaking News Reporter at Recorded Future News. Jonathan has worked across the globe as a journalist since 2014. Before moving back to New York City, he worked for news outlets in South Africa, Jordan and Cambodia. He previously covered cybersecurity at ZDNet and TechRepublic.

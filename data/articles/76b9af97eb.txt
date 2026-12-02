@@ -1,6 +1,0 @@
-Octopus says cyberattack exposed data linked to 600,000 FPS transactions
-Octopus says no bank account numbers, credit card details, login credentials or passwords were involved in the breach
-Personal data related to 600,000 transactions on Hong Kong’s Faster Payment System (FPS) was leaked following a cyberattack through Octopus, the company has confirmed, days after first disclosing a breach of its systems.
-Octopus Cards Limited said on Wednesday that the FPS transaction records had been accessed without authorisation through Octopus, exposing information including recipients’ names, their bank or stored-value-facility operator names, and phone numbers.
-About 100 public transport subsidy records and copies of identification documents belonging to around 700 applicants for personalised Octopus cards were also compromised, the company added.
-“The data accessed without authorisation does not involve any bank account numbers, credit card details, account login credentials, or passwords, nor does it involve any transfer of funds,” it said.

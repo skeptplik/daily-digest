@@ -1,0 +1,38 @@
+United States Senator Bernie Sanders, an independent from Vermont, has called for artificial intelligence (AI) to be declared a national emergency, amid a rise in sophisticated cyberattacks.
+In a speech to the Senate on Wednesday, Sanders warned that advanced AI could threaten “the very future existence of the human race”. He demanded “immediate and bold action” from the chamber.
+“At a time when AI is advancing at a pace once thought unimaginable and is being deployed in virtually every area of our society, Congress must act with the sense of urgency that this moment demands,” Sanders said.
+Sanders has quickly become one of the most outspoken critics of the AI industry on Capitol Hill.
+His speech cited research and statements from people within the industry, including Geoffrey Hinton, a computer scientist dubbed the “godfather of AI”. Hinton has repeatedly warned that the technology could drive humanity to extinction.
+“There is a real possibility”, Sanders said, that artificial intelligence “could escape human control”.
+Growing warnings
+Some of the executives presiding over the AI boom have echoed those fears.
+In September 2025, for instance, Dario Amodei — the CEO of the AI firm Anthropic — told the publication Axios that he put the likelihood of the technology going “disastrously wrong” at 25 percent.
+Meanwhile, Sam Altman, the head of another major AI firm, OpenAI, said in 2023 that the worst-case scenario for advanced AI was “lights out for all of us”.
+Those warnings have ramped up in recent weeks with reports of AI-assisted cyberattacks targeting governments in countries including Canada, the United Kingdom and the US.
+In the wake of those attacks, UK Prime Minister Andy Burnham pledged to put AI guardrails at the top of his agenda when his country assumes the presidency of the Group of 20 (G20) international forum next year.
+On Monday, Amodei also renewed his call for Silicon Valley to slow the development of increasingly powerful AI systems.
+In a sprawling 4,360-word blog post, Amodei said Anthropic would delay training its next-frontier AI model by at least six weeks, until January, to strengthen its safety and security measures.
+Hours later, OpenAI published its own blog post calling for limits on the extent to which artificial intelligence should surpass human intelligence. Sanders likewise addressed those concerns.
+“Experts worry that what we have seen thus far could be just the beginning of a catastrophic breakdown of our financial system, our healthcare system, transportation, water and other critical aspects of our society’s infrastructure,” Sanders said in Wednesday’s speech.
+He also pointed to fears of AI fuelling widespread unemployment. “The extraordinary rapid growth of artificial intelligence poses an unprecedented threat to our economy and to the possible loss of many millions of jobs,” Sanders said.
+Welcome pushback
+Sanders’s push comes as the administration of US President Donald Trump voices reluctance to pursue regulation for the AI industry.
+In September, the administration released what it called the “Carolina Principles“, arguing that existing technology regulations preempt the need for AI-specific rules.
+It has also argued that oversight could stifle AI innovation, putting the US at a disadvantage in comparison to countries like China.
+But Sanders’s call for a national emergency was welcomed by some AI experts, who emphasised the need for safety standards.
+“Hard to know the future with certainty, but unconstrained self-improving AI is likely the most dangerous process in the world,” Alex Turner, a former Google DeepMind researcher who resigned earlier this year, told Al Jazeera. “The AI labs are broadly trying to make it happen.”
+David Lie, an electrical and computer engineering professor at the University of Toronto, also observed that the fast pace of change in the AI sector should signal the need for a government response.
+“The capabilities and risks from AI have been increasing significantly over this past year,” he said. “Hopefully there will be some action from lawmakers and policymakers.”
+Surveys also suggest that the US public favours such oversight. A November poll from The Economist and YouGov suggested that 69 percent of Americans believe AI is developing too quickly.
+A University of Southern California poll published earlier that month also found that 76 percent believe Congress is not doing enough to regulate the technology.
+“It is time for the United States Congress to start paying attention to what the leading experts in the world are saying,” Sanders said in his speech.
+The political winds in Washington could also be shifting in Sanders’s favour. Democrats won control of Congress in November’s midterm elections, and Sanders credited backlash against AI development as one of the key factors in the party’s victory.
+“We just had a midterm election in which opposition to AI became a major issue in campaign after campaign in every part of this country, in blue states, in red states and in purple states,” Sanders said.
+But Aleksandar Tomic, the associate dean for strategy, innovation and technology at Boston College, cautioned that regulating AI needs to be an international concern, not just a national one.
+Just because Washington slows down does not mean other global powers will do the same, Tomic explained. Coordination is necessary to address the problem.
+“It is important to understand that, while the US can unilaterally stop development of AI in the US, there is nothing preventing the companies to continue the work elsewhere,” Tomic told Al Jazeera.
+Tomic also observed that the details for Sanders’s “national emergency” plan remain undefined.
+“Senator Sanders is definitely tapping into the anxiety surrounding AI,” he said. “However, it is not really clear how exactly he plans to accomplish the goals he is setting out.”
+Wednesday’s remarks were the latest salvo in Sanders’s legislative efforts to impose guardrails on the AI industry. Earlier this year, alongside Democrat Greg Casar, Sanders introduced the Ban Artificial Superintelligence Act.
+The legislation sought to freeze the development of advanced AI models until a federal regulator was established to oversee the industry.
+It would also prohibit the development of artificial superintelligence, a hypothetical form of AI that would surpass human understanding.

@@ -1,0 +1,27 @@
+Huang joined a panel on safety and security, discussing autonomous systems, infrastructure and Nvidia's recent business announcements despite not being scheduled to speak.
+Nvidia's reinstated CEO Jensen Huang attended the company's conference in Washington, DC, on Wednesday, between his appearances before Congress this week.
+The conferences typically feature a keynote address from Huang, which was notably absent from the schedule.
+Huang appeared in good spirits, smiling and chatting with attendees. He also took to the stage on Wednesday morning in what appeared to be an unscheduled appearance.
+The session, titled “Advancing Safety and Security in the Age of Agents,” featured five speakers whose pictures appeared on the stage backdrop. While the speakers sat in chairs, Huang sat on the edge of a table.
+Huang discussed autonomous systems, infrastructure and Nvidia's recent business announcements. It remains unclear whether he addressed his congressional appearances or the controversy surrounding his affairs, or whether he plans to do so.
+The CEO testified on Tuesday during a marathon 12-hour, closed-door interview on Capitol Hill, saying he did not believe the Chinese woman with whom he had a relationship was a spy.
+While Huang insisted his company has complied with all US export control laws and did not knowingly divert Nvidia's high-powered computer chips to China, he repeatedly appeared unable to answer questions about the extent of his interactions with Alice Huang, the former executive at Megaspeed who is central to the scrutiny.
+Brian Mast, chairman of the House Foreign Affairs Committee, told reporters after the session that Huang had shown "a willful blindness to the crossroads of national security and his chips very specifically, which he has the purview over."
+Pressed if Huang was the best person to be CEO at giant chipmaker Nvidia, Mast replied flatly, “No.”
+Huang left quickly, without comment and stone-faced, after the grueling session.
+The visit was the first of Huang’s back-to-back appearances before Congress after a tumultuous month for the chipmaking giant’s co-founder.
+He is seen by industry backers as indispensable to Nvidia, one of the most valuable publicly traded companies in the world, whose high-powered chips are fueling the AI boom. But he’s under intensifying scrutiny over Nvidia’s compliance with US export controls.
+'Naive about the Chinese Communist Party'
+The Senate Banking Committee had threatened late Tuesday to subpoena Commerce Secretary Howard Lutnick to testify as it probes the department’s approvals for Nvidia’s chip sales, but the White House said later that Lutnick can appear.
+John Moolenaar, the Republican chairman of the House select committee on China, said Huang had been "very naive about the Chinese Communist Party."
+Moolenaar also cited "the role of Chinese national security laws" and "the leverage that that would have in the situation that he put himself."
+The comments from the two Republican committee chairmen contrasted with the stance of President Donald Trump, who has stood by Huang throughout the crisis.
+Trump told reporters that Huang's opening statement "sounded to me to be a very truthful statement" and "assuming everything's OK, we have to let him get back to business."
+Nvidia said in a statement that Huang's appearance reflected its "commitment to transparency and open engagement with the government," adding that its general counsel would sit for a similar session on Wednesday and that it would "continue to engage fully with the new Congress."
+Trump 'solicited a donation'
+Gregory Meeks, the top Democrat on the Foreign Affairs Committee, told reporters after the session that Huang had revealed the Trump administration "solicited a donation from Nvidia to the White House's ballroom."
+Nvidia's $25 million gift was followed "within a couple of months" by the administration's decision to allow sales of Nvidia's H200 chips to China, Meeks said.
+He has previously said the administration "either looked the other way or opened the door for chips to be sold into China." Trump holds millions of dollars in Nvidia shares.
+At the heart of the scandal are allegations that Nvidia's advanced AI chips were diverted to China through Megaspeed.
+US intelligence reportedly suspects Alice Huang of working for Beijing, which has denied the allegations.
+More investigations are expected after Democrats take control of both chambers of Congress in January.

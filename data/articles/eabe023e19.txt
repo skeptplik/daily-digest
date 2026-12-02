@@ -1,6 +1,0 @@
-Xerox is warning customers that the QR codes on stickers placed on some of its printers in the United Kingdom started sending users to Chinese-language pornography.
-The QR codes in question originally linked to a support website run by Arena Group, which Xerox bought in 2020. But BleepingComputer reported today receiving emails from multiple people, including one who said their firm has “a couple hundred” Xerox printers, saying that the QR codes on their printers lead to a porn site now.
-Additionally, an Arena Group support website that’s in the PDF manuals of “several” printers now leads to porn, BleepingComputer reported.
-In a statement to BleepingComputer, a Xerox spokesperson said that the problem affects certain devices in the UK.
-“The legacy domain expired and is no longer associated with Xerox or its services,” they said. “This was not the result of a compromise of Xerox systems or accounts. We are advising affected customers not to use the QR code on these legacy labels and have initiated a replacement-label program. Customers can continue to access support through Xerox’s standard service channels.”
-Xerox ended up in this pornographic predicament after the domain in question expired and was purchased by an anonymous person or entity on October 12, per WHOIS records.

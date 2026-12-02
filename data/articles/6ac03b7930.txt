@@ -1,0 +1,23 @@
+A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.
+The malware is considered the first one for Android to abuse the legitimate scrcpy tool to share the device screen.
+TZRat's distribution channel is currently unknown, but researchers found that it was never present on Google Play and is impersonating the Google Chrome browser.
+Telemetry data from cybersecurity company ESET shows that it compromised devices in Romania and the United Arab Emirates starting in late September.
+ADB and scrcpy abuse
+ESET researcher Lukas Stefanko says that TZRat first asks the victim to enable Android Accessibility Services, which allows it to hide behind a fake Chrome loading screen while it navigates system settings and activates Developer options.
+Next, it pairs the phone with itself using Android Debug Bridge (ADB) and enables Wireless Debugging.
+ADB is Google’s debugging interface that allows user control through a command line. Its wireless mode, first introduced in Android 11, activates the capability over the air, without using a USB cable.
+Through that system, the malware gains shell user permissions and may execute highly privileged commands directly through the ADB daemon.
+Abuse of ADB is widespread in the Android malware ecosystem, with previously documented cases including Kimwolf, RedHook, and ToxicPanda.
+TZRat abuses ADB to gain shell-level access and run the legitimate scrcpy screen-mirroring tool to relay a live video feed from the victim’s device to its operator.
+ESET reports that TZRat supports more than 100 commands and can steal app passwords, lock-screen PINs and patterns, log keystrokes, display phishing overlays, access the camera and microphone, and track the device’s location.
+Besides activating ADB, Accessibility Services is also abused to interfere with attempts to uninstall the malware, for resetting settings, and to navigate across 12 Android UI versions.
+Stefanko says that TZRat embeds a built-in phrasebook comprising 38 languages for navigating menus, likely to target users across multiple regions.
+When it encounters a navigation problem, the malware sends the data to its command-and-control (C2) and awaits instructions on how to proceed.
+ESET says an AI agent likely accepts this data on the other end and generates new instructions on the fly without human intervention. However, this is just speculation based on similar functionality previously observed in the PromptSpy Android malware.
+The researchers attribute the malware operation to a Chinese-speaking threat actor with medium confidence, based on the presence of Chinese text in the code and the admin panel.
+Android users should avoid installing APKs from outside Google Play, unless they explicitly trust the platform and publishers, and make sure Play Protect is active on their device.
+ESET shared its findings with Google, as an App Defense Alliance partner, and reports that Play Protect blocks all known versions of the TZRat malware.
+A complete list of indicators of compromise (IoCs) associated with TZRat is available here.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

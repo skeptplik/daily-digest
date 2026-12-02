@@ -1,12 +1,15 @@
-The Canadian government has warned it will be taking some public-facing webpages offline in response to threats from hackers using artificial intelligence to aid their attacks.
-It said it had "detected unauthorised activity" that seemed to be the result of "malicious cyber threat actors using AI-enabled tools".
-Foreign Minister Anita Anand said on Tuesday that her department had become aware of a threat on 25 November, and that efforts to "contain and mitigate" it meant all services had been restored three days later.
-It is the latest in a series of suspected cyber-attacks on government institutions, which have become more common with the expansion of AI able to exploit weaknesses in IT systems.
-The Canadian Office of the Chief Information Officer stressed in its statement on Monday that the taking of any government webpages offline was "as a precaution" while security patches were applied.
+The Canadian government has warned it will be taking some public-facing webpages offline, after hackers accessed hundreds of thousands of government documents using artificial intelligence (AI).
+The government said it had "detected unauthorised activity" that seemed to be the result of "malicious cyber threat actors using AI-enabled tools".
+According to Foreign Minister Anita Anand's office, the attack affected nearly 125,000 files from Canada's export control system, known as Nexcol, which manages export permits and certificates.
+About 4,600 people or organisations were also impacted, her office added.
+It is the latest in a series of suspected cyber-attacks on government institutions.
+These have become more common with the expansion of AI able to exploit weaknesses in IT systems.
+Anand said her department had become aware of a threat on 25 November. Services were restored three days later after efforts to "contain and mitigate" the breach.
+The Canadian Office of the Chief Information Officer stressed on Monday that the taking of any government webpages offline was "as a precaution" while security patches were applied.
 Any affected organisations or individuals would be notified "as quickly as possible", it added.
-Anand said the initial threat had involved Canada's New Export Controls web-based system - a service that manages export permits and certificates.
-She wrote on X: "I am taking this cyber breach extremely seriously, recognising the concern it causes for those affected."
-The Canadian Centre for Cyber Security says that an increasing number of hackers are using automated and AI-enabled tools to carry out malicious activity.
+"At this point, officials have identified approximately 4,600 individuals or organisations that have been affected through the breach of the Nexcol system," Anand's office said on Tuesday.
+"Global Affairs Canada directly contacted all affected individuals and organisations to notify them of the data breach," it said, adding: "We continue to work closely with the Canadian Centre for Cyber Security (CCCS) to protect our cyber networks."
+The CCCS says an increasing number of hackers are using automated and AI-enabled tools to carry out malicious activity.
 These tools can link, automate and repeat multiple stages of an attack across many targets, and they can help threat actors find vulnerabilities in systems more quickly.
 Canada's Prime Minister Mark Carney warned on Tuesday that attacks of this nature will become "more prevalent".
 "This type of threat to our national security, to our security, is only going to increase because of the developments in AI. It's something that we're working on, of course, internally within Canada across agencies," Carney told reporters.

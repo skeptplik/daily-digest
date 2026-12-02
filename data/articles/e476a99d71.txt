@@ -1,0 +1,30 @@
+World·Updated
+Technical glitch that grounded flights won't happen again, says U.S. transportation secretary
+Sean Duffy blames contractor L3Harris for incident, but admits FAA oversight wasn't stringent enough
+An IT failure that triggered a nationwide ground stop of aircraft across the U.S. last month won't happen again, U.S. Transportation Secretary Sean Duffy pledged to lawmakers on Capitol Hill on Wednesday.
+Duffy was testifying before the U.S. Senate committee on commerce, science and transportation in the wake of the Federal Aviation Administration's Nov. 13 ground stop that led to the cancellation of some 20,000 flights and disrupted the travel of more than 1.5 million passengers.
+The FAA has blamed the incident on the improper installation of a new router on a flawed fibre optic line at a location in Arkansas, performed by contractor L3Harris Technologies, overwhelming the communications and radar networks at 17 air traffic controls centres.
+"We've isolated the issue with the configuration," Duffy told the hearing. "This particular incident will not happen again."
+Duffy said L3Harris has refused to turn over the computer logs from the incident — a claim the company disputes — and added that the company is "handsomely compensated" for its work in operating the air traffic control system's IT networks.
+"I don't think we get the service that we pay for," Duffy told the committee.
+L3Harris is denying Duffy's accusation that it hasn't fully co-operated with the probe into the network disruption.
+"Throughout the investigation, we have collaborated with the FAA, including providing full access to all logs, which they reviewed at our headquarters beginning on Nov. 14," a company spokesperson told CBC News in an email on Wednesday.
+The top Democrat on the committee, Sen. Tammy Duckworth, questioned whether the FAA and the U.S. Department of Transportation was properly overseeing the contractor's work.
+"You can't just blame the contractor and say, 'Hey, they're not doing the job and they're hiding it from us.' The responsibility rests with you," Duckworth said.
+'We have to do a better job'
+Duffy acknowledged that federal oversight of the contractor was not to the level it should have been.
+"We have to do a better job at the FAA of giving more stringent oversight to our contractors," Duffy said. "Yes, we should have done oversight. But also, they should do the work that we've asked them to do."
+On Tuesday, FAA administrator Bryan Bedford gave a House subcommittee the most detailed official explanation yet of precisely what happened to trigger the ground-stop order.
+Bedford said an L3Harris technician was having difficulty with the router installation on Nov. 13.
+"He ultimately forced it through, which caused this configuration to create a cascading event on a backup copper line that created essentially a firestorm, a flooding of signalling across our network," Bedford said.
+Airplanes are parked on the tarmac of Ronald Reagan Washington National Airport in Arlington, Va. after the U.S. Federal Aviation Administration issued a national ground stop on Nov. 13. (Jonathan Ernst/Reuters)
+In an earlier statement on Monday, L3Harris blamed the failure on the incompatibility of the router it was assigned to install.
+The incident triggered a ground stop that lasted 4½ hours, the longest since the nationwide closure of U.S. airspace on Sept. 11, 2001.
+Senators question $50B price tag
+Several senators — both Republican and Democrat — pressed Duffy for details about why the Trump administration upped its price tag for air traffic control modernization to $50 billion US immediately after the ground stop, when it had previously requested $30 billion.
+Republican Sen. Jerry Moran, of Kansas, cited a September report from the Government Accountability Office, the congressional watchdog of federal spending, that criticized the FAA for not having a clear cost estimate or schedule for the upgrades.
+"Congress, on behalf of the American people, deserve to know what this modernization will cost, when improvements will be delivered, and who will be held accountable for meeting those commitments," Moran told the transportation secretary.
+Duffy said the $50 billion US will allow the construction of brand new air traffic control towers at the nation's airports, as well as renewing the 22 regional centres that control flights at high altitude, the newest of which was built in 1969.
+"It's our moment to actually invest in an air traffic control system that has been woefully underfunded, and so the number is big," Duffy told the hearing.
+Congress approved $12.5 billion US last year for the first phase of the air traffic control upgrades.
+"The $12.5 billion will be fully spent and deployed within two years," Duffy said "Now the question is, 'Is there more to do?' And the answer to that is yes, which is why I've always said this is a down payment."
