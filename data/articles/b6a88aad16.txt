@@ -12,3 +12,16 @@ At the same conference, Hu said the company expects to double its data center re
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 - 
 AMD is so much since the only memory you can buyu is over priced there is no point in us making a CPU or GPU for you so we are going to make stuff for AI, but we still love you gamers and please be there for us when the Ai bubble bursts.Reply
+- 
+Hey Mark, you ever stop to think that perhaps the reason for the downward trend of the consumer market is a direct result of the server market? It seems you have forgotten when consumers kept AMD on life support while it was gasping its dying breaths before it rolled the die with zen 1. This consumer wont forgetReply
+- 
+Admin said:AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers.
+AMD CTO says high RAM prices ‘will free up for memory for servers’ as desktop PC market declines : Read moreWho the heck let that guy and Sam Altman think they decide for the human race how compute will be used forevermore?! Fire those idiots! AMD should know better. With Ryzen AI, Versal, and now Ryzen AI Embedded, all at risk of this ridiculous statement, this is the worst attitude to infect a good company. The board needs to PURGE that attitude ASAP if Lisa Su doesn't do it first. This company is poised to be top in almost every compute market. But not with that attitude! Tend to your damned knitting, fools. Don't be the next Sears. Reply
+- 
+JimHH said:Who the heck let that guy and Sam Altman think they decide for the human race how compute will be used forevermore?! Fire those idiots! AMD should know better. With Ryzen AI, Versal, and now Ryzen AI Embedded, all at risk of this ridiculous statement, this is the worst attitude to infect a good company. The board needs to PURGE that attitude ASAP if Lisa Su doesn't do it first. This company is poised to be top in almost every compute market. But not with that attitude! Tend to your damned knitting, fools. Don't be the next Sears.Did you not hear Lisa Su proclaim AMD is a datacentre company.
+Never think these companies are your friend, don't give them blind loyalty. Reply
+- 
+Hysteria in the thread. The situation is not improving until memory becomes cheaper, which AMD does not control.
+You can only ask them to lose money by increasing CPU supply to lower consumer prices (even though the demand is low because of the memory), or to make more low-end GPUs with lower memory cost (like the RX 9050 4GB). Reply
+- 
+Yes you only need your magic servers that can somehow communicate to humans without any computers in their house or business. I guess the AI that is controlling him slipped up and is admitting they intend to kill off all humans so all memory can go to AI.Reply

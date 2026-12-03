@@ -1,0 +1,16 @@
+The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools.
+The incident, described as a "deliberate and malicious attack," was detected on November 26, and the ministerial department responded by taking public-facing services offline to prevent exposing citizens' personal data.
+Secretary Pat McFadden said that it was an unauthorized attempt to access the DWP system, which is responsible for welfare, pensions, and child maintenance policy.
+“We have established that this was a cyber-attack, where an unauthorized attempt was made to access our systems,” McFadden stated.
+“As the Prime Minister has confirmed this afternoon, we believe that this was a deliberate and malicious attack enabled by AI tools.”
+The access vector and the attacker remain unknown, and DWP says it has found no evidence that personal information was compromised.
+The UK Government first announced the incident on November 27, sharing very few details at the time.
+The announcement said the National Cyber Security Center and the Government Cyber Coordination Center were investigating, and that the Information Commissioner had been notified since Friday.
+An update on November 29 confirmed that the agencies had found no evidence of customer data loss so far, noting that the investigation continues.
+In the days after the attack, some users reported delays on the platform or being unable to access online accounts, submit or update claims, upload evidence, use their journals, or report changes.
+DWP moved 1,400 of its staff to phone lines and doubled the Universal Credit call capacity to remediate the situation.
+Staff access to the system was restored over the weekend, and McFadden assured that regular benefit and pension payments continued as normal throughout the incident, noting that DWP believes the disruptions were unrelated to the cyberattack.
+The DWP urged people to stay vigilant against scams and phishing attacks, reminding them that it will never contact them via text or email to ask for sensitive personal or financial information.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

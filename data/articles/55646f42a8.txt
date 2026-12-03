@@ -1,0 +1,27 @@
+Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November.
+In a new report, researchers at Palo Alto Networks Unit 42 detailed four malicious apps that had hundreds of downloads before being reported to Microsoft and removed from the official Windows Store.
+“We discovered four trojanized apps on the Microsoft Store and coordinated with Microsoft for takedown,” the researchers announced on LinkedIn.
+“These apps bypassed sandboxing, used Telegram XOR markers for C2 & deployed persistent Trojans.”
+Unit 42 says that the main distribution channel is malvertising and SEO poisoning that ranked high for malicious Microsoft Store URL results when searching for an ‘authenticator.’
+Some of the malicious apps, including 2FA Code Engine, were first documented on October 15 by researchers at Huntress, who shared findings on X about an increase in malicious MFA apps distributed through the Microsoft Store.
+Huntress reported that the apps were being distributed through tech support scams conducted via Microsoft Teams and through malvertising.
+Unit 42 published a more detailed report identifying four malicious apps distributed through the Microsoft Store.
+Three used Microsoft-signed installers, while the 2FA Code Engine app relied on an installer signed by FILIP KOZJAK and Caphyon SRL:
+- 2FA Code Engine - An authenticator that provides local 2FA
+- Ascalora - A local AI image upscaler for Windows
+- Velora Auth - An authenticator that provides local two-factor authentication (2FA)
+- Vespera Auth - An authenticator that provides local 2FA
+According to the researchers, the campaign ran in two waves: first the Win32-based 2FA Code Engine, then, after its removal, the MSIX-packaged Electron-based Ascalora, Velora Auth, and Vespera Auth.
+The apps in the second wave performed as advertised while running malicious code in the background.
+They used the runFullTrust capability to run outside the Windows AppContainer sandbox, with the malicious code tucked inside the Electron app’s resources\app.asar archive, an 182MB Electron wrapper intended to hinder automated analysis.
+The apps fingerprinted the computer and used Telegram to discover their command-and-control (C2) servers.
+In the second-wave authenticator apps, generating a 2FA code could trigger a check-in with the C2, the researchers note.
+The malware withheld further actions when it detected third-party antivirus. On systems protected by Microsoft Defender, it requested administrator privileges through a UAC prompt and attempted to exclude the C: drive from scanning.
+A PowerShell script then fetched additional payloads from GitHub or attacker-controlled servers.
+The malware used scheduled tasks and Windows Registry entries to make the backdoors appear as Boost Note or GitHub Desktop running across logins.
+The backdoors could execute commands and run additional files. Unit 42 also observed a backup implant posing as Fileside.
+Users of any of the three authenticator apps should treat any accounts they enrolled there as potentially compromised, rotate their credentials, and re-enroll MGA using a trusted authenticator.
+Post updated on 2/12 to add Huntress earlier finding.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

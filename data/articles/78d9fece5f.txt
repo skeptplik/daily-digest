@@ -6,3 +6,12 @@ AMD’s documentation confirms that the “CPPC extension [is] available on some
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Jhet Borja is a serial hobbyist who was taking apart toys from childhood and sketching inventions. He now loves doing DIY projects ranging from designing custom 3D-printed parts, building PCs and keyboards, all the way to woodworking. If he's not getting his hands dirty, he's probably brainstorming his next project.
+- 
+endocine said:RIP IntelIf we want to be very uncharitable to Intel (this post), that 4970K BFC leak showed 5.5 GHz max, and there's an emerging consensus that Zen 6 desktop will use N2X and will clock over 6 GHz (inb4 7.0 GHz).
+So at a minimum AMD could have an ~11% clock speed advantage (6.1/5.5). If they get it to 6.5 GHz, that's 18% which would be an insurmountable wall. Reply
+- 
+For all practical purposes AMD/Intel eek out 99% of what a specific CPU can deliver now days unless you get lucky and get a superior CPU that has been underclocked to supply consumer demand. The days of real OC'ing gains are long gone but for those who like to tinker there can still be fun in determining what tweaks help performance a smidge.Reply
+- 
+TechieTwo said:For all practical purposes AMD/Intel eek out 99% of what a specific CPU can deliver now days unless you get lucky and get a superior CPU that has been underclocked to supply consumer demand. The days of real OC'ing gains are long gone but for those who like to tinker there can still be fun in determining what tweaks help performance a smidge.I would say its more towards 95-90% is what AMD and Intel currently ekes out of their CPUs. We shall see in Q1 next year if that changes. Reply
+- 
+It would be nice if this was a confirmation of LP cores coming to desktop, but I don't think we can assume that since the features cover "Classic, Dense, and LP" cores. All 3 core types are only going to be found together in mobile APUs (which could eventually be used in a desktop APU though).Reply
