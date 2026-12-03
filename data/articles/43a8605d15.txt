@@ -1,0 +1,19 @@
+UK to ban ransomware payments for public sector, critical infrastructure orgs
+UK hospitals, councils, schools, power stations, transport hubs and other public sector organizations and critical national infrastructure (CNI) providers will be barred from paying ransomware demands, the UK government announced today.
+The professed goal of this measure is to “undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals,” and to make the UK the “hardest place in the world to conduct ransomware cyber attacks.”
+According to the BBC, the same ban will apply to data-only extortion attacks, and organizations that fail to comply will be hit with sanctions, including fines.
+Mandatory reporting and support for SMBs
+Security Minister Dan Jarvis is set to present this and further measures in the National Cyber Action Plan later this month.
+Another compulsory measure to be announced is the requirement for medium and large private businesses to report ransomware attacks. Businesses that will not be required to report will be encouraged to do so voluntarily.
+“The mandatory reporting requirement for medium and large businesses will ensure government, law enforcement, and intelligence agencies have the information they need to track and investigate criminals,” the Cabinet Office said, noting that “it is estimated that significant cases of ransomware may currently go unreported each year.”
+Another reason for reporting ransomware attacks is to make sure government cyber experts can help organizations manage the fallout from such attacks.
+The government will also invest £90 million to help small and medium-sized businesses use NCSC services to defend against cyber threats and respond to incidents.
+“Ransomware attacks are a direct threat to our national security, disrupting everyday life and risking public safety,” Security Minister Dan Jarvis said.
+“Through our National Cyber Action Plan, we will take decisive action to put a stop to this extortion racket and significantly boost our country’s cyber security. We are making the UK a much harder target, forcing cyber criminals to think twice before attacking our critical services,” he added.
+Will the bad deter financially-motivated cyber attackers?
+Cyber attacks are estimated to cost UK organizations almost £15 billion a year, and a record 43% of UK businesses were hit by one in 2025, the Cabinet Office said.
+During a workshop held in early 2025 by London-based defence and security think tank RUSI, which convened 38 participants, mostly senior industry figures such as CISOs from critical national infrastructure sectors, incident responders, cyber insurers and lawyers, along with regulators and UK government and law enforcement officials, some were of the opinion that it is unlikely to significantly reduce ransomware attacks, since most attackers are opportunistic and don’t specifically target the UK.
+They also pointed out that while the ban would probably reduce the number of payments that would go to criminals, the blow to ransomware and cyber extortion gangs is unlikely to be great, “given that UK victims probably represent only a single-digit percentage of global ransomware victims.”
+The effectiveness of such a ban will depend on how it’s implemented and on the support given to victims. Also, on whether or not other countries will follow the UK’s lead and implement their own bans.
+It remains to be seen whether the ransom payment ban will push attackers to target UK organizations in the private sector that are not covered by it.
+Ransomware payments have been falling for a while now. According to Chainalysis’ 2026 Crypto Crime Report, the total amount paid to ransomware gangs fell for the second year in a row in 2025, to around $820 million, and fewer than 30% of victims paid up, which is the lowest payment rate on record.

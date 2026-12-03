@@ -1,0 +1,17 @@
+London – Britain will ban schools, hospitals and other critical national infrastructure providers such as power plants from paying ransomware demands under a sweeping overhaul of the country’s cybersecurity regime, the government said Thursday.
+The measures will form part of wide-ranging plans due to be unveiled by Security Minister Dan Jarvis later in December, according to a statement.
+The announcement comes after the government’s Department for Work and Pensions experienced a cyberattack last week, although officials say the incident is not thought to have been a ransomware attack.
+Under the new National Cyber Action Plan, ransomware payments will be banned across the providers, ranging from transport hubs to local councils, to deter potential hackers.
+Medium and large private sector organizations will also be obliged to report attacks, the statement issued by the Cabinet Office said.
+The office is the government department which helps departments work together on cross-government priorities including national security.
+“Ransomware attacks are a direct threat to our national security, disrupting everyday life and risking public safety,” Jarvis said in the statement.
+He added the action plan would provide “decisive action to put a stop to this extortion racket“.
+Ransomware is malicious software used to encrypt or steal victims’ data, usually holding it hostage until ransoms are paid.
+A spate of ransomware attacks on businesses and public services in recent years have seen the British Library and Royal Mail targeted, with many others believed to have gone unreported.
+“Most criminal groups that target the U.K. with ransomware are financially motivated and based in Russia,” the statement said.
+Britain’s domestic MI5 intelligence service and the defense ministry last week warned U.K. military suppliers to Ukraine about increasing sabotage attempts by Russia.
+A cyberattack in August targeted three British airports belonging to the Manchester Airports Group, resulting in the theft of personal data of 8.7 million customers.
+A separate U.K. incident last year saw Jaguar Land Rover severely targeted, while attacks also affected operations at retailer Marks & Spencer, plush department store Harrods and the Co-op food chain.
+But RUSI, a London-based defense and security think tank, has been skeptical of whether a ban on paying ransomware demands can achieve the required deterrent effect.
+A report last year said this was “because most ransomware operators are opportunistic, rather than seeking to target specific victims“.
+Cyberattacks are now estimated to cost U.K. organizations almost £15 billion ($19.4 billion) each year, the Cabinet Office added.

@@ -1,8 +1,0 @@
-Final 5.x stable kernels
-Greg Kroah-Hartman has announced the release of the 5.15.227 and 5.10.276 kernels. These are the last releases for the 5.15.x and 5.10.x series, they are now at their end of life. Users are advised to move to a newer kernel series.
-In fact, they are strongly advised to do so:
-	For some "proof" for why no one should be using these trees anymore, as
-	of this moment in time, the last 5.15.y and 5.10.y kernel releases still
-	have the following numbers of unfixed CVEs in their tree:
-	Total Vulnerable CVEs in 5.10.276 : 2366
-Total Vulnerable CVEs in 5.15.227 : 2264 that number will only just increase now over time.

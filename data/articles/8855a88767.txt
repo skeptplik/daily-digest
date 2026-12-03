@@ -1,0 +1,55 @@
+Nvidia CEO Jensen Huang has acknowledged that computers containing his company’s advanced artificial intelligence (AI) chips are being smuggled to China, but maintained that the chipmaker has not knowingly allowed its restricted technology to be sold there.
+During a hearing lasting more than three hours before the United States Senate Banking Committee on Thursday, Huang faced fierce bipartisan questioning over his sexual relationship with alleged Chinese spy Alice Huang, Nvidia’s compliance with export controls and President Donald Trump’s role in his reinstatement.
+“Profit will never come before patriotism, and following the law has never been, nor will ever be, optional,” Republican committee chairman Tim Scott warned Huang, telling him he could be part of either the “clean-up crew or the cover-up crew”.
+It was Huang’s first public testimony before Congress since the scandal emerged in late October. The billionaire resigned on November 12 before returning as CEO 11 days later, following Trump’s intervention.
+Thursday’s hearing followed nearly 12 hours of closed-door questioning by members of the House of Representatives on Tuesday, which left lawmakers from both parties dissatisfied with Huang’s answers.
+Here are six key takeaways from the Senate hearing:
+Huang acknowledges chip smuggling
+After repeatedly dismissing reports that Nvidia’s advanced chips were being diverted to China, Huang acknowledged that smuggling was taking place.
+“Regretfully, I do believe that computers are being smuggled with our chips in it,” Huang told Republican committee Chairman Tim Scott.
+He attributed the problem to a complex global supply chain involving computer manufacturers, data centres and cloud service providers, arguing that no company could prevent smuggling alone.
+But Huang maintained that Nvidia’s investigations had not found evidence that Megaspeed, a Singapore-based company under investigation by US authorities in which Alice Huang was a senior executive, had diverted chips to China.
+Democratic Senator Elizabeth Warren challenged Huang over previous public assurances that Nvidia had accounted for its chips.
+“You lied to the public, and you lied to your investors,” Warren said, pointing to media reports of chip smuggling that predated Huang’s statements.
+Under questioning from Republican Senator Mike Rounds, Huang said he believed he had first become aware of possible diversions involving Megaspeed in 2025. He also acknowledged that Nvidia was still learning about companies affiliated with Megaspeed and pledged to investigate further.
+Huang denies sharing confidential information with alleged Chinese spy
+Huang apologised for his extramarital affairs, including with an Nvidia executive who reported to him, but denied that his relationship with Alice Huang had compromised national security.
+“With respect to Alice Huang, I never provided sensitive or confidential information to her,” he said.
+The Nvidia CEO maintained that he did not believe she was a Chinese intelligence asset and had never received an intelligence briefing from the US government warning him about her.
+US intelligence agencies have reportedly not determined whether Alice Huang provided information to Beijing during the relationship. China has rejected allegations that she was a spy.
+Lawmakers questioned whether Huang’s relationship had influenced Nvidia’s dealings with Megaspeed, something he denied.
+Democratic Senator Catherine Cortez Masto also questioned whether Huang had fulfilled his obligations under his federal security clearance to disclose foreign contacts.
+“My understanding is that I did not have to disclose Alice in the form,” Huang said. “I had conversations with my attorneys, and they advised me so.”
+Under questioning from Republican Senator Dave McCormick, Huang also revealed that Alice Huang had sought a position at Nvidia after their relationship ended.
+“She thought that Nvidia’s position in China really needed to be enhanced,” Huang said, adding that he had shared some of her ideas with his team, but the company “decided not to” hire her.
+Trump administration’s role comes under scrutiny
+Democrats sought to establish whether Nvidia’s relationship with the Trump administration had influenced US export policy and the decision to reinstate Huang.
+Warren highlighted Nvidia’s $25m contribution towards Trump’s White House ballroom, which came shortly before the administration authorised sales of its H200 chips to some Chinese buyers.
+Huang told Democratic Senator Mark Warner that both Trump and Vice President JD Vance had called him following his resignation.
+He said Vance offered Nvidia’s board access to the administration and indicated that it was willing to provide assurances that Huang’s return would not pose a national security risk.
+Huang denied that Trump had discussed any personal financial interests in Nvidia during their conversation.
+“I believe the president believes that I am good for Nvidia and Nvidia is good for the industry,” Huang said. “I believe he’s proud of our company.”
+Trump defended Huang again on Thursday, writing on Truth Social that investigations into Nvidia should be thorough but should conclude if no significant wrongdoing was uncovered.
+He described Huang as the “‘Babe Ruth’ of the very important Chip Industry”, referring to the legendary American baseball player.
+Warren questioned how the administration could offer assurances about Huang’s reinstatement before investigations had been completed.
+A broader divide over the AI race with China
+Despite the controversy, Huang continued to advocate for the worldwide adoption of US technology, including the sale of older-generation chips abroad, subject to government policy.
+“Our nation is best served when the world’s AI infrastructure is built on American technology,” he said.
+Several senators, however, argued that giving China access to advanced US chips could undermine Washington’s technological and military advantage.
+Dan Traficonte, an expert in law and political economy at Northeastern University School of Law, said the disagreement reflected a deeper ideological divide over the nature of AI.
+“Those who believe that AI is a fundamentally dangerous technology and that China is an aggressive adversary would have us believe that the ‘race’ between the US and China is akin to the race to develop the nuclear bomb in the 1940s,” he told Al Jazeera.
+Others, including potentially Huang, see the competition as primarily economic, Traficonte said.
+“In this view, the AI ‘race’ is more like the Space Race of the 1960s – what is at stake is primarily economic advantage and not something more existential.”
+Nvidia’s corporate safeguards face scrutiny
+Huang outlined measures intended to strengthen Nvidia’s oversight, including a new chief compliance officer position, a board committee focused on national security and export controls, and technology designed to help track its chips.
+But questions remain about whether those measures will provide sufficient oversight of the company’s powerful founder and CEO.
+“On paper, those are the right structures. The real question is whether they can check a founder-CEO who has as much influence over the company as Jensen Huang does,” Martin Mulyadi, a professor of accounting at Shenandoah University, told Al Jazeera.
+Republican Senator Pete Ricketts warned that uncertainty surrounding Nvidia threatened the retirement savings of ordinary Americans, given the company’s significant weighting in major US stock indices.
+Nvidia shares were down 1.3 percent on Thursday afternoon, with the company having lost more than $1 trillion in market value from its peak this year.
+More investigations to come
+The Senate Banking Committee concluded Thursday’s hearing by authorising Scott to issue a subpoena for Commerce Secretary Howard Lutnick if he fails to appear before the panel on December 17.
+Ricketts also called for Nvidia’s board members to be subpoenaed, a proposal that both Scott and Warren indicated they were open to considering.
+Democrats, who will take control of both chambers of Congress in January, signalled that they intend to intensify scrutiny of Nvidia and the Trump administration.
+“Today is just the start for Jensen Huang; Senate Democrats won’t rest until our national security is protected,” Democratic Senate leader Chuck Schumer said.
+Aleksandar Tomic, associate dean for strategy, innovation and technology at Boston College, said Huang was likely to face prolonged scrutiny.
+“Regardless of how today goes, this is just the beginning of an aggressive set of inquiries,” Tomic told Al Jazeera. “The effort is bipartisan, and neither side is giving Huang any breaks.”

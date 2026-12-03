@@ -1,0 +1,15 @@
+Abstract
+Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates.1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic framework in a directional manner.7,8 Here we show that protonated alkyl pyridines undergo photochemical ring contraction to bicyclic aziridinium ions9,10 that rearrange before returning to a different pyridinium isomer. This sequence enables positional isomerization through directional movement of the ring nitrogen relative to the carbon substituents. Experimental and computational studies support a mechanism in which strained bicyclic cations interconvert through aza-benzvalenium intermediates, with product formation governed by differential cycloreversion barriers. The reaction displays strong selectivity for substrates bearing sterically differentiated alkyl groups at the 3,5-positions, preferentially relocating the smaller substituent adjacent to the nitrogen atom. These findings reveal complementary excited- and ground-state pyridinium reactivity and provide a strategy for constitutional reorganization within the pyridine framework, enabling access to isomeric substitution patterns that are difficult to obtain by conventional synthetic approaches.
+Access options
+Access Nature and 54 other Nature Portfolio journals
+Get Nature+, our best-value online-access subscription
+Receive 51 print issues and online access
+Rent or buy this article
+Prices vary by article type
+Prices may be subject to local taxes which are calculated during checkout
+About this article
+Cite this article
+Regli, C.C., Pinard, C., Arpa, E. et al. Photochemical isomerization of alkyl pyridines. Nature (2026). https://doi.org/10.1038/s41586-026-11500-9
+- Received:
+- Accepted:
+- DOI: https://doi.org/10.1038/s41586-026-11500-9

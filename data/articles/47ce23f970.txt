@@ -1,0 +1,32 @@
+ClickFix is most commonly known for tricking people into running a command that downloads a malicious script, loader, or infostealer. Huntress researchers have been tracking how these attacks go further, using it as the first step of intrusions that spread across a network.
+Attackers are changing both how they deliver ClickFix and what they do after someone pastes the command. Here’s a snapshot of the tradecraft we’ve been tracking.
+Getting people to the ClickFix lure
+Several recent campaigns used malvertising to send people to ClickFix pages. In one, a user searched Bing for Westlaw, a legal research service for lawyers, and clicked a paid ad.
+After a couple of redirects, including a typosquatted domain, they landed on a fake Westlaw site with the ClickFix instructions. In another, searches for LinkedIn or real estate led to the threat actor’s site, including a spoofed LinkedIn page.
+Compromised legitimate websites work too. Huntress security researcher John Hammond discovered a compromised dental practice site whose Manage Consent pop-up was part of the lure: clicking Accept, or anywhere on the page, brought up a fake Cloudflare “Verify that you are human” check.
+A fake CAPTCHA tells a user to press two keys and paste a command. They do, Windows runs it as designed, and a password stealer and remote access tool land on the machine. ClickFix was high severity in Huntress EDR nearly 99% of the time this year.
+On December 10, watch how we stop it before it starts, from learning mode to blocking, and see the remote access tools found that nobody knew about.
+Register for session
+Making the fake ClickFix check feel real
+After the box is checked, a PowerShell command is copied to the clipboard. We’ve recently seen attackers add colored terminal messages so it looks like a verification is underway while the payload downloads and runs.
+The dental site went furthest. Its pasted PowerShell command created a full Cloudflare Security Challenge window, with progress bars that turned green as each fake check finished.
+Four ways attackers have taken ClickFix beyond a simple download
+ClickFix has grown beyond dropping a single script or loader. In these four attack chains, the paste kicks off a longer sequence of attacker activity.
+Lateral movement to the domain controller. In an early September incident, an attacker used ClickFix to get from one infected computer to a domain controller, the server that manages accounts and access across a Windows network.
+The attacker mapped Active Directory with built-in Windows tools, opened a reverse SSH tunnel to attacker-controlled infrastructure, and used Windows Remote Management (WinRM) to reach the primary domain controller.
+There, they created a new user account and tried to add it to the local administrators group. Earlier cases spread through networks too: a February incident reached a Windows server and two domain controllers, and a May incident reached 11 hosts before it was stopped.
+A remote access trojan (RAT) that looks like IT software. In two incidents, a ClickFix campaign delivered malware disguised as IT software.
+An MSI package installed DuskDesk, a Node.js-based RAT whose name echoes RustDesk, a legitimate remote monitoring and management tool.
+A Run key, a Windows setting that starts a program at every logon, kept it running after restarts, and the infected computer connected to a remote IP address, potentially giving the attacker a way to control it.
+Programs hidden in pictures. In another incident, attackers hid malicious programs inside image files, a technique called steganography, to get past network monitoring and file-based security controls.
+While a fake Cloudflare verification ran in a terminal window, the pasted command unpacked a ZIP file, and a script from it downloaded PNG images carrying full executables in their pixel data. The script rebuilt the programs on disk and ran them, then set up a scheduled task and Run key so the malware kept running and the attacker kept remote access.
+A payload waiting in the browser cache. On the dental site, attackers planted a file on the visitor’s computer before the pasted command ever ran. When the page loaded, it saved a 17,635-byte file into the browser’s cache, where browsers store copies of web content.
+The ClickFix command, which varied by browser, then searched that cache for a file of exactly that size, copied it to the Temp folder as a batch file, and ran it, launching several second-stage payloads.
+Where defenders can break the ClickFix chain
+- Train users to never paste commands into a Run dialog, terminal, or PowerShell at a web page’s request.
+- Control what runs by using application control or allowlisting for untrusted executables.
+- Watch for early warning signs such as a browser- or user-launched process spawning cmd.exe, PowerShell, or Windows Terminal, encoded PowerShell, and execution-policy bypasses.
+- Watch for later warning signs such as new scheduled tasks, new Run keys, and unexpected SSH connections.
+- Payloads and file names change, so track the sequence of activity and treat hashes and domains as only part of the picture.
+Join us for Tradecraft Tuesday, where our security team takes a deep dive into attacker tradecraft like this every month.
+Sponsored and written by Huntress Labs.

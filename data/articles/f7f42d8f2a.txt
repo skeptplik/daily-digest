@@ -1,0 +1,13 @@
+Sakana AI says “now is the perfect time” for sovereign AI in Japan and plans to release a large language model next year trained entirely in-house.
+At Bloomberg Invest Tokyo on Thursday, Sakana AI CEO David Ha argued that it’s no longer enough for Japan to rely on the U.S. or China for AI.
+Sakana AI’s latest large language model series, Namazu, was built on LLMs from those countries. The company is now developing an LLM, called Sawara, on its own.
+“The mission is to ensure that Japan has a voice and can take part in global AI development — not just the U.S. and China — to ensure that we have resilient infrastructure,” Ha said.
+Ha suggested that Sawara is unique in that, unlike LLMs trained on massive datasets, Sakana AI has learned from the mistakes of past developers and fed Sawara a limited set of knowledge. The model focuses on maximizing its ability to perform agentic tasks specific to the Japanese market.
+This approach, Ha suggested, helps prevent hallucinations and is also more cost-effective. Sakana AI is considering an IPO as early as next year.
+“We think if we succeed in training this series of models, it’ll be highly relevant, not just for a Japanese LLM, but positioned for adapting, even for cybersecurity as well,” said Ha.
+The Japanese government has made achieving sovereign AI a priority. Earlier this year, the Ministry of Economy, Trade and Industry allocated ¥387.3 billion ($2.4 billion) toward an initiative to develop a domestic AI model that can be used as a foundation for AI-enabled robots and physical AI.
+Ha’s fellow panelist, Eva Chen, CEO of Trend Micro, agreed that now is time to develop a domestic model and focus on AI sovereignty.
+“How can you have AI sovereignty without AI cybersecurity sovereignty?” she said.
+Chen suggested that now is also the time for the Japanese government to design policies that regulate AI agent actions and address who should be held responsible when AI breaks the law.
+“AI is like a monster that eats data,” Chen said, noting that AI agents pose a cybersecurity threat in their hunger for any and all data. She also highlighted recent data breaches originating abroad, including cyberattacks against Japan carried out by the Russian hacker group Qilin.
+Last week, the government held a series of meetings to discuss AI promotion and regulation, introducing a draft bill penalizing businesses that fail to comply with measures to prevent cyberattacks.

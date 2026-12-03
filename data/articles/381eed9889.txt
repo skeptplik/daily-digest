@@ -1,0 +1,18 @@
+UK moves forward on ransomware ban, waters down reporting requirements
+Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments, the government said Thursday, while scaling back previous plans to force victims to report such attacks.
+Officials had hoped for a national requirement for all ransomware victims to report attacks, under proposals first reported by Recorded Future News more than two years ago, alongside a system that would require victims to obtain a license before making any extortion payments.
+The new regime set out Thursday will only apply to medium and large organizations, while victims will now have to disclose payments only after making them, without any mechanism that could allow officials to intervene beforehand.
+The measures will form part of the government’s long-delayed National Cyber Action Plan, due to be unveiled next week, and will be put into law under the forthcoming National Security Bill.
+In a written statement to Parliament on Thursday, Security Minister Dan Jarvis said medium and large organizations would be required to report ransomware attacks within 72 hours of discovering them, with a further report required after 28 days.
+Jarvis said the government still lacked a comprehensive picture of ransomware incidents across the country and that mandatory reporting would help law enforcement and intelligence agencies better understand the threat.
+Neither the announcement nor the ministerial statement referenced the government’s previous proposals for a “payment prevention regime,” which it had committed to developing last year.
+Under that proposal, victims outside of the sectors banned from making payments would have had to notify officials of their intention to pay, allowing the government to potentially block payments that would breach sanctions laws.
+While such payments are already illegal, there are questions over how effective the sanctions regime is. Earlier this year, Recorded Future News revealed British authorities had opened their first ever investigation into a suspected cyber sanctions breach.
+What’s the point?
+The government hopes that banning particular sectors from making ransomware payments will reduce the financial incentives for criminals to attack the country’s essential public services and critical infrastructure.
+“Ransomware attacks are a direct threat to our national security, disrupting everyday life and risking public safety,” Jarvis said in a statement. “We are making the UK a much harder target, forcing cyber criminals to think twice before attacking our critical services.”
+According to BBC News, which received the announcement under embargo, the government said “it will inform organisations which it classes critical national infrastructure — but it will not publish a definitive list for security reasons.”
+A government spokesperson did not respond when asked how the ban would deter attackers who cannot tell whether a victim is barred from paying.
+Experts have previously questioned whether a targeted ban would influence criminals’ choice of victims, given the largely opportunistic nature of ransomware attacks.
+Alexander Martin
+is the UK Editor for Recorded Future News. He was previously a technology reporter for Sky News and a fellow at the European Cyber Conflict Research Initiative, now Virtual Routes. He can be reached securely using Signal on: AlexanderMartin.79

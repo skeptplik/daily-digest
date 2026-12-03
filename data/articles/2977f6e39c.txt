@@ -1,6 +1,0 @@
-Google is adding a big new “Capturing” badge to Meet calls to indicate when features like recording or transcription are in use.
-Google Meet’s new ‘Capturing’ badge shows a call is being recorded
-You’ll see the Capturing badge on calls when features like recording or transcription are in use.
-To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the call window. Previously, separate badges appeared when features like recording, transcription, or Take notes for me were active at the same time. With this update, active indicators briefly expand when started and then combine into a single Capturing badge.
-You can hover over the badge to open the “Meeting activity” tray and see what features are being used at one time, which can also include “eligible third-party Media API integrations,” according to Google.
-The rapid release rollout is starting today, and the new badge will be available on the web to “Available to all Google Workspace customers, Workspace Individual subscribers, and users with personal Google accounts,” Google says.

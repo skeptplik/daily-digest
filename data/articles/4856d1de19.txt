@@ -1,2 +1,0 @@
-Did Anthropic just break encryption? - video
-For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and thus cryptography, by the company Anthropic. To find out what the breakthrough is and what it could mean for cybersecurity in practice, Ian Sample speaks to Chris Peikert, professor of computer science and engineering at the University of Michigan

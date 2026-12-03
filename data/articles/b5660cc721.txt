@@ -1,0 +1,30 @@
+Jensen Huang appeared at the US Senate Banking Committee on Thursday for a public hearing following the scandal that led to his exit and then his rapid return as the CEO of US chip manufacturer Nvidia last month.
+The tech industry's best-known leather jacket enthusiast has been under considerable scrutiny in recent weeks because of his affair with a suspected Chinese intelligence asset, who was also a businesswoman and major Nvidia client.
+Huang said he did not believe Alice Huang was either a spy or a Chinese asset, and that he did not believe her Singapore-based company Megaspeed was circumventing restrictions on chip exports to China.
+But he did say he thought some Nvidia chips were ending up in China, typically after being put into computers that were then sold to China.
+Huang told the Senate committee that President Donald Trump had been in contact with him twice during the brief period when he was not CEO last month, and that Trump had never told him that he was a shareholder in Nvidia.
+.
+What did the Senate leaders say as the committee hearing began?
+Given the importance of computer processing capacity for AI development, the US-Chinese rivalry in this race, and Huang's role as a Trump associate in loosening US export restrictions for China, the issue is seen by many in US politics, intelligence and business circles as a national security concern
+Senator Tim Scott, a Republican from South Carolina and the chair of the committee, opened Thursday's session, saying national security concerns were an issue to lawmakers on both sides of the aisle.
+"Playing fast and loose with national security wiIl never be an option. I don't care how rich you are, or how indispensable you or others think you are: the only indispensable matter is the sovereignty and security of this country," Scott said.
+"Hear me clearly, we are here today because our national security was jeopardized. It is still being jeopardized. And we are going to find out how this happened, when this happened, and who knew what and when they knew it," he told the committee.
+Senator Elizabeth Warren, a Democrat, asked why the Trump administration seemed unperturbed by chip exports to China and resisted congressional appeals for increased restrictions and investigations into the case, suggesting financial interests could play a role. She asked if this could have been connected to Huang's donation of $1 million to Trump's inauguration, or spending the same sum to dine with Trump at Mar-a-Lago, or Nvidia's $25 million donation to "President Trump's gold-encrusted ballroom."
+"Whatever, Mr. Huang sure got what he wanted," she said. "A ride to China on Air Force One. A seat at the table for President Xi's Washington visit. And he got his CEO job back after the president personally intervened with the Nvidia board."
+She called the case "a huge corruption scandal as well as a huge national security scandal."
+What did Huang say during the session?
+In his opening remarks, Huang laid out his background and rise from humble roots, calling his life story emblematic of the US' image of itself as a land of opportunity.
+"Let me be clear, it is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China," he said. "I did not believe Megaspeed was diverting chips to China."
+Huang said he was aware of subsequent reports suggesting that Alice Huang's Singapore-based company might in fact have been doing so, and said, "I want to get to the bottom of this." He said Nvidia would continue to investigate and cooperate with the government on the matter.
+Asked by Tim Scott if he believed that chip smuggling was taking place at all, Huang answered indirectly in the affirmative.
+"Regretfully, I do believe that computers are being smuggled, with our chips in it," Huang said. "The important thing to realize is that the supply chain is very complicated."
+He said that "along the path" of this complicated and "vast" supply chain, "there are sources of leakages."
+What happened in the earlier hearing?
+Huang's testimony follows a closed-door interview earlier this week from which lawmakers emerged frustrated. They complained about the Nvidia CEO's apparent ignorance of the scope of Chinese espionage efforts and his inability or unwillingness to answer questions about the extent of his relationship with a woman at the center of the scandal.
+Huang offered his resignation as news of the affair surfaced and the fallout intensified, but not long after a sharp decline in Nvidia's famously inflated share prices reached a low-point on November 20, the board reinstated him.
+Trump welcomed the decision and claimed to have a role in the reinstatement, but others have questioned both the wisdom of the decision and the apparent dependence on one celebrity figurehead to shore up the share price of what by market capitalization is the world's most nominally valuable company.
+What led to Huang's rapid exit and reentry?
+Huang quit as Nvidia CEO in November after admitting to extramarital affairs in a note to employees.
+This concession came amid widespread reporting in the US linking him romantically to Alice Huang, who was running a major Nvidia client called Megaspeed based in Singapore and who was said to be an asset of Chinese intelligence services.
+Her company was also suspected of diverting chips not approved for export to China to the Chinese market, circumventing US sanctions.
+While these allegations have not been proven, they appeared to be based on the assessments of US and other Western intelligence agencies, and to be information that was known for around a year. One possible indication of this was Singapore refusing the Chinese national entry into the country earlier in 2026.

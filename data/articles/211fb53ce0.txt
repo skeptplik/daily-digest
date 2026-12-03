@@ -16,7 +16,7 @@ Cyber consultant and member of the Ransomware Task Force Jen Ellis thinks the me
 But she worried the measures would not stop the hackers.
 "I'm somewhat cynical that banning payments will stop the activity," she said.
 She said the ban would need to be "much, much broader" for that to happen - adding she believed infrastructure could "still end up being swept up in attacks as collateral damage".
-This was the case when multiple London hospitals were impacted by a cyber attack on a private blood testing company in 2025.
+This was the case when multiple London hospitals were impacted by a cyber attack on a private blood testing company in 2024.
 Jarvis said a decision was taken not to mandate a wider ban on payments for all private companies because it was not deemed "proportionate", but he hopes the targeted ban will lead to a "culture shift" in victims and put criminals off attacking the UK.
 However, private businesses will be required to report ransomware attacks to the government, and those which do this will be able to receive support from specialist cyber officers.
 Ministers hope this change will give law enforcement and intelligence agencies a clearer picture of the scale of the threat and help investigators track down those responsible.
@@ -32,6 +32,6 @@ Neil Hare-Brown, CEO STORM Guidance told the BBC he thinks the ban is unlikely t
 In the last few years payments to ransomware and extortion attackers have begun to fall with little policy change globally.
 According to Chainalysis there was a 35% year-over-year decrease in ransomware payments in 2025. Less than half of recorded incidents resulted in victims paying the hackers.
 Most ransomware groups targeting UK organisations are financially motivated and operate from Russia or Russian-speaking countries, according to the government.
-Since 2021, the UK has sanctioned 63 Russian-speaking ransomware criminals accused of causing millions of pounds worth of damage.
+Since 2024, the UK has sanctioned 63 Russian-speaking ransomware criminals accused of causing millions of pounds worth of damage.
 But many hacks are perpetrated by UK or Western hackers too.
 The measures follow a public consultation launched last year, in which a majority of respondents supported stronger government action against ransomware.

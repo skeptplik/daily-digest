@@ -1,0 +1,7 @@
+When water is scarce, knowing exactly how it’s been used can make all the difference. In New Mexico, one of the driest states in the U.S., the state’s Office of the State Engineer partnered with NASA to bring a half-century of Landsat satellite data to bear on that challenge — building the Water ET Reporting Tool: a system that lets water managers pull up any parcel of land and see exactly how much water was used, month by month, going back to the 1980s. What once took weeks of detective work now takes a fraction of the time — helping protect agriculture, reduce wildfire risk, and ensure that in a place where every drop counts, decisions are made with the best possible information.
+1 min read
+Pixels & Parcels – Managing New Mexico’s Water with Landsat
+Share
+Details
+Last Updated
+Dec 03, 2026

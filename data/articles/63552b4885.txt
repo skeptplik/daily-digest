@@ -1,0 +1,20 @@
+Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target.
+Microsoft’s AI assistant is built into apps like Word, Excel, Outlook, and Teams, where it can draft documents, analyze spreadsheets, and summarize emails and meetings.
+Depending on its permissions, Copilot can also access work emails, chats, and various files to answer user questions.
+Cato AI Labs, a research team within Cato Networks, developed the three zero-click attacks to search for vulnerabilities and weaknesses in AI systems and build defenses to protect enterprise environments.
+The attack chains relied on retrieving a malicious email while processing a legitimate user request, parsing attacker instructions embedded in the message, and disclosing confidential information.
+Targets did not require opening the email, clicking on links or prompts, or approving permissions.
+ReLeak expanded on the EchoLeak attack disclosed last year, using agentic AI testing to investigate Copilot weaknesses and refine new attack methods.
+The attack is similar to EchoLeak in that it uses an external email that could direct Copilot’s actions.
+Three attack paths
+The three attack chains demonstrated through ReLeak involve sending a malicious email with instructions aimed at Copilot.
+The message sitting in the recipient’s inbox can remain unread, but is parsed when the user makes a legitimate request to the AI assistant. While gathering information to answer it, Copilot retrieves the email along with the instructions inside.
+The three possible attack chains Cato AI Labs demonstrated are:
+- Copilot retrieves confidential information and embeds it in an image URL in its reply. When the browser automatically loads the image, Bing is used a relay and makes a request to an attacker-controlled server, passing along the data embedded in the URL.
+- Copilot embeds a link containing confidential data in a file it saves to OneDrive or SharePoint. Microsoft’s background processing fetches the link and sends the data to the attacker’s server. In Cato’s tests, the requests arrived one to eight minutes after the chat ended, without the user opening the file.
+- Copilot runs code that sends confidential data directly to an attacker-controlled server. The request succeeded despite Microsoft’s documentation stating that the code interpreter’s sandbox blocks outbound network traffic.
+Cato AI reported all three findings to Microsoft between July 29 and August 20. Microsoft released patches on September 17, November 11, and November 15, addressing all three attack paths.
+Cato AI noted that it is unaware of any exploitation of the flaws in the wild.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

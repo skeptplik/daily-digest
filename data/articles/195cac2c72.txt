@@ -1,0 +1,94 @@
+No 10 says 'we have some of the strongest defences in the world' after AI encryption warning
+Downing Street has urged members of the public to keep their electronic devices up to date, following a warning from eight big technology companies about encryption standards.
+The eight companies are: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.
+There are growing fears that powerful new AI models could undermine the encryption that underpins everything from online banking to sensitive government information and national infrastructure. Data encryption ensures that information such as bank accounts, online payments and private messages are safe from hackers.
+The unusual joint statement the tech giants came after a warning from the US National Security Agency on Wednesday.
+The NSA said recent, undisclosed discoveries by leading AI companies could pose “a significant threat” to systems that protect sensitive information.
+The prime minister’s spokesperson said
+This isn’t an attack and no information has been compromised.
+This is advice from the US NSA and it backs up what our own National Cyber Security Centre has been telling organisations for some time.
+For members of the public, the organisations behind the services you use from your bank to the companies that make your phone and web browser will make these changes, and the best thing the public can do is keep their devices up to date.
+More broadly, we have some of the strongest defences in the world and we are strengthening them all the time.
+Andy Burnham has told reporters during a visit to Scotland that “we all need to be concerned” about the speed of AI development, but “not be alarmed” following the recent surge in cyber attacks.
+Downing Street has urged members of the public to keep their electronic devices up to date, following an unusual joint warning from eight big US technology companies about encryption standards.
+Bitcoin fell nearly 14% at one stage, the biggest daily fall in four years, and is now trading 10.9% lower at $52,702.
+Thank you for reading. We’ll be back tomorrow with the latest business and economic news. Take care ! – JK
+On Wall Street, the tech-heavy Nasdaq has fallen 123 points, or 0.5%, after the opening bell. The Down Jones lost 477 points, or 0.9%, while the S&P 500 fell 51 points, or 0.7%.
+The FTSE 100 index in London has given up earlier gains and dipped 2 points to 10,922. It hit a record closing high on Wednesday as investors diversified away from AI stocks towards more defensive shares.
+The index opened 0.3% higher this morning and was pushing towards 11,000 until it turned negative.
+Andy Burnham: 'we all need to be concerned' about speed of AI, but not 'alarmed'
+Andy Burnham has told reporters during a visit to Scotland that “we all need to be concerned” about the speed of AI development, but not “alarmed” following the recent surge in cyber attacks.
+I think we all need to be concerned about the speed of developments within the AI world, but not be alarmed.
+We just have to take the necessary action.
+The crucial thing is of course that humans need to remain in control.
+The prime minister said he made a “very deliberate” statement in parliament on Monday about “the need for guardrails”, and added that the UK will put AI at “the top of our agenda” as its G20 presidency approaches next year.
+He said people should listen to the warning from US technology giants today, given increase in cyber attacks, on companies and government departments. He said:
+There were more attacks in November than in the six months previous, so something is happening.
+I would say to all private and public sector organisations, this is not a tomorrow issue protecting your cyber security.
+It’s a today issue, and people really do need to focus on that.
+David Shepherd, senior vice president of Europe, Middle East and Africa at the American IT and security company Ivanti, said:
+Quantum computing is advancing, but organisations shouldn’t wait for a future breakthrough to understand where they could be exposed. The potential impact on widely used encryption makes this a resilience issue that security teams need to plan for now.
+Organisations should understand where sensitive data resides, which systems and cryptographic technologies protect it, and where a future change in the threat landscape could create exposure. The goal isn’t to predict exactly when quantum computing will pose a practical cybersecurity threat. It’s to make sure organizations aren’t starting from zero when that moment comes. This is where endpoint management becomes a quantum-readiness issue. Most organisations can’t yet answer basic questions: Which devices are running operating systems, browsers, VPN clients or libraries that use vulnerable algorithms like RSA and ECC? Which of those devices hold or have access to sensitive data? And how quickly could IT identify, prioritise and update them as quantum-safe alternatives become available?
+Quantum computing is an emerging field of computer science and engineering that harnesses quantum mechanics to solve problems beyond the ability of even the most powerful classical computers.
+On Monday, Anthropic said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers.
+The revelation came as the $1.3tn (£1tn) company behind the Claude AI chatbot revealed it was delaying development of its next model by at least six weeks in order to reduce the safety threat, as concerns mount over the risk posed by the escalating pace of AI breakthroughs.
+NCSC head warns AI developments provide capabilities 'that has not been there before'
+Richard Horne, chief executive of the UK’s National Cyber Security Centre (NCSC), has just spoken to BBC Radio 4’s World at One programme.
+He said it has been “known for years” that security systems will need to be replaced to protect against threats from quantum computers, which “are coming round the corner”.
+Horne also warned about the threats from recent AI developments, saying they provide capabilities “that has not been there before”.
+He said organisations should now push through updates “with urgency but not panic”.
+He sought to reassure people by saying that small businesses and individuals do not need to panic, as technology providers are already on a “committed path” to update their security methods.
+But larger organisations and those with bespoke technology face more of a challenge, he warned.
+Darren Jones, a former cabinet minister, who is working on AI, climate and national security policy, said “we should take this statement seriously,” referring to the joint call from tech giants to switch to advanced encryption.
+Government must convene critical national infrastructure partners to make sure they’re taking action now.
+The National Cyber Security Centre should reassure parliament that its current target date for getting this work done (by 2031 for high priority systems and 2035 for everything else) isn’t too late.
+It may be theoretical work right now, but given the pace of development, 2031/2035 feels like a lifetime away. Ministers should also publish advice for consumers explaining what action is being taken, and remind consumers to keep their devices and apps updated regularly.
+No 10 says 'we have some of the strongest defences in the world' after AI encryption warning
+Downing Street has urged members of the public to keep their electronic devices up to date, following a warning from eight big technology companies about encryption standards.
+The eight companies are: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.
+There are growing fears that powerful new AI models could undermine the encryption that underpins everything from online banking to sensitive government information and national infrastructure. Data encryption ensures that information such as bank accounts, online payments and private messages are safe from hackers.
+The unusual joint statement the tech giants came after a warning from the US National Security Agency on Wednesday.
+The NSA said recent, undisclosed discoveries by leading AI companies could pose “a significant threat” to systems that protect sensitive information.
+The prime minister’s spokesperson said
+This isn’t an attack and no information has been compromised.
+This is advice from the US NSA and it backs up what our own National Cyber Security Centre has been telling organisations for some time.
+For members of the public, the organisations behind the services you use from your bank to the companies that make your phone and web browser will make these changes, and the best thing the public can do is keep their devices up to date.
+More broadly, we have some of the strongest defences in the world and we are strengthening them all the time.
+Bitcoin fell 13.7% at one stage to $51,085, its biggest one-day fall since November 2022.
+The world’s biggest, and best-known, cryptocurrency is now trading 12.6% lower.
+Other cryptocurrencies also fell sharply, after US government agencies and technology giants urged an upgrade of security infrastructure, unsettling investors in digital assets that are built on cryptography.
+A coalition of eight major US tech companies including Anthropic, Microsoft and OpenAI issued an urgent call to organisations around the world to implement advanced encryption across their systems “as soon as possible”, with one leading industry figure warning: “Do not ignore this.” This was backed the National Security Agency and others.
+A spokesperson for Nationwide Building Society said:
+We use multiple layers of security to protect customers, including two-factor authentication. We have had an active quantum security programme in place for some time, aligned with National Cyber Security Centre guidance and timelines, and have already begun rolling out post-quantum cryptography across Nationwide.
+We have also developed our own capability to identify where cryptography is used across our systems and made this available open source so other organisations can benefit.
+UK's bank bosses meet with government, regulators to discuss encryption-breaking AI risks
+Kalyeena Makortoff
+The UK’s big bank CEOs met with government and regulators this week for the first gathering of the Systemic Resilience Council amid a flurry of concerns over encryption-breaking AI and quantum computing risks.
+The Systemic Resilience Council (SRC), co-chaired by the Bank of England’s deputy governor for financial stability Sarah Breeden and the Prudential Regulation Authority chief Katharine Braddick, brought together bosses from the Treasury, National Cyber Security Centre (NCSC), lobby group UK Finance and the CEOs of big banks and financial infrastructure firms.
+Official readouts from the meeting, which was held virtually on Wednesday, have not yet been released, but it’s understood that Braddick was hoping to discuss the quantum transition, risks to cryptography, enhancing cyber security and safe AI adoption.
+The BoE did not comment directly on the meeting but said in a statement:
+We continue to work closely with industry and the NCSC to make sure the financial sector remains resilient and responsive to rapidly advancing technology.
+That includes working expediently to implement the NCSC’s advice on enhancing firms’ ability to switch readily between cryptographic defences and their transition to post-quantum cryptography – as part of a broad, evolving agenda on operational and cyber resilience.
+The SRC is now due to meet a couple times a year, but most progress will take place in working groups which are in the process of being formed and will meet more frequently.
+UK Finance said in a statement that the sector is investing in protections, working closely with the NCSC and regulators, and taking
+security and resilience extremely seriously....The sector has already been actively preparing for the transition to post-quantum cryptography in line with the NCSC’s guidance, and recent developments underline the importance of this collective effort.
+Like other experts, Cheryl Martin, global head of cyber at the UK-headquartered global technology consultancy firm C86, said while businesses should be working on their cyber security, there is “no need for immediate panic”.
+She said:
+This is most certainly a wake-up call for all businesses, although every serious UK organisation should already have been working to the deadlines set by the National Cyber Security Centre, which was to move to post-quantum cryptography by 2035. There is no need for immediate panic. Today is a reason to check you’re on track, not a reason to start from scratch, as there is a good deal that can be done in both the short and medium term. The lesson is to build systems that can change algorithms quickly – standing still on RSA is risking disaster.
+Returning to the sharp declines in cryptocurrencies today, Andrew Melville, head of research at Block Scholes, the crypto derivatives data and analytics firm, said:
+There are broader macro headwinds for crypto and other risk-on assets, such as the possibility of a 50bp hike in the US Federal Reserve’s December meeting.
+However, this morning’s drop in Bitcoin (BTC) and other cryptocurrencies follows an escalation of fear that current frontier AI models pose a threat to existing cryptographic security standards. The sharp sell-off in Asian hours coincides with the release of a joint statement from US Big Tech companies that backs a call from the NSA urging industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind. The market and commentators have interpreted this to mean that AI tools have developed an attack on the cryptography underpinning the security of Bitcoin and other cryptocurrencies’ blockchain networks.
+However, neither the NSA nor the Big Tech statements explicitly name a broken algorithm or a discovered cryptographic attack, with the NSA statement highlighting that there is no ‘immediate and widespread threat’. Despite the obvious fear in the market, no explicit link has been released between the family of cryptographic problems attacked by Anthropic’s Nov 30 papers (their most recent, public work in cryptography) and the cryptography standards that currently secure cryptocurrency blockchains. Anthropic’s publicly released work casts doubt on the efficacy of some post-quantum security standards planned by certain blockchain foundations, and it is not yet certain what developments led to last night’s joint statement. However, without a named immediate threat, the larger concern for cryptocurrencies is the direction of travel, as last night’s announcement is the latest and loudest in an accelerating drumbeat of mathematical feats achieved by frontier labs.
+Financial Stability Board: Dealing with cyber risk is a 'huge organisational challenge'
+Dealing with cyber risk and the latest quantum security threats presents a “huge organisational challenge” for regulators and governments, Martin Moloney, deputy secretary general of the Financial Stability Board, a global standard setter for the industry, has told a financial conference.
+In some of the most outspoken remarks ‌yet by a financial watchdog, Moloney said it is “not obvious or clear how we get to where we need to” in developing regulatory and supervisory toolkits to ensure banks are protected against the rapid ‌pace of developments ‌in hacking and decryption.
+His remarks, reported by Reuters, come after a coalition of US tech companies on Wednesday said organisations should urgently adopt an advanced form of encryption, after warnings from the ‌NSA about AI-powered breakthroughs.
+Cyber risks such as the potential for quantum-powered decryption pose a particular organisational challenge for global watchdogs such as the FSB, Moloney said, because individual member governments treat them as a national security issue and may have conflicting views on actions to take.
+Standard-setting bodies such as the FSB will need to coordinate more closely to get messages to financial firms about cyber resilience, he added.
+Ensuring banks hold more ‌capital is not necessarily the right measure to ensure resilience against cyberattacks and it is not clear what the best solution is, Moloney said, but national cybersecurity centres will play an important role.
+Bitcoin and other cryptocurrency prices have fallen more, after US government agencies and technology giants urged an upgrade of security infrastructure, unsettling investors in digital assets that are built on cryptography.
+Bitcoin dropped 11.5% to 52,803.85, according to CoinMetrics. Other major cryptocurrencies, including Ether, XRP and Solana were also sharply lower.
+Bitcoin traded as low as $52,077, its lowest level since August 2024.
+Madelein van der Hout, senior analyst at the Massachusetts-based research firm Forrester, said:
+The collective call from the US government and major technology providers changes the urgency around post-quantum migration, but it does not tell us that today’s encryption has suddenly been broken. The underlying discoveries, affected algorithms, and practical timelines remain undisclosed. Security leaders should treat this as a reason to accelerate work already underway, not as evidence for an unverified cryptographic emergency.
+The bigger lesson is not whether one particular algorithm is safe today. It is that security teams can no longer build cryptographic migration plans around assumptions that algorithms and timelines will remain stable. Inventory where cryptography is used, prioritize data and systems that require long-term protection, and build crypto-agility so that algorithms can be replaced without another multiyear transformation.
