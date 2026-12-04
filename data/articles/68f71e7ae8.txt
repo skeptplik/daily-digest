@@ -1,0 +1,20 @@
+After 12 years working as a stylist across celebrity, editorial, red carpet, commercial and costume projects, David Gangels was frustrated by how little technology had changed the way stylists work.
+From tracking clothing samples and managing receipts to coordinating returns and reconciling budgets, much of the job still relied on spreadsheets, paperwork and text messages.
+The experience led Gangels to create Archivo, an AI-powered app designed to streamline the administrative side of styling.
+“It started with receipts,” Gangels told WWD. “My last few jobs had been commercials, and commercial styling is all receipts. Reconciling them is the bane of a stylist’s life.”
+Gangels began developing the app in late February, before bringing on L.A.-based software development firm Rootstrap in June. Today, 12 people work on Archivo.
+“I’d never written a line of code, and I never in a million years thought I could build technology,” Gangels continued. “But I knew exactly what I wanted it to do and how it should look, and today that kind of vision is enough to build with.”
+The company had approximately 65 users during its final round of beta testing ahead of its November launch. Gangels has not raised outside investment, instead funding the business with a loan from his mother.
+“She’s a Mexican immigrant who went against every odd as a woman in the ’80s to build a real estate business in South Texas,” said Gangels. “She doesn’t do B.S., and she’s betting on me.”
+Through Archivo, stylists can create projects, add team members, build pull sheets, track shipments, manage purchases and monitor return deadlines. Users can photograph receipts or connect their email accounts, allowing the app to organize purchases and calculate return windows using a database of approximately 2,000 store policies, updated twice a week.
+The app also generates wrap reports, reconciling receipts, returns and refunds at the end of a job.
+Celebrity stylist Candice Lambert McAndrews, whose clients include Kelly Clarkson, Green Day and Bon Jovi, began using Archivo with her assistant in late June.
+“The wrap process in styling can be absolutely brutal,” said McAndrews. “There is an enormous amount of administrative work that happens behind the scenes.”
+She added, “One of my favorite features is the ability to save receipts and have the app automatically calculate and keep track of the budget. That alone has been incredibly helpful.”
+For commercial stylist Chanel Gibbons, who began using the app about three months ago, having a clearer picture of her spending has been particularly useful, especially on productions where she is expected to make purchases using her own card.
+“This is the first app that I know of that generates a wrap report and that is the biggest gap Archivo fills for me,” said Gibbons.
+Beyond its organizational tools, Archivo features a professional networking platform called Find Professionals, where users can showcase their work, share their availability and connect with potential collaborators. It also includes a directory of showrooms, PR agencies, brands, rental houses, tailors and other industry resources.
+Gangels describes the network as a cross between IMDb and LinkedIn.
+Creating a professional profile is free, while subscriptions to Archivo’s management tools cost $49 a month for an individual stylist and $99 for a team of three, with additional team members costing $29 each per month.
+While Archivo is initially targeting stylists and their teams, Gangels sees opportunities to expand into other areas of the creative industries.
+“Archivo doesn’t take away any creativity,” he said. “It takes care of the things that pull you away from it.”

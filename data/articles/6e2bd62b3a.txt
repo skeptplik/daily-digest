@@ -1,3 +1,0 @@
-MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips
-Company says M4 model reduces memory demands and makes full use of China’s chip ecosystem amid tighter US curbs
-Built with 2.74 trillion parameters, MiniMax M4 featured “a fundamentally new architecture” that reduced high-bandwidth memory (HBM) dependence and unlocked more computing power across diverse hardware ecosystems, the company said.

@@ -21,3 +21,6 @@ JetBrains advises TeamCity On-Premises customers to:
 “As an additional mitigation, configure your reverse proxy or another path-aware access control to allow requests to /app/agents and its subpaths only from IP addresses where you expect legitimate build agents to originate. Include the outbound addresses used by cloud agents and any NAT gateways they connect through,” the company counseled.
 Admins can also check teamcity-server.log for entries containing the message of the existing agent, but different authorization token. According to JetBrains, an entry where that token is non-empty may indicate a takeover attempt, while an empty token is expected behavior.
 JetBrains provided further advice on how to verify whether the exploitation attempt succeeded and what to do if it has.
+UPDATE (December 4, 2026, 03:30 a.m. ET):
+“Only one day after initial disclosure, watchTowr Intel is already observing attempted in-the-wild exploitation [of CVE-2026-136858], trying to take over build agents,” watchTowr announced.
+“Exploitation requires an attacker to guess a build agent ID number, but this does not pose a material barrier for exploitation, as ID numbers typically start at ‘1’.”

@@ -1,0 +1,21 @@
+Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam
+AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check.
+AVO is available for iPhone, iPad , and Android phones and tablets. The Apple mobile app requires iOS or iPadOS 17 or later. Dedicated Mac and Windows versions are in development.
+The first Security Checkup
+My first checkup returned a score of 40 out of 100, with four of seven checks passed. The results showed three items that needed attention. Web Shield was off, email breach alerts were off, and the Wi-Fi check needed location permission so iOS could share the connected network’s name with AVO. The other four checks covered the iOS update status, passcode, Face ID or Touch ID, and signs of system modification.
+Home and Tools
+The Home tab puts the latest security score at the top, with a Fix the next one button and a separate option to run the checkup again. In my test, Home showed that Pro was active while Web Shield was still off and no email addresses were being watched. The settings for those features still needed to be configured.
+Farther down, four cards show the status of Web Shield, Email Monitoring, the current Wi-Fi connection, and the family filter. Before I turned on Web Shield, the chart above those cards showed sample activity. The status cards showed which protections were active on my phone.
+The Tools tab puts the Security Checkup at the top, followed by shortcuts to Link Checker, QR Scanner, AI Scam Checker, Email Breach Check, Wi-Fi Check, and fix guides. An Always-on protection section below the on-demand tools includes a switch for Web Shield.
+What Web Shield reports
+Web Shield filters domain requests from Safari and other apps. The Shield tab shows whether filtering is active, how many requests were blocked that day and week, and how the day’s blocks break down by category. The same screen has an adult-site filter and a My sites menu for allowing or blocking individual domains.
+After I enabled Web Shield and email monitoring and completed the Wi-Fi check, I ran the Security Checkup again. It returned 100 out of 100, with all seven checks passed. The app showed one monitored email address and identified the connected Wi-Fi network as password-protected.
+Checking a suspicious message
+Before the first AI Scam Checker submission, AVO asked for consent and explained that it sends the selected text or screenshot to OpenRouter and Google Gemini for analysis. The prompt said the submitted material is neither stored after analysis nor used to train AI models.
+I submitted a Croatian-language message that claimed to come from the Ministry of the Interior and demanded payment for a traffic fine. The app marked it Likely Scam and pointed to the pressure to pay quickly, the threat of vehicle registration suspension, and a link it identified as outside the official government domain. It also highlighted wording in the original message, including a purported third warning. That gave me specific parts of the message to examine alongside the AI verdict.
+Checking a link
+Link Checker returned Looks safe to open and explained that it found no match on a known harmful list or sign of impersonation of a brand it recognized. The result displayed the domain’s reported age and gave me the choice of opening it or checking another link. AVO also offers a QR Scanner that previews the destination before it opens.
+Checking an email address for breaches
+The Email Breach Check found four known breaches associated with the address I tested and marked two as involving passwords. The results listed each breach, its date, and the categories of data involved. The app displayed follow-up steps and offered to watch the address for future alerts. The app uses data from Have I Been Pwned.
+Final thoughts
+AVO Security was easy to install, and there’s a good range of useful tools here. It’s handy for anyone who wants to take a closer look when something on their phone seems off.

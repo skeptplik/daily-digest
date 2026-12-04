@@ -1,0 +1,38 @@
+Jensen Huang, one of the world's richest men and CEO of one of the world's most valuable companies, endured more than three hours of hostile questioning on Thursday (December 3, 2026) by Democratic and Republican senators.
+It was in many ways a remarkable grilling of a man whose advanced chips are at the centre of artificial intelligence technology that could transform the economy.
+In sharp contrast to the fawning treatment he often receives from other business leaders and even President Donald Trump, Mr. Huang was repeatedly portrayed by senators on the Banking Committee as dishonest, possibly incompetent and hopelessly naive about the threat Chinese espionage posed to national security.
+One after another, they pressed for details on his affair with Alice Huang, a Chinese businesswoman suspected of being a spy for China who formerly worked at Megaspeed, the Singapore-based data centre accused of diverting Nvidia's advanced chips to China despite rules against their export.
+At one point, he was asked by Republican Sen. Jim Banks from Indiana about a report that Nvidia's chips were used to train a Chinese satellite's AI that Iran then used to attack US troops.
+“How does that make you feel?” Mr. Banks asked. “Terrible, sir," replied Mr. Huang, who went on to note Nvidia has made chips “for a long time” and that old technology may have found its way into the satellite.
+The tone rarely got much warmer. Here are some takeaways from the hearing:
+A rare moment of bipartisan fury
+From start to finish, the hearing showed the sweep of bipartisan outrage over the Nvidia chief's seemingly cavalier attitude toward the risks to national security and his own credibility.
+At the opening, the Republican chairman, Sen. Tim Scott of South Carolina, banged his gavel as Mr. Huang's initial remarks ran over the allotted time, signalling little patience. By the end, the senators voted to approve a subpoena compelling testimony from Secretary of Commerce Howard Lutnick, if the Trump ally fails to appear before the panel as scheduled on December 17.
+In between, Senators from both parties, Republicans and Democrats, dug in with sharp, detailed questions over how such a high-powered executive could have allowed his company to reel in billions from chips sales while appearing unwilling or unable to see the mounting security risks.
+“You personally told members of this committee that chip smuggling was not an issue,” said Sen. Pete Ricketts, the Republican from Nebraska.
+“I got to tell you, just you don't have credibility here,” Mr. Ricketts said. “I don't believe a single word that you say.”
+When Mr. Ricketts suggested the committee should subpoena the Nvidia board of directors to appear, Sen. Elizabeth Warren, the Massachusetts Democrat on track to chair the committee when her party takes over in January, looked on approvingly.
+It's clear Senators have some history with Mr. Huang. Mr. Banks, for instance, waved a letter to Mr. Huang that he and Warren wrote a year ago warning of the national security risks before his trip to China last year. Many expressed doubt that he suddenly understands the depth of the problem.
+Those same frustrations spilled over to Mr. Lutnick. In a rare moment in Congress, when the vote was called for the Mr. Lutnick subpoena, there was no audible dissent.
+Tech companies could become a political football in the 2028 presidential election
+The hearing highlighted the burgeoning bipartisan scepticism toward immensely wealthy and influential tech companies that could make them targets in the 2028 presidential election. In one example, senators questioned Nvidia's $25 million contribution to Trump's White House ballroom project.
+And that scepticism won't just be coming from one party.
+A lawsuit brought by both red and blue states alike against Meta reached an $18 billion settlement over teen social media addiction in August. Then data centres — the engines of AI — became a political hot potato in the recent midterm elections, compelling some politicians to do an about-face against the server warehouses. And now Huang faces withering examination from both parties in Congress.
+The pushback extends to concerns over tech giants' coziness with the federal government.
+Democrats rumoured to be announcing 2028 presidential bids are already hammering Mr. Huang and Mr. Trump for their seemingly close relationship, as evidenced by Trump's help in getting Huang reinstated to the company. Republicans themselves have scoffed at Huang's testimony.
+More details about Alice Huang, but also many more questions
+It wasn't about the infidelity. Senators said they didn't care about Mr. Huang's romantic affair with Alice Huang, but whether the CEO understood that she, who boasted of having access to Nvidia's chips, was suspected of being a Chinese intelligence asset during their affair.
+Democratic Sen. Catherine Cortez Masto, Nevada's former attorney general, noted the Commerce Department contacted Nvidia in May 2025 requesting records of its sales to Megaspeed, which was buying billions of dollars worth of Nvidia's products. By June 2025, Nvidia put Megaspeed on its “no sell” list, after the company limited Nvidia's ability to fully investigate Megaspeed's use of its chips.
+“Yet you admitted today that from late 2024 into early 2026 you were still having a relationship with Ms. Huang,” Cortez Masto said. “It is astounding to all of us.”
+Mr. Huang said he first met Alice Huang in 2023 at a Southeast Asia conference for cloud computing customers. He testified that his lawyers told him he did not need to report his contact with Alice Huang on his federal national security clearance forms. He said he never told Nvidia's board about the affair.
+Sen. John Kennedy, a Republican from Louisiana, noted Alice Huang was younger, attractive and a large buyer of Nvidia's chips.
+“None of this raised a red flag?” Mr. Kennedy asked. “Do you think Elvis is still alive?”
+Mr. Huang informed Nvidia's general counsel, Tim Teter, that Alice Huang had asked him for a job. Their relationship had ended and she had resigned from Megaspeed, and she was thinking of what she would do next, he said.
+“She thought that Nvidia's position in China really needed to be enhanced,” he said.
+Sen. Dave McCormick, a Pennsylvania Republican and a former CEO, retorted: “Did you actually think that was a viable possibility?”
+Mr. Huang said: “She had some good ideas.” He ran it by the team, he said, but in the end, “We decided not to do that.”
+The investigations into Nvidia continue to widen
+When Mr. Lutnick faces his own hearing, he is likely to confront questions about the Trump administration's hesitancy to block chips sales from Nvidia to Megaspeed.
+On Thursday (December 3, 2026), Mr. Warren, the top Democrat on the committee who will become its chair next year, introduced the possibility of new avenues of inquiry surrounding Huang's statements that Nvidia was “delighted” that one of Megaspeed's top customers was Alibaba, a large Chinese online retailer that Warren said had close ties with China's military.
+“If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law,” Warren said.
+“Today is just the start for Jensen Huang; Senate Democrats won't rest until our national security is protected,” Democratic Sen. Charles Schumer from New York, who will be majority leader next year, wrote on social media Thursday (December 2, 2026) afternoon.
