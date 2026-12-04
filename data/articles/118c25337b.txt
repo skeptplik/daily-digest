@@ -12,3 +12,7 @@ Mark Tyson is a news editor at Tom's Hardware. He enjoys covering the full bread
 - 
 TechieTwo said:Another day, another Windows FUBAR. You can't make this stuff up. Windows the gift that keeps on crashing. 😂I mean, not wrong, but still.
 In this particular instance it's the sonic solutions driver that causes the issue, if it were MS fault it would happen with all optical drivers. Reply
+- 
+Physical media strikes back.
+emike09 said:Wow, people still have CD/DVD drives in their systems? I haven't had a drive for probably 15+ years.They are undoubtedly on life support, but I got 2 clearance PCs off the store shelf in around 2024 that had CD/DVD drives, and many desktop/office PCs on the used market will have them. PCs from Intel 8th gen onwards support Windows 11.
+It was relatively recently that they stopped being included by default in millions of OEM PCs. It's a process that occurred from around 2016-2022. So I was able to end up with 10th gen Intel and a disc drive. Reply

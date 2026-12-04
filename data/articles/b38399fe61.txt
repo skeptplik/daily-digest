@@ -1,4 +1,4 @@
-Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem. In some ways, the report is similar to the New Relic reports that were previously published, although those reports have not been produced since 2024.
+Datadog, a leading observability company, has released a detailed report on the state of the Java ecosystem. In some ways, the report is similar to the New Relic reports that were previously published, although those reports have not been produced since 2024.
 The Datadog report, like the New Relic reports before it, is based on directly observed data about how Java is actually being used. This makes it far more accurate than self-reported data, and allows us to have higher confidence in some very interesting trends -- although it must be stressed that because the data is only drawn from Datadog's customers there will be some inevitable underlying selection bias.
 One of the biggest takeaways from the report is the distribution of Java versions:
 - Java 8: 7%

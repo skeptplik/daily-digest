@@ -2,8 +2,7 @@ Jensen Huang appeared at the US Senate Banking Committee on Thursday for a publi
 The tech industry's best-known leather jacket enthusiast has been under considerable scrutiny in recent weeks because of his affair with a suspected Chinese intelligence asset, who was also a businesswoman and major Nvidia client.
 Huang said he did not believe Alice Huang was either a spy or a Chinese asset, and that he did not believe her Singapore-based company Megaspeed was circumventing restrictions on chip exports to China.
 But he did say he thought some Nvidia chips were ending up in China, typically after being put into computers that were then sold to China.
-Huang told the Senate committee that President Donald Trump had been in contact with him twice during the brief period when he was not CEO last month, and that Trump had never told him that he was a shareholder in Nvidia.
-.
+Huang told the Senate committee that President Donald Trump had been in contact with him twice during the brief period when he was not CEO last month, and that Trump had never told him that he was a shareholder in Nvidia. 
 What did the Senate leaders say as the committee hearing began?
 Given the importance of computer processing capacity for AI development, the US-Chinese rivalry in this race, and Huang's role as a Trump associate in loosening US export restrictions for China, the issue is seen by many in US politics, intelligence and business circles as a national security concern
 Senator Tim Scott, a Republican from South Carolina and the chair of the committee, opened Thursday's session, saying national security concerns were an issue to lawmakers on both sides of the aisle.

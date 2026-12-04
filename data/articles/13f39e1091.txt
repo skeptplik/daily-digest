@@ -14,6 +14,7 @@ The vulnerability has been fixed in Linux kernel versions 5.10.275, 5.15.226, 6.
 Linux administrators are advised to install security updates as they become available for their distributions.
 Until patches can be installed, Red Hat recommends mitigating the vulnerability by disabling IPv6 on systems that do not require it.
 "The remote attack vector can be mitigated by disabling IPv6. Please see https://access.redhat.com/solutions/8709 for how to disable IPv6 in Red Hat Enterprise Linux," reads Red Hat's security advisory.
+Update 12/3/26: Updated article title to make it more specific as to what it impacts.
 On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
 Bring your questions and get candid insights!
 Register and ask your question
