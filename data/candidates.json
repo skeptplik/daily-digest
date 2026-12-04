@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 02:02 UTC",
+ "generated_at": "2026-12-04 04:07 UTC",
  "window_hours": 40,
  "feeds_ok": 74,
  "feeds_failed": [],
@@ -11,25 +11,21 @@
     "CBC",
     "DW",
     "Euronews",
-    "France 24",
     "PC Gamer",
     "TechCrunch",
-    "The Hindu",
     "The Verge"
    ],
    "ids": [
     "8b6fa013ca",
     "03329e0b5d",
     "01e04018a7",
-    "d064ebeb40",
     "06de5f43ab",
-    "91357d3317",
+    "d064ebeb40",
     "fb09984326",
-    "9a8b5a9944",
-    "1bdc309cf9",
-    "10b489abd4",
+    "91357d3317",
     "4b70563253",
     "b5660cc721",
+    "9a8b5a9944",
     "91357d3317",
     "ad1c1e1c2f",
     "57945d7bb3",
@@ -161,6 +157,29 @@
   },
   {
    "outlets": [
+    "SCMP",
+    "The Guardian"
+   ],
+   "ids": [
+    "0add2dd9ec",
+    "5062ffe64e"
+   ],
+   "id": "g19"
+  },
+  {
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "ids": [
+    "c87da565e9",
+    "c87da565e9",
+    "5255295227"
+   ],
+   "id": "g20"
+  },
+  {
+   "outlets": [
     "BBC",
     "The Guardian"
    ],
@@ -169,7 +188,7 @@
     "cc3a450c55",
     "f509ceb462"
    ],
-   "id": "g19"
+   "id": "g21"
   },
   {
    "outlets": [
@@ -180,7 +199,19 @@
     "80e0ec30b4",
     "38eb6486f7"
    ],
-   "id": "g20"
+   "id": "g22"
+  },
+  {
+   "outlets": [
+    "BBC",
+    "The Hindu"
+   ],
+   "ids": [
+    "ed481249cd",
+    "0e6c4eafa4",
+    "dba110b6ef"
+   ],
+   "id": "g23"
   },
   {
    "outlets": [
@@ -191,7 +222,7 @@
     "020c00ccc4",
     "fa68b0afbd"
    ],
-   "id": "g21"
+   "id": "g24"
   },
   {
    "outlets": [
@@ -203,7 +234,18 @@
     "af1ac8c775",
     "d8ba84a35b"
    ],
-   "id": "g22"
+   "id": "g25"
+  },
+  {
+   "outlets": [
+    "BBC",
+    "DW"
+   ],
+   "ids": [
+    "79520cdcc4",
+    "ca5a7835fc"
+   ],
+   "id": "g26"
   },
   {
    "outlets": [
@@ -220,53 +262,42 @@
   },
   {
    "outlets": [
+    "BBC",
+    "The Guardian"
+   ],
+   "ids": [
+    "cebb1307f8",
+    "eb6382d0cc"
+   ],
+   "id": "g27"
+  },
+  {
+   "outlets": [
+    "Ars Technica",
     "DW",
-    "NYT"
+    "Euronews"
    ],
    "ids": [
-    "50e6406e84",
-    "bfc182180d"
+    "3461bdb621",
+    "1264f80b71",
+    "3540b55a16"
    ],
-   "id": "g23"
+   "id": "g11"
   },
   {
    "outlets": [
     "Al Jazeera",
-    "France 24"
+    "France 24",
+    "NYT",
+    "The Hindu"
    ],
    "ids": [
-    "0b9419c4b6",
-    "3a282da8da"
+    "2643a66f87",
+    "8a7f8ac5a0",
+    "e358e369f8",
+    "c84eb7be57"
    ],
-   "id": "g24"
-  },
-  {
-   "outlets": [
-    "CBC",
-    "DW на русском",
-    "Euronews",
-    "Japan Times",
-    "The Moscow Times"
-   ],
-   "ids": [
-    "8d983c0813",
-    "df84eeba9d",
-    "c72fee5c43",
-    "5d3a7e7c3e",
-    "1d5d969eb1"
-   ],
-   "id": "g3"
-  },
-  {
-   "outlets": [
-    "Al Jazeera",
-    "NPR"
-   ],
-   "ids": [
-    "86dab7a8b5",
-    "be0f6bd83b"
-   ],
-   "id": "g25"
+   "id": "g4"
   },
   {
    "outlets": [
@@ -282,33 +313,57 @@
     "b04cdbb25d",
     "4962a79efc"
    ],
-   "id": "g4"
+   "id": "g5"
   },
   {
    "outlets": [
-    "BBC",
-    "The Guardian"
+    "DW",
+    "NYT"
    ],
    "ids": [
-    "eb6382d0cc",
-    "cebb1307f8"
+    "50e6406e84",
+    "bfc182180d"
    ],
-   "id": "g26"
+   "id": "g28"
+  },
+  {
+   "outlets": [
+    "DW на русском",
+    "Meduza"
+   ],
+   "ids": [
+    "4101d50c30",
+    "a23c664dba"
+   ],
+   "id": "g29"
+  },
+  {
+   "outlets": [
+    "RFI на русском",
+    "Новая газета Европа"
+   ],
+   "ids": [
+    "5c32b5c708",
+    "76bf0d287b"
+   ],
+   "id": "g30"
   },
   {
    "outlets": [
     "CBC",
-    "France 24",
-    "Japan Times",
-    "NYT"
+    "DW на русском",
+    "Euronews",
+    "NPR",
+    "The Moscow Times"
    ],
    "ids": [
-    "9567ff0027",
-    "9f9d533318",
-    "b074cef2cb",
-    "52d2d7bd69"
+    "df84eeba9d",
+    "86dab7a8b5",
+    "c72fee5c43",
+    "5d3a7e7c3e",
+    "1d5d969eb1"
    ],
-   "id": "g5"
+   "id": "g3"
   },
   {
    "outlets": [
@@ -327,61 +382,6 @@
   },
   {
    "outlets": [
-    "Ars Technica",
-    "Euronews"
-   ],
-   "ids": [
-    "1264f80b71",
-    "3540b55a16"
-   ],
-   "id": "g27"
-  },
-  {
-   "outlets": [
-    "RFI на русском",
-    "Новая газета Европа"
-   ],
-   "ids": [
-    "5c32b5c708",
-    "76bf0d287b"
-   ],
-   "id": "g28"
-  },
-  {
-   "outlets": [
-    "NYT",
-    "The Hindu"
-   ],
-   "ids": [
-    "160892d4d3",
-    "658090f60a"
-   ],
-   "id": "g29"
-  },
-  {
-   "outlets": [
-    "Al Jazeera",
-    "The Hindu"
-   ],
-   "ids": [
-    "80a68f240a",
-    "dcd89559c0"
-   ],
-   "id": "g30"
-  },
-  {
-   "outlets": [
-    "Japan Times",
-    "SCMP"
-   ],
-   "ids": [
-    "e5b011eb48",
-    "ef90185495"
-   ],
-   "id": "g31"
-  },
-  {
-   "outlets": [
     "NPR",
     "NYT"
    ],
@@ -389,18 +389,18 @@
     "c5359d5fe5",
     "6ab110bf8d"
    ],
-   "id": "g32"
+   "id": "g31"
   },
   {
    "outlets": [
-    "France 24",
-    "The Hindu"
+    "Al Jazeera",
+    "France 24"
    ],
    "ids": [
-    "30c36add54",
-    "178e248ef8"
+    "3a282da8da",
+    "0b9419c4b6"
    ],
-   "id": "g33"
+   "id": "g32"
   },
   {
    "outlets": [
@@ -411,7 +411,7 @@
     "98eaccad4c",
     "af273c212a"
    ],
-   "id": "g34"
+   "id": "g33"
   },
   {
    "outlets": [
@@ -422,7 +422,7 @@
     "118c25337b",
     "363403d277"
    ],
-   "id": "g35"
+   "id": "g34"
   },
   {
    "outlets": [
@@ -435,7 +435,7 @@
     "2074c59de0",
     "db5df2a372"
    ],
-   "id": "g11"
+   "id": "g12"
   },
   {
    "outlets": [
@@ -455,15 +455,13 @@
   {
    "outlets": [
     "Eurogamer",
-    "GamesIndustry.biz",
     "LWN"
    ],
    "ids": [
     "93f9feb644",
-    "a67637fcaa",
-    "84de069a9d"
+    "a67637fcaa"
    ],
-   "id": "g12"
+   "id": "g35"
   },
   {
    "outlets": [
@@ -865,16 +863,6 @@
     "has_text": true
    },
    {
-    "outlet": "Wired",
-    "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-    "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-    "published": "2026-12-02 11:00",
-    "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-    "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg",
-    "id": "83fd611255",
-    "has_text": true
-   },
-   {
     "outlet": "The Guardian",
     "title": "China proposes ‘emotions kill switch’ for robot companions",
     "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
@@ -1162,6 +1150,16 @@
     "id": "af0c30c52b",
     "has_text": false,
     "group": "g8"
+   },
+   {
+    "outlet": "TechCrunch",
+    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "published": "2026-12-02 13:01",
+    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800",
+    "id": "a05883d786",
+    "has_text": true
    }
   ],
   "health": [
@@ -1366,7 +1364,8 @@
     "summary": "GLP-1 approved for metabolic dysfunction-associated steatohepatitis (MASH) and could be used to treat 60,000 patients a year More than 60,000 patients a year in England with serious fatty liver disease could be treated with Wegovy on the N…",
     "image": "https://i.guim.co.uk/img/media/34549bbc0037bc5a361d3d4409b5702b36f47254/0_73_4261_3410/master/4261.jpg?width=700&quality=85&auto=format&fit=max&s=027b5f6e4abeb2252fc03b5630ffc27b",
     "id": "0add2dd9ec",
-    "has_text": true
+    "has_text": true,
+    "group": "g19"
    },
    {
     "outlet": "BBC",
@@ -1620,7 +1619,8 @@
     "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
     "id": "c87da565e9",
-    "has_text": true
+    "has_text": true,
+    "group": "g20"
    },
    {
     "outlet": "The Guardian",
@@ -1631,7 +1631,7 @@
     "image": "https://i.guim.co.uk/img/media/193f67e09587fb36613a463388bfb47651039286/3676_350_1702_1363/master/1702.jpg?width=700&quality=85&auto=format&fit=max&s=9542b5a5c4ba3fc2f62ff1e32b000c3a",
     "id": "f509ceb462",
     "has_text": true,
-    "group": "g19"
+    "group": "g21"
    },
    {
     "outlet": "Science News",
@@ -1642,7 +1642,7 @@
     "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120326_JB_wallabies_main.jpg?w=800",
     "id": "80e0ec30b4",
     "has_text": true,
-    "group": "g20"
+    "group": "g22"
    },
    {
     "outlet": "New Scientist",
@@ -1653,7 +1653,7 @@
     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322760987.jpg",
     "id": "38eb6486f7",
     "has_text": true,
-    "group": "g20"
+    "group": "g22"
    },
    {
     "outlet": "Quanta",
@@ -1684,7 +1684,7 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6af1/live/ef866250-ef80-11f1-b7f6-5b8b6009a638.jpg",
     "id": "cc3a450c55",
     "has_text": true,
-    "group": "g19"
+    "group": "g21"
    },
    {
     "outlet": "The Guardian",
@@ -1948,7 +1948,8 @@
     "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b40a/live/03303640-ef41-11f1-99b6-a35a62fa4264.jpg",
     "id": "ed481249cd",
-    "has_text": true
+    "has_text": true,
+    "group": "g23"
    },
    {
     "outlet": "New Scientist",
@@ -2018,7 +2019,8 @@
     "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
     "id": "0e6c4eafa4",
-    "has_text": true
+    "has_text": true,
+    "group": "g23"
    },
    {
     "outlet": "BBC",
@@ -2101,7 +2103,7 @@
     "image": "https://i.guim.co.uk/img/media/193f67e09587fb36613a463388bfb47651039286/3676_350_1702_1363/master/1702.jpg?width=700&quality=85&auto=format&fit=max&s=9542b5a5c4ba3fc2f62ff1e32b000c3a",
     "id": "f509ceb462",
     "has_text": true,
-    "group": "g19"
+    "group": "g21"
    },
    {
     "outlet": "JPL",
@@ -2192,7 +2194,7 @@
     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg?w=2048",
     "id": "020c00ccc4",
     "has_text": false,
-    "group": "g21"
+    "group": "g24"
    },
    {
     "outlet": "Space.com",
@@ -2223,7 +2225,7 @@
     "image": "https://cdn.mos.cms.futurecdn.net/bsTnAxrhm7pR7YfAeBDAXo-1920-80.jpg",
     "id": "f8358eac79",
     "has_text": true,
-    "group": "g22"
+    "group": "g25"
    },
    {
     "outlet": "NASA",
@@ -2244,7 +2246,7 @@
     "image": "https://cdn.mos.cms.futurecdn.net/N23nDJ8akSKqWQhhfiGpnR-1920-80.png",
     "id": "fa68b0afbd",
     "has_text": true,
-    "group": "g21"
+    "group": "g24"
    },
    {
     "outlet": "NASA",
@@ -2365,28 +2367,19 @@
     "image": "https://cdn.mos.cms.futurecdn.net/oSCmejQ37ro76pjvJtz8uB-1920-80.jpg",
     "id": "73242c7718",
     "has_text": true
-   },
-   {
-    "outlet": "Space.com",
-    "title": "China just tested a mysterious satellite-smashing weapon in Earth orbit: report",
-    "link": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
-    "published": "2026-12-02 11:00",
-    "summary": "China tried out a new space weapon in October, according to a media report. The test took place in low Earth orbit (LEO), the news agency Reuters announced Tuesday (Dec. 1) in an exclusive report based on information from four sources, all…",
-    "image": "https://cdn.mos.cms.futurecdn.net/CdtTWPskfgJgYxsUgLnfKT-1920-80.jpg",
-    "id": "e904e8953b",
-    "has_text": true
    }
   ],
   "politics": [
    {
     "outlet": "BBC",
-    "title": "Carney abandons 2030 climate target as his major projects bill advances",
-    "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-04 01:41",
-    "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-    "id": "c87da565e9",
-    "has_text": true
+    "title": "Number of billionaires hits record high, banking giant says",
+    "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04 01:51",
+    "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg",
+    "id": "79520cdcc4",
+    "has_text": true,
+    "group": "g26"
    },
    {
     "outlet": "BBC Русская служба",
@@ -2401,34 +2394,34 @@
    },
    {
     "outlet": "The Guardian",
-    "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-    "published": "2026-12-04 01:01",
-    "summary": "This live blog is now closed. Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly si…",
-    "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b40228a378f70c33ad19c7fdc303c777",
-    "id": "246aacf45f",
+    "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+    "link": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+    "published": "2026-12-04 03:04",
+    "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Drop…",
+    "image": "https://i.guim.co.uk/img/media/fe8e90921e63cd5b1b1a0c56014f33b0aebdf808/100_0_2801_2242/master/2801.jpg?width=700&quality=85&auto=format&fit=max&s=8e398d20d8ba6482ce2877c5a519b769",
+    "id": "cebb1307f8",
     "has_text": true,
-    "roundup": true
+    "group": "g27"
    },
    {
     "outlet": "DW",
-    "title": "Norway: Nobel Peace Prize chair set to be replaced",
-    "link": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-04 01:18",
-    "summary": "A rare shake-up on the Nobel Peace Prize committee has drawn scrutiny just days before the award ceremony in Oslo. Donald Trump, who says he deserves the award, said the move shows the prize is \"politically controlled.\"",
-    "image": "https://static.dw.com/image/79611611_6.jpg",
-    "id": "50e6406e84",
+    "title": "Guatemala unveils discovery of rare intact Maya royal tombs",
+    "link": "https://www.dw.com/en/guatemala-unveils-discovery-of-rare-intact-maya-royal-tombs/a-80137286?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-04 03:32",
+    "summary": "Two Maya royal tombs have been found intact beneath an ancient palace in Guatemala. The discovery offers a rare glimpse into the lives of rulers in a city that archeologists had known little about until now.",
+    "image": "https://static.dw.com/image/80137044_6.jpg",
+    "id": "3461bdb621",
     "has_text": true,
-    "group": "g23"
+    "group": "g11"
    },
    {
     "outlet": "DW на русском",
-    "title": "МИД и Минобороны ФРГ: Досматривать \"теневой флот\" РФ можно без мандата",
-    "link": "https://www.dw.com/ru/мид-и-минобороны-фрг-досматривать-теневой-флот-рф-можно-без-мандата/a-80137005?maca=rus-rss-ru-all-1126-rdf",
-    "published": "2026-12-04 00:54",
-    "summary": "Главы МИД и Минобороны ФРГ Писториус и Вадефуль говорят, что мандат бундестага для досмотра судов \"теневого флота\" РФ в немецких территориальных водах не нужен. Ведомство канцлера разделяет эту позицию, а МВД нет.",
-    "image": "https://static.dw.com/image/71270253_6.jpg",
-    "id": "f3ef0a8381",
+    "title": "Уиткофф и Кушнер провели переговоры с представителями \"евротройки\"",
+    "link": "https://www.dw.com/ru/уиткофф-и-кушнер-провели-переговоры-с-представителями-евротройки/a-80137127?maca=rus-rss-ru-all-1126-rdf",
+    "published": "2026-12-04 03:07",
+    "summary": "Советники по нацбезопасности ФРГ, Великобритании и Франции обсудили прекращение войны в Украине со спецпосланниками президента США Уиткоффом и Кушнером. 4 декабря запланированы переговоры с главой Госдепа Рубио.",
+    "image": "https://static.dw.com/image/79997100_6.jpg",
+    "id": "31bd1e56f2",
     "has_text": true
    },
    {
@@ -2443,23 +2436,24 @@
    },
    {
     "outlet": "Euronews",
-    "title": "Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens",
-    "link": "https://www.euronews.com/video/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens",
-    "published": "2026-12-03 23:13",
-    "summary": "Heavy rain, strong winds and flooding and flooding have damaged or inundated more than 2,800 shelters in Gaza. The United Nations is urging Israel to allow the immediate entry of emergency supplies and equipment.",
-    "image": "https://images.euronews.com/articles/stories/10/01/98/18/1200x675_cmsv2_c64d4e29-b8be-5554-bb2b-4cd372fc0b8a-10019818.jpg",
-    "id": "6ad5b805d6",
+    "title": "Meloni to von der Leyen: EU 2028-2034 budget must be more balanced",
+    "link": "https://www.euronews.com/2026/12/04/meloni-to-von-der-leyen-eu-2028-2034-budget-must-be-more-balanced",
+    "published": "2026-12-04 04:04",
+    "summary": "Von der Leyen is meeting the leaders of the main EU countries ahead of the European Council summit on 17 and 18 December, trying to narrow differences between the 27 member states.",
+    "image": "https://images.euronews.com/articles/stories/10/01/92/55/1200x675_cmsv2_3ceb3a92-db48-55f0-9865-a30ce6df3fba-10019255.jpg",
+    "id": "ea71bfb15b",
     "has_text": true
    },
    {
     "outlet": "France 24",
-    "title": "Houthi rebels strike central Riyadh for first time in years-long war",
-    "link": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-    "published": "2026-12-03 22:39",
-    "summary": "Saudi Arabia said Thursday that Houthi rebels targeted Riyadh with a missile, with falling debris striking an office tower in the city centre and injuring four people. The incident marks the first reported strike to hit central Riyadh in t…",
-    "image": "https://s.france24.com/media/display/1f200992-ef01-11f1-add5-39135063a4e7/w:1024/p:16x9/d6f6a59a159977fdd0699333b5f6d83d6006e4ad.jpg",
-    "id": "4abdbd5321",
-    "has_text": true
+    "title": "Venezuela opposition figure González Urrutia returns home from exile",
+    "link": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+    "published": "2026-12-04 03:49",
+    "summary": "Former Venezuelan presidential candidate Edmundo González Urrutia returned home on Thursday after two years in exile, receiving a hero's welcome from supporters who see him as the rightful winner of the 2024 election. His return comes as t…",
+    "image": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1024/p:16x9/AP25029696674356.jpg",
+    "id": "2643a66f87",
+    "has_text": true,
+    "group": "g4"
    },
    {
     "outlet": "RFI на русском",
@@ -2469,6 +2463,203 @@
     "summary": "Президент Эмманюэль Макрон официально объявил о признании Францией Государства Палестина 22 сентября 2025 года, выступая на 80-й сессии Генеральной Ассамблеи ООН в Нью-Йорке.",
     "image": "https://s.rfi.fr/media/display/79658e54-e67d-11f1-bc28-13439ca2fe89/w:1024/p:16x9/AP26321367768117.jpg",
     "id": "4dbb301016",
+    "has_text": true
+   },
+   {
+    "outlet": "NYT",
+    "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+    "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+    "published": "2026-12-04 02:36",
+    "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+    "image": "https://static01.nyt.com/images/2026/01/02/multimedia/03int-venezuela-gonzalez-1/02int-veenzuela-1-gmjv-mediumSquareAt3X.jpg",
+    "id": "8a7f8ac5a0",
+    "has_text": false,
+    "group": "g4"
+   },
+   {
+    "outlet": "ABC Australia",
+    "title": "Ex-South Africa captain calls Warner 'one of the worst blokes in cricket'",
+    "link": "https://www.abc.net.au/news/2026-12-04/south-africa-cricket-greats-critical-of-australia-sandpaper-saga/107461736",
+    "published": "2026-12-04 02:19",
+    "summary": "Four South African cricketing greats have had their say on the sandpaper saga that has again plagued Australian cricket, with former captain Graeme Smith calling David Warner \"one of the worst blokes in cricket\".",
+    "image": "https://live-production.wcms.abc-cdn.net.au/6c643ea3e852cb97ba3f9aba0b369afb?impolicy=wcms_watermark_news&cropH=2389&cropW=4247&xPos=0&yPos=221&width=862&height=485&imformat=generic",
+    "id": "7d2f8b1162",
+    "has_text": true
+   },
+   {
+    "outlet": "CBC",
+    "title": "'We've been destroyed': Family in Gaza mourns boy's drowning after heavy rains and flooding",
+    "link": "https://www.cbc.ca/news/world/winter-gaza-boy-dies-drowning-9.7446901?cmp=rss",
+    "published": "2026-12-03 22:24",
+    "summary": "A six-year-old boy who was playing near an agricultural pond in the southern Gaza Strip drowned after heavy rains and flooding hit the enclave.",
+    "image": "https://i.cbc.ca/ais/e8229e0f-77f0-4578-8c44-8f63985fb230,1796334727312/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
+    "id": "3e97532fb9",
+    "has_text": true
+   },
+   {
+    "outlet": "Al Jazeera",
+    "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+    "link": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
+    "published": "2026-12-04 03:50",
+    "summary": "Heatwave comes as Australia braces for a severe El Nino this summer, raising fears of a challenging bushfire season.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-03T002339Z_410282052_RC2ZZOA1WXPW_RTRMADP_3_AUSTRALIA-WEATHER-1796352451.jpg?resize=1920%2C1440",
+    "id": "cc73845f24",
+    "has_text": true
+   },
+   {
+    "outlet": "The Hindu",
+    "title": "U.K. police launch murder probe after Indian woman's body found buried in park",
+    "link": "https://www.thehindu.com/news/international/uk-police-launch-murder-probe-after-indian-womans-body-found-buried-in-park/article71775714.ece",
+    "published": "2026-12-04 03:22",
+    "summary": "The victim arrived in London from Gujarat in June and is believed to have died sometime in September",
+    "image": "https://th-i.thgim.com/public/incoming/vbp8a/article71775737.ece/alternates/LANDSCAPE_1200/2026-11-08T095609Z_1677167270_RC2KJOAK21G6_RTRMADP_3_REMEMBRANCE-DAY-BRITAIN.JPG",
+    "id": "2a897c6811",
+    "has_text": true
+   },
+   {
+    "outlet": "SCMP",
+    "title": "Ex-husband, two former in-laws found guilty of murdering Abby Choi",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
+    "published": "2026-12-04 04:04",
+    "summary": "Hong Kong socialite Abby Choi Tin-fung’s ex-husband and two former in-laws face life in prison after a jury convicted them of murder. With Choi’s father and partner present in the High Court, an eight-member jury returned the unanimous ver…",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/508210b2-2561-48c8-af50-de5958f9a702_679178b4.jpg?itok=yP8BnMPv&v=1796357053",
+    "id": "89d19a8601",
+    "has_text": false
+   },
+   {
+    "outlet": "Japan Times",
+    "title": "Dairy farmers in Hokkaido forced to cut production as milk surplus builds",
+    "link": "https://www.japantimes.co.jp/news/2026/12/04/japan/society/hokkaido-milk-surplus/",
+    "published": "2026-12-04 03:50",
+    "summary": "A cooler-than-usual summer this year made conditions more comfortable for cows, resulting in more milk than anticipated.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577511.jpg",
+    "id": "2d1f6aa5ae",
+    "has_text": true
+   },
+   {
+    "outlet": "Meduza",
+    "title": "Задержанного корреспондента Первого канала собираются выдворить из США. Его посчитали «нелегальным мигрантом с криминальным прошлым»",
+    "link": "https://meduza.io/news/2026/12/04/zaderzhannogo-korrespondenta-pervogo-kanala-sobirayutsya-vydvorit-iz-ssha-ego-poschitali-nelegalnym-migrantom-s-kriminalnym-proshlym",
+    "published": "2026-12-03 21:02",
+    "summary": "В отношении задержанного корреспондента российского Первого канала Михаила Акинченко рассматривают дело о выдворении из США, сообщили «Русской службе Би-би-си» в Министерстве внутренней безопасности Соединенных Штатов (DHS).",
+    "image": "https://meduza.io/imgly/share/1796331760/news/2026/12/04/zaderzhannogo-korrespondenta-pervogo-kanala-sobirayutsya-vydvorit-iz-ssha-ego-poschitali-nelegalnym-migrantom-s-kriminalnym-proshlym",
+    "id": "2af91b3efd",
+    "has_text": true,
+    "group": "g10"
+   },
+   {
+    "outlet": "Новая газета Европа",
+    "title": "Минобороны РФ обвинило Европу в намерении взять в блокаду и аннексировать Калининград",
+    "link": "https://novayagazeta.eu/articles/2026/12/03/minoborony-rf-obvinilo-evropu-v-namerenii-vziat-v-blokadu-i-anneksirovat-kaliningrad-news",
+    "published": "2026-12-03 17:38",
+    "summary": "Минобороны РФ прокомментировало публикацию неподтвержденной стенограммы якобы разговора Энди Бернема и Эмманюэля Макрона, в которой говорилось о необходимости «утраты» Россией Калининградской области. Версия Минобороны РФ. В ведомстве заяв…",
+    "image": "https://static.s3.novayagazeta.eu/static/previews/2026/12/03/minoborony-rf-obvinilo-evropu-v-namerenii-vziat-v-blokadu-i-anneksirovat-kaliningrad-news.4f56bb58.png",
+    "id": "23bf668713",
+    "has_text": true,
+    "group": "g5"
+   },
+   {
+    "outlet": "The Moscow Times",
+    "title": "Zhanna Agalakova Quit Russian State TV Over the Invasion of Ukraine. Now She’s Telling Her Story.",
+    "link": "https://www.themoscowtimes.com/2026/12/03/zhanna-agalakova-quit-russian-state-tv-over-the-invasion-of-ukraine-now-she-s-a812448",
+    "published": "2026-12-03 17:32",
+    "summary": "In her debut documentary, Agalakova retraces trips across Russia with her husband and teenage daughter and reckons with her own role in Kremlin propaganda.",
+    "image": "https://static.themoscowtimes.com/image/article_1360/8d/a-little-gray-wolf-will-come-still-8-copy.jpg",
+    "id": "8a08f49749",
+    "has_text": true
+   },
+   {
+    "outlet": "BBC",
+    "title": "Carney abandons 2030 climate target as his major projects bill advances",
+    "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04 01:41",
+    "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+    "id": "c87da565e9",
+    "has_text": true,
+    "group": "g20"
+   },
+   {
+    "outlet": "BBC Русская служба",
+    "title": "Главная загадка Агаты Кристи. Ровно 100 лет назад писательница ушла из дома — никто до сих пор точно не знает, почему",
+    "link": "https://www.bbc.com/russian/articles/ck4gn0ry39emo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03 19:17",
+    "summary": "Ровно 100 лет назад произошла история, вполне достойная любого из детективных романов Агаты Кристи. Но только главной героиней этого приключения стала она сама: писательница внезапно исчезла, после чего ее начали искать всей страной, а о с…",
+    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e0cc/live/6fa96490-ee51-11f1-b874-cd6f22e3a956.jpg",
+    "id": "bd8f452856",
+    "has_text": true,
+    "group": "g17"
+   },
+   {
+    "outlet": "The Guardian",
+    "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+    "published": "2026-12-04 02:14",
+    "summary": "Birdsville temperature over 43C as parts of coastal NSW register eight to 12 degrees above December average Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email , free app or daily news podcast The temperature…",
+    "image": "https://i.guim.co.uk/img/media/b6c40aeb1cdb98ed7e5dcb8432ad40874a1503f2/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=9c98dd4d30901a5490bb22f78934a5f6",
+    "id": "b25614bbe8",
+    "has_text": true
+   },
+   {
+    "outlet": "DW",
+    "title": "Norway: Nobel Peace Prize chair set to be replaced",
+    "link": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-04 01:18",
+    "summary": "A rare shake-up on the Nobel Peace Prize committee has drawn scrutiny just days before the award ceremony in Oslo. Donald Trump, who says he deserves the award, said the move shows the prize is \"politically controlled.\"",
+    "image": "https://static.dw.com/image/79611611_6.jpg",
+    "id": "50e6406e84",
+    "has_text": true,
+    "group": "g28"
+   },
+   {
+    "outlet": "DW на русском",
+    "title": "Рубио сомневается в готовности России к мирным переговорам по Украине",
+    "link": "https://www.dw.com/ru/рубио-сомневается-в-готовности-россии-к-мирным-переговорам-по-украине/a-80137105?maca=rus-rss-ru-all-1126-rdf",
+    "published": "2026-12-04 01:56",
+    "summary": "Россия несерьезно относится к переговорам о мире в Украине, заявил госсекретарь США Рубио на закрытой встрече с главами МИД стран НАТО. Он также призвал союзников по альянсу усилить поддержку Киева.",
+    "image": "https://static.dw.com/image/80116495_6.jpg",
+    "id": "4101d50c30",
+    "has_text": true,
+    "group": "g29"
+   },
+   {
+    "outlet": "NPR",
+    "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+    "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+    "published": "2026-12-03 14:26",
+    "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7688x5125+0+0/resize/7688x5125!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F83%2F3f4f13ff4bc0bc0e75c4c41eb23f%2Fap26337441754642.jpg",
+    "id": "9a477b28c6",
+    "has_text": true
+   },
+   {
+    "outlet": "Euronews",
+    "title": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow",
+    "link": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos",
+    "published": "2026-12-04 03:49",
+    "summary": "Despite successive rounds of Western sanctions, Russia's shadow fleet still transports around two-thirds of the country's oil exports by sea. An international conference in Paris this Friday will seek ways to disrupt the trade and reduce M…",
+    "image": "https://images.euronews.com/articles/stories/10/01/98/31/1200x675_cmsv2_c1c621b6-aa01-511a-816d-63337574487c-10019831.jpg",
+    "id": "bdb2352c3e",
+    "has_text": true
+   },
+   {
+    "outlet": "France 24",
+    "title": "Paraguay begins second round of refund payments after banking scandal",
+    "link": "https://www.france24.com/en/americas/20261204-paraguay-begins-second-round-of-refund-payments-after-banking-scandal",
+    "published": "2026-12-04 02:13",
+    "summary": "Paraguay's Central Bank will launch a second round of refunds on Friday for customers affected by the collapse of Ueno Bank, with up to $40,000 per depositor to be reimbursed. The bank's failure triggered a major financial scandal, leading…",
+    "image": "https://s.france24.com/media/display/ebe791e8-ef83-11f1-a6bd-bb901a9e300d/w:1024/p:16x9/AP26313615634204.jpg",
+    "id": "99de89a02e",
+    "has_text": true
+   },
+   {
+    "outlet": "RFI на русском",
+    "title": "«Вернуть им имена и лица». В Париже объявили о создании международной коалиции для освобождения украинских гражданских заложников",
+    "link": "https://www.rfi.fr/ru/%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0/20261203-%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D1%8C-%D0%B8%D0%BC-%D0%B8%D0%BC%D0%B5%D0%BD%D0%B0-%D0%B8-%D0%BB%D0%B8%D1%86%D0%B0-%D0%B2-%D0%BF%D0%B0%D1%80%D0%B8%D0%B6%D0%B5-%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%B8%D0%BB%D0%B8-%D0%BE-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D0%BA%D0%BE%D0%B0%D0%BB%D0%B8%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D1%85-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D1%85-%D0%B7%D0%B0%D0%BB%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2",
+    "published": "2026-12-03 16:58",
+    "summary": "В среду, 2 декабря, в парижском Коллеже бернардинцев (Collège des Bernardins) состоялся вечер солидарности с украинскими гражданскими узниками. Родственники похищенных украинцев, бывшие заключенные российских тюрем, правозащитники, врачи,…",
+    "image": "https://s.rfi.fr/media/display/dbf628c0-ef34-11f1-b865-39135063a4e7/w:1024/p:16x9/Larysa-Shevandina.png",
+    "id": "1a3fa657bb",
     "has_text": true
    },
    {
@@ -2493,252 +2684,53 @@
    },
    {
     "outlet": "CBC",
-    "title": "'We've been destroyed': Family in Gaza mourns boy's drowning after heavy rains and flooding",
-    "link": "https://www.cbc.ca/news/world/winter-gaza-boy-dies-drowning-9.7446901?cmp=rss",
-    "published": "2026-12-03 22:24",
-    "summary": "A six-year-old boy who was playing near an agricultural pond in the southern Gaza Strip drowned after heavy rains and flooding hit the enclave.",
-    "image": "https://i.cbc.ca/ais/e8229e0f-77f0-4578-8c44-8f63985fb230,1796334727312/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
-    "id": "3e97532fb9",
-    "has_text": true
-   },
-   {
-    "outlet": "Al Jazeera",
-    "title": "Salvadorans join Haitian forces to retake strategic sites from gangs",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs?traffic_source=rss",
-    "published": "2026-12-04 01:47",
-    "summary": "Haitian and El Salvadoran troops have retaken key sites in a gang-controlled area near Port-au-Prince.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796348805.jpg?resize=1920%2C1077&quality=80",
-    "id": "0b9419c4b6",
-    "has_text": false,
-    "group": "g24"
-   },
-   {
-    "outlet": "The Hindu",
-    "title": "Should lower interest rates: Trump after Fed Chair Warsh spoke to him about strong U.S. economy",
-    "link": "https://www.thehindu.com/news/international/should-lower-interest-rates-trump-after-fed-chairwarsh-spoke-to-him-about-strong-us-economy/article71774801.ece",
-    "published": "2026-12-03 23:12",
-    "summary": "The number of Americans filing new claims for unemployment benefits fell last week to the lowest level in 57-1/2 years, the Labor ‌Department said, underscoring the labour market’s ​continued resilience.",
-    "image": "https://th-i.thgim.com/public/incoming/ciqrhh/article71774802.ece/alternates/LANDSCAPE_1200/Trump_19577.jpg",
-    "id": "69a96a51b2",
-    "has_text": true
-   },
-   {
-    "outlet": "SCMP",
-    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
-    "link": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
-    "published": "2026-12-04 02:00",
-    "summary": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry compli…",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
-    "id": "3d01fdb19e",
-    "has_text": true
-   },
-   {
-    "outlet": "Japan Times",
-    "title": "Russia expands its rival satellite network to Musk’s Starlink with an eye on Ukraine",
-    "link": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-starlink-rival/",
-    "published": "2026-12-04 01:51",
-    "summary": "President Vladimir Putin said Russia is only beginning to roll out its own answer to Elon Musk's Starlink satellite internet system.",
-    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577493.jpg",
-    "id": "8d983c0813",
-    "has_text": true,
-    "group": "g3"
-   },
-   {
-    "outlet": "Meduza",
-    "title": "Задержанного корреспондента Первого канала собираются выдворить из США. Его посчитали «нелегальным мигрантом с криминальным прошлым»",
-    "link": "https://meduza.io/news/2026/12/04/zaderzhannogo-korrespondenta-pervogo-kanala-sobirayutsya-vydvorit-iz-ssha-ego-poschitali-nelegalnym-migrantom-s-kriminalnym-proshlym",
-    "published": "2026-12-03 21:02",
-    "summary": "В отношении задержанного корреспондента российского Первого канала Михаила Акинченко рассматривают дело о выдворении из США, сообщили «Русской службе Би-би-си» в Министерстве внутренней безопасности Соединенных Штатов (DHS).",
-    "image": "https://meduza.io/imgly/share/1796331760/news/2026/12/04/zaderzhannogo-korrespondenta-pervogo-kanala-sobirayutsya-vydvorit-iz-ssha-ego-poschitali-nelegalnym-migrantom-s-kriminalnym-proshlym",
-    "id": "2af91b3efd",
-    "has_text": true,
-    "group": "g10"
-   },
-   {
-    "outlet": "Новая газета Европа",
-    "title": "Минобороны РФ обвинило Европу в намерении взять в блокаду и аннексировать Калининград",
-    "link": "https://novayagazeta.eu/articles/2026/12/03/minoborony-rf-obvinilo-evropu-v-namerenii-vziat-v-blokadu-i-anneksirovat-kaliningrad-news",
-    "published": "2026-12-03 17:38",
-    "summary": "Минобороны РФ прокомментировало публикацию неподтвержденной стенограммы якобы разговора Энди Бернема и Эмманюэля Макрона, в которой говорилось о необходимости «утраты» Россией Калининградской области. Версия Минобороны РФ. В ведомстве заяв…",
-    "image": "https://static.s3.novayagazeta.eu/static/previews/2026/12/03/minoborony-rf-obvinilo-evropu-v-namerenii-vziat-v-blokadu-i-anneksirovat-kaliningrad-news.4f56bb58.png",
-    "id": "23bf668713",
-    "has_text": true,
-    "group": "g4"
-   },
-   {
-    "outlet": "The Moscow Times",
-    "title": "Zhanna Agalakova Quit Russian State TV Over the Invasion of Ukraine. Now She’s Telling Her Story.",
-    "link": "https://www.themoscowtimes.com/2026/12/03/zhanna-agalakova-quit-russian-state-tv-over-the-invasion-of-ukraine-now-she-s-a812448",
-    "published": "2026-12-03 17:32",
-    "summary": "In her debut documentary, Agalakova retraces trips across Russia with her husband and teenage daughter and reckons with her own role in Kremlin propaganda.",
-    "image": "https://static.themoscowtimes.com/image/article_1360/8d/a-little-gray-wolf-will-come-still-8-copy.jpg",
-    "id": "8a08f49749",
-    "has_text": true
-   },
-   {
-    "outlet": "BBC",
-    "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-    "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-04 00:22",
-    "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
-    "id": "eb6382d0cc",
-    "has_text": true,
-    "group": "g26"
-   },
-   {
-    "outlet": "BBC Русская служба",
-    "title": "Главная загадка Агаты Кристи. Ровно 100 лет назад писательница ушла из дома — никто до сих пор точно не знает, почему",
-    "link": "https://www.bbc.com/russian/articles/ck4gn0ry39emo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-03 19:17",
-    "summary": "Ровно 100 лет назад произошла история, вполне достойная любого из детективных романов Агаты Кристи. Но только главной героиней этого приключения стала она сама: писательница внезапно исчезла, после чего ее начали искать всей страной, а о с…",
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e0cc/live/6fa96490-ee51-11f1-b874-cd6f22e3a956.jpg",
-    "id": "bd8f452856",
-    "has_text": true,
-    "group": "g17"
-   },
-   {
-    "outlet": "The Guardian",
-    "title": "More than 260 animals die at ranch in southern California amid flood waters",
-    "link": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
-    "published": "2026-12-04 00:52",
-    "summary": "Grand Topham Ranch in Camarillo, which housed pigs, horses, geese and chickens, got 5in of rain in one day More than 260 animals died at a ranch in southern California this week when parts of the region were deluged by a winter storm, Vent…",
-    "image": "https://i.guim.co.uk/img/media/b428550c5a0985f2cb7dff5755b76f775b434fa5/334_0_3331_2666/master/3331.jpg?width=700&quality=85&auto=format&fit=max&s=501e9866f07ad808dc0e864f78056465",
-    "id": "23d9fe559d",
-    "has_text": true
-   },
-   {
-    "outlet": "DW",
-    "title": "Billionaire numbers and wealth on rise, Swiss bank finds",
-    "link": "https://www.dw.com/en/billionaire-numbers-and-wealth-on-rise-swiss-bank-finds/a-80136557?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-03 20:28",
-    "summary": "More than 3,000 billionaires have been recorded for the first time ever, a report found. They hold nearly $20 trillion in wealth, and global financial inequality is growing.",
-    "image": "https://static.dw.com/image/80029368_6.jpg",
-    "id": "ca5a7835fc",
-    "has_text": true
-   },
-   {
-    "outlet": "DW на русском",
-    "title": "Глава МВД Эстонии назвал условие для открытия границы с Россией",
-    "link": "https://www.dw.com/ru/глава-мвд-эстонии-назвал-условие-для-открытия-границы-с-россией/a-80136910?maca=rus-rss-ru-all-1126-rdf",
-    "published": "2026-12-03 22:59",
-    "summary": "Эстония может снова открыть границу с Россией лишь в случае \"общего улучшения ситуации в сфере безопасности\", заявил DW глава МВД страны Таро. По его словам, сейчас число организованных РФ атак в Европе растет.",
-    "image": "https://static.dw.com/image/80135815_6.jpg",
-    "id": "2e19193a61",
-    "has_text": true
-   },
-   {
-    "outlet": "NPR",
-    "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-    "published": "2026-12-03 14:26",
-    "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7688x5125+0+0/resize/7688x5125!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F83%2F3f4f13ff4bc0bc0e75c4c41eb23f%2Fap26337441754642.jpg",
-    "id": "9a477b28c6",
-    "has_text": true
-   },
-   {
-    "outlet": "Euronews",
-    "title": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
-    "link": "https://www.euronews.com/video/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
-    "published": "2026-12-03 21:44",
-    "summary": "Nvidia chief executive Jensen Huang acknowledges a sexual relationship with a senior employee during a tense US Senate hearing in Washington.",
-    "image": "https://images.euronews.com/articles/stories/10/01/98/04/1200x675_cmsv2_21193e7e-df50-50d3-bdda-159976a5ca02-10019804.jpg",
-    "id": "d064ebeb40",
-    "has_text": true,
-    "group": "g1"
-   },
-   {
-    "outlet": "France 24",
-    "title": "Brigitte Macron's brother Jean-Michel Trogneux's death reignites false claims",
-    "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261203-brigitte-macron-s-brother-jean-michel-trogneux-s-death-reignites-false-claims",
-    "published": "2026-12-03 21:51",
-    "summary": "The death this week of Brigitte Macron’s brother, Jean-Michel Trogneux, has reignited a debunked but stubborn and transphobic conspiracy theory online, that Brigitte herself was actually born Jean-Michel. Internet users accuse the Macrons,…",
-    "image": "https://s.france24.com/media/display/1d69e30a-ef62-11f1-957f-3d6b480227b1/w:1024/p:16x9/Anglais-2026-12-03T21-21-16-625Z.jpg",
-    "id": "af368bfdfc",
-    "has_text": true
-   },
-   {
-    "outlet": "RFI на русском",
-    "title": "«Вернуть им имена и лица». В Париже объявили о создании международной коалиции для освобождения украинских гражданских заложников",
-    "link": "https://www.rfi.fr/ru/%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0/20261203-%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D1%8C-%D0%B8%D0%BC-%D0%B8%D0%BC%D0%B5%D0%BD%D0%B0-%D0%B8-%D0%BB%D0%B8%D1%86%D0%B0-%D0%B2-%D0%BF%D0%B0%D1%80%D0%B8%D0%B6%D0%B5-%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%B8%D0%BB%D0%B8-%D0%BE-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B8-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D0%BA%D0%BE%D0%B0%D0%BB%D0%B8%D1%86%D0%B8%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%BE%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D1%85-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D1%85-%D0%B7%D0%B0%D0%BB%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2",
-    "published": "2026-12-03 16:58",
-    "summary": "В среду, 2 декабря, в парижском Коллеже бернардинцев (Collège des Bernardins) состоялся вечер солидарности с украинскими гражданскими узниками. Родственники похищенных украинцев, бывшие заключенные российских тюрем, правозащитники, врачи,…",
-    "image": "https://s.rfi.fr/media/display/dbf628c0-ef34-11f1-b865-39135063a4e7/w:1024/p:16x9/Larysa-Shevandina.png",
-    "id": "1a3fa657bb",
-    "has_text": true
-   },
-   {
-    "outlet": "NYT",
-    "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
-    "link": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-    "published": "2026-12-03 21:57",
-    "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
-    "image": "https://static01.nyt.com/images/2026/09/22/multimedia/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt-mediumSquareAt3X-v3.jpg",
-    "id": "34bce8eaf9",
-    "has_text": false
-   },
-   {
-    "outlet": "ABC Australia",
-    "title": "Warner snubbed from IPL auction list, Beardman fetches max base price",
-    "link": "https://www.abc.net.au/news/2026-12-04/cricket-warner-snubbed-ipl-auction-shortlist-beardman-max-price/107461148",
-    "published": "2026-12-04 00:41",
-    "summary": "David Warner is left off the IPL's list of 282 players ahead of the December 16 auction, putting his future in the competition in jeopardy.",
-    "image": "https://live-production.wcms.abc-cdn.net.au/44e825c0c4cc480082c83cebcbca23c2?impolicy=wcms_watermark_news&cropH=1991&cropW=3539&xPos=0&yPos=137&width=862&height=485&imformat=generic",
-    "id": "ff00500975",
-    "has_text": true
-   },
-   {
-    "outlet": "CBC",
     "title": "Vatican panel report says some child sex abuse victims have felt gaslighted by Catholic orders, dioceses",
     "link": "https://www.cbc.ca/news/world/vatican-pontifical-commission-abuse-3rd-report-9.7446641?cmp=rss",
     "published": "2026-12-03 19:05",
     "summary": "The Vatican's child protection commission on Thursday sharply criticized the Catholic Church's efforts to help survivors of sexual abuse by clergy, saying in an internal review that victims often report feeling manipulated by bishops.",
     "image": "https://i.cbc.ca/ais/a7a86e34-bc40-4381-b59d-8a22f5a27dbd,1796320886640/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C74%2C5212%2C2931%29%3B",
     "id": "9567ff0027",
-    "has_text": true,
-    "group": "g5"
+    "has_text": true
    },
    {
     "outlet": "Al Jazeera",
-    "title": "Trump issues 63 pardons and commutations, White House says",
-    "link": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
-    "published": "2026-12-04 01:22",
-    "summary": "The Republican leader has issued the highest number of pardons since President Bill Clinton during his second term.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b11f3a05e4c6-1796338592.jpg?resize=1920%2C1440",
-    "id": "8633233d80",
+    "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
+    "link": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+    "published": "2026-12-04 03:27",
+    "summary": "Journalist Mikhail Akinchenko, who works for sanctioned TV network Channel One, has been taken into custody by ICE.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b122baa-1796352938.jpg?resize=1920%2C1440",
+    "id": "58d453417c",
     "has_text": true
    },
    {
     "outlet": "The Hindu",
-    "title": "Bangladesh urges India to begin talks on Ganga Water Treaty",
-    "link": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
-    "published": "2026-12-03 21:52",
-    "summary": "Dhaka had sent three letters seeking talks without receiving a reply, Bangladesh's Water Resources Minister recently said",
-    "image": "https://th-i.thgim.com/public/incoming/gfhjwd/article71774784.ece/alternates/LANDSCAPE_1200/iStock-1435404243.jpg",
-    "id": "4ac882cc2d",
+    "title": "Clock ticking, U.S. senators see path to deal to avoid government shutdown",
+    "link": "https://www.thehindu.com/news/international/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown/article71775695.ece",
+    "published": "2026-12-04 03:02",
+    "summary": "Funding for U.S. federal agencies expires on December 11, including Federal Aviation Administration operations; Democrats seek vote to end offensive ​Iran operations",
+    "image": "https://th-i.thgim.com/public/incoming/5qkbyn/article71775699.ece/alternates/LANDSCAPE_1200/Congress_82884.jpg",
+    "id": "04ff4bd924",
     "has_text": true
    },
    {
     "outlet": "SCMP",
-    "title": "North Korea’s money-printing spree deepens China trade reliance",
-    "link": "https://www.scmp.com/week-asia/economics/article/3376724/north-koreas-money-printing-spree-deepens-china-trade-reliance",
-    "published": "2026-12-04 02:00",
-    "summary": "North Korea’s push to reassert state control over its economy by raising workers’ wages roughly 20-fold has triggered sharp market inflation and a steep depreciation of its currency. A recent report by the Bank of Korea’s Economic Research…",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/5cdbc60e-4f56-4609-bdfc-f831654822ad_5135bebf.jpg?itok=zBTbU_TR&v=1796288257",
-    "id": "69eadc1f22",
+    "title": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
+    "link": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+    "published": "2026-12-04 04:00",
+    "summary": "Shares of Chinese artificial intelligence firm MiniMax surged as much as 42 per cent on Friday after the debut of its M4 model, which it says offers full compatibility and high efficiency on domestic chips, including Huawei Technologies’ A…",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/1c461a0d-ec4b-414b-99d6-b774cdbee558_e2616ecb.jpg?itok=freZyE1u&v=1796356852",
+    "id": "6e2bd62b3a",
     "has_text": true
    },
    {
     "outlet": "Japan Times",
-    "title": "Vatican panel faults Catholic Church for ‘gaslighting’ abuse victims",
-    "link": "https://www.japantimes.co.jp/news/2026/12/04/world/society/vatican-abuse-commission-report/",
-    "published": "2026-12-04 01:47",
-    "summary": "A new, critical internal review says that victims often report feeling manipulated by bishops.",
-    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577502.JPG",
-    "id": "9f9d533318",
-    "has_text": true,
-    "group": "g5"
+    "title": "The uncompromising art of Junko Onishi",
+    "link": "https://www.japantimes.co.jp/culture/2026/12/04/music/junko-onishi-jazz-pianist/",
+    "published": "2026-12-04 03:40",
+    "summary": "Acclaimed jazz pianist Junko Onishi reflects on artistic ambition, financial pressures and the personal sacrifices required to sustain her art.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577127.jpg",
+    "id": "bf707bce69",
+    "has_text": true
    },
    {
     "outlet": "Meduza",
@@ -2748,7 +2740,8 @@
     "summary": "Госсекретарь США Марко Рубио на закрытой встрече с главами МИД стран НАТО в Брюсселе усомнился в готовности России к переговорам о завершении войны с Украиной. Об этом The Wall Street Journal рассказали источники, знакомые с ходом обсужден…",
     "image": "https://meduza.io/imgly/share/1796328824/news/2026/12/03/glava-gosdepa-ssha-somnevaetsya-v-gotovnosti-rossii-zakonchit-voynu-on-prizval-evropu-usilit-podderzhku-ukrainy",
     "id": "a23c664dba",
-    "has_text": true
+    "has_text": true,
+    "group": "g29"
    },
    {
     "outlet": "Новая газета Европа",
@@ -2772,13 +2765,14 @@
    },
    {
     "outlet": "BBC",
-    "title": "New York City to ban fast e-bikes after fatal crashes",
-    "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-04 00:19",
-    "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0671/live/a9b7dad0-ef65-11f1-8d3a-df41663ad6e4.jpg",
-    "id": "882d896004",
-    "has_text": true
+    "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+    "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04 00:22",
+    "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
+    "id": "eb6382d0cc",
+    "has_text": true,
+    "group": "g27"
    },
    {
     "outlet": "BBC Русская служба",
@@ -2793,35 +2787,35 @@
    },
    {
     "outlet": "The Guardian",
-    "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-    "link": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-    "published": "2026-12-04 00:38",
-    "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Drop…",
-    "image": "https://i.guim.co.uk/img/media/fe8e90921e63cd5b1b1a0c56014f33b0aebdf808/100_0_2801_2242/master/2801.jpg?width=700&quality=85&auto=format&fit=max&s=8e398d20d8ba6482ce2877c5a519b769",
-    "id": "cebb1307f8",
+    "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+    "published": "2026-12-04 01:01",
+    "summary": "This live blog is now closed. Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly si…",
+    "image": "https://i.guim.co.uk/img/media/7d94a001b03b68bf0cb99e06e5094af986fd33cf/421_0_4165_3333/master/4165.jpg?width=700&quality=85&auto=format&fit=max&s=b40228a378f70c33ad19c7fdc303c777",
+    "id": "246aacf45f",
+    "has_text": true,
+    "roundup": true
+   },
+   {
+    "outlet": "DW",
+    "title": "Billionaire numbers and wealth on rise, Swiss bank finds",
+    "link": "https://www.dw.com/en/billionaire-numbers-and-wealth-on-rise-swiss-bank-finds/a-80136557?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03 20:28",
+    "summary": "More than 3,000 billionaires have been recorded for the first time ever, a report found. They hold nearly $20 trillion in wealth, and global financial inequality is growing.",
+    "image": "https://static.dw.com/image/80029368_6.jpg",
+    "id": "ca5a7835fc",
     "has_text": true,
     "group": "g26"
    },
    {
-    "outlet": "DW",
-    "title": "AI to create and destroy millions of jobs by 2032, says WEF",
-    "link": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-03 17:16",
-    "summary": "The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.",
-    "image": "https://static.dw.com/image/79979721_6.jpg",
-    "id": "913a543ce2",
-    "has_text": true
-   },
-   {
     "outlet": "DW на русском",
-    "title": "Армения между ЕС и РФ: о чем договорились Путин и Пашинян в Кремле",
-    "link": "https://www.dw.com/ru/армения-между-ес-и-рф-о-чем-договорились-путин-и-пашинян-в-кремле/a-80136002?maca=rus-rss-ru-all-1126-rdf",
-    "published": "2026-12-03 20:35",
-    "summary": "На встрече Владимира Путина и Никола Пашиняна в Кремле обсуждался ряд вопросов: вывод российских пограничников, экономические проекты Еревана и Москвы и выбор Армении между ЕС и ЕАЭС. О чем сторонам удалось договориться?",
-    "image": "https://static.dw.com/image/80136755_6.jpg",
-    "id": "10b7f13619",
-    "has_text": true,
-    "group": "g6"
+    "title": "МИД и Минобороны ФРГ: Досматривать \"теневой флот\" РФ можно без мандата",
+    "link": "https://www.dw.com/ru/мид-и-минобороны-фрг-досматривать-теневой-флот-рф-можно-без-мандата/a-80137005?maca=rus-rss-ru-all-1126-rdf",
+    "published": "2026-12-04 00:54",
+    "summary": "Главы МИД и Минобороны ФРГ Писториус и Вадефуль говорят, что мандат бундестага для досмотра судов \"теневого флота\" РФ в немецких территориальных водах не нужен. Ведомство канцлера разделяет эту позицию, а МВД нет.",
+    "image": "https://static.dw.com/image/71270253_6.jpg",
+    "id": "f3ef0a8381",
+    "has_text": true
    },
    {
     "outlet": "NPR",
@@ -2836,23 +2830,22 @@
    },
    {
     "outlet": "Euronews",
-    "title": "Archaeologists in Guatemala uncover two royal Maya tombs and pit with over 100 human remains",
-    "link": "https://www.euronews.com/2026/12/03/archaeologists-in-guatemala-uncover-two-royal-maya-tombs-and-pit-with-over-100-human-remai",
-    "published": "2026-12-03 21:24",
-    "summary": "Archaeologists have found the remains of more than a hundred people showing evidence of decapitation, defleshing and cremation, as well as jewellery and funerary offerings over 1,500 years old.",
-    "image": "https://images.euronews.com/articles/stories/10/01/97/39/1200x675_cmsv2_47ecd907-2b29-5070-acc6-d944d6f065e7-10019739.jpg",
-    "id": "1264f80b71",
-    "has_text": true,
-    "group": "g27"
+    "title": "Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens",
+    "link": "https://www.euronews.com/video/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens",
+    "published": "2026-12-03 23:13",
+    "summary": "Heavy rain, strong winds and flooding and flooding have damaged or inundated more than 2,800 shelters in Gaza. The United Nations is urging Israel to allow the immediate entry of emergency supplies and equipment.",
+    "image": "https://images.euronews.com/articles/stories/10/01/98/18/1200x675_cmsv2_c64d4e29-b8be-5554-bb2b-4cd372fc0b8a-10019818.jpg",
+    "id": "6ad5b805d6",
+    "has_text": true
    },
    {
     "outlet": "France 24",
-    "title": "Gambia President Adama Barrow seeks controversial third term",
-    "link": "https://www.france24.com/en/gambia-president-adama-barrow-seeks-controversial-third-term",
-    "published": "2026-12-03 21:28",
-    "summary": "In tonight's edition, as the Gambia prepares for elections, President Adama Barrow says he would pursue a new constitution and presidential term limits if re-elected for a third term. Also, Somali women drive business, but outdated criteri…",
-    "image": "https://s.france24.com/media/display/91591f8c-ef5e-11f1-bbd1-3d6b480227b1/w:1024/p:16x9/DL00006191-VOD-00023680.jpg",
-    "id": "d7287b2828",
+    "title": "Twenty years of France 24: different times, different journalism?",
+    "link": "https://www.france24.com/en/tv-shows/the-debate/20261204-twenty-years-of-france-24-different-times-different-journalism",
+    "published": "2026-12-04 01:51",
+    "summary": "20 years since we flicked the switch on France 24, 20 years of reporting from the four corners of the globe in English, French, Arabic and Spanish, 20 years of this flagship forum we call the France 24 Debate where panelists bring their di…",
+    "image": "https://s.france24.com/media/display/88a49730-ef4b-11f1-a5a6-3d6b480227b1/w:1024/p:16x9/Anglais-2026-12-03T18-55-06-781Z.jpg",
+    "id": "0171c0b9c1",
     "has_text": true
    },
    {
@@ -2864,27 +2857,26 @@
     "image": "https://s.rfi.fr/media/display/92c347ca-ef32-11f1-9ae3-bb901a9e300d/w:1024/p:16x9/AP23143595282300.jpg",
     "id": "5c32b5c708",
     "has_text": true,
-    "group": "g28"
+    "group": "g30"
    },
    {
     "outlet": "NYT",
-    "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-    "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-    "published": "2026-12-03 21:02",
-    "summary": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
-    "image": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg",
-    "id": "160892d4d3",
-    "has_text": false,
-    "group": "g29"
+    "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
+    "link": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+    "published": "2026-12-03 21:57",
+    "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
+    "image": "https://static01.nyt.com/images/2026/09/22/multimedia/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt-mediumSquareAt3X-v3.jpg",
+    "id": "34bce8eaf9",
+    "has_text": false
    },
    {
     "outlet": "ABC Australia",
-    "title": "Rusty Tiger Woods struggles in return to golf after more than two years",
-    "link": "https://www.abc.net.au/news/2026-12-04/tiger-woods-golf-return-hero-world-challenge/107460882",
-    "published": "2026-12-04 00:15",
-    "summary": "Fifteen-time major champion Tiger Woods makes his return to competitive golf at the Hero World Challenge, finishing last in the 20-man field after the first round.",
-    "image": "https://live-production.wcms.abc-cdn.net.au/af6069694a018cd4bd99a9162ae4673a?impolicy=wcms_watermark_news&cropH=2071&cropW=3682&xPos=0&yPos=73&width=862&height=485&imformat=generic",
-    "id": "aef8531eb7",
+    "title": "Warner snubbed from IPL auction list, Beardman fetches max base price",
+    "link": "https://www.abc.net.au/news/2026-12-04/cricket-warner-snubbed-ipl-auction-shortlist-beardman-max-price/107461148",
+    "published": "2026-12-04 00:41",
+    "summary": "David Warner is left off the IPL's list of 282 players ahead of the December 16 auction, putting his future in the competition in jeopardy.",
+    "image": "https://live-production.wcms.abc-cdn.net.au/44e825c0c4cc480082c83cebcbca23c2?impolicy=wcms_watermark_news&cropH=1991&cropW=3539&xPos=0&yPos=137&width=862&height=485&imformat=generic",
+    "id": "ff00500975",
     "has_text": true
    },
    {
@@ -2900,42 +2892,44 @@
    },
    {
     "outlet": "Al Jazeera",
-    "title": "Can Ghana turn its raw commodities into industrial wealth?",
-    "link": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss",
-    "published": "2026-12-04 00:48",
-    "summary": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/a-cocoa-farmer-spraying-his-cocoa-farm-1796296125.png?resize=1200%2C630",
-    "id": "0682b75df1",
-    "has_text": true
+    "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+    "published": "2026-12-04 03:07",
+    "summary": "Venezuelan opposition leader Edmundo Gonzalez has returned home after two years in exile.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796353607.jpg?resize=1917%2C1080&quality=80",
+    "id": "e358e369f8",
+    "has_text": false,
+    "group": "g4"
    },
    {
     "outlet": "The Hindu",
-    "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk: WMO",
-    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece",
-    "published": "2026-12-03 21:32",
-    "summary": "The agency said early action would be critical, warning that El Niño could push an additional 49 million people ‌into acute food insecurity by the end of 2027",
-    "image": "https://th-i.thgim.com/public/incoming/7bxf2i/article71774714.ece/alternates/LANDSCAPE_1200/2026-12-03T070037Z_1499048957_RC2YQOAFECFP_RTRMADP_3_GLOBAL-WEATHER-ELNINO-UN.JPG",
-    "id": "14a3362c96",
-    "has_text": true
+    "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+    "link": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+    "published": "2026-12-04 02:58",
+    "summary": "Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024",
+    "image": "https://th-i.thgim.com/public/incoming/4djich/article71775713.ece/alternates/LANDSCAPE_1200/Venezuela_Opposition_Gonzalez__9432.jpg",
+    "id": "c84eb7be57",
+    "has_text": true,
+    "group": "g4"
    },
    {
     "outlet": "SCMP",
-    "title": "Hong Kong can build on its trade in used mobiles to attract business",
-    "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376565/hong-kong-can-build-its-trade-used-mobiles-attract-business",
-    "published": "2026-12-04 01:30",
-    "summary": "At the Asia-Pacific Economic Cooperation (Apec) summit in Shenzhen, regional leaders called for stronger connectivity and pledged deeper cooperation on trade, standards and conformity assessment. Hong Kong is well placed to act on these ca…",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/02/323f0a5d-9816-48b9-951c-8506440cdcc2_e561a853.jpg?itok=QSPIqoIU&v=1796200962",
-    "id": "c8859ed121",
+    "title": "Fatal gold mine flood exposes why Indonesia’s crackdown is failing",
+    "link": "https://www.scmp.com/week-asia/politics/article/3376763/fatal-gold-mine-flood-exposes-why-indonesias-crackdown-failing",
+    "published": "2026-12-04 04:00",
+    "summary": "A second deadly mining disaster this year in Indonesia’s West Java has laid bare the challenges facing President Prabowo Subianto’s administration in stamping out illegal mining. Analysts say factors perpetuating the activity include high…",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/d6c84928-cb24-4960-80bf-5e8a31e2e122_30a10794.jpg?itok=ZsVDUCpA&v=1796303224",
+    "id": "849e84108b",
     "has_text": true
    },
    {
     "outlet": "Japan Times",
-    "title": "Bombardier private jet sets mark for fastest speed since Concorde",
-    "link": "https://www.japantimes.co.jp/business/2026/12/04/companies/bombardier-fastest-business-jet/",
-    "published": "2026-12-04 01:41",
-    "summary": "The company's ultralong-range Global 8000 set a record as the fastest civilian aircraft in service with a maximum speed of Mach 0.95.",
-    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577505.JPG",
-    "id": "9f8ad9a6ee",
+    "title": "Expired driver’s licenses found to have been improperly shared in 10 more prefectures",
+    "link": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/drivers-license-personal-information/",
+    "published": "2026-12-04 03:35",
+    "summary": "Improper information sharing at police stations first came to light at the Kanagawa Prefectural Police department earlier this year.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577494.jpg",
+    "id": "702a9d59f8",
     "has_text": true
    },
    {
@@ -2947,7 +2941,7 @@
     "image": "https://meduza.io/imgly/share/1796326356/news/2026/12/03/s-etimi-dvumya-personazhami-razgovora-ne-poluchitsya-lavrov-o-peregovorah-s-evropoy-posle-publikatsiy-feykovoy-besedy-makrona-i-bernema",
     "id": "3441fc74ef",
     "has_text": true,
-    "group": "g4"
+    "group": "g5"
    },
    {
     "outlet": "Новая газета Европа",
@@ -2971,12 +2965,12 @@
    },
    {
     "outlet": "BBC",
-    "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-    "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-03 23:15",
-    "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg",
-    "id": "e0bf840926",
+    "title": "New York City to ban fast e-bikes after fatal crashes",
+    "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-04 00:19",
+    "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0671/live/a9b7dad0-ef65-11f1-8d3a-df41663ad6e4.jpg",
+    "id": "882d896004",
     "has_text": true
    },
    {
@@ -2991,35 +2985,33 @@
    },
    {
     "outlet": "The Guardian",
-    "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
-    "link": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
-    "published": "2026-12-04 00:00",
-    "summary": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS…",
-    "image": "https://i.guim.co.uk/img/media/fc33edb646961b235f6db467026a3025beb96a51/424_0_2652_2121/master/2652.jpg?width=700&quality=85&auto=format&fit=max&s=a24f1a67571662a4c22f38acad67b01b",
-    "id": "9e9f5112a5",
-    "has_text": true,
-    "group": "g18"
+    "title": "More than 260 animals die at ranch in southern California amid flood waters",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+    "published": "2026-12-04 00:52",
+    "summary": "Grand Topham Ranch in Camarillo, which housed pigs, horses, geese and chickens, got 5in of rain in one day More than 260 animals died at a ranch in southern California this week when parts of the region were deluged by a winter storm, Vent…",
+    "image": "https://i.guim.co.uk/img/media/b428550c5a0985f2cb7dff5755b76f775b434fa5/334_0_3331_2666/master/3331.jpg?width=700&quality=85&auto=format&fit=max&s=501e9866f07ad808dc0e864f78056465",
+    "id": "23d9fe559d",
+    "has_text": true
    },
    {
     "outlet": "DW",
-    "title": "Gaza's embattled population struck by rains, winds",
-    "link": "https://www.dw.com/en/gaza-s-embattled-population-struck-by-rains-winds/a-80134616?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-03 17:06",
-    "summary": "The enclave's 2 million people saw many of their makeshift tents damaged and flooded as a result of winter rains. Gaza's rebuilding is yet to be agreed, with Israel's military still presesnt in most of the territory.",
-    "image": "https://static.dw.com/image/80126169_6.jpg",
-    "id": "a32a63dae7",
+    "title": "AI to create and destroy millions of jobs by 2032, says WEF",
+    "link": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03 17:16",
+    "summary": "The World Economic Forum says employers expect 217 million jobs to be created and 128 million displaced by 2032, with AI driving much of the change and increasing demand for new skills.",
+    "image": "https://static.dw.com/image/79979721_6.jpg",
+    "id": "913a543ce2",
     "has_text": true
    },
    {
     "outlet": "DW на русском",
-    "title": "Германия срочно передаст Украине новые ракеты ПВО IRIS-T",
-    "link": "https://www.dw.com/ru/германия-срочно-передаст-украине-новые-ракеты-пво-iris-t/a-80136556?maca=rus-rss-ru-all-1126-rdf",
-    "published": "2026-12-03 20:02",
-    "summary": "После падения российского дрона у посольства ФРГ в Киеве Германия решила ускорить военную помощь Украине. Берлин в ближайшее время передаст дополнительные ракеты для систем ПВО IRIS-T SLM из запасов бундесвера.",
-    "image": "https://static.dw.com/image/77502361_6.jpg",
-    "id": "c72fee5c43",
-    "has_text": true,
-    "group": "g3"
+    "title": "Глава МВД Эстонии назвал условие для открытия границы с Россией",
+    "link": "https://www.dw.com/ru/глава-мвд-эстонии-назвал-условие-для-открытия-границы-с-россией/a-80136910?maca=rus-rss-ru-all-1126-rdf",
+    "published": "2026-12-03 22:59",
+    "summary": "Эстония может снова открыть границу с Россией лишь в случае \"общего улучшения ситуации в сфере безопасности\", заявил DW глава МВД страны Таро. По его словам, сейчас число организованных РФ атак в Европе растет.",
+    "image": "https://static.dw.com/image/80135815_6.jpg",
+    "id": "2e19193a61",
+    "has_text": true
    },
    {
     "outlet": "NPR",
@@ -3030,29 +3022,28 @@
     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6062210",
     "id": "86dab7a8b5",
     "has_text": true,
-    "group": "g25"
-   },
-   {
-    "outlet": "Euronews",
-    "title": "Berlin summons Russian envoy and pledges more missiles to Ukraine",
-    "link": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine",
-    "published": "2026-12-03 20:47",
-    "summary": "Germany warned of a potential escalation after a Russian drone attack damaged its embassy in Kyiv, urging allies to step up military support for Ukraine.",
-    "image": "https://images.euronews.com/articles/stories/10/01/96/83/1200x675_cmsv2_c08a4e85-f0c6-580e-b2b5-d08740413362-10019683.jpg",
-    "id": "5d3a7e7c3e",
-    "has_text": true,
     "group": "g3"
    },
    {
-    "outlet": "France 24",
-    "title": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
-    "link": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
-    "published": "2026-12-03 18:46",
-    "summary": "Salvadoran troops that deployed to Haiti in late October have helped Haitian forces regain ground in the capital, Port-au-Prince, that was lost to gangs for years. Residents have largely welcomed the operation, but questions remain amid a…",
-    "image": "https://s.france24.com/media/display/262caa6c-ef22-11f1-9a99-3d6b480227b1/w:1024/p:16x9/AP26331702501659.jpg",
-    "id": "3a282da8da",
+    "outlet": "Euronews",
+    "title": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
+    "link": "https://www.euronews.com/video/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
+    "published": "2026-12-03 21:44",
+    "summary": "Nvidia chief executive Jensen Huang acknowledges a sexual relationship with a senior employee during a tense US Senate hearing in Washington.",
+    "image": "https://images.euronews.com/articles/stories/10/01/98/04/1200x675_cmsv2_21193e7e-df50-50d3-bdda-159976a5ca02-10019804.jpg",
+    "id": "d064ebeb40",
     "has_text": true,
-    "group": "g24"
+    "group": "g1"
+   },
+   {
+    "outlet": "France 24",
+    "title": "Houthi rebels strike central Riyadh for first time in years-long war",
+    "link": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+    "published": "2026-12-03 22:39",
+    "summary": "Saudi Arabia said Thursday that Houthi rebels targeted Riyadh with a missile, with falling debris striking an office tower in the city centre and injuring four people. The incident marks the first reported strike to hit central Riyadh in t…",
+    "image": "https://s.france24.com/media/display/1f200992-ef01-11f1-add5-39135063a4e7/w:1024/p:16x9/d6f6a59a159977fdd0699333b5f6d83d6006e4ad.jpg",
+    "id": "4abdbd5321",
+    "has_text": true
    },
    {
     "outlet": "RFI на русском",
@@ -3066,22 +3057,22 @@
    },
    {
     "outlet": "NYT",
-    "title": "Prepping Goes Mainstream",
-    "link": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
-    "published": "2026-12-03 20:40",
-    "summary": "It was once the domain of fringe survivalists. Now, everyday families are keeping emergency stockpiles in case of widespread disruptions.",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-theworld-preppers-promo-zphc/04int-theworld-preppers-promo-zphc-mediumSquareAt3X.jpg",
-    "id": "438ddb4988",
+    "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+    "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+    "published": "2026-12-03 21:02",
+    "summary": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
+    "image": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg",
+    "id": "160892d4d3",
     "has_text": false
    },
    {
     "outlet": "ABC Australia",
-    "title": "Piastri finds form ahead of $14m F1 showdown between McLaren and Red Bull",
-    "link": "https://www.abc.net.au/news/2026-12-04/oscar-piastri-mclaren-red-bull-abu-dhabi-grand-prix/106998770",
-    "published": "2026-12-03 21:04",
-    "summary": "F1 teams McLaren and Red Bull are level on points heading into the final race of the season, with approximately $14 million in prize money at stake.",
-    "image": "https://live-production.wcms.abc-cdn.net.au/8e0fe34de2095628181a39cc25a46fb8?impolicy=wcms_watermark_news&cropH=889&cropW=1580&xPos=0&yPos=47&width=862&height=485&imformat=generic",
-    "id": "883307ac1b",
+    "title": "Rusty Tiger Woods struggles in return to golf after more than two years",
+    "link": "https://www.abc.net.au/news/2026-12-04/tiger-woods-golf-return-hero-world-challenge/107460882",
+    "published": "2026-12-04 00:15",
+    "summary": "Fifteen-time major champion Tiger Woods makes his return to competitive golf at the Hero World Challenge, finishing last in the 20-man field after the first round.",
+    "image": "https://live-production.wcms.abc-cdn.net.au/af6069694a018cd4bd99a9162ae4673a?impolicy=wcms_watermark_news&cropH=2071&cropW=3682&xPos=0&yPos=73&width=862&height=485&imformat=generic",
+    "id": "aef8531eb7",
     "has_text": true
    },
    {
@@ -3096,45 +3087,45 @@
    },
    {
     "outlet": "Al Jazeera",
-    "title": "Clashes in Beirut as Hezbollah protests enter third day",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
-    "published": "2026-12-04 00:35",
-    "summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796344383.jpg?resize=1619%2C1080&quality=80",
-    "id": "514fbbca7c",
-    "has_text": false
-   },
-   {
-    "outlet": "The Hindu",
-    "title": "Trump signs energy and infrastructure permitting Bill into law",
-    "link": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece",
-    "published": "2026-12-03 20:24",
-    "summary": "The legislation would ⁠overhaul federal permitting by setting a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines ‌on government decisions",
-    "image": "https://th-i.thgim.com/public/incoming/h9rx35/article71774641.ece/alternates/LANDSCAPE_1200/Trump_83162.jpg",
-    "id": "80a68f240a",
-    "has_text": true,
-    "group": "g30"
-   },
-   {
-    "outlet": "SCMP",
-    "title": "Hong Kong’s free AI cyber checks draw 100 applicants but others fear flaws will show",
-    "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
-    "published": "2026-12-04 01:00",
-    "summary": "A government-funded initiative to check smaller firms’ cybersecurity has attracted more than 100 applications since launch, the South China Morning Post has learned, although some companies have had second thoughts for fear of exposing wea…",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a6cfca3d-e955-487d-89ff-6cec7a91a499_75e5e673.jpg?itok=M_C6ShE-&v=1796308608",
-    "id": "59f7a7c90f",
+    "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+    "link": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
+    "published": "2026-12-04 02:23",
+    "summary": "Salvadoran forces help local units to capture a power facility and coastguard headquarters in a gang-controlled area.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-03T212335Z_639820711_RC2L0PA0YMOJ_RTRMADP_3_HAITI-VIOLENCE-1796342565.jpg?resize=1920%2C1440",
+    "id": "2155354d37",
     "has_text": true
    },
    {
-    "outlet": "Japan Times",
-    "title": "Carney unveils new climate plan, says Canada to miss emissions targets",
-    "link": "https://www.japantimes.co.jp/environment/2026/12/04/climate-change/carney-canada-emissions-target/",
-    "published": "2026-12-04 01:31",
-    "summary": "The prime minister remains popular nationally, but he is confronting rising unease over his environmental policies.",
-    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577483.jpg",
-    "id": "e5b011eb48",
+    "outlet": "The Hindu",
+    "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+    "published": "2026-12-04 02:18",
+    "summary": "The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens",
+    "image": "https://th-i.thgim.com/public/incoming/wlufej/article71772236.ece/alternates/LANDSCAPE_1200/2026-12-01T143524Z_2086441773_RC22ZOAJKVKT_RTRMADP_3_REUTERS-NEXT.JPG",
+    "id": "dba110b6ef",
     "has_text": true,
-    "group": "g31"
+    "group": "g23"
+   },
+   {
+    "outlet": "SCMP",
+    "title": "Could a Chinese team’s engineered probiotic help treat severe fatty liver disease?",
+    "link": "https://www.scmp.com/news/china/science/article/3376757/could-chinese-teams-engineered-probiotic-help-treat-severe-fatty-liver-disease",
+    "published": "2026-12-04 04:00",
+    "summary": "Chinese scientists have engineered a new probiotic that could help treat a form of severe fatty liver disease by harnessing a newly discovered chemical pathway in the intestines. When tested in mice, a single dose of the gut-colonising pro…",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/9d25653a-d829-435c-868a-b80e2adcb0d6_c555c9b3.jpg?itok=R2w5eYK0&v=1796300081",
+    "id": "5062ffe64e",
+    "has_text": true,
+    "group": "g19"
+   },
+   {
+    "outlet": "Japan Times",
+    "title": "FSA panel endorses draft on easing lending rules for foreign banks and funds",
+    "link": "https://www.japantimes.co.jp/business/2026/12/04/companies/foreign-banks-ease-lending-rules/",
+    "published": "2026-12-04 03:12",
+    "summary": "Demand for corporate financing is growing, raising concerns that traditional lenders may struggle to meet borrowers' needs on their own.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577522.jpg",
+    "id": "c021b2f00e",
+    "has_text": true
    },
    {
     "outlet": "Meduza",
@@ -3169,6 +3160,202 @@
    },
    {
     "outlet": "BBC",
+    "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+    "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03 23:15",
+    "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg",
+    "id": "e0bf840926",
+    "has_text": true
+   },
+   {
+    "outlet": "BBC Русская служба",
+    "title": "«Старые протоколы уже не надежны». Гиганты IT-индустрии призвали обновить системы шифрования на фоне развития ИИ",
+    "link": "https://www.bbc.com/russian/articles/ckzd9qylm213o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03 16:32",
+    "summary": "Несколько крупнейших IT-компаний мира в совместном заявлении призвали всех как можно скорее усовершенствовать свои системы безопасности и шифрования, чтобы защититься от взлома.",
+    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
+    "id": "82629fa1f2",
+    "has_text": true
+   },
+   {
+    "outlet": "The Guardian",
+    "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
+    "link": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
+    "published": "2026-12-04 00:00",
+    "summary": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS…",
+    "image": "https://i.guim.co.uk/img/media/fc33edb646961b235f6db467026a3025beb96a51/424_0_2652_2121/master/2652.jpg?width=700&quality=85&auto=format&fit=max&s=a24f1a67571662a4c22f38acad67b01b",
+    "id": "9e9f5112a5",
+    "has_text": true,
+    "group": "g18"
+   },
+   {
+    "outlet": "DW",
+    "title": "Gaza's embattled population struck by rains, winds",
+    "link": "https://www.dw.com/en/gaza-s-embattled-population-struck-by-rains-winds/a-80134616?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03 17:06",
+    "summary": "The enclave's 2 million people saw many of their makeshift tents damaged and flooded as a result of winter rains. Gaza's rebuilding is yet to be agreed, with Israel's military still presesnt in most of the territory.",
+    "image": "https://static.dw.com/image/80126169_6.jpg",
+    "id": "a32a63dae7",
+    "has_text": true
+   },
+   {
+    "outlet": "DW на русском",
+    "title": "Армения между ЕС и РФ: о чем договорились Путин и Пашинян в Кремле",
+    "link": "https://www.dw.com/ru/армения-между-ес-и-рф-о-чем-договорились-путин-и-пашинян-в-кремле/a-80136002?maca=rus-rss-ru-all-1126-rdf",
+    "published": "2026-12-03 20:35",
+    "summary": "На встрече Владимира Путина и Никола Пашиняна в Кремле обсуждался ряд вопросов: вывод российских пограничников, экономические проекты Еревана и Москвы и выбор Армении между ЕС и ЕАЭС. О чем сторонам удалось договориться?",
+    "image": "https://static.dw.com/image/80136755_6.jpg",
+    "id": "10b7f13619",
+    "has_text": true,
+    "group": "g6"
+   },
+   {
+    "outlet": "NPR",
+    "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+    "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+    "published": "2026-12-03 06:55",
+    "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5893x3929+0+0/resize/5893x3929!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffb%2Fa4%2F1cf9f3dc47ebaf3505de5ba46bbf%2Fap26336680966191.jpg",
+    "id": "c5359d5fe5",
+    "has_text": true,
+    "group": "g31"
+   },
+   {
+    "outlet": "Euronews",
+    "title": "Archaeologists in Guatemala uncover two royal Maya tombs and pit with over 100 human remains",
+    "link": "https://www.euronews.com/2026/12/03/archaeologists-in-guatemala-uncover-two-royal-maya-tombs-and-pit-with-over-100-human-remai",
+    "published": "2026-12-03 21:24",
+    "summary": "Archaeologists have found the remains of more than a hundred people showing evidence of decapitation, defleshing and cremation, as well as jewellery and funerary offerings over 1,500 years old.",
+    "image": "https://images.euronews.com/articles/stories/10/01/97/39/1200x675_cmsv2_47ecd907-2b29-5070-acc6-d944d6f065e7-10019739.jpg",
+    "id": "1264f80b71",
+    "has_text": true,
+    "group": "g11"
+   },
+   {
+    "outlet": "France 24",
+    "title": "Brigitte Macron's brother Jean-Michel Trogneux's death reignites false claims",
+    "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261203-brigitte-macron-s-brother-jean-michel-trogneux-s-death-reignites-false-claims",
+    "published": "2026-12-03 21:51",
+    "summary": "The death this week of Brigitte Macron’s brother, Jean-Michel Trogneux, has reignited a debunked but stubborn and transphobic conspiracy theory online, that Brigitte herself was actually born Jean-Michel. Internet users accuse the Macrons,…",
+    "image": "https://s.france24.com/media/display/1d69e30a-ef62-11f1-957f-3d6b480227b1/w:1024/p:16x9/Anglais-2026-12-03T21-21-16-625Z.jpg",
+    "id": "af368bfdfc",
+    "has_text": true
+   },
+   {
+    "outlet": "RFI на русском",
+    "title": "Пресс-атташе Ле Пен оказался гостем на свадьбе бывшего лидера неофашистской группировки GUD",
+    "link": "https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20261203-%D0%BF%D1%80%D0%B5%D1%81%D1%81-%D0%B0%D1%82%D1%82%D0%B0%D1%88%D0%B5-%D0%BB%D0%B5-%D0%BF%D0%B5%D0%BD-%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BB%D1%81%D1%8F-%D0%B3%D0%BE%D1%81%D1%82%D0%B5%D0%BC-%D0%BD%D0%B0-%D1%81%D0%B2%D0%B0%D0%B4%D1%8C%D0%B1%D0%B5-%D0%B1%D1%8B%D0%B2%D1%88%D0%B5%D0%B3%D0%BE-%D0%BB%D0%B8%D0%B4%D0%B5%D1%80%D0%B0-%D0%BD%D0%B5%D0%BE%D1%84%D0%B0%D1%88%D0%B8%D1%81%D1%82%D1%81%D0%BA%D0%BE%D0%B9-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8-gud",
+    "published": "2026-12-03 14:14",
+    "summary": "Андреа Котарак, пресс-атташе Марин Ле Пен, присутствовал на свадьбе Фредерика Шатийона — давнего соратника Ле Пен и бывшего руководителя неофашистского движения GUD, запрещенного во Франции в 2024 году. Об этом свидетельствуют видеозаписи,…",
+    "image": "https://s.rfi.fr/media/display/2cfeabfc-c0b4-11ec-b219-005056a90284/w:1024/p:16x9/000_9BB9MA.jpg",
+    "id": "cafa538910",
+    "has_text": true
+   },
+   {
+    "outlet": "NYT",
+    "title": "Prepping Goes Mainstream",
+    "link": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
+    "published": "2026-12-03 20:40",
+    "summary": "It was once the domain of fringe survivalists. Now, everyday families are keeping emergency stockpiles in case of widespread disruptions.",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-theworld-preppers-promo-zphc/04int-theworld-preppers-promo-zphc-mediumSquareAt3X.jpg",
+    "id": "438ddb4988",
+    "has_text": false
+   },
+   {
+    "outlet": "ABC Australia",
+    "title": "Piastri finds form ahead of $14m F1 showdown between McLaren and Red Bull",
+    "link": "https://www.abc.net.au/news/2026-12-04/oscar-piastri-mclaren-red-bull-abu-dhabi-grand-prix/106998770",
+    "published": "2026-12-03 21:04",
+    "summary": "F1 teams McLaren and Red Bull are level on points heading into the final race of the season, with approximately $14 million in prize money at stake.",
+    "image": "https://live-production.wcms.abc-cdn.net.au/8e0fe34de2095628181a39cc25a46fb8?impolicy=wcms_watermark_news&cropH=889&cropW=1580&xPos=0&yPos=47&width=862&height=485&imformat=generic",
+    "id": "883307ac1b",
+    "has_text": true
+   },
+   {
+    "outlet": "CBC",
+    "title": "Nvidia CEO Jensen Huang was grilled by U.S. senators for 3 hours. Here's what we learned",
+    "link": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss",
+    "published": "2026-12-03 14:00",
+    "summary": "",
+    "image": "https://i.cbc.ca/ais/6d7546a1-0f3a-468e-b351-514b9d136cc2,1796322788148/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7134%2C4012%29%3B",
+    "id": "fb09984326",
+    "has_text": true,
+    "group": "g1"
+   },
+   {
+    "outlet": "Al Jazeera",
+    "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
+    "link": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+    "published": "2026-12-04 02:21",
+    "summary": "Brock Dahl resigns as legal adviser amid expected congressional probes into the Trump administration's foreign policy.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1205d1-1796343249.jpg?resize=1920%2C1440",
+    "id": "1ac6f69a22",
+    "has_text": true
+   },
+   {
+    "outlet": "The Hindu",
+    "title": "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman",
+    "link": "https://www.thehindu.com/news/international/attack-on-vessel-near-hormuz-strait-deceased-sailor-hailed-from-gujarat-kin-plan-burial-in-oman/article71665279.ece",
+    "published": "2026-12-04 01:35",
+    "summary": "Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district",
+    "image": "https://th-i.thgim.com/public/incoming/wyd6zk/article71665329.ece/alternates/LANDSCAPE_1200/2026-11-03T153056Z_1152644980_RC23GOANNFNH_RTRMADP_3_IRAN-CRISIS-GULF-OIL.JPG",
+    "id": "6930ae705e",
+    "has_text": true
+   },
+   {
+    "outlet": "SCMP",
+    "title": "Hong Kong’s 5-year plan shows autonomy under constitution, justice chief says",
+    "link": "https://www.scmp.com/news/hong-kong/politics/article/3376800/hong-kongs-5-year-plan-shows-autonomy-under-constitution-justice-chief-says",
+    "published": "2026-12-04 03:44",
+    "summary": "Hong Kong’s first five-year plan shows how the city exercises its high degree of autonomy under “one country, two systems”, the justice minister has said, urging residents to deepen their understanding of the country’s constitution. Secret…",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/447882e4-f961-4af9-8e3f-c679efb3d19d_b2d5dd52.jpg?itok=qU_B1jFc&v=1796355845",
+    "id": "c18860b756",
+    "has_text": true
+   },
+   {
+    "outlet": "Japan Times",
+    "title": "Global investors cool on TSMC shares amid fallout of Nvidia scandal",
+    "link": "https://www.japantimes.co.jp/business/2026/12/04/companies/tsmc-exodus/",
+    "published": "2026-12-04 02:25",
+    "summary": "The company's shares have seen foreign ownership drop to around 68%, the lowest level since 2005.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577512.JPG",
+    "id": "d8b7718f29",
+    "has_text": true
+   },
+   {
+    "outlet": "Meduza",
+    "title": "«Российская пропаганда не заслуживает комментариев». Париж вслед за Лондоном назвал фейком «разговор Макрона и Бернэма»",
+    "link": "https://meduza.io/news/2026/12/03/rossiyskaya-propaganda-ne-zasluzhivaet-kommentariev-parizh-vsled-za-londonom-nazval-feykom-razgovor-makrona-i-bernema",
+    "published": "2026-12-03 17:39",
+    "summary": "В Министерстве иностранных дел Франции назвали фейком «стенограмму» разговора премьер-министра Великобритании Энди Бернэма и президента Франции Эммануэля Макрона, которую накануне распространила российская пропаганда.",
+    "image": "https://meduza.io/image/attachments/images/013/053/568/original/OXG5qHyCJg_qDzX4Lf4kPA",
+    "id": "5eee858a70",
+    "has_text": true,
+    "group": "g5"
+   },
+   {
+    "outlet": "Новая газета Европа",
+    "title": "Депутат Госдумы и глава ВТБ поддержали идею продлить срок полномочий Набиуллиной на посту главы ЦБ",
+    "link": "https://novayagazeta.eu/articles/2026/12/03/deputat-gosdumy-i-glava-vtb-podderzhali-ideiu-prodlit-srok-polnomochii-nabiullinoi-na-postu-glavy-tsb-news",
+    "published": "2026-12-03 17:31",
+    "summary": "Глава комитета Госдумы по финансовому рынку Анатолий Аксаков заявил, что поддержал бы поправки в закон о ЦБ, которые позволят Эльвире Набиуллиной остаться на посту главы регулятора после окончания третьего срока. Внимание на это обратило T…",
+    "image": "https://static.s3.novayagazeta.eu/static/previews/2026/12/03/deputat-gosdumy-i-glava-vtb-podderzhali-ideiu-prodlit-srok-polnomochii-nabiullinoi-na-postu-glavy-tsb-news.06fce637.png",
+    "id": "b8a46923e1",
+    "has_text": true
+   },
+   {
+    "outlet": "The Moscow Times",
+    "title": "Potanin v. Potanina: Londongrad’s Most Expensive Divorce",
+    "link": "https://www.themoscowtimes.com/2026/12/03/potanin-v-potanina-londongrad-s-most-expensive-divorce-a812444",
+    "published": "2026-12-03 15:11",
+    "summary": "More than a decade after divorcing metals billionaire Vladimir Potanin in Russia, Natalia Potanina is seeking $2.9 billion from him in a city long favored by Russia’s wealthy elite.",
+    "image": "https://static.themoscowtimes.com/image/article_1360/02/2026-11-19t122727z-657904533-rc2xqoaglwvt-rtrmadp-3-britain.jpg",
+    "id": "41d0c2f866",
+    "has_text": true
+   },
+   {
+    "outlet": "BBC",
     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-03 23:02",
@@ -3180,12 +3367,12 @@
    },
    {
     "outlet": "BBC Русская служба",
-    "title": "«Старые протоколы уже не надежны». Гиганты IT-индустрии призвали обновить системы шифрования на фоне развития ИИ",
-    "link": "https://www.bbc.com/russian/articles/ckzd9qylm213o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-03 16:32",
-    "summary": "Несколько крупнейших IT-компаний мира в совместном заявлении призвали всех как можно скорее усовершенствовать свои системы безопасности и шифрования, чтобы защититься от взлома.",
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
-    "id": "82629fa1f2",
+    "title": "В Ботсване погибли десятки слонов — возможно, от обезвоживания",
+    "link": "https://www.bbc.com/russian/articles/c6792r35n9xlo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03 16:20",
+    "summary": "В национальном заповеднике в Ботсване обнаружены десятки мертвых слонов. Предположительно, животные могли погибнуть от обезвоживания. Ранее стало известно, что была повреждена система подачи воды на одной из скважин, куда на водопой приход…",
+    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg",
+    "id": "ead4152110",
     "has_text": true
    },
    {
@@ -3210,54 +3397,56 @@
    },
    {
     "outlet": "DW на русском",
-    "title": "ЕС не установил общего показателя сокращения виз россиянам",
-    "link": "https://www.dw.com/ru/ес-не-установил-общего-показателя-сокращения-виз-россиянам/a-80136080?maca=rus-rss-ru-all-1126-rdf",
-    "published": "2026-12-03 19:24",
-    "summary": "Страны ЕС договорились сократить выдачу россиянам виз для необязательных поездок, но не установили единого показателя. Пока они будут применять обновленные рекомендации Еврокомиссии.",
-    "image": "https://static.dw.com/image/69531254_6.jpg",
-    "id": "4d59d2e77a",
-    "has_text": true
+    "title": "Германия срочно передаст Украине новые ракеты ПВО IRIS-T",
+    "link": "https://www.dw.com/ru/германия-срочно-передаст-украине-новые-ракеты-пво-iris-t/a-80136556?maca=rus-rss-ru-all-1126-rdf",
+    "published": "2026-12-03 20:02",
+    "summary": "После падения российского дрона у посольства ФРГ в Киеве Германия решила ускорить военную помощь Украине. Берлин в ближайшее время передаст дополнительные ракеты для систем ПВО IRIS-T SLM из запасов бундесвера.",
+    "image": "https://static.dw.com/image/77502361_6.jpg",
+    "id": "c72fee5c43",
+    "has_text": true,
+    "group": "g3"
    },
    {
     "outlet": "NPR",
-    "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-    "published": "2026-12-03 06:55",
-    "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5893x3929+0+0/resize/5893x3929!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffb%2Fa4%2F1cf9f3dc47ebaf3505de5ba46bbf%2Fap26336680966191.jpg",
-    "id": "c5359d5fe5",
-    "has_text": true,
-    "group": "g32"
-   },
-   {
-    "outlet": "Euronews",
-    "title": "A European Security Council destroys European unity",
-    "link": "https://www.euronews.com/2026/12/03/a-european-security-council-destroys-european-unity",
-    "published": "2026-12-03 18:45",
-    "summary": "European countries must invest more in their defence capabilities and increase weapons and ammunition production. However, a European Security Council would undermine European unity, argues Riho Terras, Vice-Chair of the EU Committee on Se…",
-    "image": "https://images.euronews.com/articles/stories/10/01/94/85/1200x675_cmsv2_0e91a31f-39c1-5908-9310-40f968305e94-10019485.jpg",
-    "id": "535b7c0e0e",
+    "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+    "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+    "published": "2026-12-03 06:42",
+    "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5568x3712+0+0/resize/5568x3712!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8c%2F35%2Fbe07ccc74d8692c8b26d94855dbd%2Fap26336854908035.jpg",
+    "id": "d5aaf1c11f",
     "has_text": true
    },
    {
+    "outlet": "Euronews",
+    "title": "Berlin summons Russian envoy and pledges more missiles to Ukraine",
+    "link": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine",
+    "published": "2026-12-03 20:47",
+    "summary": "Germany warned of a potential escalation after a Russian drone attack damaged its embassy in Kyiv, urging allies to step up military support for Ukraine.",
+    "image": "https://images.euronews.com/articles/stories/10/01/96/83/1200x675_cmsv2_c08a4e85-f0c6-580e-b2b5-d08740413362-10019683.jpg",
+    "id": "5d3a7e7c3e",
+    "has_text": true,
+    "group": "g3"
+   },
+   {
     "outlet": "France 24",
-    "title": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
-    "link": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
-    "published": "2026-12-03 18:29",
-    "summary": "Bassam al-Hassan, a former Syrian general and adviser to deposed president Bashar al-Assad, was placed under formal investigation in France on Thursday in connection with war crimes over chemical weapons attacks in Syria in 2013. Hassan wa…",
-    "image": "https://s.france24.com/media/display/b6917d68-b01b-11f0-b258-005056bfb2b6/w:1024/p:16x9/AP23319429382019.jpeg",
-    "id": "f0c615c9cd",
+    "title": "Gambia President Adama Barrow seeks controversial third term",
+    "link": "https://www.france24.com/en/gambia-president-adama-barrow-seeks-controversial-third-term",
+    "published": "2026-12-03 21:28",
+    "summary": "In tonight's edition, as the Gambia prepares for elections, President Adama Barrow says he would pursue a new constitution and presidential term limits if re-elected for a third term. Also, Somali women drive business, but outdated criteri…",
+    "image": "https://s.france24.com/media/display/91591f8c-ef5e-11f1-bbd1-3d6b480227b1/w:1024/p:16x9/DL00006191-VOD-00023680.jpg",
+    "id": "d7287b2828",
     "has_text": true
    },
    {
     "outlet": "RFI на русском",
-    "title": "Пресс-атташе Ле Пен оказался гостем на свадьбе бывшего лидера неофашистской группировки GUD",
-    "link": "https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20261203-%D0%BF%D1%80%D0%B5%D1%81%D1%81-%D0%B0%D1%82%D1%82%D0%B0%D1%88%D0%B5-%D0%BB%D0%B5-%D0%BF%D0%B5%D0%BD-%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BB%D1%81%D1%8F-%D0%B3%D0%BE%D1%81%D1%82%D0%B5%D0%BC-%D0%BD%D0%B0-%D1%81%D0%B2%D0%B0%D0%B4%D1%8C%D0%B1%D0%B5-%D0%B1%D1%8B%D0%B2%D1%88%D0%B5%D0%B3%D0%BE-%D0%BB%D0%B8%D0%B4%D0%B5%D1%80%D0%B0-%D0%BD%D0%B5%D0%BE%D1%84%D0%B0%D1%88%D0%B8%D1%81%D1%82%D1%81%D0%BA%D0%BE%D0%B9-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8-gud",
-    "published": "2026-12-03 14:14",
-    "summary": "Андреа Котарак, пресс-атташе Марин Ле Пен, присутствовал на свадьбе Фредерика Шатийона — давнего соратника Ле Пен и бывшего руководителя неофашистского движения GUD, запрещенного во Франции в 2024 году. Об этом свидетельствуют видеозаписи,…",
-    "image": "https://s.rfi.fr/media/display/2cfeabfc-c0b4-11ec-b219-005056a90284/w:1024/p:16x9/000_9BB9MA.jpg",
-    "id": "cafa538910",
-    "has_text": true
+    "title": "Зачем пропаганда посыпает ядерным пеплом Макрона и Бёрнема? И при чем здесь Кремль",
+    "link": "https://www.rfi.fr/ru/%D1%80%D0%BE%D1%81%D1%81%D0%B8%D1%8F/20261203-%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BF%D1%80%D0%BE%D0%BF%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0-%D0%BF%D0%BE%D1%81%D1%8B%D0%BF%D0%B0%D0%B5%D1%82-%D1%8F%D0%B4%D0%B5%D1%80%D0%BD%D1%8B%D0%BC-%D0%BF%D0%B5%D0%BF%D0%BB%D0%BE%D0%BC-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D0%BD%D0%B0-%D0%B8-%D0%B1%D1%91%D1%80%D0%BD%D0%B5%D0%BC%D0%B0-%D0%B8-%D0%BF%D1%80%D0%B8-%D1%87%D0%B5%D0%BC-%D0%B7%D0%B4%D0%B5%D1%81%D1%8C-%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C",
+    "published": "2026-12-03 12:50",
+    "summary": "Российская пропаганда опубликовала очередной, оглушительный по примитивности, фейк о «стенограмме» «разговора» президента Франции Макрона с премьером Великобритании Бёрнемом. Все по старой схеме: фальшивка, появившаяся сначала в никому не…",
+    "image": "https://s.rfi.fr/media/display/8c1d6954-ef24-11f1-9dd9-39135063a4e7/w:1024/p:16x9/AP26246378977222.jpg",
+    "id": "b04cdbb25d",
+    "has_text": true,
+    "group": "g5"
    },
    {
     "outlet": "NYT",
@@ -3267,8 +3456,7 @@
     "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
     "image": "https://static01.nyt.com/images/2026/12/03/world/03int-vatican-abuse-03/03int-vatican-abuse-03-mediumSquareAt3X.jpg",
     "id": "b074cef2cb",
-    "has_text": false,
-    "group": "g5"
+    "has_text": false
    },
    {
     "outlet": "ABC Australia",
@@ -3282,86 +3470,84 @@
    },
    {
     "outlet": "CBC",
-    "title": "Nvidia CEO Jensen Huang was grilled by U.S. senators for 3 hours. Here's what we learned",
-    "link": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss",
-    "published": "2026-12-03 14:00",
-    "summary": "",
-    "image": "https://i.cbc.ca/ais/6d7546a1-0f3a-468e-b351-514b9d136cc2,1796322788148/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7134%2C4012%29%3B",
-    "id": "fb09984326",
-    "has_text": true,
-    "group": "g1"
+    "title": "Nepal declares nearly 4,000 missing in August floods dead, clearing way for death certificates",
+    "link": "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057?cmp=rss",
+    "published": "2026-12-03 10:27",
+    "summary": "Nepal's government has officially declared dead thousands of people missing from devastating floods that struck the country last August, allowing families to seek compensation and death benefits, as well as closure.",
+    "image": "https://i.cbc.ca/ais/692f4973-0590-4695-b06b-5721ac08b0c5,1796287461623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
+    "id": "c475d29dbe",
+    "has_text": true
    },
    {
     "outlet": "Al Jazeera",
-    "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-    "published": "2026-12-04 00:00",
-    "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=1920%2C1440",
-    "id": "d52db61214",
-    "has_text": false,
-    "roundup": true
+    "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
+    "link": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
+    "published": "2026-12-04 02:03",
+    "summary": "The vote came hours after Carney unveiled a climate plan and conceded Canada would miss its 2030 emissions target.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1203b4bc-1796342708.jpg?resize=1920%2C1440",
+    "id": "5255295227",
+    "has_text": true,
+    "group": "g20"
    },
    {
     "outlet": "The Hindu",
-    "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-    "link": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
-    "published": "2026-12-03 19:21",
-    "summary": "The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia",
-    "image": "https://th-i.thgim.com/public/incoming/43wxgw/article71774609.ece/alternates/LANDSCAPE_1200/2026-01-20T114637Z_745721807_RC2Z4JA8TQS0_RTRMADP_3_RUSSIA-LAVROV.JPG",
-    "id": "30c36add54",
-    "has_text": true,
-    "group": "g33"
+    "title": "Should lower interest rates: Trump after Fed Chair Warsh spoke to him about strong U.S. economy",
+    "link": "https://www.thehindu.com/news/international/should-lower-interest-rates-trump-after-fed-chairwarsh-spoke-to-him-about-strong-us-economy/article71774801.ece",
+    "published": "2026-12-03 23:12",
+    "summary": "The number of Americans filing new claims for unemployment benefits fell last week to the lowest level in 57-1/2 years, the Labor ‌Department said, underscoring the labour market’s ​continued resilience.",
+    "image": "https://th-i.thgim.com/public/incoming/ciqrhh/article71774802.ece/alternates/LANDSCAPE_1200/Trump_19577.jpg",
+    "id": "69a96a51b2",
+    "has_text": true
    },
    {
     "outlet": "SCMP",
-    "title": "China state media outlet criticises ‘simplistic’ denial of Harbin bathhouse rumour",
-    "link": "https://www.scmp.com/news/china/politics/article/3376720/china-state-media-outlet-criticises-simplistic-denial-harbin-bathhouse-rumour",
-    "published": "2026-12-04 01:00",
-    "summary": "An official Chinese media outlet has questioned the effectiveness of authorities’ extremely brief response when dismissing a widely circulated rumour that claimed 34 people had died at a bathhouse in Harbin. The swift debunking, which prom…",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/1f62493b-50bf-4dc7-a9dc-e179b60ee82e_d1064001.jpg?itok=41sPZwl7&v=1796287717",
-    "id": "6d1baa824d",
+    "title": "Chinese mum, 75, walks 4km on a crutch to visit hospitalised son, moving millions of netizens",
+    "link": "https://www.scmp.com/news/people-culture/trending-china/article/3376799/chinese-mum-75-walks-4km-crutch-visit-hospitalised-son-moving-millions-netizens",
+    "published": "2026-12-04 03:40",
+    "summary": "A 75-year-old woman in eastern China walked four km with a crutch late at night to visit her son in hospital after learning he had been admitted. The incident, which touched millions of internet users in the country, took place in late Nov…",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/11ba52c2-e4ac-4561-9795-3b1adbae5703_5c685cb5.jpg?itok=aoBjnwVD&v=1796355619",
+    "id": "ecbaa9fb20",
     "has_text": true
    },
    {
     "outlet": "Japan Times",
-    "title": "Japan property developer eyes cram school deals as costs rise",
-    "link": "https://www.japantimes.co.jp/business/2026/12/04/companies/hulic-cram-schools-acquisitions/",
-    "published": "2026-12-04 01:28",
-    "summary": "Cram schools play a central role in education across Asia, where getting into prestigious schools fuels demand for supplemental tutoring.",
-    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577482.jpg",
-    "id": "a8d3f22ce2",
+    "title": "Japan’s crown prince and crown princess to attend Thai queen mother’s funeral",
+    "link": "https://www.japantimes.co.jp/news/2026/12/04/japan/crown-prince-visit-thailand/",
+    "published": "2026-12-04 02:08",
+    "summary": "The couple attended the funeral of former Thai King Bhumibol Adulyadej following his death in 2016 and have close ties with the current king.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577516.jpg",
+    "id": "ae20640d0f",
     "has_text": true
    },
    {
     "outlet": "Meduza",
-    "title": "«Российская пропаганда не заслуживает комментариев». Париж вслед за Лондоном назвал фейком «разговор Макрона и Бернэма»",
-    "link": "https://meduza.io/news/2026/12/03/rossiyskaya-propaganda-ne-zasluzhivaet-kommentariev-parizh-vsled-za-londonom-nazval-feykom-razgovor-makrona-i-bernema",
-    "published": "2026-12-03 17:39",
-    "summary": "В Министерстве иностранных дел Франции назвали фейком «стенограмму» разговора премьер-министра Великобритании Энди Бернэма и президента Франции Эммануэля Макрона, которую накануне распространила российская пропаганда.",
-    "image": "https://meduza.io/image/attachments/images/013/053/568/original/OXG5qHyCJg_qDzX4Lf4kPA",
-    "id": "5eee858a70",
-    "has_text": true,
-    "group": "g4"
-   },
-   {
-    "outlet": "Новая газета Европа",
-    "title": "Депутат Госдумы и глава ВТБ поддержали идею продлить срок полномочий Набиуллиной на посту главы ЦБ",
-    "link": "https://novayagazeta.eu/articles/2026/12/03/deputat-gosdumy-i-glava-vtb-podderzhali-ideiu-prodlit-srok-polnomochii-nabiullinoi-na-postu-glavy-tsb-news",
-    "published": "2026-12-03 17:31",
-    "summary": "Глава комитета Госдумы по финансовому рынку Анатолий Аксаков заявил, что поддержал бы поправки в закон о ЦБ, которые позволят Эльвире Набиуллиной остаться на посту главы регулятора после окончания третьего срока. Внимание на это обратило T…",
-    "image": "https://static.s3.novayagazeta.eu/static/previews/2026/12/03/deputat-gosdumy-i-glava-vtb-podderzhali-ideiu-prodlit-srok-polnomochii-nabiullinoi-na-postu-glavy-tsb-news.06fce637.png",
-    "id": "b8a46923e1",
+    "title": "В Германии потребовали ускорить высылки граждан России, подлежащих депортации. С 2022 года из-за отсутствия авиасообщения они почти прекратились",
+    "link": "https://meduza.io/news/2026/12/03/v-germanii-potrebovali-uskorit-vysylki-grazhdan-rossii-podlezhaschih-deportatsii-s-2022-goda-iz-za-otsutstviya-aviasoobscheniya-oni-pochti-prekratilis",
+    "published": "2026-12-03 16:46",
+    "summary": "Власти земли Бранденбург потребовали от федерального правительства Германии ускорить депортации граждан России, которых суд обязал покинуть страну, пишет Die Welt.",
+    "image": "https://meduza.io/imgly/share/1796316368/news/2026/12/03/v-germanii-potrebovali-uskorit-vysylki-grazhdan-rossii-podlezhaschih-deportatsii-s-2022-goda-iz-za-otsutstviya-aviasoobscheniya-oni-pochti-prekratilis",
+    "id": "8c6f74b238",
     "has_text": true
    },
    {
+    "outlet": "Новая газета Европа",
+    "title": "Пермский телеканал удалил сюжет о призывниках, которых принуждали подписывать контракты",
+    "link": "https://novayagazeta.eu/articles/2026/12/03/permskii-telekanal-udalil-siuzhet-o-prizyvnikakh-kotorykh-prinuzhdali-podpisyvat-kontrakty-news",
+    "published": "2026-12-03 17:29",
+    "summary": "Телеканал «Верхнекамье ТВ» удалил из своего сообщества во «ВКонтакте» репортаж о срочниках из города Березники, которых под давлением принуждали подписывать контракты с Минобороны. Внимание на это обратило «Осторожно Media». Причины неизве…",
+    "image": "https://static.s3.novayagazeta.eu/static/previews/2026/12/03/permskii-telekanal-udalil-siuzhet-o-prizyvnikakh-kotorykh-prinuzhdali-podpisyvat-kontrakty-news.17aa15ff.png",
+    "id": "76bf0d287b",
+    "has_text": true,
+    "group": "g30"
+   },
+   {
     "outlet": "The Moscow Times",
-    "title": "Potanin v. Potanina: Londongrad’s Most Expensive Divorce",
-    "link": "https://www.themoscowtimes.com/2026/12/03/potanin-v-potanina-londongrad-s-most-expensive-divorce-a812444",
-    "published": "2026-12-03 15:11",
-    "summary": "More than a decade after divorcing metals billionaire Vladimir Potanin in Russia, Natalia Potanina is seeking $2.9 billion from him in a city long favored by Russia’s wealthy elite.",
-    "image": "https://static.themoscowtimes.com/image/article_1360/02/2026-11-19t122727z-657904533-rc2xqoaglwvt-rtrmadp-3-britain.jpg",
-    "id": "41d0c2f866",
+    "title": "FSB Border Guards to Leave Armenia by 2029",
+    "link": "https://www.themoscowtimes.com/2026/12/03/fsb-border-guards-to-leave-armenia-by-2029-a812443",
+    "published": "2026-12-03 14:25",
+    "summary": "FSB border guards have been stationed at Armenia’s borders with neighboring Turkey and Iran under a bilateral agreement since 1992.",
+    "image": "https://static.themoscowtimes.com/image/article_1360/23/m1hfnuq4zl6h2ip6tx7gswhvzm0scidi.jpg",
+    "id": "979f354952",
     "has_text": true
    },
    {
@@ -3376,13 +3562,14 @@
    },
    {
     "outlet": "BBC Русская служба",
-    "title": "В Ботсване погибли десятки слонов — возможно, от обезвоживания",
-    "link": "https://www.bbc.com/russian/articles/c6792r35n9xlo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-03 16:20",
-    "summary": "В национальном заповеднике в Ботсване обнаружены десятки мертвых слонов. Предположительно, животные могли погибнуть от обезвоживания. Ранее стало известно, что была повреждена система подачи воды на одной из скважин, куда на водопой приход…",
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6811/live/042fd820-eee2-11f1-a0b9-812e845d8664.jpg",
-    "id": "ead4152110",
-    "has_text": true
+    "title": "Российская пропаганда тиражирует «расшифровку переговоров» Макрона и Бернема о блокаде Калининграда. Откуда она взялась?",
+    "link": "https://www.bbc.com/russian/articles/cmwy817d3pgzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03 15:23",
+    "summary": "Российские пропагандисты и госчиновники обсуждают «стенограмму» переговоров между президентом Франции Эммануэлем Макроном и премьер-министром Великобритании Энди Бернемом. Минобороны России обвиняет Запад в намерении изолировать Калинингра…",
+    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/92ed/live/ae2a2ae0-ef2a-11f1-9997-39ed46de714d.jpg",
+    "id": "4962a79efc",
+    "has_text": true,
+    "group": "g5"
    },
    {
     "outlet": "The Guardian",
@@ -3406,211 +3593,12 @@
    },
    {
     "outlet": "DW на русском",
-    "title": "FT: Расходы РФ на обслуживание долга за 6 лет возросли в четыре раза",
-    "link": "https://www.dw.com/ru/ft-расходы-рф-на-обслуживание-долга-за-6-лет-возросли-в-четыре-раза/a-80136001?maca=rus-rss-ru-all-1126-rdf",
-    "published": "2026-12-03 19:10",
-    "summary": "Расходы на обслуживание госдолга РФ к 2027 году достигнут 4,6 трлн рублей. Эта статья станет третьей после обороны и социальной политики и превысит расходы на здравоохранение и образование вместе взятые, пишет FT.",
-    "image": "https://static.dw.com/image/62299244_6.jpg",
-    "id": "44b3c555d7",
-    "has_text": true
-   },
-   {
-    "outlet": "NPR",
-    "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
-    "published": "2026-12-03 06:42",
-    "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5568x3712+0+0/resize/5568x3712!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8c%2F35%2Fbe07ccc74d8692c8b26d94855dbd%2Fap26336854908035.jpg",
-    "id": "d5aaf1c11f",
-    "has_text": true
-   },
-   {
-    "outlet": "Euronews",
-    "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
-    "link": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
-    "published": "2026-12-03 18:26",
-    "summary": "Jensen Huang pledged to strengthen Nvidia's security measures as lawmakers questioned him over alleged espionage, export violations and ties to the Trump administration.",
-    "image": "https://images.euronews.com/articles/stories/10/01/94/70/1200x675_cmsv2_dfef898b-ae4e-5591-9db2-a832c1cec492-10019470.jpg",
-    "id": "9a8b5a9944",
-    "has_text": true,
-    "group": "g1"
-   },
-   {
-    "outlet": "France 24",
-    "title": "Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies",
-    "link": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies",
-    "published": "2026-12-03 17:52",
-    "summary": "Nvidia CEO Jensen Huang’s testimony at a US Senate committee hearing Thursday revealed new details about his ties to Megaspeed and its former executive Alice Huang, showing that the relationship was much closer than the AI boss previously…",
-    "image": "https://s.france24.com/media/display/c016fc88-ef3e-11f1-9bad-3d6b480227b1/w:1024/p:16x9/EN-20261203-180236-180817-CS.jpg",
-    "id": "1bdc309cf9",
-    "has_text": true,
-    "group": "g1"
-   },
-   {
-    "outlet": "RFI на русском",
-    "title": "Зачем пропаганда посыпает ядерным пеплом Макрона и Бёрнема? И при чем здесь Кремль",
-    "link": "https://www.rfi.fr/ru/%D1%80%D0%BE%D1%81%D1%81%D0%B8%D1%8F/20261203-%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BF%D1%80%D0%BE%D0%BF%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0-%D0%BF%D0%BE%D1%81%D1%8B%D0%BF%D0%B0%D0%B5%D1%82-%D1%8F%D0%B4%D0%B5%D1%80%D0%BD%D1%8B%D0%BC-%D0%BF%D0%B5%D0%BF%D0%BB%D0%BE%D0%BC-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D0%BD%D0%B0-%D0%B8-%D0%B1%D1%91%D1%80%D0%BD%D0%B5%D0%BC%D0%B0-%D0%B8-%D0%BF%D1%80%D0%B8-%D1%87%D0%B5%D0%BC-%D0%B7%D0%B4%D0%B5%D1%81%D1%8C-%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C",
-    "published": "2026-12-03 12:50",
-    "summary": "Российская пропаганда опубликовала очередной, оглушительный по примитивности, фейк о «стенограмме» «разговора» президента Франции Макрона с премьером Великобритании Бёрнемом. Все по старой схеме: фальшивка, появившаяся сначала в никому не…",
-    "image": "https://s.rfi.fr/media/display/8c1d6954-ef24-11f1-9dd9-39135063a4e7/w:1024/p:16x9/AP26246378977222.jpg",
-    "id": "b04cdbb25d",
-    "has_text": true,
-    "group": "g4"
-   },
-   {
-    "outlet": "NYT",
-    "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home",
-    "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-    "published": "2026-12-03 19:57",
-    "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
-    "image": "https://static01.nyt.com/images/2026/01/02/multimedia/03int-venezuela-gonzalez-1/02int-veenzuela-1-gmjv-mediumSquareAt3X.jpg",
-    "id": "8a7f8ac5a0",
-    "has_text": false
-   },
-   {
-    "outlet": "ABC Australia",
-    "title": "Short's national best not enough as Chinese star shatters 14-year record",
-    "link": "https://www.abc.net.au/news/2026-12-04/swimming-sam-short-national-record-zhang-wins-400m-final/107460094",
-    "published": "2026-12-03 20:26",
-    "summary": "Sam Short sets a new national record but is still forced to settle for a bronze behind the hometown hero in Beijing.",
-    "image": "https://live-production.wcms.abc-cdn.net.au/d8e0906164146ccc5cd3de0ed18c711f?impolicy=wcms_watermark_news&cropH=2250&cropW=4000&xPos=0&yPos=32&width=862&height=485&imformat=generic",
-    "id": "9f498a2e93",
-    "has_text": true
-   },
-   {
-    "outlet": "CBC",
-    "title": "Nepal declares nearly 4,000 missing in August floods dead, clearing way for death certificates",
-    "link": "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057?cmp=rss",
-    "published": "2026-12-03 10:27",
-    "summary": "Nepal's government has officially declared dead thousands of people missing from devastating floods that struck the country last August, allowing families to seek compensation and death benefits, as well as closure.",
-    "image": "https://i.cbc.ca/ais/692f4973-0590-4695-b06b-5721ac08b0c5,1796287461623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
-    "id": "c475d29dbe",
-    "has_text": true
-   },
-   {
-    "outlet": "Al Jazeera",
-    "title": "Trump signs permitting bill for development despite environment concerns",
-    "link": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
-    "published": "2026-12-03 23:54",
-    "summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b11e818842f-1796335640.jpg?resize=1920%2C1440",
-    "id": "dcd89559c0",
-    "has_text": true,
-    "group": "g30"
-   },
-   {
-    "outlet": "The Hindu",
-    "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
-    "link": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
-    "published": "2026-12-03 17:48",
-    "summary": "Senators of both parties forcefully pressed Jensen Huang on his close relationship with President Donald Trump and his acknowledged affair with Alice Huang",
-    "image": "https://th-i.thgim.com/public/incoming/shm671/article71774517.ece/alternates/LANDSCAPE_1200/2026-12-03T173906Z_1813827766_RC2H0PA2KOTY_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG",
-    "id": "10b489abd4",
-    "has_text": true,
-    "group": "g1"
-   },
-   {
-    "outlet": "SCMP",
-    "title": "Why a higher snow leopard count does not mean the cats are safe",
-    "link": "https://www.scmp.com/week-asia/health-environment/article/3376725/why-higher-snow-leopard-count-does-not-mean-cats-are-safe",
-    "published": "2026-12-04 00:00",
-    "summary": "A new global assessment shows the estimated number of mature snow leopards has risen, but scientists warn the figure reflects better survey methods rather than a population recovery, as mounting threats push the elusive big cats towards da…",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/fdb0e326-b70d-41cf-b713-10aa76a42264_d92a186d.jpg?itok=JAms3tW2&v=1796288313",
-    "id": "5c4cadb325",
-    "has_text": true
-   },
-   {
-    "outlet": "Japan Times",
-    "title": "Prince Harry loses battle for state-funded security, U.K. media report",
-    "link": "https://www.japantimes.co.jp/news/2026/12/04/world/prince-harry-no-state-security/",
-    "published": "2026-12-04 01:26",
-    "summary": "Harry and wife Meghan lost their official police protection when they quit frontline royal duties in 2020 during a family feud.",
-    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577497.JPG",
-    "id": "4cae743a40",
-    "has_text": true
-   },
-   {
-    "outlet": "Meduza",
-    "title": "В Германии потребовали ускорить высылки граждан России, подлежащих депортации. С 2022 года из-за отсутствия авиасообщения они почти прекратились",
-    "link": "https://meduza.io/news/2026/12/03/v-germanii-potrebovali-uskorit-vysylki-grazhdan-rossii-podlezhaschih-deportatsii-s-2022-goda-iz-za-otsutstviya-aviasoobscheniya-oni-pochti-prekratilis",
-    "published": "2026-12-03 16:46",
-    "summary": "Власти земли Бранденбург потребовали от федерального правительства Германии ускорить депортации граждан России, которых суд обязал покинуть страну, пишет Die Welt.",
-    "image": "https://meduza.io/imgly/share/1796316368/news/2026/12/03/v-germanii-potrebovali-uskorit-vysylki-grazhdan-rossii-podlezhaschih-deportatsii-s-2022-goda-iz-za-otsutstviya-aviasoobscheniya-oni-pochti-prekratilis",
-    "id": "8c6f74b238",
-    "has_text": true
-   },
-   {
-    "outlet": "Новая газета Европа",
-    "title": "Пермский телеканал удалил сюжет о призывниках, которых принуждали подписывать контракты",
-    "link": "https://novayagazeta.eu/articles/2026/12/03/permskii-telekanal-udalil-siuzhet-o-prizyvnikakh-kotorykh-prinuzhdali-podpisyvat-kontrakty-news",
-    "published": "2026-12-03 17:29",
-    "summary": "Телеканал «Верхнекамье ТВ» удалил из своего сообщества во «ВКонтакте» репортаж о срочниках из города Березники, которых под давлением принуждали подписывать контракты с Минобороны. Внимание на это обратило «Осторожно Media». Причины неизве…",
-    "image": "https://static.s3.novayagazeta.eu/static/previews/2026/12/03/permskii-telekanal-udalil-siuzhet-o-prizyvnikakh-kotorykh-prinuzhdali-podpisyvat-kontrakty-news.17aa15ff.png",
-    "id": "76bf0d287b",
-    "has_text": true,
-    "group": "g28"
-   },
-   {
-    "outlet": "The Moscow Times",
-    "title": "FSB Border Guards to Leave Armenia by 2029",
-    "link": "https://www.themoscowtimes.com/2026/12/03/fsb-border-guards-to-leave-armenia-by-2029-a812443",
-    "published": "2026-12-03 14:25",
-    "summary": "FSB border guards have been stationed at Armenia’s borders with neighboring Turkey and Iran under a bilateral agreement since 1992.",
-    "image": "https://static.themoscowtimes.com/image/article_1360/23/m1hfnuq4zl6h2ip6tx7gswhvzm0scidi.jpg",
-    "id": "979f354952",
-    "has_text": true
-   },
-   {
-    "outlet": "BBC",
-    "title": "What we learned from Jensen Huang's tense Senate hearing",
-    "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-03 22:57",
-    "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88b4/live/7d6232d0-ef6c-11f1-99a1-253766e7ad8b.jpg",
-    "id": "4b70563253",
-    "has_text": true,
-    "group": "g1"
-   },
-   {
-    "outlet": "BBC Русская служба",
-    "title": "Российская пропаганда тиражирует «расшифровку переговоров» Макрона и Бернема о блокаде Калининграда. Откуда она взялась?",
-    "link": "https://www.bbc.com/russian/articles/cmwy817d3pgzo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-03 15:23",
-    "summary": "Российские пропагандисты и госчиновники обсуждают «стенограмму» переговоров между президентом Франции Эммануэлем Макроном и премьер-министром Великобритании Энди Бернемом. Минобороны России обвиняет Запад в намерении изолировать Калинингра…",
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/92ed/live/ae2a2ae0-ef2a-11f1-9997-39ed46de714d.jpg",
-    "id": "4962a79efc",
-    "has_text": true,
-    "group": "g4"
-   },
-   {
-    "outlet": "The Guardian",
-    "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
-    "link": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
-    "published": "2026-12-03 23:15",
-    "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlas…",
-    "image": "https://i.guim.co.uk/img/media/9d56cacb036bddf0351234d35725473f9ef35d5a/538_0_4428_3542/master/4428.jpg?width=700&quality=85&auto=format&fit=max&s=64d88f1b4387b4c5f3c9db7c61d3f17a",
-    "id": "7406e69149",
-    "has_text": true
-   },
-   {
-    "outlet": "DW",
-    "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
-    "link": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-03 14:57",
-    "summary": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
-    "image": "https://static.dw.com/image/80133645_6.jpg",
-    "id": "b5660cc721",
-    "has_text": true,
-    "group": "g1"
-   },
-   {
-    "outlet": "DW на русском",
-    "title": "\"В Опере было много людей\": худрук о о российской атаке",
-    "link": "https://www.dw.com/ru/в-опере-было-много-людей-худрук-о-о-российской-атаке/a-80135588?maca=rus-rss-ru-all-1126-rdf",
-    "published": "2026-12-03 18:32",
-    "summary": "Российский дрон попал в парковку рядом с Национальной оперой Украины, погиб музыкант оркестра. Как артисты приходят в себя после удара и когда возобновятся спектакли? Интервью DW с худруком Анатолием Соловьяненко.",
-    "image": "https://static.dw.com/image/80134703_6.jpg",
-    "id": "cea12dcd45",
+    "title": "ЕС не установил общего показателя сокращения виз россиянам",
+    "link": "https://www.dw.com/ru/ес-не-установил-общего-показателя-сокращения-виз-россиянам/a-80136080?maca=rus-rss-ru-all-1126-rdf",
+    "published": "2026-12-03 19:24",
+    "summary": "Страны ЕС договорились сократить выдачу россиянам виз для необязательных поездок, но не установили единого показателя. Пока они будут применять обновленные рекомендации Еврокомиссии.",
+    "image": "https://static.dw.com/image/69531254_6.jpg",
+    "id": "4d59d2e77a",
     "has_text": true
    },
    {
@@ -3625,24 +3613,24 @@
    },
    {
     "outlet": "Euronews",
-    "title": "Billions in the EU budget are cancelled every year: Where does the money go?",
-    "link": "https://www.euronews.com/2026/12/03/what-happens-to-eu-budget-money-that-hasnt-been-spent",
-    "published": "2026-12-03 17:35",
-    "summary": "Billions of euros in the EU budget are promised and then cancelled each year. Where does that unspent money end up? Can it be reused? And what does this mean for ongoing budget talks?",
-    "image": "https://images.euronews.com/articles/stories/10/01/42/63/1200x675_cmsv2_9f9d4682-0aa0-5e0e-a52e-93158e8c3431-10014263.jpg",
-    "id": "b875416a3e",
+    "title": "A European Security Council destroys European unity",
+    "link": "https://www.euronews.com/2026/12/03/a-european-security-council-destroys-european-unity",
+    "published": "2026-12-03 18:45",
+    "summary": "European countries must invest more in their defence capabilities and increase weapons and ammunition production. However, a European Security Council would undermine European unity, argues Riho Terras, Vice-Chair of the EU Committee on Se…",
+    "image": "https://images.euronews.com/articles/stories/10/01/94/85/1200x675_cmsv2_0e91a31f-39c1-5908-9310-40f968305e94-10019485.jpg",
+    "id": "535b7c0e0e",
     "has_text": true
    },
    {
     "outlet": "France 24",
-    "title": "Vatican report finds 'explosion' of cases where nuns and friars are abused by superiors",
-    "link": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors",
-    "published": "2026-12-03 17:45",
-    "summary": "Large numbers of nuns and friars in Catholic religious orders have been sexually and spiritually abused by their superiors, a Vatican watchdog said Thursday. It cited about 24,000 complaints received in 2025 alone and called for changes to…",
-    "image": "https://s.france24.com/media/display/692788f2-61ed-11ee-b81b-005056a90284/w:1024/p:16x9/000_33X32N2.jpg",
-    "id": "52d2d7bd69",
+    "title": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
+    "link": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
+    "published": "2026-12-03 18:46",
+    "summary": "Salvadoran troops that deployed to Haiti in late October have helped Haitian forces regain ground in the capital, Port-au-Prince, that was lost to gangs for years. Residents have largely welcomed the operation, but questions remain amid a…",
+    "image": "https://s.france24.com/media/display/262caa6c-ef22-11f1-9a99-3d6b480227b1/w:1024/p:16x9/AP26331702501659.jpg",
+    "id": "3a282da8da",
     "has_text": true,
-    "group": "g5"
+    "group": "g32"
    },
    {
     "outlet": "RFI на русском",
@@ -3663,16 +3651,16 @@
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-norway-nobels-01-qmcj/02int-norway-nobels-01-qmcj-mediumSquareAt3X.jpg",
     "id": "bfc182180d",
     "has_text": false,
-    "group": "g23"
+    "group": "g28"
    },
    {
     "outlet": "ABC Australia",
-    "title": "'Wild Thing' makes explosive Shield return after 21 months",
-    "link": "https://www.abc.net.au/news/2026-12-03/sheffield-shield-lance-morris-wickets-sheffield-shield/107459298",
-    "published": "2026-12-03 09:28",
-    "summary": "Lance Morris has sent a reminder of why he is one of the fastest bowlers in Australian cricket after taking three wickets on the opening day of his first Sheffield Shield game in almost two years.",
-    "image": "https://live-production.wcms.abc-cdn.net.au/abc6f143d086bccb94e477e13ffdebee?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=243&width=862&height=485&imformat=generic",
-    "id": "b464755e34",
+    "title": "Short's national best not enough as Chinese star shatters 14-year record",
+    "link": "https://www.abc.net.au/news/2026-12-04/swimming-sam-short-national-record-zhang-wins-400m-final/107460094",
+    "published": "2026-12-03 20:26",
+    "summary": "Sam Short sets a new national record but is still forced to settle for a bronze behind the hometown hero in Beijing.",
+    "image": "https://live-production.wcms.abc-cdn.net.au/d8e0906164146ccc5cd3de0ed18c711f?impolicy=wcms_watermark_news&cropH=2250&cropW=4000&xPos=0&yPos=32&width=862&height=485&imformat=generic",
+    "id": "9f498a2e93",
     "has_text": true
    },
    {
@@ -3687,44 +3675,43 @@
    },
    {
     "outlet": "Al Jazeera",
-    "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
-    "link": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-    "published": "2026-12-03 23:53",
-    "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b11fa1300-1796340243.jpg?resize=1920%2C1440",
-    "id": "be0f6bd83b",
-    "has_text": true,
-    "group": "g25"
+    "title": "Salvadorans join Haitian forces to retake strategic sites from gangs",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs?traffic_source=rss",
+    "published": "2026-12-04 01:47",
+    "summary": "Haitian and El Salvadoran troops have retaken key sites in a gang-controlled area near Port-au-Prince.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796348805.jpg?resize=1920%2C1077&quality=80",
+    "id": "0b9419c4b6",
+    "has_text": false,
+    "group": "g32"
    },
    {
     "outlet": "The Hindu",
-    "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
-    "link": "https://www.thehindu.com/news/international/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/article71774371.ece",
-    "published": "2026-12-03 17:00",
-    "summary": "The Saudi Defence Ministry said that a joint investigation committee has been formed to probe the cause of the incident",
-    "image": "https://www.thehindu.com/theme/images/og-image.png",
-    "id": "86d0f11ddf",
+    "title": "Bangladesh urges India to begin talks on Ganga Water Treaty",
+    "link": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
+    "published": "2026-12-03 21:52",
+    "summary": "Dhaka had sent three letters seeking talks without receiving a reply, Bangladesh's Water Resources Minister recently said",
+    "image": "https://th-i.thgim.com/public/incoming/gfhjwd/article71774784.ece/alternates/LANDSCAPE_1200/iStock-1435404243.jpg",
+    "id": "4ac882cc2d",
     "has_text": true
    },
    {
     "outlet": "SCMP",
-    "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3376788/carney-concedes-canada-will-miss-climate-targets-shifts-investment-led-plan",
-    "published": "2026-12-03 23:40",
-    "summary": "Canada will miss its emissions target, Prime Minister Mark Carney conceded on Thursday as he unveiled a climate plan that puts investment and incentives ahead of bans and regulations. Hours later, the House of Commons passed his bill to fa…",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/fcbad752-59f7-4335-b652-21a1dd2a3853_e2f082b2.jpg?itok=pUA89W9Y&v=1796341239",
-    "id": "ef90185495",
-    "has_text": true,
-    "group": "g31"
+    "title": "Sara Duterte testifies on unexplained wealth in ‘politicised’ impeachment trial",
+    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
+    "published": "2026-12-04 03:19",
+    "summary": "Philippine Vice-President Sara Duterte took the stand in her impeachment trial on Friday, calling the process “politicised” and promising to refute allegations that she accumulated unexplained wealth while in office. The popular Duterte, t…",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/c0dd0757-4640-4068-8b06-62161b1dbf18_9ab1d4bf.jpg?itok=kqVtBFO8&v=1796354333",
+    "id": "8dab9c7253",
+    "has_text": false
    },
    {
     "outlet": "Japan Times",
-    "title": "Fukui Prefecture eyed as next location for Japan-South Korea summit",
-    "link": "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/japan-south-korea-summit-fukui/",
-    "published": "2026-12-04 01:22",
-    "summary": "The two countries' leaders are expected to meet at Awara Onsen, a hot spring resort in Awara, Fukui Prefecture.",
-    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577492.jpg",
-    "id": "ee78964006",
+    "title": "Major League Soccer announces format overhaul for 2027-2028",
+    "link": "https://www.japantimes.co.jp/sports/2026/12/04/soccer/mls-format-overhaul/",
+    "published": "2026-12-04 02:03",
+    "summary": "Under the new format, MLS will abandon its old system where clubs are split into two 15-team Eastern and Western Conferences.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577552.jpg",
+    "id": "9e28845c6f",
     "has_text": true
    },
    {
@@ -3760,13 +3747,14 @@
    },
    {
     "outlet": "BBC",
-    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-03 22:21",
-    "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
-    "id": "7dac2d359b",
-    "has_text": true
+    "title": "What we learned from Jensen Huang's tense Senate hearing",
+    "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-03 22:57",
+    "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88b4/live/7d6232d0-ef6c-11f1-99a1-253766e7ad8b.jpg",
+    "id": "4b70563253",
+    "has_text": true,
+    "group": "g1"
    },
    {
     "outlet": "BBC Русская служба",
@@ -3781,65 +3769,55 @@
    },
    {
     "outlet": "The Guardian",
-    "title": "Russell Brand to appeal against conviction for rape and sexual assault",
-    "link": "https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault",
-    "published": "2026-12-03 23:00",
-    "summary": "Disgraced comedian also lodges notice to appeal against his 10-and-a-half-year prison sentence, Metropolitan police say Russell Brand has lodged notice of an appeal against his conviction and prison sentence for rape and sexual assault. Br…",
-    "image": "https://i.guim.co.uk/img/media/2200f26d30668ece18744a854ed4c69d69448754/1085_43_2501_2001/master/2501.jpg?width=700&quality=85&auto=format&fit=max&s=904b069b114f0892fe8a0675e0eea2e3",
-    "id": "1941071db6",
+    "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+    "link": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+    "published": "2026-12-03 23:15",
+    "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlas…",
+    "image": "https://i.guim.co.uk/img/media/9d56cacb036bddf0351234d35725473f9ef35d5a/538_0_4428_3542/master/4428.jpg?width=700&quality=85&auto=format&fit=max&s=64d88f1b4387b4c5f3c9db7c61d3f17a",
+    "id": "7406e69149",
     "has_text": true
    },
    {
     "outlet": "DW",
-    "title": "What did North Korea's Kim get out of China state visit with Xi?",
-    "link": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-all-1573-rdf",
-    "published": "2026-12-03 14:39",
-    "summary": "A rare state-level visit for a North Korean leader to Beijing this week came as Pyongyang is balancing its ties between China and Russia, while building up valuable diplomatic capital.",
-    "image": "https://static.dw.com/image/80129964_6.jpg",
-    "id": "33d9116f13",
-    "has_text": true
+    "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+    "link": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-03 14:57",
+    "summary": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
+    "image": "https://static.dw.com/image/80133645_6.jpg",
+    "id": "b5660cc721",
+    "has_text": true,
+    "group": "g1"
    },
    {
     "outlet": "DW на русском",
-    "title": "Осужденный за бойню в Форт-Худе экс-военный просит отсрочить расстрел",
-    "link": "https://www.dw.com/ru/осужденный-за-бойню-в-форт-худе-экс-военный-просит-отсрочить-расстрел/a-80135427?maca=rus-rss-ru-all-1126-rdf",
-    "published": "2026-12-03 18:10",
-    "summary": "Осужденный за нападение на американской базе Форт-Худ Нидал Хасан пытается остановить исполнение смертного приговора. Его защита обратилась в Верховный суд США за два дня до назначенного расстрела.",
-    "image": "https://static.dw.com/image/80125199_6.jpg",
-    "id": "e71a3116b1",
+    "title": "FT: Расходы РФ на обслуживание долга за 6 лет возросли в четыре раза",
+    "link": "https://www.dw.com/ru/ft-расходы-рф-на-обслуживание-долга-за-6-лет-возросли-в-четыре-раза/a-80136001?maca=rus-rss-ru-all-1126-rdf",
+    "published": "2026-12-03 19:10",
+    "summary": "Расходы на обслуживание госдолга РФ к 2027 году достигнут 4,6 трлн рублей. Эта статья станет третьей после обороны и социальной политики и превысит расходы на здравоохранение и образование вместе взятые, пишет FT.",
+    "image": "https://static.dw.com/image/62299244_6.jpg",
+    "id": "44b3c555d7",
     "has_text": true
-   },
-   {
-    "outlet": "NPR",
-    "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
-    "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
-    "published": "2026-12-02 12:06",
-    "summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4760x2678+0+248/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2Fba%2F8097b5bd4eb5b9295c014b534640%2Fgettyimages-2307680458.jpg",
-    "id": "d7c3fed982",
-    "has_text": true,
-    "roundup": true
    },
    {
     "outlet": "Euronews",
-    "title": "Italy: Chaotic scenes as 50 vehicles collide on highway near Verona",
-    "link": "https://www.euronews.com/video/2026/12/03/italy-chaotic-scenes-as-50-vehicles-collide-on-highway-near-verona",
-    "published": "2026-12-03 17:34",
-    "summary": "At least 12 people have been injured, one seriously, in a massive pile-up involving around 50 vehicles on the SS434 Transpolesana highway near Verona, northern Italy, on 3 December 2026.",
-    "image": "https://images.euronews.com/articles/stories/10/01/95/29/1200x675_cmsv2_83fe0762-51b1-58a7-9736-156a47d0859c-10019529.jpg",
-    "id": "bb09e27d7b",
-    "has_text": true
+    "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
+    "link": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
+    "published": "2026-12-03 18:26",
+    "summary": "Jensen Huang pledged to strengthen Nvidia's security measures as lawmakers questioned him over alleged espionage, export violations and ties to the Trump administration.",
+    "image": "https://images.euronews.com/articles/stories/10/01/94/70/1200x675_cmsv2_dfef898b-ae4e-5591-9db2-a832c1cec492-10019470.jpg",
+    "id": "9a8b5a9944",
+    "has_text": true,
+    "group": "g1"
    },
    {
     "outlet": "France 24",
-    "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
-    "link": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
-    "published": "2026-12-03 17:13",
-    "summary": "Moscow summoned the British and French ambassadors on Thursday over a supposed phone conversation between Andy Burnham and Emmanuel Macron. The Kremlin says the transcript shows both countries want to drag out the war in Ukraine and are pr…",
-    "image": "https://s.france24.com/media/display/b950bc34-ef3b-11f1-85ed-7347ce762d59/w:1024/p:16x9/AP26246381389752.jpg",
-    "id": "178e248ef8",
-    "has_text": true,
-    "group": "g33"
+    "title": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
+    "link": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
+    "published": "2026-12-03 18:29",
+    "summary": "Bassam al-Hassan, a former Syrian general and adviser to deposed president Bashar al-Assad, was placed under formal investigation in France on Thursday in connection with war crimes over chemical weapons attacks in Syria in 2013. Hassan wa…",
+    "image": "https://s.france24.com/media/display/b6917d68-b01b-11f0-b258-005056bfb2b6/w:1024/p:16x9/AP23319429382019.jpeg",
+    "id": "f0c615c9cd",
+    "has_text": true
    },
    {
     "outlet": "RFI на русском",
@@ -3861,16 +3839,16 @@
     "image": "https://static01.nyt.com/images/2026/12/03/climate/oakImage-1796313482355/oakImage-1796313482355-mediumSquareAt3X.png",
     "id": "6ab110bf8d",
     "has_text": false,
-    "group": "g32"
+    "group": "g31"
    },
    {
     "outlet": "ABC Australia",
-    "title": "Dockers re-live Wharfie Time grand final nightmare",
-    "link": "https://www.abc.net.au/news/2026-12-03/fremantle-dockers-wharfie-time-grand-final-loss/107458982",
-    "published": "2026-12-03 07:46",
-    "summary": "As they regroup for the start of their pre-season, Fremantle have watched a replay of their 2026 grand final loss, including the infamous Wharfie Time moment when the premiership looked won.",
-    "image": "https://live-production.wcms.abc-cdn.net.au/977c4504c885dff34c2b750e96cfbd9a?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=151&width=862&height=485&imformat=generic",
-    "id": "3586d7b046",
+    "title": "'Wild Thing' makes explosive Shield return after 21 months",
+    "link": "https://www.abc.net.au/news/2026-12-03/sheffield-shield-lance-morris-wickets-sheffield-shield/107459298",
+    "published": "2026-12-03 09:28",
+    "summary": "Lance Morris has sent a reminder of why he is one of the fastest bowlers in Australian cricket after taking three wickets on the opening day of his first Sheffield Shield game in almost two years.",
+    "image": "https://live-production.wcms.abc-cdn.net.au/abc6f143d086bccb94e477e13ffdebee?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=243&width=862&height=485&imformat=generic",
+    "id": "b464755e34",
     "has_text": true
    },
    {
@@ -3885,43 +3863,42 @@
    },
    {
     "outlet": "Al Jazeera",
-    "title": "UN chief condemns drone strike on humanitarian site in Sudan",
-    "link": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-    "published": "2026-12-03 23:38",
-    "summary": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b11ed23-1796336931.jpg?resize=1920%2C1440",
-    "id": "04b7930a5b",
+    "title": "Trump issues 63 pardons and commutations, White House says",
+    "link": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
+    "published": "2026-12-04 01:22",
+    "summary": "The Republican leader has issued the highest number of pardons since President Bill Clinton during his second term.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b11f3a05e4c6-1796338592.jpg?resize=1920%2C1440",
+    "id": "8633233d80",
     "has_text": true
    },
    {
     "outlet": "The Hindu",
-    "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
-    "link": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
-    "published": "2026-12-03 16:56",
-    "summary": "Eisenkot moved closer this week to forming a government, having secured deals with allied parties for a minority coalition that he has sought to bring ‌to a confidence vote in Parliament within days",
-    "image": "https://th-i.thgim.com/public/incoming/pziv6f/article71774351.ece/alternates/LANDSCAPE_1200/2026-12-03T105801Z_354053323_RC2L5OAAHHRH_RTRMADP_3_ISRAEL-POLITICS.JPG",
-    "id": "658090f60a",
-    "has_text": true,
-    "group": "g29"
+    "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk: WMO",
+    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece",
+    "published": "2026-12-03 21:32",
+    "summary": "The agency said early action would be critical, warning that El Niño could push an additional 49 million people ‌into acute food insecurity by the end of 2027",
+    "image": "https://th-i.thgim.com/public/incoming/7bxf2i/article71774714.ece/alternates/LANDSCAPE_1200/2026-12-03T070037Z_1499048957_RC2YQOAFECFP_RTRMADP_3_GLOBAL-WEATHER-ELNINO-UN.JPG",
+    "id": "14a3362c96",
+    "has_text": true
    },
    {
     "outlet": "SCMP",
-    "title": "China vows to engage both US parties in Congress as chip curbs loom",
-    "link": "https://www.scmp.com/news/china/diplomacy/article/3376787/china-vows-engage-both-us-parties-congress-chip-curbs-loom",
-    "published": "2026-12-03 22:55",
-    "summary": "A senior Chinese diplomat said on Thursday that Beijing will reach out to both major political parties in the US Congress to “explain the logic” of better ties between the two countries, even as lawmakers plan to pass multiple China-relate…",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/913f5911-66e3-48cd-8b06-147c3ab244db_ca4fc90d.jpg?itok=ijmj37JW&v=1796345009",
-    "id": "ee92996c0d",
+    "title": "A US$16 bag of fried dough twists offers a rare glimpse into Kim Jong-un’s marriage",
+    "link": "https://www.scmp.com/news/china/diplomacy/article/3376796/us16-bag-fried-dough-twists-offers-rare-glimpse-kim-jong-uns-marriage",
+    "published": "2026-12-04 03:18",
+    "summary": "A US$16 bag of fried dough twists, while hardly standard diplomatic fare, has offered an unlikely window into the domestic life of North Korean leader Kim Jong-un. In a bustling shop in the northern Chinese city of Tianjin on Wednesday, Ki…",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/491aa4f7-3797-407f-9517-9a380940df6a_496be0c5.jpg?itok=T7PRAAzq&v=1796354109",
+    "id": "19c7f7a68c",
     "has_text": true
    },
    {
     "outlet": "Japan Times",
-    "title": "Japanese households snap up government bonds as yields rise",
-    "link": "https://www.japantimes.co.jp/business/2026/12/04/economy/households-jgb/",
-    "published": "2026-12-04 01:21",
-    "summary": "Retail JGB issuance surged to ¥2.03 trillion in November, the biggest monthly figure since 2006.",
-    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577495.jpg",
-    "id": "b76e5079ff",
+    "title": "Russia expands its rival satellite network to Musk’s Starlink with an eye on Ukraine",
+    "link": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-starlink-rival/",
+    "published": "2026-12-04 01:51",
+    "summary": "President Vladimir Putin said Russia is only beginning to roll out its own answer to Elon Musk's Starlink satellite internet system.",
+    "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/577493.jpg",
+    "id": "8d983c0813",
     "has_text": true
    },
    {
@@ -3934,6 +3911,16 @@
     "id": "7c931512e0",
     "has_text": true,
     "group": "g6"
+   },
+   {
+    "outlet": "Новая газета Европа",
+    "title": "Поездка по «Новороссии»",
+    "link": "https://novayagazeta.eu/articles/2026/12/03/poezdka-po-novorossii",
+    "published": "2026-12-03 15:10",
+    "summary": "1 декабря на трассе Р-280 «Новороссия» под удар попал пассажирский автобус Москва — Симферополь. Эта магистраль проходит через оккупированные Мариуполь, Бердянск и Мелитополь. После повреждения Крымского моста эта дорога стала основным авт…",
+    "image": "https://img.novayagazeta.eu/7658b72143a6405a9ae070f88c2a04f1a/large",
+    "id": "b84313d73e",
+    "has_text": true
    }
   ],
   "tech": [
@@ -4122,7 +4109,7 @@
     "image": "https://i.guim.co.uk/img/media/5bfe8b528cd6dd621f92717f27c4b1bf4683516f/356_0_5031_4024/master/5031.jpg?width=700&quality=85&auto=format&fit=max&s=ac47090f47c24c0b4bbe226f8654aaa4",
     "id": "98eaccad4c",
     "has_text": true,
-    "group": "g34"
+    "group": "g33"
    },
    {
     "outlet": "The Verge",
@@ -4144,7 +4131,7 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
     "id": "3540b55a16",
     "has_text": true,
-    "group": "g27"
+    "group": "g11"
    },
    {
     "outlet": "Tom's Hardware",
@@ -4155,7 +4142,7 @@
     "image": "https://cdn.mos.cms.futurecdn.net/t7c2xSNeTUHrGokxv22Hpa-1920-80.jpg",
     "id": "118c25337b",
     "has_text": true,
-    "group": "g35"
+    "group": "g34"
    },
    {
     "outlet": "Wired",
@@ -4258,7 +4245,7 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2021278602.jpg?quality=90&strip=all&crop=0,0,100,100",
     "id": "f6b4e4be5f",
     "has_text": true,
-    "group": "g11"
+    "group": "g12"
    },
    {
     "outlet": "Ars Technica",
@@ -4575,7 +4562,7 @@
     "image": "",
     "id": "93f9feb644",
     "has_text": false,
-    "group": "g12"
+    "group": "g35"
    },
    {
     "outlet": "GitHub Blog",
@@ -4725,26 +4712,6 @@
     "summary": "Uber has redesigned its ads marketplace for formats, supply sources, and buying models across Eats, Rider, and offsite channels. The architecture separates supply, orchestration, and demand providers, using AdSpec and request extensions to…",
     "image": "https://res.infoq.com/news/2026/12/uber-generalized-ads-marketplace/en/headerimage/generatedHeaderImage-1795668995541.jpg",
     "id": "8e09620dc1",
-    "has_text": true
-   },
-   {
-    "outlet": "InfoQ",
-    "title": "Lessons Learned from Migrating Unit Tests from XCTest to Swift Testing",
-    "link": "https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "published": "2026-12-02 11:00",
-    "summary": "Depop migrated approximately 10,000 unit tests from XCTest to Swift Testing with partial assistance of coding agents, modernizing its testing infrastructure and substantially reducing CI runtime. By Sergio De Simone",
-    "image": "https://res.infoq.com/news/2026/12/xctest-swift-testing-migration/en/headerimage/jetbrains-junie-agent-1796206686447.jpeg",
-    "id": "044d203af4",
-    "has_text": true
-   },
-   {
-    "outlet": "InfoQ",
-    "title": "Presentation: Refreshing Stale Code Intelligence",
-    "link": "https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "published": "2026-12-02 11:00",
-    "summary": "Jeff Smith discusses the \"intelligence gap\" in agentic code generation, explaining why RAG cannot retrieve undocumented tribal knowledge. He shares concrete data on PR review fatigue, repo fingerprinting, and practical workflows for engine…",
-    "image": "https://res.infoq.com/presentations/ai-coding-agents-repo-rules/en/mediumimage/jeff-smith-medium-1793800646634.jpg",
-    "id": "cd4a2da0e5",
     "has_text": true
    }
   ],
@@ -4899,7 +4866,7 @@
     "image": "https://cdn.mos.cms.futurecdn.net/EFzhkPyLjvvYRPGhJn4MpZ-1920-80.jpg",
     "id": "2074c59de0",
     "has_text": true,
-    "group": "g11"
+    "group": "g12"
    },
    {
     "outlet": "Polygon",
@@ -5071,7 +5038,7 @@
     "image": "https://assetsio.gnwcdn.com/game-key-card-s2-kirby.jpg?width=690&quality=85&format=jpg&auto=webp",
     "id": "a67637fcaa",
     "has_text": true,
-    "group": "g12"
+    "group": "g35"
    },
    {
     "outlet": "PC Gamer",
@@ -5082,7 +5049,7 @@
     "image": "https://cdn.mos.cms.futurecdn.net/PdjqDpDpv3yYGPNiyPZPj5-1920-80.png",
     "id": "af1ac8c775",
     "has_text": true,
-    "group": "g22"
+    "group": "g25"
    },
    {
     "outlet": "Polygon",
@@ -5143,7 +5110,7 @@
     "image": "https://cdn.mos.cms.futurecdn.net/2TDfpYxWuFzoyEevKuGEKX-1920-80.png",
     "id": "d8ba84a35b",
     "has_text": true,
-    "group": "g22"
+    "group": "g25"
    },
    {
     "outlet": "Polygon",
@@ -5164,7 +5131,7 @@
     "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-03-084255.png?width=690&quality=85&format=jpg&auto=webp",
     "id": "db5df2a372",
     "has_text": true,
-    "group": "g11"
+    "group": "g12"
    },
    {
     "outlet": "GameSpot",
@@ -5224,8 +5191,7 @@
     "summary": "Microsoft has announced a series of new developer-focused updates for the Xbox platform, including removing the initial approval step for game submissions, converting retail consoles into devkits, a free version of the PlayFab cross-platfo…",
     "image": "https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=690&quality=85&format=jpg&auto=webp",
     "id": "84de069a9d",
-    "has_text": true,
-    "group": "g12"
+    "has_text": true
    },
    {
     "outlet": "GameSpot",
@@ -5366,7 +5332,7 @@
     "outlet": "Vogue",
     "title": "LaPointe Pre-Fall 2027",
     "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/sally-lapointe",
-    "published": "2026-12-04 02:02",
+    "published": "2026-12-04 04:04",
     "summary": "",
     "image": "https://assets.vogue.com/photos/6b104bc9a25be26cdcd55901/master/pass/00001-lapointe-pre-fall-2027-credit-brand.jpg",
     "id": "54311eaad7",
@@ -5427,7 +5393,7 @@
     "outlet": "Vogue",
     "title": "Frederick Anderson Pre-Fall 2027",
     "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/frederick-anderson",
-    "published": "2026-12-04 02:02",
+    "published": "2026-12-04 04:04",
     "summary": "",
     "image": "https://assets.vogue.com/photos/6b11864b6741cf44c15ebdf2/master/pass/00001-frederick-anderson-pre-fall-2027-credit-brand.jpg",
     "id": "a121a5b928",
@@ -5489,7 +5455,7 @@
     "outlet": "Vogue",
     "title": "Veronica Beard Pre-Fall 2027",
     "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/veronica-beard",
-    "published": "2026-12-04 02:02",
+    "published": "2026-12-04 04:04",
     "summary": "",
     "image": "https://assets.vogue.com/photos/6b1140772fe8401c7b8f5732/master/pass/00001-veronica-beard-pre-fall-2027-credit-brand.jpg",
     "id": "07a6a6cdb8",
@@ -5550,7 +5516,7 @@
     "outlet": "Vogue",
     "title": "Cinq à Sept Pre-Fall 2027",
     "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/cinq-a-sept",
-    "published": "2026-12-04 02:02",
+    "published": "2026-12-04 04:04",
     "summary": "",
     "image": "https://assets.vogue.com/photos/6b118cf7f5a7f355b11086b3/master/pass/00001-cinq-a-sept-pre-fall-2027-credit-brand.jpg",
     "id": "90adac2d5e",
@@ -5600,7 +5566,7 @@
     "outlet": "Vogue",
     "title": "Lanvin Pre-Fall 2027",
     "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/lanvin",
-    "published": "2026-12-04 02:02",
+    "published": "2026-12-04 04:04",
     "summary": "",
     "image": "https://assets.vogue.com/photos/6b1030bf183ea53be6f07de2/master/pass/00001-lanvin-pre-fall-2027-credit-brand.jpg",
     "id": "47be5d3214",
@@ -5650,7 +5616,7 @@
     "outlet": "Vogue",
     "title": "Etro Pre-Fall 2027",
     "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/etro",
-    "published": "2026-12-04 02:02",
+    "published": "2026-12-04 04:04",
     "summary": "",
     "image": "https://assets.vogue.com/photos/6b0d5648883f71c5ab2620b7/master/pass/00001-etro-pre-fall-2027-credit-brand.jpg",
     "id": "fc04eb9616",
@@ -5701,7 +5667,7 @@
     "outlet": "Vogue",
     "title": "Erdem Pre-Fall 2027",
     "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/erdem",
-    "published": "2026-12-04 02:02",
+    "published": "2026-12-04 04:04",
     "summary": "",
     "image": "https://assets.vogue.com/photos/6b112d9b447818f7941ac41c/master/pass/00001-erdem-pre-fall-2027-credit-brand.jpg",
     "id": "af6101b49b",
@@ -5889,16 +5855,6 @@
     "has_text": true
    },
    {
-    "outlet": "Dezeen",
-    "title": "Grimshaw expands biome-building legacy with Oman Botanic Garden",
-    "link": "https://www.dezeen.com/2026/12/02/grimshaw-oman-botanic-gardens/",
-    "published": "2026-12-02 11:30",
-    "summary": "A pair of crescent-shaped greenhouses feature at Oman Botanic Garden, an expansive ecological destination by architecture studio Grimshaw in collaboration with engineering firm Arup. The post Grimshaw expands biome-building legacy with Oma…",
-    "image": "https://static-2026.dezeen.com/uploads/2026/12/oman-botanical-gardens-grimshaw-architecture-public-ecological-destination-arup_dezeen_1704_sq-1024x1024.jpg",
-    "id": "ca88798b78",
-    "has_text": true
-   },
-   {
     "outlet": "Harper's Bazaar",
     "title": "Elle Fanning Announces Her Engagement in the Most Elle Fanning Way",
     "link": "https://www.harpersbazaar.com/celebrity/latest/a74600518/elle-fanning-engagement-gus-wenner-announcement-ring-photos-details/",
@@ -5916,16 +5872,6 @@
     "summary": "It’s easy to lose track of time during the holidays, especially on a nice night in. Should you want to keep an eye on the hour, though, here are some nice ways to do it.",
     "image": "https://assets.vogue.com/photos/6b0f126fd8f08c865b0dfff7/master/pass/QUALITYTIME_COREYOLSEN_AP.jpg",
     "id": "007dded345",
-    "has_text": true
-   },
-   {
-    "outlet": "Dezeen",
-    "title": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
-    "link": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/",
-    "published": "2026-12-02 11:00",
-    "summary": "Architecture studio Herzog & de Meuron has revealed plans to add two wood-clad wings to a 1910s building, which will form the Grand Hotel Sonnenhof in the Swiss Alps. The post Herzog & de Meuron unveils design for Alpine hotel with chalet-…",
-    "image": "https://static-2026.dezeen.com/uploads/2026/12/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps-sq_dezeen_2364_col_0-1024x1024.jpg",
-    "id": "22bddc3c5b",
     "has_text": true
    },
    {
@@ -5949,16 +5895,6 @@
     "has_text": true
    },
    {
-    "outlet": "Dezeen",
-    "title": "Four key projects by Dezeen Awards emerging interior designer of the year YSG Studio",
-    "link": "https://www.dezeen.com/2026/12/02/ysg-studio-yasmine-ghoniem-roundup/",
-    "published": "2026-12-02 10:45",
-    "summary": "This year, YSG Studio was named emerging interior designer of the year at the Dezeen Awards. Here, the studio's director, Yasmine Ghoniem, selects four projects that showcase its work. The post Four key projects by Dezeen Awards emerging i…",
-    "image": "https://static-2026.dezeen.com/uploads/2026/11/Yasmine-Ghoniem_dezeen_2364_col_0-1024x1024.jpg",
-    "id": "43a4c5ee78",
-    "has_text": true
-   },
-   {
     "outlet": "Harper's Bazaar",
     "title": "Chanel’s Roman Métiers d’Art 2027 Show Brought Sexy Back",
     "link": "https://www.harpersbazaar.com/fashion/a74592876/chanels-metiers-dart-2027-rome-show-review/",
@@ -5966,6 +5902,36 @@
     "summary": "For the audience, at least—the city already had it",
     "image": "https://hips.hearstapps.com/hmg-prod/images/c6b68d1b-2af8-4f8a-91b4-53df871c4b88.gif?crop=0.957xw:0.851xh;0.021xw,0.03xh&resize=1200:*",
     "id": "0b4f199d1e",
+    "has_text": true
+   },
+   {
+    "outlet": "Vogue",
+    "title": "Everything You Need to Know About Exosome Skincare",
+    "link": "https://www.vogue.com/article/exosome-skincare-serums",
+    "published": "2026-12-03 19:12",
+    "summary": "Experts explain how exosomes skin care works, and how they can be incorporated topically into your routine to make skin look healthier, smoother, and brighter.",
+    "image": "https://assets.vogue.com/photos/67e6fdde8465b7dab2a8c6ac/master/pass/GS11933920.jpg",
+    "id": "972d82e42b",
+    "has_text": true
+   },
+   {
+    "outlet": "Harper's Bazaar",
+    "title": "The French Pharmacy Secret for Erasing Tired, Puffy Eyes",
+    "link": "https://www.harpersbazaar.com/beauty/skin-care/a74469800/french-pharmacy-eye-stick-review/",
+    "published": "2026-12-02 22:10",
+    "summary": "This easy-to-use stick is like a cold plunge for your face",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/810627bd-1141-42d4-bd91-b1edd9061bb9.jpg",
+    "id": "98efaeb3b0",
+    "has_text": true
+   },
+   {
+    "outlet": "Vogue",
+    "title": "52 Thoughts I Had About Episode 1 of Netflix’s New ‘Pride and Prejudice’",
+    "link": "https://www.vogue.com/article/52-thoughts-pride-and-prejudice-netflix-episode-1",
+    "published": "2026-12-03 18:00",
+    "summary": "There’s nothing I love more than the little wisps of hair escaping an Austen-adaptation updo.",
+    "image": "https://assets.vogue.com/photos/6b11a1c822550ff9b5dccfac/master/pass/TCDPRAN_ZX025-2.jpeg",
+    "id": "eeda880fd2",
     "has_text": true
    }
   ],
@@ -6000,7 +5966,7 @@
     "image": "http://cms.therecord.media/uploads/dole777_g_Pet7_Pdx_I1_Q_unsplash_aa1f5e15fc.jpg",
     "id": "af273c212a",
     "has_text": true,
-    "group": "g34"
+    "group": "g33"
    },
    {
     "outlet": "SecurityWeek",
@@ -6096,16 +6062,6 @@
     "has_text": true
    },
    {
-    "outlet": "CISA",
-    "title": "Defense Critical Infrastructure Community Coordination Guide",
-    "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-    "published": "2026-12-02 12:00",
-    "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local governme…",
-    "image": "",
-    "id": "22432daf09",
-    "has_text": true
-   },
-   {
     "outlet": "Dark Reading",
     "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
     "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
@@ -6156,16 +6112,6 @@
     "id": "fb97b99f17",
     "has_text": true,
     "group": "g2"
-   },
-   {
-    "outlet": "Schneier",
-    "title": "Location Detection Using Quantum Mechanics",
-    "link": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-    "published": "2026-12-02 12:05",
-    "summary": "Totally impractical, but interesting : Here’s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn’t a phishing scam. You and a trusted…",
-    "image": "",
-    "id": "3d3f699358",
-    "has_text": true
    },
    {
     "outlet": "Dark Reading",
@@ -6280,7 +6226,7 @@
     "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt68257ec1bf17bf37/6b103fcae912e1cac138ae95/Ghana_currency-RODWORKS-Getty.jpg?width=720&quality=80&disable=upscale",
     "id": "f4fccf13d7",
-    "has_text": true
+    "has_text": false
    },
    {
     "outlet": "Help Net Security",
@@ -6496,7 +6442,7 @@
     "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-headpic.jpg",
     "id": "363403d277",
     "has_text": true,
-    "group": "g35"
+    "group": "g34"
    },
    {
     "outlet": "BleepingComputer",
@@ -6504,9 +6450,9 @@
     "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
     "published": "2026-12-02 22:32",
     "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-    "image": "",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/osaic.jpg",
     "id": "2ac7b84310",
-    "has_text": false
+    "has_text": true
    },
    {
     "outlet": "BleepingComputer",
@@ -6514,9 +6460,9 @@
     "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
     "published": "2026-12-02 21:06",
     "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-    "image": "",
+    "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg",
     "id": "7505260436",
-    "has_text": false,
+    "has_text": true,
     "group": "g9"
    },
    {

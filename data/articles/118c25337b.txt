@@ -16,3 +16,8 @@ In this particular instance it's the sonic solutions driver that causes the issu
 Physical media strikes back.
 emike09 said:Wow, people still have CD/DVD drives in their systems? I haven't had a drive for probably 15+ years.They are undoubtedly on life support, but I got 2 clearance PCs off the store shelf in around 2024 that had CD/DVD drives, and many desktop/office PCs on the used market will have them. PCs from Intel 8th gen onwards support Windows 11.
 It was relatively recently that they stopped being included by default in millions of OEM PCs. It's a process that occurred from around 2016-2022. So I was able to end up with 10th gen Intel and a disc drive. Reply
+- 
+It's actually worse than the article says, and this is an old bug. 2 years ago, I bought a USB CD drive off Amazon, plugged it in and burned a couple audio disks for my mom with the built-in legacy Windows Media Player.
+During the night, Windows did an update that restarted my computer, and I woke up to the "Recovery failed" screen. Tried safe mode, even that wouldn't boot.
+Eventually traced it back to the driver mentioned in this post, and renaming it solved the problem. Didn't have any idea what caused it until some time later when I plugged that same CD drive into my laptop... when it rebooted a week later and ended up stuck in recovery purgatory.
+(edited to add name of burning software) Reply

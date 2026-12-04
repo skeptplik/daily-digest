@@ -1,0 +1,3 @@
+Global investor interest in Taiwan Semiconductor Manufacturing Co. has fallen to its lowest in two decades, as U.S. chip restrictions and an unwinding of the global artificial intelligence trade dampen the appeal of Asia’s largest stock.
+Its shares have seen foreign ownership drop to around 68%, the lowest level since 2005. Another gauge of overseas demand is also weakening: the premium on its American depositary receipts (ADR) over the Taiwan stock narrowed to around 9% this month from over 20% earlier in the year.
+TSMC holds an indispensable position in the AI supply chain as a key foundry, but that dominance, along with its reliance on Nvidia and Chinese customers, has put the stock under scrutiny as the scandal around Jensen Huang erupted.
