@@ -1,0 +1,44 @@
+Getting a device to do something its standard settings did not allow once took a fair amount of knowledge and patience. You needed to understand the software, work out where you could make changes and know what to do when something went wrong.
+If your television was slow, you complained about it. You probably did not spend your Saturday investigating its operating system.
+AI is making that investigation much more accessible. We have already seen something similar with vibe coding. Developers use AI to help them build software faster, while people who have never written code can describe an idea and ask an assistant to build it.
+I see vibe hacking as the counterpart to that shift. You describe what you want to investigate, change or gain access to in a device or system, and let AI work through much of the technical approach.
+Experienced hackers can use it to do more. People who would never have considered hacking anything can attempt work they previously needed an expert to handle.
+An owner improving a television, a researcher testing a system with permission and a criminal trying to break into a network may all use this approach. Their intentions and the consequences of their actions are very different.
+A television becomes a project
+On October 16, Ryan Doyle asked Claude Code what it could do with his television. In his account, the agent connected after he authorized access, removed unwanted software and replaced the cluttered home screen. His description of the request was simple: "Can you hack this?"
+The following day, the developer behind CleanYourTV shared what he had done to his parents' TV. He says the post reached millions of views.
+Anyone who has waited for a television to finish showing recommendations before finding the app they actually wanted will understand the attraction. CleanYourTV describes using developer tools already available on compatible televisions, without rooting the device or bypassing copy protection.
+AI can also help when a standard set of instructions stops being useful. You can show it an error, ask what happened and try another approach. That ability to keep working through a problem is part of what makes this more interesting than downloading a script and hoping it works.
+In August 2026, security engineer Chaz Schlarp described using Claude to examine five of his own peripherals, including a webcam, monitor and microphone. One result was a security demonstration: he tested a modified webcam that continued recording while its activity light stayed off.
+Schlarp supplied the software and tools, directed the investigation, checked results against real hardware and shared his findings with the manufacturers.
+What else did it change?
+There is a revealing detail in Doyle's account. The agent initially disabled the television's original home screen, which triggered a recovery screen. It restored it and found another approach. You can ask the AI to fix it, but you may be relying on the same system to undo a mistake you do not understand.
+Other consequences are less obvious. The dumbtv project documents that its filter blocks Fire OS updates because an update can undo the modifications. It also explains how to restore the original configuration, let the television update and apply the changes again.
+You could spend months enjoying the faster menus without noticing that security fixes are no longer arriving. Until you let them through again, a flaw the manufacturer has already fixed could remain on your TV.
+Access needs attention too. The developer connection that allows a computer to modify the TV should be closed when the work is finished. CleanYourTV explicitly tells owners to disable debugging and revoke the authorizations afterwards.
+A prompt copied from social media can be just as hard to assess as a script downloaded from a forum. You are still trusting whoever wrote it, even if an AI assistant carries out the instructions. A malicious project could also contain instructions designed to mislead the agent.
+I would expect scammers to see an opportunity here, with convincing imitations of legitimate projects leading people towards malicious software or requests for unnecessary access.
+We have already seen TV apps do more than their owners might expect. In a separate investigation, Spur found residential proxy software in apps for LG and Samsung TVs. Some offered ad-free use in exchange for sharing the household internet connection, allowing other people's traffic to pass through it. We explored that arrangement in our "Your IP, Their Traffic" research.
+Asking for a faster home screen should not quietly become a decision to stop security updates or leave a control connection open.
+The script kiddie gets an assistant
+Cybercrime lowered its entry requirements long before generative AI arrived. Beginners could download tools written by more capable people, buy stolen credentials or pay for access to malicious software. The dismissive term "script kiddie" described someone using other people's work without necessarily understanding it.
+A beginner following somebody else's tutorial could get stuck as soon as the tool failed. Now they can take the error message to an AI assistant and ask for help. Criminals who already know how to do the work can hand over routine tasks and spend more time pursuing targets.
+In August 2025, Anthropic described disrupting an extortion campaign targeting at least 17 organizations. According to the company, the operator used Claude Code for reconnaissance, credential theft and network intrusion. It also analyzed stolen financial information to help determine ransom demands.
+That does not tell us how reliably a beginner could carry out the same operation. My concern is how many more attempts become worth making. If preparation takes less effort and failed approaches are easier to revise, some crimes that once looked too troublesome may become attractive.
+AI agents can run commands, change settings and access files. Once configured, Norton Safe AI in Norton 360 checks actions from supported agents on your computer before they execute.
+It helps block dangerous commands, malicious links and attempts to expose sensitive information.
+Try Norton Safe AI today
+Keeping control when AI does the work
+The answer cannot depend on every user learning enough to review every command.
+AI providers need to make consequential decisions understandable. People should be able to see which functions will change, what access the agent needs and whether updates will still arrive. There should be a record of changes and a practical way back.
+An approval button helps only when the explanation gives someone enough information to make a decision.
+If you want to try this with your own TV:
+- Start with changes you can undo and keep a record of them.
+- Make sure security updates will still arrive.
+- When the work is finished, turn off debugging and revoke the computer's debugging authorization.
+- If an improvement depends on blocking security updates or granting access you cannot explain, choose another way to get the result.
+People should also have protection that can check what an AI agent is doing. At Gen, we already offer that through Norton Safe AI in Norton 360. Once configured for supported agents running on your computer, it adds checks before actions execute, helping block dangerous commands, malicious links and attempts to expose sensitive information.
+I welcome people having more control over their technology, and researchers having better tools to understand it. Vibe hacking makes both possibilities more accessible. It also gives people with harmful intentions another way to pursue them.
+Someone should be able to ask for a better television without first becoming a security researcher. We should build protection with that person in mind.
+Before you let an AI agent work on your devices, see how Norton Safe AI checks its actions before they run.
+Sponsored and written by Gen Digital.

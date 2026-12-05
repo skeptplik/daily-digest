@@ -1,0 +1,16 @@
+We've had Nvidia's neural rendering solution for a few months now in the form of DLSS 5. AMD hasn't offered anything similar, though, and we've heard little official in the way of whether we can expect the same for Radeon GPUs. Until now, that is, as AMD senior VP and GM of computing and graphics Jack Huynh has confirmed it's being worked on.
+"Of course, we're working on neural rendering, advanced graphics, and for me it's, 'How do we maintain that immersive, photorealistic experience, but at the frame rate gamers expect?'"
+Neural rendering is distinct from upscaling and frame gen, focusing on improving visuals rather than frame rates. I'll let Nvidia explain it:
+"DLSS 5 takes a game's color and motion vectors for each frame as input, and uses an AI model to infuse the scene with photoreal lighting and materials that are anchored to source 3D content and consistent from frame to frame. DLSS 5 runs in real time at up to 4K resolution for smooth, interactive gameplay."
+So, essentially, a bit like an AI filter on top of the game image, with game devs getting final control over the intensity and the objects it's applied to.
+It's not a free upgrade, though, as we've found DLSS 5 can seriously tank your frame rate. Though the extent of the performance impact will depend on the specific implementation.
+NBA 2K27
+A comparison of two screenshots in NBA 2K27 photo mode, one with DLSS 5 on, and one with DLSS 5 off.
+So far, if you've wanted neural rendering in games using an AMD card, you've had to use a third-party mod to inject DLSS 5 into them. But in our experience doing so is, er, not exactly advisable from a performance perspective. Though newer mods do claim better performance than when we tried it.
+The PC Gamer Circuit Breaker newsletter breaks down the latest PC gaming tech, and finds you the best deals on the best products
+At any rate, an official release from AMD will surely be much better than any janky DLSS 5 injection.
+Huynh also says that AMD will be bringing FSR in general to more products:
+"I want my gaming to be accessible to everyone. When we went back to FSR and backported back to RDNA 2, RDNA 3—to your point, things are getting more expensive—hardware they already owned, they now get a free upgrade. And we did it for love, because they already bought the product.
+"We want to make sure that everyone can get the best experience. And we'll bring FSR to more products, of course next-generation and the previous generation. And we'll continue to push."
+I suppose with GPU prices being what they are, we'll take what we can.
+Jacob got his hands on a gaming PC for the first time when he was about 12 years old. He swiftly realised the local PC repair store had ripped him off with his build and vowed never to let another soul build his rig again. With this vow, Jacob the hardware junkie was born. Since then, Jacob's led a double-life as part-hardware geek, part-philosophy nerd, first working as a Hardware Writer for PCGamesN in 2020, then working towards a PhD in Philosophy for a few years while freelancing on the side for sites such as TechRadar, Pocket-lint, and yours truly, PC Gamer. Eventually, he gave up the ruthless mercenary life to join the world's #1 PC Gaming site full-time. It's definitely not an ego thing, he assures us.
