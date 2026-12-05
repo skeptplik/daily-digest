@@ -18,3 +18,6 @@ Not having to buy a new cooler for an updated CPU is rare these days, so I great
 redgarl said:My employer forced me to exchange my laptop because of a software bug, and now I am dealing with a 265u instead of a Ryzen 7 Pro. The comparison is night and day, AND not in a good way.
 e-cores are junk and my laptop barely handle having a bunch of Microsoft Office apps and files being up simultaneously. This garbage is the reason Intel is now a joke.Which Ryzen 7 model?
 On paper, a 265U should have around the multi-threaded performance of an i9-9900K. Maybe there's a power/cooling condition causing the performance to tank. Reply
+- 
+usertests said:Which Ryzen 7 model?
+On paper, a 265U should have around the multi-threaded performance of an i9-9900K. Maybe there's a power/cooling condition causing the performance to tank.In this economy you should be asking about the model of 265u because it probably has too little ram/ssd to work properly. Reply

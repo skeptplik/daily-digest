@@ -11,3 +11,5 @@ Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android.
 - 
 Ive considered doing this to parts of a '95 Jeep Cherokee as well. I also have a '92 Ford Explorer looking for a project, but part of me has reservations about putting AI in charge of the car!
 I've made enemies, I am not sure if the bots are some of them.... Reply
+- 
+Rats! Someone beat me to it. I've been working on a similar system for the last two years for my 1996 Chevy K1500, that I call K.I.T.T. (K1500 Intelligent Truck Technology), yeah I know it's corny but it stuck. It originally started out as a concept for a DIY Digital Gauge Cluster and morphed into an AI powered co-pilot. I guess I better quit effing around and get it done.Reply
