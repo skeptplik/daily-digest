@@ -21,7 +21,7 @@ But the more recent warnings about safety only deepened Narayan’s conviction t
 “We will look to British ingenuity,” he promised in a speech in October. “[That means using] our scientific expertise, our technical capabilities, our institutions, to understand these increasingly powerful systems [and] defend against emerging threats to respond when things go wrong.”
 The speech caught the eye of officials within Downing Street. But when Narayan came to Varun Chandra, the prime minister’s business adviser, with last month’s AISI report, the machine truly kicked into gear.
 Chandra and Narayan are two of a small group of people at the heart of government who speak regularly about AI policy; others include Leo Rees and Ollie Illott, two of the prime minister’s technology advisers.
-Chandra set up conversations for the prime minister with Demis Hassabis, the president of Google DeepMind, and Dario Amodei, the chief executive of Anthropic. Both executives helped persuade the prime minister he needed to act.
+Chandra set up conversations for the prime minister with Demis Hassabis, the chair of Google DeepMind, and Dario Amodei, the chief executive of Anthropic. Both executives helped persuade the prime minister he needed to act.
 Now with two weeks to go until Burnham announces his 10-year plan, the race is on among his advisers to make sure AI runs through it.
 While the plan has always included a chapter on the technology, those close to the process say they are scrambling to make sure all of government policy reflects how it is going to change everything the government does.
 At the heart of that effort is Narayan: without a department, but now with the prime minister’s ear.

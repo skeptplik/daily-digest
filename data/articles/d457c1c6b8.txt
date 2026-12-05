@@ -21,3 +21,5 @@ On paper, a 265U should have around the multi-threaded performance of an i9-9900
 - 
 usertests said:Which Ryzen 7 model?
 On paper, a 265U should have around the multi-threaded performance of an i9-9900K. Maybe there's a power/cooling condition causing the performance to tank.In this economy you should be asking about the model of 265u because it probably has too little ram/ssd to work properly. Reply
+- 
+TerryLaze said:In this economy you should be asking about the model of 265u because it probably has too little ram/ssd to work properly.I doubt a new 265U laptop would have eMMC or such a small/filled SSD that it would affect the performance. But low RAM? I can believe that. Reply

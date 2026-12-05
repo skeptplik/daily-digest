@@ -1,0 +1,24 @@
+Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company’s operations and his affair with a suspected spy from China, according to a transcript released late Friday.
+The committees said Huang said “I do not recall” 138 times and “I don’t know” 122 times during his testimony, according to a summary of the nearly 300-page transcript.
+“You will see in the transcript that Mr. Huang had a willful blindness to his role in our national security, and we have serious concerns about his inability to recall basic facts as the CEO of Nvidia,” said Brian Mast, a Florida congressman and the chair of the house foreign affairs committee, and Michigan congressman John Moolenaar, the chair of the select committee on China, in the joint release.
+“No one can question Mr. Huang’s brilliance, but he needs to understand the very real threats of Chinese espionage and the danger his chips, in the wrong hands, can pose to the United States,” they said.
+They urged Congress to pass export control legislation before the end of the year.
+It’s the start of what is quickly spiraling into a wide-reaching bipartisan probe in Congress into the potential national security threats of Nvidia’s lucrative business dealings in high-powered chips that are fueling datacenters after disclosures of his affair with a businesswoman believed to be a spy for China.
+Huang spoke behind closed doors to the Republican and Democratic leaders of House committees in a marathon meeting Tuesday. He shifted to the Senate to testify publicly on Thursday at a blockbuster banking committee hearing.
+As the co-founder of the giant California-based chipmaker, among the world’s most valuable publicly traded companies, Huang has situated himself at the center of the US economy, the artificial intelligence race and political power.
+Donald Trump and vice-president JD Vance both personally intervened, encouraging the Nvidia board to reinstate Huang as CEO days after he had abruptly resigned over the affair with Alice Huang, the Chinese businesswoman US officials suspect of being a Chinese intelligence asset.
+The US president acknowledged Friday morning that Jensen Huang “made a mistake”.
+But speaking to reporters at the White House as he headed to a groundbreaking for a new computer chip factory in Arizona, Trump said he hoped the CEO could “get back to work”.
+“He made a mistake. He’s apologized for the mistake,” Trump said. “I hope that they can get everything out, we can learn something, and that he can get back to business, because without him, I don’t believe you have much of a company.”
+Huang on Thursday acknowledged that Nvidia chips had been smuggled to China as part of what he described as a complicated supply chain, but he appeared less definitive on that question Tuesday during the private session.
+“I’ve seen reports,” he told the House lawmakers. “And when we see reports in the news or if the intelligence community were to bring it to our attention, it is my understanding that Nvidia’s legal and finance team investigate those situations.”
+Lawmakers have expressed frustration over what they said was Huang’s professed ignorance about the threat of Chinese espionage, and the transcript shows that he said he was unaware that China might have an interest in his company’s high-powered chips.
+In a testy exchange, Mast asked Huang whether “the buck stops with you”? as CEO of Nvidia.
+Huang responded: “I guess so. Yes, sir.”
+Mast then asked what due diligence Huang did in finding out who Alice Huang was.
+“Alice Huang? I met Alice Huang,” Huang responded.
+“You did more than meet Alice Huang,” Mast replied, prompting an interjection from Huang’s lawyer, Joshua Levy.
+Pressed on the matter, Huang finally replied he does not recall.
+Huang conceded the possibility that Alice Huang could have had access to his electronic devices in Shanghai in 2024, answering “yes” to the question: “Did you ever fall asleep in a room or step out of a room in which your devices were present and Alice Huang had access to that room?”
+He acknowledged that on his devices, which he said included a smartphone and personal computer, he maintained nonpublic information about Nvidia’s business.
+Senators have said they now want to access those devices, which he turned over to Nvidia, for a forensic scrub.

@@ -1,4 +1,0 @@
-EU battery passport rules raise costs, data security risks for Chinese makers: analysts
-New EU requirements add another challenge for Chinese battery manufacturers facing weak demand and trade tensions
-From February 18 next year, every individual battery in electric vehicles (EVs), light means of transport and some industrial equipment placed on the European Union market must carry a “Digital Battery Passport”, regardless of where it is produced.
-The electronic record requires the disclosure of 71 product data points, including dynamic battery data, material composition and disassembly diagrams, with information split across three levels of access.
