@@ -1,9 +1,0 @@
-W4 Games, a partner of the open-source Godot game engine, has donated its commercial console porting technology to the Godot Foundation.
-W4 Games will transfer full ownership of its technology, including source code, tooling, and infrastructure, to the Godot Foundation in 2027. The Godot Foundation financially supports the Godot engine through donations.
-Godot will "take over maintenance and improvement of the export templates and provide access to their source code" for free under the MIT license, except for elements subject to other licenses.
-"By removing software licensing costs for console porting technology, this initiative will help more Godot developers reach console audiences and expand the commercial opportunities available to their games," the Godot Foundation said.
-Only developers licensed by console manufacturers such as Nintendo, Sony, and Microsoft can access the porting technology.
-As noted by Automaton, Godot does not have a built-in tool for console builds because of licensing and legal issues surrounding software development kits (SDKs) for individual platforms.
-In 2024, W4 Games began offering middleware that enables developers to port Godot games to consoles. These tools were initially available by subscription, with three tiers starting at $800 per year.
-W4 Games will remain the recommended service provider for the engine and will continue to offer "professional engineering support, consulting, and customisation to developers."
-Earlier this year, W4 Games raised $18 million in a Series B round led by Tencent to expand the Godot ecosystem in Asia. The investment also supported a 50% increase in W4 Games' international team.
