@@ -1,5 +1,0 @@
-Over 75,000 Manulife Hong Kong clients and agents affected by alleged cyberattack
-About 300 private institutions seek government support for emergency checks of their online systems
-The personal data of more than 75,000 clients and agents of the Hong Kong arm of the multinational insurer Manulife may have been compromised in a suspected hacker attack, as about 300 private institutions seek government support for emergency checks of their online systems.
-Manulife is the latest victim in a recent wave of artificial intelligence-driven cyberattacks in Hong Kong. Separately, Standard Chartered Bank Hong Kong temporarily suspended its online banking services on Sunday to “implement additional security measures”.
-The head of the city government’s IT office also urged companies and institutions to reconsider how much data they need to store online or make accessible, to minimise damage in the event of a breach.

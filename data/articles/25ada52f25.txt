@@ -2,7 +2,6 @@ Thank you for visiting nature.com. You are using a browser version with limited 
 the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
 Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
 and JavaScript.
-This is a developing story that will be updated as more information becomes available.
 The generalized Poincaré conjecture, another one of the grandest open questions in mathematics, has fallen to AI.
 OpenAI, the AI company in San Francisco, California, announced on 4 December that it had proven the conjecture to be false. If confirmed, this proof is the closing chapter in a saga that lasted more than a century and which has occupied a central role in the mathematical field called topology. The announcement ranks among the biggest problems in mathematics that AI has solved this year, alongside the Riemann Hypothesis and Navier-Stokes challenge.
 OpenAI says it has shown that there are infinite distinct ways for a four-dimensional sphere to exist – resolving a problem that mathematicians had been unable to settle for decades. Its AI model constructed infinitely many 4D spaces that — although they are spherical in shape — cannot be mapped onto one another without developing any kinks.
@@ -17,6 +16,7 @@ Ordinary spherical surfaces are 2D objects, but mathematicians study spheres wit
 In 1904, Poincaré asked3 whether all spaces that ‘look’ like a 3D sphere must be equivalent to one. More precisely, he asked whether the standard 3D sphere is unique among all finite 3D spaces in having the property that any thread that loops into itself can be shrunk to a point, without leaving that 3D space. A similar question can be asked for spheres of any number of dimensions, and is known as the generalized (topological) Poincaré conjecture (See 'History at a glance: Poincaré's conjecture and it analogues').
 That question has played a central role in topology, which is the branch of mathematics that studies spaces and mappings between them that are ‘continuous’, like the stretching of a sheet of rubber.
 History at a glance: Poincaré's conjecture and it analogues
+Another version of the Poincaré conjecture — the one OpenAI challenged — belongs to the subfield of topology called differential topology. It is called the smooth generalized Poincaré conjecture because it focuses on mappings that are smooth, which are like stretching rubber without producing any kinks in it.
 Enjoying our latest content?
 Log in or create an account to continue
 - Access the most recent journalism from Nature's award-winning team
