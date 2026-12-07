@@ -1,0 +1,17 @@
+The US Cybersecurity and Infrastructure Security Agency (CISA) has added a Microsoft Azure API Management flaw to its Known Exploited Vulnerabilities (KEV) catalog.
+Tracked as CVE-2026-139934 (CVSS score of 9.8), the critical-severity flaw is described as an incorrect authorization that could be exploited remotely for privilege escalation. It affects Azure API Management Classic tiers.
+“An unauthorized attacker could send specially crafted requests over a network to an affected Azure API Management (APIM) instance. Successful exploitation could allow an actor to perform administrative operations, including secrets management, against Azure API Management services,” Microsoft notes.
+The company credited Raluca Popescu for reporting the security defect. It silently patched the weakness on November 19, after multiple organizations in Norway were targeted, including international energy company Equinor and renewable energy company Skagerak Energi.
+Microsoft initially acknowledged the vulnerability in a private communication with its customers and sent Azure Service Health notifications pointing to guidance on identifying and rotating secrets and credentials configured in APIM. The vendor publicly assigned a CVE identifier to the bug only on December 3, two weeks after fixing it.
+While Microsoft has not disclosed the root cause of the issue, public analysis suggests it resides in a retired management endpoint in APIM, called the direct Management API.
+The endpoint does not use Entra ID. Instead, it authenticates “with a SharedAccessSignature token in the Authorization header, signed with the instance’s tenant access key”, Storebrand head of cyber defense center Anders Kristiansen explains.
+“Microsoft retired it in March 2025, which means unsupported, not necessarily removed. In the portal, set Management API → Enable Management REST API to No on every instance. The endpoint bypasses Entra ID and Azure RBAC, and its calls aren’t recorded in the ARM Activity log,” Kristiansen notes.
+On December 3, the tech giant published an advisory on CVE-2026-139934, noting that the flaw was patched. Customers have been advised to rotate potentially exposed credentials that have not been rotated after the November notices.
+“For exposed instances, rotate credentials and secrets stored in APIM, and rotate secrets stored in Azure Key Vault that are referenced by APIM. Investigate any unexpected activity on the systems and services these credentials and secrets grant access to,” Microsoft said.
+“Microsoft remediated the platform issue on November 19, 2026, but that remediation does not invalidate previously exposed credentials,” the company added.
+On Friday, CISA added CVE-2026-139934 to KEV, urging federal agencies to apply the recommended mitigations within three days and hunt for potential signs of compromise.
+Organizations are advised to treat all secrets, tokens, and named values configured in APIM as compromised, rotate them, audit APIM accounts and remove unnecessary ones, disable the old management API, and hunt for potential compromise.
+Related: Critical PingIDM Vulnerabilities Exploited in Attacks
+Related: Microsoft Warns of Exploited Exchange Zero-Day
+Related: Another Acronis Backup Plugin Zero-Day Exploited in Attacks
+Related: Django Patches ‘Django4Shell’ Flaw Leading to RCE

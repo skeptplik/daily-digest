@@ -1,0 +1,16 @@
+Threat actors have been exploiting two critical-severity vulnerabilities in Ping Identity PingIDM (formerly ForgeRock Identity Management), the US cybersecurity agency CISA warns.
+The PingIDM platform is used for identity management across user account lifecycles, and synchronization, reconciliation, and governance across databases, directories, and external systems.
+Tracked as CVE-2026-80325 and CVE-2026-80326 (CVSS score of 9.3), the two flaws could allow attackers to execute arbitrary scripts and elevate their privileges, respectively.
+CVE-2026-80325 is described as an incorrect permission assignment for a critical resource issue that could allow authenticated attackers to execute arbitrary scripts on the IDM server via policy object validation.
+Successful exploitation of the bug could allow attackers to take control of the vulnerable application. PingIDM versions 7.3.x through 8.1.x are affected.
+“New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update,” reads an NVD entry.
+CVE-2026-80326 is an improper preservation of permissions vulnerability that lower-privileged attackers could exploit via managed object copying to bypass field-level access controls.
+An attacker could exploit the flaw to elevate privileges and potentially take control over the application.
+The bug impacts all PingIDM releases since 7.0.0, ENISA notes in its European Union Vulnerability Database (EUVD) entry.
+CISA added both vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog on Friday, urging federal agencies to patch them within three days, as mandated by BOD 26-04. It also requires them to perform forensic triage to identify prior compromise.
+The two CVEs were added to CISA KEV days after their public disclosure, but no details on their exploitation have been released.
+Organizations are advised to review the KEV catalog and Ping Identity’s customer advisory (requires login), apply the necessary fixes, and perform the recommended configuration update.
+Related: Microsoft Warns of Exploited Exchange Zero-Day
+Related: JetBrains TeamCity Vulnerability Exploited One Day After Disclosure
+Related: HPE Patches Critical Flaws in Central On-Premises Platform
+Related: Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections

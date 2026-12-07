@@ -1,0 +1,15 @@
+Android 18 beta adds safeguards against contactless payment fraud
+Google released Android 18 Beta 1, previewing security and privacy changes for contactless payments, photo location sharing and file access between apps. The beta also brings a Rust-based PNG codec to Android’s graphics stack.
+Privacy and security
+Android 18 introduces separate NFC permissions for apps that read contactless payment cards and services that emulate them. Google says the change targets relay phishing that can lead to fraudulent transactions at payment terminals and NFC-enabled ATMs.
+Android’s Photo Picker extends its location-sharing toggle to another way apps request photos. When an app targeting Android 18 asks for location metadata through that workflow, users can decide whether to share it for that session.
+Apps targeting Android 18 will also have to grant file access explicitly in certain sharing and camera workflows. Google plans to enforce the rule after Beta 1. In WebView, which apps use to display web content, access to Android content URIs will be off by default for apps targeting the release. The setting helps prevent malicious pages from using the host app’s privileges to read data.
+Matthew McCullough, a VP of Product Management for Android Developer, said the Rust PNG codec helps “harden apps against memory-corruption vulnerabilities when rendering untrusted image data.”
+The release tightens sandbox rules for certain built-in intelligence services and limits when they can suppress microphone and camera indicators. Apps can send users to Health Connect settings to review access to their health data.
+Other changes in Beta 1
+Google is phasing in soft memory limits for app processes that run services without a visible interface. The limits let Android reclaim memory so more apps can stay ready to resume.
+The Android Runtime now schedules garbage collection based on time by default and checks which classes may extend sealed types when it loads them. Beta 1 extends the lock-free message queue to all apps.
+The Photo Picker can convert selected HEIF images to JPEG on the device. Apps that embed the picker can control which tabs appear and add a camera button.
+AppSearch adds support for compact embeddings and for sharing search schemas with apps that use multiple signing certificates. Apps can tell Android how they expect to read files so the system can manage its file cache.
+Desktop windows retain their relative positions and sizes when a display rotates. Device makers can customize the default system font, and Android adds support for more hardware input keys. The on-device web app installer is enabled by default, allowing browsers to install supported web apps.
+Beta 1 is available on eligible Pixel devices and through the Android Emulator. Google plans to issue beta updates about every two weeks and is targeting February 2027 for Platform Stability.

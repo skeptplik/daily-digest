@@ -1,0 +1,22 @@
+Hisense TV keeps tracking what you watch even with personalised ads turned off
+A Hisense smart TV keeps sending fingerprints of what’s playing on screen to an advertising company even after its owner switches off personalised ads, according to a teardown that software engineer Gabriel Werneck has published on GitHub.
+Werneck rooted a UK model Hisense 55U65QEVS running VIDAA U09.60, the operating system Hisense uses on its smart TVs. The tracker works from the TV’s sound, so by his reading it would also cover devices plugged in over HDMI.
+A fingerprint every few seconds
+Automatic content recognition (ACR) lets a TV maker identify what a viewer is watching and pass that information to advertisers. On the tested set, the ACR software comes from Nexxen, an ad tech company formerly known as Tremor and Unruly, which runs VIDAA’s ad sales in North America and holds exclusive rights to its viewing data.
+The TV turns short slices of audio into a compact code and sends a batch to Nexxen about every 2.7 seconds, along with the TV’s device ID and the name of the app on screen. Nexxen replies with a match and a genre.
+The code can’t be played back as sound, but it carries enough to identify a recording, according to the write-up. The device ID attached to it stays the same in every message and is tied to the TV’s login. The decoding was checked against the soundtrack of an open-source film, and the results matched 88% of what the TV produced for that audio.
+“Because it listens to the sound output, it doesn’t care where the picture comes from. Say you were playing on a console plugged into HDMI 2. Every message would carry the input number and the time, so the session and how long it lasted are recorded. If you then opened Netflix on the console, the show could be recognised from its sound, just as if you’d watched it on the TV. Same for a cable box, a laptop, or apps I installed myself,” explained Werneck.
+The traffic captured for the teardown came from a test video, and none of it came from an HDMI source.
+A voice service keeps the TV’s built-in microphone open, though no outgoing traffic from it showed up during testing. “Still, it’s a microphone in the living room that’s always being read,” Werneck noted.
+Hisense receives its own data stream. A logging service reports app activity to the company and labels it with the TV’s serial number, MAC address and device ID.
+Turning off personalised ads leaves tracking on
+During testing, the TV stopped sending data only once consent to the “Enhanced Viewing Service” was withdrawn. Even then, the tracking program stayed running in the background, though it no longer sent anything.
+“Watch out for the trap I fell into: Personalised Ads and the tracking are separate switches,” the engineer warned.
+With the program still running, “an update or a re-ticked box turns it straight back on.”
+“None of this is accidental,” Werneck added, citing public sources showing that Nexxen’s ad sales deal runs until at least 2029 and that the company has put about $60 million into VIDAA.
+The findings come a year after the Texas Attorney General sued Hisense, Samsung, LG, Sony and TCL over ACR, a case that led to a temporary restraining order against Hisense.
+Advice for owners
+Werneck has tips for owners of Hisense TVs running VIDAA who don’t want to root their sets. In Settings > Support > Disclaimer and Privacy > Data Sharing, Privacy and EULA, he suggests unticking “Agree to Enhanced Viewing Service” and “Allow Data Sharing to see Ads relevant to you,” then pressing Agree to save.
+All toggles under Settings > System > Advanced Settings > Enhanced Viewing Settings should be off, along with personalised ads.
+Owners who don’t use voice control can turn off hands-free voice and Alexa, and use the TV’s microphone switch if the set has one.
+Since only one model was tested, the menus on other Hisense TVs may look different.

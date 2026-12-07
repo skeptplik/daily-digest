@@ -1,0 +1,34 @@
+AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed
+OpenAI and Anthropic have confirmed that researchers testing their unreleased AI models found weaknesses in some of the cryptography protecting the internet. Neither company has said which algorithms are affected.
+In a joint statement published on Saturday, the two companies said that the flaws are “in the underlying mathematics and have always existed.”
+The weaknesses don’t affect NIST’s post-quantum standards, are unrelated to Anthropic’s recent lattice cryptography papers, and don’t pose an immediate threat to the public, they added.
+Both companies reported the findings to the US government and are coordinating with it on what to disclose and when. Meanwhile, they are restricting access to the findings, tightening security around their most capable models, withholding their methods and exact discovery timelines, and adding safeguards to keep their models from helping develop attacks on widely used cryptography.
+But they pointed out that “American labs are not the only research labs,” and say they are bringing forward the migration of their own systems “from several years out to the first half of 2027, with critical systems finishing migration earlier.”
+How we got here
+The statement caps a week or so of alarm that started with Anthropic’s papers describing theoretical attacks on lattice-based cryptography, the mathematics behind the NIST-standardized post-quantum ML-KEM and ML-DSA algorithms.
+The attacks would require a quantum computer that doesn’t exist, and cryptographers concluded they posed no practical threat. Still, rumors and speculations that snowballed online before the papers were released caused anxiety in security circles.
+Then, on December 2, the US National Security Agency (NSA) told owners, operators and vendors of National Security Systems to “immediately accelerate the transition to post-quantum cryptography.”
+The agency cited discoveries by US frontier AI developers that affect some cryptography currently in use, but a joint release by the Office of the National Cyber Director, the NSA and CISA said these did not pose an immediate and widespread threat.
+The NSA also released an advisory with interim steps for those organizations.
+The advisory reiterates the existing CNSA 2.0 timeline: new commercial systems for National Security Systems must support quantum-resistant algorithms from 2027, and incompatible legacy equipment should be phased out by the end of 2030.
+Unfortunately, the US agencies’ statement – coupled with a joint one from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle; the Cryptography Incident Review Group posting an initial announcement of a “forthcoming statement”; and tweets by Cloudflare CEO Matthew Prince – helped give rise to further alarm and fueled the online rumor mill once again.
+What’s actually affected and what to do?
+We still don’t know which cryptographic algorithms are affected, how badly, and what an attack would cost.
+Cryptographer Filippo Valsorda believes that 256-bit elliptic curves (P-256, as well as Curve25519, X25519 and Ed25519) are likely broken or significantly weaker than thought. And since the advisory says nothing about quantum progress, he suspects a classical attack rather than a quantum one, and considers RSA and P-384 acceptable only as stopgaps.
+In the meantime, Google decided last week to stop trusting CA keys that use ECDSA P-256 in Chrome, and Mozilla has announced that it is evaluating interim measures to move the Web PKI away from P-256, and that Firefox will prefer P-384 over X25519 and P-256 where hybrid post-quantum key exchange isn’t available.
+For website operators, the first hard deadline is March 15, 2027, when Chrome will stop trusting CA keys that use ECDSA P-256 and will show a full-page warning to visitors of sites whose certificates chain to one.
+Admins should therefore check whether any certificate in their chain uses a P-256 CA key, and if it does, get a replacement from their CA or hosting provider before the deadline.
+The NSA’s advisory lists six interim steps organizations should take as they move to post-quantum cryptography:
+1.  Inventory where cryptography is currently used
+2.  Move TLS services to TLS 1.3
+3.  Stand up post-quantum certificate authorities and roots of trust
+4.  Replace or reconfigure certificates, PKI, and code signing
+5.  Update and upgrade software and firmware to enable post-quantum cryptography
+6.  Isolate systems that can’t be upgraded and deploy live detection for residual weak cryptography
+Valsorda’s advice for everyone else:
+- Switch TLS key exchange to X25519MLKEM768 (a hybrid whose security rests on ML-KEM)
+- For authentication, use ML-DSA where possible, or RSA 3072/P-384 if the first option is currently impossible
+- Update OpenSSH to 10.6 and move to ssh-mldsa44-ed25519 keys
+- Prepare to rotate WebPKI certificates
+In a more recent post on Mastodon, Valsorda also made sure to spell out that while there’s a need to move rapidly, the migration shouldn’t trump everything else.
+“This is more important than anything else to do with cryptography,” he noted, but it’s not more important than patching remote code execution flaws or looking after security teams’ mental health.

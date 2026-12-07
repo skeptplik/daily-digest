@@ -17,3 +17,7 @@ I asked my ai agent whether it will help in my ai film workflow. The answer is ð
 - **ComfyUI / LTX / H3:** no Windows results yet. The Windows version is aimed at desktop and gaming, and compatibility problems are likely.
 - **Other unlocks:** PCIe peer-to-peer is for multi-GPU setups, so it doesn't help your single card. Removing NVENC limits matters mainly if you hit caps on simultaneous video encodes.
 It's worth another look only once there's a stable release with proven CUDA support and 5060 Ti benchmarks for AI workloads. Reply
+- 
+While the software locks may become a thing of the past, the problem is the alternative. Hardware locks will become more annoying and intrusive going forward. This will make R&D way more costly and it'll drive prices up. Perhaps not dramatically, but it'll be a cat and mouse thing.
+Enjoy it while it lasts, fellas.
+Regards. Reply
