@@ -6,3 +6,14 @@ Although there are reports that emailing Hisense support would stop the ads, mos
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also follow Tom's Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
+- 
+The tracking needs to be opt in. Set on by default is intrusive.
+The opt in button should be buried as deeply in the menus as the opt out switch. People should really really want to opt in.
+Not opting in should not cause any loss in functionality, smart options should not be affected by the privacy choices made by the mug who bought the device. Reply
+- 
+stuff and nonesense said:The tracking needs to be opt in. Set on by default is intrusive.
+The opt in button should be buried as deeply in the menus as the opt out switch. People should really really want to opt in.
+Not opting in should not cause any loss in functionality, smart options should not be affected by the privacy choices made by the mug who bought the device.If it were opt-in, TVs wouldn't be so cheap.
+Not connecting it to the internet ever solves that privacy issue, buuut... some brands are already fighting against that by asking you to connect it to sign in on first setup.
+Whenever I buy a new TV (which should be soon), if it doesn't let me use it 100% offline, I'll return it for sure.
+Mini-PC with your OS of preference can replace the TV's spyware-ridden OS anytime. Reply

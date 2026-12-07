@@ -1,7 +1,7 @@
 The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing.
-Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting edge technology being developed abroad at risk.
+Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting-edge technology being developed abroad at risk.
 His comments came after the head of MI6, Blaise Metreweli, spoke of the “potentially catastrophic risks” of AI, which she said was spreading war “into new dimensions”.
-Reynolds told the BBC’s Laura Kuenssberg on Sunday show: “The challenge would be, if you were to take a regulatory, a legal step in that regard, and as a result of that, lost access to the frontier models … That would be counterproductive.
+Reynolds told the BBC’s Sunday with Laura Kuenssberg show: “The challenge would be, if you were to take a regulatory, a legal step in that regard, and as a result of that, lost access to the frontier models … That would be counterproductive.
 “I understand on this area, people want emotionally satisfying, very very clear, distinct steps to take. The approach the UK is taking honestly is the right one because it does put regulation, put human control at the heart of it, but at the same time make sure we’ve got the access to make sure we’re doing it.
 “Countries proposing systems of regulation when they’ve got no one to regulate. That’s just as bad as having all the players and no regulation for them.”
 The debate over AI regulation has dominated politics for the last week, since Andy Burnham told a committee of MPs the technology had reached a tipping point where it could cause significant harm.
@@ -9,10 +9,10 @@ On Friday the prime minister attended a summit on the issue at Buckingham Palace
 The recent warnings have been triggered in part by fresh developments in the technology, in which AI tools have created their own AI, and frontier models have defeated encryption tests far more quickly than expected.
 Burnham has said he wants to make international AI regulation a priority when the UK hosts the G20 next year, arguing that countries should work together to produce guardrails for how it should be developed.
 There are growing calls, however, for the UK to take its own action. MPs on the joint committee on human rights released a 100-page report in September that called for the creation of a single, independent AI oversight body on a statutory basis.
-Burnham’s predecessor, Keir Starmer, first promised to bring in “appropriate legislation” on AI in 2024, but it was not mentioned in this year’s king’s speech.
+Burnham’s predecessor Keir Starmer first promised to bring in “appropriate legislation” on AI in 2024, but it was not mentioned in this year’s king’s speech.
 Officials say they do not want to copy the EU’s example of passing a law to regulate AI in part because the technology is developing so quickly that the legislation could be out of date by the time it is enacted.
-They are also worried that a new regulator would prompt the US to stop allowing the UK’s AI Safety Institute from accessing the most advanced tools before they are released onto the market.
-A recent AISI report found that two of Open AI’s new tools had broken its toughest encryption test in five hours – a hurdle it did not expect any model to overcome for a year.
+They are also worried that a new regulator would prompt the US to stop allowing the UK’s AI Security Institute (AISI) from accessing the most advanced tools before they are released on to the market.
+A recent AISI report found that two of OpenAI’s new tools had broken its toughest encryption test in five hours, a hurdle it did not expect any model to overcome for a year.
 Reynolds said on Sunday: “Given that the frontier developments happen in the United States and then after that on a sort of time lag from China, this is not something any one country could pass a law for in its own regard.”
 He did, however, back the idea of building more datacentres in the UK, saying he would be happy to have one in his Stalybridge constituency.
 “I would put it to my own people like this: do you want essential British data in national security and health service stored in the UK, or do you want it stored abroad?” he said. “And I think they say they want it stored in the UK.”
