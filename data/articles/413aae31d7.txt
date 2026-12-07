@@ -17,3 +17,10 @@ Not opting in should not cause any loss in functionality, smart options should n
 Not connecting it to the internet ever solves that privacy issue, buuut... some brands are already fighting against that by asking you to connect it to sign in on first setup.
 Whenever I buy a new TV (which should be soon), if it doesn't let me use it 100% offline, I'll return it for sure.
 Mini-PC with your OS of preference can replace the TV's spyware-ridden OS anytime. Reply
+- 
+In my Samsung qn90d 43 the screen are shutdown but the Tv still powered on. Have mic on controller and inside tv.
+Can't disable the bluetooth.
+These new TV are spy inside of your house 24hrs per day, always listen and sending information about your devices and information about your family. They say it's a smart device have IA but it's just a malware. Reply
+- 
+Admin said:It only needs a few seconds of audio to figure out what's on your screen.
+Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV : Read moreI shut that stuff hub crap off on my Samsung TV's before first use. Do not check the agreement box either. Reply

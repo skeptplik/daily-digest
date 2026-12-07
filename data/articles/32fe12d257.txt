@@ -1,0 +1,24 @@
+Anthropic and OpenAI on Saturday confirmed that they had independently discovered mathematical weaknesses in existing cryptography. The news came just as several major tech companies announced plans to move away from the widely used P-256 elliptic curve and accelerate migration to post-quantum cryptography (PQC).
+OpenAI and Anthropic made their discoveries in recent months using AI models that were not available to the public. The AI giants noted that the weaknesses they found affect the mathematical foundations of cryptosystems rather than being implementation flaws.
+The findings were privately disclosed to the US government and referenced by the NSA last week, when it urged organizations to accelerate their transition to PQC.
+Anthropic and OpenAI stressed that their discoveries don’t affect NIST’s post-quantum standards and they pose no immediate threat to the public. The findings are unrelated to the lattice cryptography research Anthropic disclosed recently.
+Both companies said they have moved their PQC migration deadlines to the first half of 2027, with critical systems expected to transition even sooner.
+While OpenAI and Anthropic have not identified the affected algorithms, recent industry announcements point to growing concerns about P-256, which is widely used to secure web communications and generate digital signatures.
+Major organizations moving away from P-256
+Security and cryptography expert Bruce Schneier said a reliable source had told him that P-256 had been “broken,” though he was unaware of the details. However, a mathematical breakthrough that significantly weakens a cryptosystem does not necessarily make real-world attacks feasible.
+Mozilla said that while it doesn’t have the details, it learned that significant progress has been made in the cryptanalysis of a widely used public-key cryptosystem.
+“While we do not want to speculate on the exact form of the threat, Mozilla’s cryptography engineering team assumes at least one widely deployed asymmetric cryptosystem could now be within reach of well-resourced state actors. Such a capability would present an ‘immediate but narrow threat’ to high-value targets,” Mozilla said.
+The Firefox developer said some of the browser’s components still use weaker algorithms such as P-256, Curve25519, and RSA-2048. Mozilla is considering whether to transition to stronger classical algorithms such as P-384 and RSA-4096, or focus on migrating to PQC.
+Google and Microsoft said they are planning to change default trust policies in Chrome and Edge by March 2027. Websites relying on certificate chains with ECDSA P-256 certificate authority (CA) keys will get warnings in the browsers.
+In addition, Microsoft plans to remove trust in P-256 root certificates covered by its Trusted Root Program for Windows in February 2027.
+Google estimates that eight CA operators are affected by its decision. As of December 2, roughly a quarter of unexpired TLS certificates trusted by Chrome relied on affected CAs, but more than 99% of those certificates were due to expire before the March deadline.
+Research by cybersecurity firm Bitsight on 100 million certificates issued in April and May showed that 43% contained P-256 subscriber keys, which illustrates the algorithm’s popularity.
+Certificate authority Let’s Encrypt is encouraging the adoption of larger cryptographic keys, and Cloudflare has moved its deadline for completing its post-quantum transition from 2029 to the end of 2027. The company says post-quantum encryption is already used for 73% of browser-generated connections to its network.
+NIST is reassessing the security of existing quantum-vulnerable encryption standards and plans to accelerate their phaseout. The agency remains confident in the security of its post-quantum standards.
+Possible restrictions on AI-assisted crypto research
+Reuters has learned from unnamed sources that the NSA is weighing restrictions on AI-assisted cryptography research, including mandatory security clearances for sensitive work. The agency is also considering a requirement that it be given early access to significant cryptographic discoveries.
+According to Reuters, Google, OpenAI and Anthropic have already suspended AI-powered cryptography research at the NSA’s request.
+In addition, The Information [paywalled] reported last week that OpenAI’s chief research officer had instructed employees to avoid using AI to solve mathematical problems that could undermine cryptography. Access to sensitive research in this field would reportedly be limited to employees who need it.
+OpenAI and Anthropic said on Saturday that they had restricted access to their findings. They are also introducing additional protections to prevent internal and commercial AI models from helping develop new attacks against broadly used cryptosystems.
+Related: Enterprises Struggle to Prepare for AI and Quantum Threats
+Related: Quantum and Cybersecurity – Everything You Wanted to Know

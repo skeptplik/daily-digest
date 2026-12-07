@@ -1,0 +1,11 @@
+Zizmor: Open-source static analysis tool for CI/CD systems
+Zizmor is an open-source static analysis tool that checks GitHub Actions workflows, along with Dependabot and pre-commit configurations, for security problems. It works from the configuration files alone, so no pipeline has to run.
+A GitHub Actions workflow runs with the repository’s tokens and secrets, so a mistake in one gives an attacker a way in. Zizmor looks for the mistakes that open that door. The first is template injection, where untrusted input ends up inside a command the runner executes and an attacker gets to run code. The second is credentials that stay on disk after a checkout. The third is permissions broader than a job needs.
+What it flags
+Zizmor organizes its checks into named audits. The excessive-permissions audit catches workflow and job permissions that go wider than necessary, including default token scopes that are too broad. The dangerous-triggers audit warns on risky events such as pull_request_target, workflow_run, and issue_comment. A separate audit, artipacked, looks for checkout credentials sitting on disk where build artifacts could carry them out.
+The impostor-commit audit catches a quieter trick: a commit that lives somewhere in a fork network but is missing from the repository a workflow names. Most of the documented audits work offline. A few need network access, including impostor-commit and known-vulnerable-actions. The second of those queries GitHub’s advisory database.
+Getting it
+Zizmor is available for free on GitHub. You can also install it from PyPI or crates.io, and it hooks into GitHub Actions, pre-commit, and IDEs.
+Must read:
+- 20 open-source cybersecurity tools to keep your team ready for anything
+- GitHub Agentic Autofix and the question of who owns a bad AI patch

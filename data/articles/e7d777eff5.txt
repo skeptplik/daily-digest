@@ -1,0 +1,14 @@
+The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.
+Microsoft APIM is a cloud service that lets organizations publish, secure, monitor, and manage Application Programming Interfaces (APIs) that connect applications, services, and data.
+CISA's warning comes after Microsoft notified customers in late November that it had mitigated an APIM security vulnerability exploited to steal secrets from Developer, Basic, Standard, and Premium tiers of Azure API Management (APIM) Classic instances.
+"An unauthorized attacker could send specially crafted requests over a network to an affected Azure API Management (APIM) instance. Successful exploitation could allow an actor to perform administrative operations, including secrets management, against Azure API Management services," Microsoft explains.
+As the company told BleepingComputer at the time, the exposed information includes secrets stored in Named Values, client secrets associated with identity providers, client secrets associated with OpenID Connect providers, subscription keys, and tokens used to call direct management APIs.
+One day after Microsoft mitigated the issue, Norway's National Security Authority (NSM) said that threat actors exploited CVE-2026-139934 in attacks targeting energy companies, including Equinor and Skagerak Energi.
+On Friday, CISA also added the vulnerability to its catalog of actively exploited flaws and ordered Federal Civilian Executive Branch (FCEB) agencies to secure their systems by December 7.
+Although the vulnerability has already been remediated, Azure customers are advised to rotate credentials that may have been exposed in attacks. Microsoft also urged affected customers to review available logs for signs of unauthorized access and investigate suspicious activity in systems accessible through those credentials.
+"For exposed instances, rotate credentials and secrets stored in APIM, and rotate secrets stored in Azure Key Vault that are referenced by APIM. Investigate any unexpected activity on the systems and services these credentials and secrets grant access to," Microsoft said.
+"Credentials and secrets rotated after the first or second Azure Service Health notifications (Tracking ID: MZK9-GH0) do not need to be rotated again. Azure API Management v2 and Consumption tiers are not affected."
+Over the weekend, Microsoft also released exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

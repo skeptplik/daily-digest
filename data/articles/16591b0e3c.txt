@@ -7,3 +7,13 @@ Gaming and desktop workloads depend heavily on compatibility and optimizations, 
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Jhet Borja is a serial hobbyist who was taking apart toys from childhood and sketching inventions. He now loves doing DIY projects ranging from designing custom 3D-printed parts, building PCs and keyboards, all the way to woodworking. If he's not getting his hands dirty, he's probably brainstorming his next project.
+- 
+I asked my ai agent whether it will help in my ai film workflow. The answer is 👇
+**Nothing for now. Don't install anything, and keep your regular Nvidia driver** 🙂
+**It doesn't exist in usable form yet.** The article (6 Dec) says the Windows project was only days old, with no releases and no GPU marked as started.
+- **Your RTX 5060 Ti:** the RTX 50 series falls in the supported or target range, but that isn't the same as working.
+- **The 26% boost:** that was VRAM *bandwidth* on a Tesla V100 under Linux. It doesn't tell you what your card would get.
+- **VRAM size:** you'd still have 16GB. The article claims no extra capacity, so bigger models won't suddenly fit.
+- **ComfyUI / LTX / H3:** no Windows results yet. The Windows version is aimed at desktop and gaming, and compatibility problems are likely.
+- **Other unlocks:** PCIe peer-to-peer is for multi-GPU setups, so it doesn't help your single card. Removing NVENC limits matters mainly if you hit caps on simultaneous video encodes.
+It's worth another look only once there's a stable release with proven CUDA support and 5060 Ti benchmarks for AI workloads. Reply
