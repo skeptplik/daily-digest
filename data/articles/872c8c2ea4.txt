@@ -1,0 +1,5 @@
+Cyberattack on Hong Kong elderly care charity exposes data of 40,000 app users
+Latest in city’s spate of data breaches could also have affected the data of about 1,000 of the non-profit organisation’s contract employees
+A Hong Kong non-profit organisation that operates emergency alarm services for the elderly has been hit by a cyberattack exposing the personal data of about 40,000 users of its app, marking the latest in a spate of data breaches across the city.
+The Senior Citizens Home Safety Association revealed the breach on Tuesday, a day after it discovered unauthorised access to staff accounts on its EasyHome Service, which provides on-demand support for the elderly and their families.
+The self-financed charity said preliminary investigations showed that the incident affected the information of about 40,000 app account holders and service users, including their names, genders, addresses, emails and phone numbers, but not their identity card numbers.

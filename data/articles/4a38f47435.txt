@@ -1,0 +1,20 @@
+For many online merchants, agreeing to work with an AI agent is easier said than done.
+One main reason is that the typical online shop is not built for agentic commerce. A business may be open to AI agents in principle, but without the necessary tech infrastructure, AI agents may struggle to find the merchant, let alone shop or make a purchase.
+That’s how Jill Willard, chief technology officer of Ixopay, a payment infrastructure company, explained the problem it is trying to solve.
+Willard likened the current era of agentic commerce to the e-commerce boom in the early 2000s. One of the reasons why online shopping became so popular, she said, is that it became easy to take online payments.
+At the start of the millennium, she said merchants were able to accept online payments by embedding a script—or a small computer program—on their websites.
+Ixopay wants to help online merchants do the same for agentic commerce.
+“We want it to be as easy to take an agentic payment as it is to take an e-commerce payment,” Willard told Sourcing Journal.
+In many ways, the questions a merchant needs to answer to be ready for an AI agent are the same they’d ask themselves if they were serving a new customer.
+These questions, according to Willard, are: How will the agent find me? How will it know I’m accepting payments? How will it know how to shop on my website? Can it understand my catalog? How do I know if the AI agent is a good actor? How do I know if it’s a bad one?
+Ixopay aims to do the technical work required to answer these questions. In September, it launched Ixopay Agentic Suite, a set of tools designed to help merchants facilitate agentic payments.
+While the company announced the launch of the suite in September, Willard said the company plans to go live in January, initially focusing on midsize and enterprise-level merchants in Latin America through its partnership with payment service provider Tilopay.
+In the meantime, she said the agentic payment implementation is still in a “sandbox,” or an isolated testing environment.
+Its offering includes a WebMCP tool designed to help the AI agent understand the merchant’s website and execute a successful purchase.
+“This Web MCP piece is really important because when an agent like Muse or Instinct comes through, it’s giving them a green light,” Willard said. “It’s saying, ‘Hey, this is how you can execute a successful transaction on my website.’”
+“If you look at what Muse is doing, like 40 or 50 percent of their transactions are failing because the merchants aren’t giving them advice on how to shop on their website,” Willard said. “So, this is really important.”
+The suite also includes a Payment Agent that connects agentic shopping experiences with existing payment infrastructure.
+It also has Universal Tokens, which create an auditable record for the merchant to help verify, accept and defend agent-initiated transactions. Merchants are ultimately responsible for these transactions, she said.
+Willard said the company is currently focused on utilizing AI agents that can use Visa’s and Mastercard’s agent payment platforms, which both have a registry of AI agents.
+Without similar tools embedded in merchants’ websites, AI agents may be left to their own devices. Willard said she tried shopping with Muse herself.
+“I’ve tried five times. I’ve never gotten a successful transaction,” she recalled. “One time it told me to go to Dick’s Sporting Goods and buy the jersey myself.”

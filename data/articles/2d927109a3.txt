@@ -1,0 +1,5 @@
+Roblox’s Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players aged nine or older who have had their age verified will be eligible to use the tool, according to spokesperson Sophie Jennings.
+Roblox’s AI game-making tool is rolling out in the US
+More than 1.3 million players have used Roblox’s Build feature to publish more than 300,000 games.
+Roblox announced Build earlier this year, initially making it available in alpha in New Zealand. It has since expanded the tool to more countries, including Canada, Singapore, Serbia, and Thailand, and the company says more than 1.3 million players have used it to publish more than 300,000 games. Roblox plans to roll Build out globally in 2027.
+Build is one of many relatively new AI-powered game-making tools that have hit the market. Google now offers two — Google Playground, which launched in October, and Pillowfort, which was announced last week — and the company worked with Unity on its Unity Spark tool. Meta is also building a mobile app for making games called Horizon Create that launched in early access in September.

@@ -1,0 +1,22 @@
+Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions.
+The patch, version 930.087.001, has started rolling out on PlayStation 5 and Xbox Series X/S. It arrives a little over a week after GTA 6's biggest patch, released 30th November.
+Today's update is much smaller, but no less important. The headline fixes target bugs that prevented certain missions from progressing. In the official patch notes, Rockstar specifically named Fully Catered, Power Play, and The Cartel Heist as the affected missions.
+The patch also addresses the game's autosave problems, which prevented the feature from being triggered when it should. This is something Rockstar has been working on since GTA 6's release, and previous patches have likewise included fixes for the same issue.
+Read on below for the full change log.
+Headline fixes
+- Fixed multiple issues that resulted in Missions not progressing, including:
+- Fully Catered – fixed an issue that resulted in the Mission appearing twice in Mission list and crashing on completion
+- Power Play – fixed an issue that resulted in the player being unable to photograph the objective items or flip the whiteboard
+- The Cartel Heist – fixed an issue that resulted in the explosive bags missing from the van after dying on Mission
+General
+- Improved issues with autosaves not working as expected
+- Fixed a graphics issue with the heat haze effect
+- Fixed an issue that resulted in player models appearing merged
+- Fixed an issue that resulted in player models appearing invisible
+- Fixed an issue that resulted in the player becoming stuck in Joey's Mod Shop
+- Fixed an issue that resulted in the player clipping through the map when using their in-game phone
+- Fixed an issue that resulted in Wanted levels not being applied correctly
+- Fixed an issue that resulted in incorrect links on Store Page tiles
+- Fixed issues that resulted in LOD pops
+- Fixed multiple issues with in-game text across supported language
+Eurogamer's GTA 6 walkthrough continues to be updated. Make sure to bookmark it if you need help with understanding how robberies actually work and the best ways to pull off clean runs.
