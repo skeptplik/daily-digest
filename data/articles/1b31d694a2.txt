@@ -1,0 +1,46 @@
+Starlink will be in a position to “beat” undersea data cables with the next generation of Starlink satellites. That’s according to Elon Musk, who shared his claim in an X post following comments made by JPMorgan executive Jamie Dimon at the Reagan National Defense Forum on December 5.
+Dimon, who is JPMorgan Chase’s CEO and Chairman, shared his concerns for the global data infrastructure and the impact on financial markets in a discussion with SpaceX COO Gwynne Shotwell. Referencing Russia’s own efforts to sabotage cables in the Baltic Sea, Dimon stated that cutting those cables can “eliminate commerce between countries very quickly, and between continents.”
+SpaceX, which runs the Starlink satellite network, could “help with that,” according to Shotwell, with Dimon confirming that he’d already spoken to Musk about the possibility, stating that Starlink’s newest V3 satellites are able to deliver the “same amount of traffic” as an undersea cable, and that JPMorgan would be willing to test it as “right now, we are deeply reliant on somebody’s cable.”
+Musk’s later X post clarified Dimon’s comments, however, stating that “Starlink V4 (not V3) should be able to beat [an] undersea cable.” SpaceX has yet to announce, let alone launch, Starlink V4 satellites, with the company still in the process of deploying its V3 satellite network. Those satellites are able to achieve 1,000 Gbps of download and 200 Gbps of upload bandwidth, more than 10 times faster than its older V2 models.
+Dimon’s concerns and Musk’s comments follow growing threats to the undersea cables that underpin the internet by authoritarian regimes like Russia, China and Iran. The fragile network of cables that allow this data to transfer between countries and continents faces growing surveillance, let alone several incidents of direct sabotage.
+Over 500 incidents of Russian trawlers mapping undersea cables have been recorded over the last five years, for instance. NATO is taking the threat seriously, with US Marines joining a Baltic Sea mission to protect cables from sabotage. Meanwhile, Chinese vessels have been caught loitering near cables in the Pacific more than any other nation, using “lawnmower” patterns to map the sea floor, while Iran has threatened to attack cables in the Strait of Hormuz if the US attacks them again.
+Follow Tom's Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+Ben Stockton is a deals writer at Tom’s Hardware. He's been writing about technology since 2018, with bylines at PCGamesN, How-To Geek, and Tom’s Guide, among others. When he’s not hunting down the best bargains, he’s busy tinkering with his homelab or watching old Star Trek episodes.
+- 
+I think it was already shown that Starlink could theoretically beat undersea cable latency/trip time under certain conditions (over a longer distance like London to New York, not short trips).
+Scaling up the bandwidth is the easy part.
+One bad radiation incident could wipe out the entire Starlink network, so it's going to be a good idea to keep building cables. But they need some protection. Reply
+- 
+When the K-Hole goes so deep, you can't get back out of it. That's Elon in a nutshell. Imagine a million of these around Earth. Say goodbye to ever doing manned space missions again or even observing space from Earth with all that garbage up there.Reply
+- 
+Good luck trying to sell this to governments when elon is neutering starlink over Ukraine, wired ftw.
+I can see it now, a certain country chose to use someone else's rockets instead of elons... now you're having connecting issues? Reply
+- 
+Bigshrimp said:When the K-Hole goes so deep, you can't get back out of it. That's Elon in a nutshell. Imagine a million of these around Earth. Say goodbye to ever doing manned space missions again or even observing space from Earth with all that garbage up there.So much propoganda!
+Do you have any clue how big "space" is? At an operating height of 330km, and if there was a BILLION satellite in orbit, the spacing between them would be roughly 4.52km, or 2.81mi.
+We're no where near a BILLION, and we're not going to be, the actual chance of collision is so low its non-existent. Reply
+- 
+Rand0m_Guy said:So much propoganda!
+Do you have any clue how big "space" is? At an operating height of 330km, and if there was a BILLION satellite in orbit, the spacing between them would be roughly 4.52km, or 2.81mi.
+We're no where near a BILLION, and we're not going to be, the actual chance of collision is so low its non-existent.Kessler Syndrome, also known as the Kessler effect, is a scenario in which the density of objects in low Earth orbit (LEO) becomes so high due to space pollution that collisions between these objects trigger a cascading chain reaction, exponentially increasing the amount of space debris over time.
+The syndrome describes a tipping point where debris production exceeds natural decay rates.  With over 11,800 satellites estimated in orbit as of 2025, concerns are heightened that events like solar storms or intentional anti-satellite tests could accelerate the cascade, though most experts view the threat as a gradual degradation of orbital utility rather than an immediate total blockage of space access. 
+Now imagine 1 million of these orbiting Earth. No propaganda, just facts. I love how no matter how much science is involved in understanding something, we get the Elon fluffers on these forums spewing their pseudoscience junk like they know what they are talking about, lol. Reply
+- 
+usertests said:I think it was already shown that Starlink could theoretically beat undersea cable latency/trip time under certain conditions (over a longer distance like London to New York, not short trips).
+Scaling up the bandwidth is the easy part.
+One bad radiation incident could wipe out the entire Starlink network, so it's going to be a good idea to keep building cables. But they need some protection.Oof, yeah. We're quite shielded down here on earth and even then, some of the strongest solar flares have knocked electricity offline in several places over the years and caused issues with electronics.
+Starlink probably wouldn't lose everything in one go but possibly enough to seriously cripple capacity. Reply
+- 
+Who in their right mind would trust Musk?
+This is the type of person that will end you if you say something against him, and now will give him my data?
+He will ruin Starlink the same way he ruined Tesla, you can have the most unbelievable tech you want, without trust you have nothing.
+Lets remember Starlink doesn't work properly in Ukraine and Musk says is fine, so at this pace, pretty soon Starlink will be banned outside US and EU already announced they will not sell frequencies to Starlink so they will beat cable between LA and NY. Reply
+- 
+DS426 said:Oof, yeah. We're quite shielded down here on earth and even then, some of the strongest solar flares have knocked electricity offline in several places over the years and caused issues with electronics.Solar flare, or also nuclear weapons detonated in orbit, like Starfish Prime.
+https://oilprice.com/Geopolitics/Europe/Could-Russias-Secret-Space-Weapon-Knock-Out-Starlink.html Reply
+- 
+S58_is_the_goat said:Good luck trying to sell this to governments when elon is neutering starlink over Ukraine, wired ftw.this.
+Could be 100x faster and wouldnt touch it because one guy w/ a history and an extreme bias towards certain groups being able to cut or throttle it is an instant "nope". Reply
+- 
+Admin said:Jamie Dimon shared his concerns about the security of the data cables underpinning global finance networks.I guess I don't understand why anybody thinks an non-cabled satellite network would be BETTER than cables for security? Reply

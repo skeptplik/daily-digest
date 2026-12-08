@@ -1,0 +1,6 @@
+, A State Department ‌payment tool used by U.S. embassies worldwide to send money was breached two weeks ago, NBC News reported on Monday (December 7, 2026), ‌citing two people familiar with the incident.
+The department ‌was forced to shut ‌down the "Secure HTTP Internet File Transfer System," known as SHIFTS, after the breach, NBC reported
+"We identified the breach quickly and ‌immediately took all necessary steps to protect sensitive information, including patching the vulnerability," a State ‌Department official said
+The official said the department was working to identify and patch any other vulnerabilities and has identified a workaround to allow ‌processing to continue at the "requisite speed"
+The SHIFTS system is used by U.S. embassies worldwide to make basic payments, including for housing, transportation, schools ‌and payroll for U.S. diplomats and employees, NBC said
+The incident is the latest in a series of recently disclosed cyber incidents affecting federal agencies including the U.S. ‌Air Force, the Pentagon and the FBI.

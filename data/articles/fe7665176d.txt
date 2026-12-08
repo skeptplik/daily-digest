@@ -1,0 +1,20 @@
+Google has released Chrome 154, bringing native support for responsively-sized iframes that can resize themselves to match the intrinsic size of their embedded document, finally offering a declarative alternative to the long-standing postMessage pattern that developers have relied on for over a decade.
+Chrome 154 introduces a new frame-sizing CSS property and a matching meta tag opt-in, allowing developers to remove the JavaScript shims that have been propping up third-party comment widgets, varying-height social embeds, and multi-step forms for years. The release went stable on 22 September 2026, with Microsoft Edge 154 matching the implementation on the same day.
+The feature requires a two-way opt-in to preserve existing iframe security boundaries. The embedding page sets the frame-sizing CSS property on the iframe, picking between auto, content-width, content-height, content-inline-size, or content-block-size. The embedded document then has to include a specific meta tag in its head to explicitly share its size.
+A full example looks from the release docs looks like this:
+.embed {
+ width: 100%;
+ frame-sizing: content-height;
+}
+And inside the embedded document:
+<meta name="responsive-embedded-sizing" content="allow-origins=*">
+For cross-origin embeds, the allow-origins value can be restricted to a space-separated list of specific publisher origins. The embedded page reports its size after load, and for dynamic layout changes it calls the new window.requestResize() method.
+Writing on his personal blog bram.us, Google Chrome Developer Relations Engineer Bramus Van Damme noted the approach replaces the pattern of manually measuring content, sending dimensions with postMessage, and updating the embed in the parent. Reader commentary under the article welcomed the arrival, with one saying:
+On the feature, this feels like something we’ve waited a few decades for—nice to see this!
+In the W3C TAG design review, Microsoft's Daniel Clark raised concerns in July 2026 that an unscoped iframe opt-in could leak information to a malicious embedding site:
+One is that the opt-in from the iframe isn't scoped in any way. The explainer points out that frame-ancestors can allow the developers to control where the frame is embedded, but it's concerning that there's no safety mechanism by default. So it'd be easy for a developer to use this feature while forgetting to apply the frame-ancestors restriction, leading to potential information leakage to a malicious embedder. For this reason we think user agents should at least warn developers if the feature is used without frame-ancestors (or X-Frame-Options which would also suffice).
+Chrome's documentation describes an origin allowlist for responsive sizing, though the review's resolution is unclear.
+WHATWG editor Anne van Kesteren warned in the CSSWG issue tracker that the meta tag approach is also susceptible to XSS. A WordPress core ticket investigating adoption for oEmbed providers found that when a host adds frame-sizing but the embedded page forgets its meta tag, the iframe silently falls back to the default 150px, cutting off content. The contributor concluded that postMessage-based shims will have to live alongside the native approach during the transition.
+Firefox and Safari have not yet shipped support, with Mozilla and WebKit both logging no signal positions at Chrome's intent-to-ship. For teams migrating from the existing JavaScript ecosystem, led by David J. Bradshaw's iframe-resizer library, the Chrome team recommends progressive enhancement through feature queries.
+Metabase has already landed a pull request adding opt-in support for its dashboard embeds, keeping iframe-resizer as the default while browser support matures.
+The full specification is being drafted in CSS Box Sizing Module Level 4, with reference documentation available on MDN Web Docs for both the frame-sizing property and the responsive-embedded-sizing meta tag. The feature complements existing security controls such as Content Security Policy's frame-ancestors directive, rather than replacing them.

@@ -1,0 +1,18 @@
+Earlier today I set you a puzzle by Cornell University emeritus professor and biker Michael Todd.
+Here it is again with the solution.
+The biker gang puzzle
+A group of motorcyclists meets on Saturday morning, rides out to breakfast, and then rides back. On a particular morning, there are 13 attendees, and they ride out to a place an hour away. Unfortunately, when they stop to eat, one of them is taken violently ill. The paramedics arrive and stabilize her, but have to take her back home in an ambulance. She leaves the key to her bike with the group, who now have to ride 13 bikes back with only twelve riders.
+What is the fastest way the 12 riders can get all riders and bikes back home, assuming that stopping, accelerating, and moving riders and keys around take negligible time?
+Solution 80 minutes
+The first “aha” is that a motorbike can carry two passengers, the rider and the person riding pillion.
+An inefficient way to complete the task would be for all riders to ride back home (1 hour), for two of them to ride back to the resturant on a single bike (1 hour) and for the pillion passenger to ride the ill person’s bike back home, side by side with the other rider on the “rescue” bike (1 hour). This completes the task in three hours, or 180 minutes.
+Using all riders, and staggered retrievals, it is possible to cut that time by 100 minutes.
+Divide the 12 riders into six pairs A, B, C, D, E, F. They all set off from the restuarant together. After 10 mins pair A stops. One bike is left there, and the two A riders return on a single bike to the restaurant, where the pillion rider gets on the empty bike, and they both ride home. (Total time 10 + 10 + 60 = 80 minutes)
+Meawhile, after 20 minutes, pair B stops, and does the same. One bike is left there, and the B pair return on a single bike to pick up the bike that A left ten minutes beforehand. Once they pick it up, the pillion gets on the free bike, and they both return home. (Total time 20 + 10 + 50 = 80 minutes.)
+Pairs C, D, E and F do the same after 30, 40, 50 and 60 minutes, collecting the bikes left by B, C, D and E.
+After exactly 70 minutes, all 12 riders are on bikes 10 minutes out, and a 13th bike is already home. With a sense of theatre, all riders reach home at the same time and the job is done. Neat!
+(If any coders are reading – might you be able to make an animation that shows this? I guess AI could probably do it pretty easily.)
+I leave as an exercise for my commenters to provide a proof that there is no way to get home faster.
+Hope you enjoyed today’s puzzle. I’ll be back in two weeks.
+Thanks to Michael Todd.
+I’ve been setting a puzzle here on alternate Mondays since 2015. I’m always on the look-out for great puzzles. If you would like to suggest one, email me.

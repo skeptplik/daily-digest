@@ -1,5 +1,0 @@
-What CISO board reporting should cover on strategy, exposure, and budget
-In this Help Net Security video, Yolonda Smith, CEO at vCISO Lite, takes apart three of her own board slides that failed and shows how she rebuilt them.
-She starts with a simple test. Directors make three decisions about security: strategy, exposure, and budget. Every slide should push one of those decisions forward. A maturity score of 2.14 out of five turns into key risk indicators tied to business goals, including a payment recovery time of 61 hours against a 24-hour contract limit.
-A color-coded heat map turns into a loss exceedance curve measured against a $2.5 million risk appetite, with cyber insurance included in the math. A vague $1.62 million budget request becomes an investment table that lists cost, expected loss reduction, return per dollar, and the executive who owns each risk. Smith closes with advice on working with the CFO to help the board set its risk appetite.
-Sweet Security: Proactive runtime security for cloud and AI

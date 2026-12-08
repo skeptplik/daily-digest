@@ -1,0 +1,32 @@
+Nvidia's top lawyer has said he did not know about Jensen Huang's affair with an alleged Chinese spy until the media reported it, and finding out that way was "not good".
+Tim Teter was questioned for hours last week by a Congressional committee just one day after his boss, Huang, had done the same.
+A transcription of his closed-door testimony was released on Monday, showing that he contradicted or weakened aspects of Huang's testimony, including undermining his explanations and at times vague answers.
+Teter detailed the secrecy of Huang's affairs, how he seemed to ignore some internal security measures, and what Nvidia knew about customers suspected of illegally sending AI chips to China.
+Teter was unaware of Huang's affair with alleged Chinese spy
+Huang said in his own testimony that he did not tell anyone with Nvidia that he had had an intimate relationship with Alice Huang, who was an executive at Megaspeed.
+The company, based in Singapore, was buying billions of dollars worth of Nvidia's most advanced computer chips.
+It is now suspected of diverting some of those chips to companies inside China, violating US export laws. Alice Huang is also suspected of sharing intelligence with the Chinese government.
+In his testimony, Teter said he did not know of Jensen Huang's affair with Alice Huang until roughly the same time the rest of the world learned about it through the media.
+In the newly-published transcript, he said: "I was driving to a meeting on the Friday of whenever that article came out, and... I had a communication with Jensen where he acknowledged it.
+"And so that's how I found out. If you look at the article, there's no statement from us. It says, 'Nvidia declined to comment.' Well, that's why. And that's how I learned."
+Asked how he felt after finding out about the affair, Teter simply said: "Not good."
+Huang seemed to ignore Nvidia security protocols for China travel
+In one exchange with lawmakers, Teter said Nvidia had a "basic" training program in place to help employees who may travel to China keep the company's work secure.
+A key part of that training was about bringing "loaner" devices, like smartphones and laptops, instead of those people used daily, Teter explained.
+"When I went to China - the last time was 6 years ago, I think - I brought a, you know, loaner and a different phone and things like that," Teter said.
+Huang, however, admitted in his own testimony to bringing his personal devices on his travels to China. He was even backed into an admission that he had left his devices unmonitored in the presence of Alice Huang, the woman suspected of being a spy for China.
+The chief executive also claimed he had little to no knowledge of China's interest in US technology, or in the way its government intelligence operations worked.
+Teter was asked if Jensen Huang bringing his own devices to China surprised him, replying: "Maybe a little."
+He said Nvidia engineers who travel to China "are pretty careful, in my experience, when I hear about it".
+"They bring loaners, and they do things like that. I don't know what Jensen was thinking about that."
+Nvidia noticed no 'red flags' with Megaspeed
+Despite Megaspeed having likely been transferred to a shell company, Teter said Nvidia did not notice anything unusual during a review before onboarding it as a buyer of its most advanced chips.
+Lawmakers said Megaspeed was not only transferred to a new company just days before it began working with Nvidia in 2023, but that the company itself showed no revenue.
+Teter said Nvidia's process of checking out a new customer was handled by two company departments, the worldwide field operations team and the global trade team.
+Those two teams would look into and vet new Nvidia customers, Teter said, but added that he "would not be surprised" if they did not ask to see a company's financial records.
+"Whatever it was that was enough to give them comfort, they would do," Teter said.
+Teter noted during his testimony that Megaspeed was among the first, if not the first, customer it had in Singapore.
+He also recalled things about Megaspeed's business, including its core subsidiary, Speedmatrix, based in Malaysia.
+Teter said he decided in October 2025 to put Megaspeed and Speedmatrix on Nvidia's internal do not sell or "block" list. He made that call after Nvidia was not allowed to complete a full inspection of its operations in Malaysia.
+Teter told Huang about the decision "right away".
+By contrast, Huang said repeatedly in his testimony that he did not know or could not recall basic things about Megaspeed, including when or why Nvidia put it on a block list.

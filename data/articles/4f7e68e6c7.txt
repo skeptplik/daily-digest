@@ -1,0 +1,20 @@
+Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.
+HashiCorp is a major cloud infrastructure and cybersecurity software company that IBM acquired in February 2025 for $6.4 billion.
+It has over 4,800 customers, including 85% of Fortune 500 firms, such as Bloomberg, Comcast, Deutsche Bank, GitHub, JPMorgan Chase, Starbucks, and Vodafone.
+Its products include the Terraform cloud management platform, the Vault secrets management solution, the Consul service networking tool, and the Packer machine image creation tool.
+Researchers at application security company Aikido say that the attacker successfully exfiltrated credentials from at least six repositories: HashiCorp Vault, Packer, Terraform AWS provider, Terraform Google provider, Terraform Azure provider, and HashiCorp's developer portal.
+“On 5 December, two HashiCorp bot accounts, hc-github-team-secure-vault-core and hashibot-web, pushed branches to 12 HashiCorp repositories with GitHub Actions workflows and Go tests that steal CI/CD secrets and cloud identity tokens,” Aikido notes in a report today.
+The cybersecurity company says that the hacker stole production and staging release keys, signing service credentials, an Artifactory token, a Terraform Registry synchronization token, and multiple GitHub tokens.
+These credentials could be used to build, sign, and distribute malicious software releases through HashiCorp’s official distribution channels.
+A Vercel API token has also been exfiltrated and could be used to modify download links and installation instructions on HashiCorp's developer website.
+The attacker created temporary branches with malicious GitHub Actions workflows and opened pull requests to trigger credential-stealing code in repository test jobs, then deleted most branches and closed the pull requests shortly afterward.
+The payloads were designed to collect secrets and cloud authentication tokens and send them to external servers and webhooks. Attackers also used public job logs as an exfiltration channel, encoding the stolen secrets in Base64 or hexadecimal to bypass GitHub's secret-masking mechanism.
+Safety uncertain
+Aikido noted that it found no malicious code pushed to users through default branches, release branches, published software releases, or the production developer website.
+Because release-signing credentials were stolen, future releases with a valid digital signature should not be automatically trusted.
+As of writing, HashiCorp or IBM has not released any public statement on the incident.
+Aikido recommends that users pin existing software versions, suspend automatic upgrades, retain Terraform lock files, and avoid installing new releases until HashiCorp confirms it has rotated the exposed credentials and remediated the incident.
+BleepingComputer has contacted both HashiCorp and IBM for a comment on the reported incident, but we have not received a response yet.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

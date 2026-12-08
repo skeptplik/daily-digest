@@ -1,0 +1,21 @@
+Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts
+More than a combined 1.5 million Facebook and Instagram accounts belonging to Australian children under age 16 have been taken down since early December 2025.
+The announcement from the platforms’ owner, Meta, comes as the one-year anniversary of the trailblazing Australian ban took effect. Since the Australian law was implemented, dozens of countries and the European Union have either put social media bans for minors into effect or are working toward doing so.
+The new Meta statistics, which span from December 2025 to November 2026, come amid an investigation by Australia’s eSafety Commission into whether Meta, TikTok, YouTube and Snapchat are complying with the law.
+Meta has beefed up AI detection, simplified reporting processes and bolstered safeguards stopping under 16s from reregistering accounts, the tech giant said in a blog post.
+“Understanding age online is not a one-off check,” the blog post said. “We’ve continued to innovate and improve the tools and methods we use to identify and remove under-16 accounts.”
+Anika Wells, Australia’s communications minister, acknowledged the progress but suggested a great deal of work remains, according to local news reports.
+"We know there are still far too many kids on social media," Wells reportedly said."Social media companies need to lift their game and comply with Australian law or face the consequences.”
+"We have always said that systemic change takes time, but we won't tolerate social media companies dragging their feet."
+Instagram accounts for a greater share of removals, with more than a million in the past year, compared to 477,000 Facebook accounts during the same time frame.
+In August, Meta announced it had removed about 750,000 accounts, a figure that shows the success rate could be accelerating. Meta noted that some people have multiple accounts, so the provided numbers do not necessarily mean 1.5 million individuals have had accounts removed.
+Meta uses AI to “analyze accounts for a wider range of contextual clues” indicating that an account holder is younger than 16, the blog post said. AI is also relied upon to review reports of under 16s improperly using social media, allowing Meta to “act more quickly and reliably,” the blog post said.
+“We said from the outset that enforcing the ban would require an approach that keeps improving over time,” Antigone Davis, vice president and global head of safety for Meta, said in a statement. “That’s what we’ve been doing: building on our initial rollout and strengthening the tools we use to identify and remove under-16 accounts.”
+Social media companies have been under pressure to get results since the eSafety Commission released a report in July showing that the proportion of children between ages 10 and 15 owning a social media account declined by just 10% in the first three months of the ban’s date of effect.
+“The primary reason children continued to hold age-restricted social media accounts at
+three months appeared to be ineffective implementation of age assurance measures
+by platforms,” the report said.
+Children told the regulator’s investigators that the main reason why they continued to hold accounts despite the ban was that the platforms “hadn’t yet asked them to confirm their age,” the report said.
+Australia continues to aggressively pursue online safety reforms and in November passed laws allowing social media account holders to opt out of algorithms imposed by social media companies.
+Suzanne Smalley
+is a reporter covering digital privacy, surveillance technologies and cybersecurity policy for The Record. She was previously a cybersecurity reporter at CyberScoop. Earlier in her career Suzanne covered the Boston Police Department for the Boston Globe and two presidential campaign cycles for Newsweek. She lives in Washington with her husband and three children.

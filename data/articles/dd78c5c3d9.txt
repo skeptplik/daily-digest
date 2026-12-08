@@ -1,0 +1,12 @@
+Not sure what that Mac connection is? Little Snitch 7 can look it up for you
+Objective Development released Little Snitch 7, and the biggest addition is a Research Assistant that tells Mac users what an unfamiliar process is and why it wants to reach a particular server. The Vienna company has made the network monitor and firewall since 2003. The app flags every app that tries to connect to the internet and lets the user decide whether to allow it.
+Those decisions are where people get stuck. If you allow a connection you don’t recognize, something unwanted may slip out. If you deny it, an app you rely on may stop working. Until now, a user who wasn’t sure had to guess.
+“Little Snitch has always been good at telling you that something connects,” says Norbert Heger, co-founder of Objective Development. “With version 7, we wanted to get better at telling you why.”
+What leaves your Mac when you ask
+The assistant runs only when you ask, one connection at a time. Before anything goes out, it shows you exactly what it will send. Each request holds the process name, its code signature identifiers (the details macOS uses to tie a program to the developer who signed it), the server the process wants to reach, and basic details such as the port. Objective Development says nothing in the request identifies the user or the device.
+Requests go to a server the company runs in the EU. If that server doesn’t already have an answer, it researches the connection through an outside provider. That provider is currently Anthropic, and the company says Anthropic never learns who is asking.
+Finding what broke, and when
+Control Center replaces the old status menu. It lists recently denied connections, and you can allow any of them temporarily on the spot. That means a stalled download or a video call that won’t connect can be fixed in seconds. You can also block a process right away if its recent activity looks suspicious.
+The new Connection Log is a timestamped list of every connection, either for the whole Mac or for a single app. It answers questions about timing and frequency, like what connected the moment an app launched. A process that contacts the same server every few seconds stands out.
+Price and requirements
+A new license costs 59 EUR or 59 USD. That’s the same as before, and there’s no subscription. Owners of version 5 and 6 licenses can upgrade starting at 39 EUR or 39 USD, and the upgrade is free for licenses bought on or after April 1, 2026. Little Snitch 7 needs macOS 15.4 Sequoia or later.

@@ -6,3 +6,28 @@ This is far from Raptor Lake’s first “No Fix,” and the best-known, RPL063,
 Simultaneous multithreading in general improves performance but has long been a source of issues, for example in security with side-channel attacks. AI agents have even used CPU cache techniques to communicate around containment. The performance improvements are too good to ignore, though, and after dropping it from newer cores in favor of more physical cores, Intel plans to bring it back on its data center roadmap with Coral Rapids.
 Follow Tom’s Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+- 
+Sounds bad, but probably overhyped. If the effect on performance was horrid, someone probably would have noticed by now if it was present the whole time.
+Alder Lake-N isn't listed, and I wonder if the non-heterogeneous Alder Lake-S die (6P + 0E) is also unaffected. Reply
+- 
+endocine said:without specifics and actual scenarios where it would trigger and what those outcomes are, its hard to quantify, but those CPUs are absolutely plagued by bad press and problemsRaptor Lake is, Alder Lake isn't.
+Meteor Lake is also affected for some reason, and "Arrow Lake-U" (Core Ultra 200U) is a Meteor Lake refresh. Reply
+- 
+Vicecrow said:Great another hit an old legacy cpus. But Intel still selling these cpus on the current market. They will need bring a fix or remove those cpu.For all we know this bug has been around since these CPUs launched. So if you didn't notice them being slow before (by benchmarking), there wasn't a major problem. Reply
+- 
+usertests said:Sounds bad, but probably overhyped. If the effect on performance was horrid, someone probably would have noticed by now if it was present the whole time.
+Alder Lake-N isn't listed, and I wonder if the non-heterogeneous Alder Lake-S die (6P + 0E) is also unaffected.Taking a Raptor Lake 14900K as an example, it is still one of the fastest gaming CPU's. Even with a lot of cores and HT going on, it doesn't seem to be dragged down by this bug too much (though lower SKU's could notice the difference more?).
+I wonder if frametime consistency and microstuttering would be the primary felt issue from this? Reply
+- 
+@usertests I have tested the 12700 13500 14600 and 14700 never feel something wrong. Just a horrible dpc latency. Never tried to remove the HT to fix.
+But have tried graphics, SSDs, sound cards, Ethernet adapter and wi-fi cards. I will test some day Reply
+- 
+DS426 said:Taking a Raptor Lake 14900K as an example, it is still one of the fastest gaming CPU's. Even with a lot of cores and HT going on, it doesn't seem to be dragged down by this bug too much (though lower SKU's could notice the difference more?).
+I wonder if frametime consistency and microstuttering would be the primary felt issue from this?Perhaps the bug introduces latency on a smaller scale than having the memory controller on a different die.
+I always thought Raptor Lake was rather snappy and had less laggy issues than Ryzen or Arrow Lake.
+I have Raptor Lake and have HT disabled about half of the time and have never seen anything stand out as unusual with it enabled vs not.
+Oh well, could have been better but I have to put up with what I'm used to. Reply
+- 
+usertests said:Sounds bad, but probably overhyped. If the effect on performance was horrid, someone probably would have noticed by now if it was present the whole time.I thought I noticed it just because I happened to play Stellaris a lot when I got my 12th gen 12600k.
+I tried playing Stellaris with Hyperthreading enabled and then without. Not much of a change but I noticed it. It felt less laggy at later parts of the game when the entire galaxy is full of planets and civs. More processing going on each day of the game? Not a real test, just a feeling while playing.
+From that point on I just left Hyperthreading turned off. Reply

@@ -1,0 +1,22 @@
+Netwrix 1Secure maps the identities and credentials behind AI agents
+Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI. Using the new capabilities, now in beta, organizations can discover AI agents across their environments, identify ownership gaps, and see the sensitive data each agent can access.
+AI agents are already operating outside the view of IT and security teams, often with access to sensitive data. In Netwrix’s 2026 Data and Identity Security Report, 76% of organizations said they don’t fully govern non-human identities, a category that includes AI agents.
+According to Gartner, “Without persistent identities for AI agents and access narrowly scoped to a specific task, overprivileged agents threaten highly destructive, unauthorized actions that can result in business disruption, token waste and reputational damage.”
+“Every AI agent acts through an identity with a set of permissions, and those permissions set the limit on what it can expose,” said Grady Summers, CEO of Netwrix.
+“Many AI agents inherit access that already exists, including access that was never appropriate to begin with. Netwrix has spent years mapping who can reach sensitive data across identity systems and data stores, and 1Secure now applies that view to AI agents, showing which ones exist, what data each can reach, and which exposures to fix first.”
+1Secure helps organizations:
+- Discover AI agents and uncover shadow AI. Identify agents across more than 30 platforms, including those missing from existing inventories. Each agent has a profile showing its identity, owner, permissions, activity history, and risk level. Integrations with identity providers, infrastructure, and endpoint security tools help identify AI tools and coding agents operating outside approved platforms. Teams can classify tools as approved or disallowed and receive alerts when disallowed tools reappear.
+- Map the identities and credentials AI relies on. Discover associated access tokens, application registrations, API keys and service principals. Identify risky or long-lived credentials and review recommended remediation steps.
+- Examine access to sensitive data. Connect agents to their underlying identities and permissions to understand which sensitive data they could expose.
+- Identify ownership and governance gaps. Find agents without assigned owners, dormant agents and configurations that need review, so teams can assign an owner to each agent and remove the ones no longer in use.
+- Monitor changes and emerging risks. Receive alerts when an agent gains new privileges or access to sensitive data, or when new credentials are associated with it.
+1Secure is delivered as SaaS, with no on-premises database or infrastructure to deploy. Read-only connections allow organizations to assess existing AI deployments without making changes to their environments. Teams can review their inventory, investigate findings, and prioritize risks in the same platform they use to manage identity and data security. Remediation remains under the customer’s control and is performed in the source systems.
+“The top concern we hear from customers about AI agents is that sensitive data will be exposed,” said Jeff Warren, Chief Product Officer at Netwrix.
+“To manage that risk, organizations need to know how many agents they have, what data those agents can reach and which ones haven’t been approved. We built agentic AI security into 1Secure to give customers that visibility and greater control over how AI is used across their organization.”
+Supported AI platforms and environments include:
+- Microsoft: Entra ID, Copilot Studio, Power Platform, Azure AI Foundry, Agent 365, Logic Apps, Azure Bot Service and SharePoint agents
+- AI platforms: OpenAI, ChatGPT Enterprise, Anthropic, Mistral, Google Vertex AI, Amazon Bedrock and ElevenLabs voice agents
+- Business and workflow platforms: Salesforce Agentforce, ServiceNow, Atlassian, Notion, Google Workspace and n8n
+- Identity and developer platforms: Okta and GitHub
+- Infrastructure: Kubernetes, Docker and NVIDIA OpenShell
+Additional discovery integrations include CrowdStrike, Microsoft Defender for Endpoint, Tanium and Netwrix Endpoint Protector, which provide signals to help identify AI tools and agents operating across endpoints.

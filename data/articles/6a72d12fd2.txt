@@ -1,0 +1,13 @@
+AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services.
+AARP is a U.S. nonprofit, nonpartisan organization that advocates for the interests of Americans aged 50 and older, offering its members benefits, discounts, educational resources, and support on issues such as healthcare, retirement, and financial security.
+For the past few days, AARP's website has had issues, preventing members from logging into their accounts. Earlier today, a banner on AARP's website attributed the disruption to technical issues impacting certain website features.
+However, AARP has since updated the notice and published a FAQ confirming that it deliberately took systems offline as a precautionary measure.
+"Like many organizations, AARP is adapting to rapid changes in AI. As a precautionary measure, we have taken some systems offline while we strengthen our safeguards," AARP said.
+The disruption has impacted access to member accounts, AARP Rewards, online membership renewals, and registration for some events.
+AARP says memberships remain active and that members will not lose their accumulated rewards points. However, the organization has not provided a timeline for restoring affected services.
+The AARP is also warning members to be cautious of scammers impersonating AARP during the disruption, advising them not to disclose personal or financial information or make payments to restore account access or benefits.
+AARP has not disclosed what specific security concerns prompted the shutdown or whether the disruption is in response to a cyberattack.
+BleepingComputer contacted AARP earlier today to ask about the nature of the disruption and whether any member data was stolen.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

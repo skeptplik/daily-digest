@@ -1,0 +1,19 @@
+Saviynt brings AI agent authorization to existing enterprise gateways
+Saviynt has announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma.
+Unlike traditional IDPs that are designed to authenticate human identities, Agent Identity Authority establishes verifiable identities for AI agents, connects their actions to the humans or systems authorizing them, and preserves that delegated authority as tasks move across multiple agents and systems.
+Securing AI agents requires more than authentication
+The identity providers most enterprises run today were designed around human users: authenticate once, issue a session, and assume the same accountable user is behind every request until it ends. But AI agents operate differently. They act autonomously, delegate tasks to other agents, and interact with enterprise systems at machine speed.
+Authenticating an agent doesn’t establish whether it has the authority to perform a specific action, especially when that authority has passed through multiple agents.
+Agent Identity Authority addresses this gap through three differentiated capabilities:
+- Verifiable agent identity: Establishes trusted identities for AI agents and connects them to the humans or systems behind their actions.
+- Secure multi-agent delegation: Preserves delegated authority across human-to-agent and agent-to-agent interactions, ensuring downstream agents operate within defined permissions.
+- Intent-aware runtime authorization: Evaluates agent actions against delegated authority, task intent, and contextual policies at runtime to prevent unauthorized actions and privilege escalation.
+“Every AI agent is acting on someone’s authority, and enterprises need to know whose,” said Vibhuti Sinha, Chief Product Officer at Saviynt. “Agent Identity Authority gives each agent an identity it can prove and carries the authority behind it through every handoff. That means the decision to allow an action happens when the agent acts, with full knowledge of who delegated what.”
+Most approaches stop at authenticating the agent or depend on periodic access reviews. Agent Identity Authority connects identity to delegated authority and makes the authorization decision at runtime.
+“Take a financial-close agent that delegates reconciliation to another agent,” added Sinha.”It can do that without granting the second agent authority to change payment instructions,” added Sinha. “Zuma preserves that boundary across the chain and reassesses risk as the workflow unfolds.”
+Continuous trust with Identity Trust Center
+Agent Identity Authority works alongside Identity Trust Center, another new Zuma capability that continuously scores agent risk across six dimensions: behavior, posture, access, cost, authority chain, and compliance.
+Identity Trust Center translates signals into explainable trust scores and enables policy-driven responses, including access restrictions and reviews to quarantine or a governed kill switch. Together, these capabilities help enterprises establish agent identity, govern delegated authority, and continuously evaluate trust as agents operate.
+Extend identity security through existing AI gateways
+Saviynt is also extending Zuma’s runtime authorization to the AI gateways enterprises already use.
+Zuma serves as a centralized decision point, evaluating delegated authority, trust signals, and contextual policies. Organizations can enforce these decisions through their existing gateways or through Saviynt’s Agent Access Gateway.Integrations include Amazon Bedrock AgentCore, Kong, MuleSoft, Microsoft Azure API Management and Databricks Unity Catalog. This allows enterprises to strengthen agent security without replacing their existing AI infrastructure.

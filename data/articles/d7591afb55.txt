@@ -1,5 +1,0 @@
-Restricted, closed-source AI may be needed amid encryption concerns: MiniMax safety head
-MiniMax model was able to compromise several algorithms previously submitted to the US National Institute of Standards and Technology
-Chinese artificial intelligence developer MiniMax has begun restricting access to certain capabilities of its latest model and delayed its open-sourcing amid growing fears that AI systems could compromise the advanced encryption systems underpinning global cyberspace, according to the company’s new head of AI safety.
-The assessment comes as MiniMax last week reported that its latest model M4 achieved breakthroughs in cryptography. Its Hong Kong-listed shares closed up 11.8 per cent at HK$173.80 on Monday, the first day of trading following the company’s inclusion in the Hang Seng China Enterprises Index, bringing their two-session gain following M4’s release to 31.1 per cent.
-According to Atum Li, MiniMax is restricting access to its advanced cryptanalysis capabilities to qualified researchers and institutions given that its models can now rapidly speed up the process of finding vulnerabilities in cyberspace.

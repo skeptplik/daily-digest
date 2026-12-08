@@ -1,0 +1,69 @@
+GTA VI launched on November 19 and by December 1, it was already a widely exploited cybercrime lure. A 10-minute search surfaced 36 unique malicious and highly suspicious domains related to GTA VI.
+What struck us wasn’t the volume, but the variety: fake cloud gaming platforms, cryptocurrency presale scams, fake PC installers serving real malicious downloads, and credential phishing.
+Here, we’ll walk through what we found, from subscription scams and card harvesters to infostealers, remote access tools, and a 59-account GitHub operation, and explain why a gamer's infected PC can quickly become an employer's problem.
+Fake Cloud Gaming: Subscription Scams at Scale
+The most sophisticated example is goyexa[.]com, registered just 12 days ago. It’s a full fake cloud gaming platform titled “Play GTA VI on iPhone, Android & Windows via Cloud.”
+It offers three monthly subscription tiers with a Black Friday promotion: $6.99, $12.99, and $22.99, where the site accepts both credit cards and cryptocurrency via OxaPay.
+The APK (SHA-256: 0334e7fc2b81f49843bee9af383bfcfaf385c1f7dc41e7d1d6188d917a4764fc) download button says download Android from “Google Play” but it serves a 47.5 MB package directly from the site.
+We reverse engineered it and found that it’s a credit card harvester.
+The app collects the cardholder’s full name, complete card number, expiry date, and CVC through a custom form, then transmits the raw card data via Api.post("/order/card", ...) to its backend at https://goyexa[.]com/appapi, with no payment processor (no Stripe SDK, no tokenization).
+After exfiltrating the card data, the app always shows a “card unavailable” screen (showCardUnavailable()), steering the victim toward cryptocurrency payment instead.
+A second site, the Italian-language giocagta[.]cloud, advertises cloud gaming sessions priced between €5 and €20, requesting payment directly to cryptocurrency wallets.
+Registered on November 24, it even walks visitors through buying Bitcoin using Revolut, making it easier for people unfamiliar with cryptocurrency to pay.
+The supposed gaming service is a video loop. Our examination of the site’s code found four prerecorded gameplay videos presented as a live stream.
+One developer comment makes the deception explicit: “fake live: everyone sees the same point of the video, like a live broadcast.”
+Visitors have no way to control the game. The booking and support connections are left unconfigured, and the login system is a local demonstration rather than a functioning account service. Instructions left in the payment section tell the operator to insert their own wallet addresses.
+Both sites capitalize on the same demand: people looking for a way to play GTA VI on PC or mobile. The cloud gaming pitch offers a convincing explanation for how that might be possible, while the polished interface hides the absence of a playable service.
+One fake GTA VI installer can give an attacker an employee's saved work passwords and active Microsoft 365 session cookies, which get around MFA.
+Flare monitors stealer log markets and Telegram channels for your organization's exposed credentials and sessions, so your team can revoke access before it's used.
+Check if your org is affected
+Fake Installers Serving Real Downloads
+The domain playgtaonpc[.]com presents a polished fake GTA VI PC installer branded “LEONIDA.SYS”.
+The site claims to offer a “200 MB native build for Windows and macOS,” including a fabricated FAQ (“Can you play GTA 6 on PC? Yes.”), publishes fake SHA-256 hashes to simulate legitimacy, and uses Telegraph articles as supporting SEO content.
+The download delivers a 192 MB ZIP containing what looks like a polished GTA VI installer. A progress bar cycles through reassuring messages: “Connecting to Rockstar Games…”, “Verifying license…”, and “Downloading Leonida assets…”
+The fake installation hides the real activity, starting with the application contacting an attacker-controlled server, downloading additional malware, and executing commands on the victim’s computer.
+The attackers also repurpose legitimate files from Ankama’s Dofus game to load malicious code, hiding components in a directory called .abra.
+The installer is built with Electron, a framework widely used for legitimate desktop applications, with its malicious instructions buried in heavily scrambled JavaScript. The ZIP file, executable, or bundled DLLs had zero detections on VirusTotal.
+Crypto Presales and Purchase Scams
+A separate campaign involves several sites pushing fraudulent cryptocurrency tokens and fake game purchases.
+- The website bestgta6[.]live runs a $GTA6 token presale on Solana, complete with a tokenomics chart (40% presale, 25% liquidity, 20% community, 15% team), a roadmap, and a “Connect Wallet” button. This is a well-documented pattern consistent with wallet-drainer attacks.
+- Meanwhile, gtavibuy[.]store and gtavibuy[.]online (identical sites on the same IP, registered November 10) advertise “50% DISCOUNT PAY CRYPTO” for an advance game purchase. These sites feature a full payment backend (/pay-api/v1/) that generates invoices and accepts BTC, ETH, and USDT (both TRC-20 and ERC-20).
+- The most elaborate purchase scam we found, grand-theft-auto[.]xyz, presents a polished storefront selling two fabricated products: a $450 “GTA VI Co-op Bundle,” promising two PS5 copies and an “exclusive co-op module,” and a $150 “GTA VI PC Edition.” Blog posts and search-friendly pages help give the operation the appearance of a legitimate retailer. The checkout process of this site only accepts payment in cryptocurrency, and the code we examined has no destination configured for submitting orders. The site provides a way to send money, but no visible mechanism to register the purchase or arrange delivery, so behind the convincing storefront is an apparent payment trap.
+GTA VI LEAKS: A Turnkey Phishing Kit Disguised as a Game Key Store
+“GTA VI LEAKS” combines a convincing storefront with credential and payment theft.
+Deployed across at least three Tencent EdgeOne addresses (gtavileaks-dpqjihyaqxwh.edgeone[.]dev, gtavileaks-dp6o5swwelcs.edgeone[.]dev, confused-plum-fdmcu66w-dpwzy6dnvgo8.edgeone[.]dev), it advertises discounted game keys and supposedly “loaded” gaming accounts.
+Countdown timers, fabricated purchase notifications, and claims of more than 8,000 orders encourage visitors to trust the store and pay quickly.
+We examined the live pages and source code to verify how it works.
+- A fake Rockstar Social Club login collects email addresses and passwords.
+- Checkout requests credit-card and billing details, PayPal credentials, or a cryptocurrency wallet address and private key.
+- The code sends collected information to an operator-configured Discord webhook, along with basic browser and screen details.
+- A separate field collects six-digit verification codes, potentially supporting account takeover if attackers use them before they expire.
+A built-in administration panel lets operators change prices, urgency timers, appearance, and the destination for stolen data. Together with its deployment across multiple addresses, these controls indicate a reusable phishing kit.
+The evidence establishes deliberate data theft; it does not establish how many victims submitted information or whether attackers successfully used the verification codes.
+Infostealers, RATs, and Meterpreter: The VirusTotal Picture
+A search of VirusTotal for files named “GTAVI” or “GTA VI,” flagged by at least five antivirus engines, returned more than 20 distinct malware samples submitted in just two weeks. The findings show how the same promise (access to GTA VI) can conceal different threats.
+Credential Theft Features Prominently
+Fake installers distribute Blank Grabber and Vidar, malware designed to steal passwords, browser data, and other sensitive information. One supposed “leaked build” uses an intermediate downloader to deliver Vidar. Another installer received a mix of credential-stealing and ransomware labels, although antivirus labels alone do not establish its exact capabilities.
+Other Downloads Give Attackers Remote Access
+One GTA VI-themed package delivers XWorm, allowing attackers to record keystrokes, capture screenshots, and maintain access to the computer. Several others contain Meterpreter, a tool that can give an attacker extensive control over a compromised system.
+Together, these submissions show GTA VI serving as a lure across multiple malware families and delivery methods. The submission dates capture recent activity in VirusTotal; they do not establish when each campaign began or how many people were infected.
+A Fake Emulator Exposes a Huge GitHub Operation
+Our investigation began with a GitHub repository promising to run GTA VI on Windows through a supposed PS5 emulator. Detailed setup guides and polished download buttons made the project look credible, but the download delivered malware designed to weaken Microsoft Defender’s protections and deploy Cobalt Strike Beacon, giving attackers remote access to the computer.
+The malicious files were tucked into GitHub Release downloads, leaving the repository’s visible code free of the payload. Following shared files, commit patterns, and download links, we mapped 59 linked GitHub accounts and organizations spanning 124 malicious repositories.
+Two snapshots that captured the release’s download counter figure showed an increase from 193 to 329 (70%) in roughly 12 hours, which could suggest how quickly the lure attracted downloads.
+Hard to Keep Up: One Lure, Many Operations at Scale
+GTA VI illustrates the bombardment of lures users face: fake stores, phishing pages, malicious installers, and convincing GitHub projects, each offering another opportunity to steal money, credentials, or access.
+A compromised gaming computer can also expose an employer through saved work passwords and active sessions.
+Flare threat intelligence data strongly suggests that GTA VI gamers are actively being targeted and infected by infostealer malware in the wild.
+In the first two weeks since Grand Theft Auto VI's launch, Flare identified multiple stealer logs containing GTA VI-related files on victims' machines. Two examples:
+- A Turkish gamer running a high-end MONSTER TULPAR laptop was infected by the Remus stealer, with some indications and links to GTA VI infection.
+- A week later, a Vietnamese gamer in South Korea was hit by Vidar stealer build 4.4, which ran from a trojanized executable (RobRunUI_v7.64.319.exe) downloaded to their Desktop.
+While the victims are individual gamers, the scope of stolen data extends well beyond gaming accounts and poses a direct risk to organizations.
+Across the three infections, the stealers exfiltrated a combined 9,162 browser cookies, 152 saved credentials, and 16 secrets (such as crypto wallet seeds, SSH keys, and authentication tokens).
+The Turkish victim's stolen cookies included active Microsoft 365 Copilot session tokens (cr.m365copilotapp.svc.cloud.microsoft), which could enable an attacker to hijack an authenticated Microsoft 365 session, while bypassing multi-factor authentication entirely.
+Looking Beyond the Lure
+Our findings show the infrastructure supporting this activity, including networks of disposable repositories, convincing scam sites, and malware built to steal credentials or establish remote access.
+The underground economy gives those compromises a longer life, providing marketplaces and Telegram channels where stolen data and access can be traded and reused. For defenders, the investigation must therefore extend beyond the original lure to where the proceeds of a compromise may surface.
+Defending against this requires layers: user awareness, endpoint protection, strong authentication, and visibility into what escapes those controls.
+Flare adds that external intelligence layer by monitoring stealer log markets and Telegram channels for exposed organizational data, helping security teams identify compromised accounts, revoke sessions, and act before stolen access becomes a deeper intrusion.
+Sponsored and written by Flare.

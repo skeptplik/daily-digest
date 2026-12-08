@@ -1,0 +1,18 @@
+Abstract
+Carbon-carbon (C–C) bond formation is a cornerstone of organic synthesis1. Despite intense developments in this field, the classical paradigm for installing alkyl groups through catalytic cross-coupling still relies on C(sp3)-hybridized substrates that pose challenges such as instability, synthetic inaccessibility and the need for preactivation2-6. Although alkenes have been used as alkylating reagents7, their deconstruction to utilize only one carbon atom of the C=C bond for C–C bond formation remains largely underexplored. Here we report a photoinduced strategy that merges a wide array of functionalized alkenes and (hetero)aryl thiols to afford formally alkylated products with excellent functional group tolerance (>90 examples). This method enabled synthetic routes to be redesigned by leveraging readily accessible alkenes as starting materials, streamlining access to various complex bioactive compounds. The reaction was found to proceed through a unique mechanism involving [2+2] photocycloaddition followed by retro-[2+2] cycloaddition mediated by an iron Lewis acid catalyst.
+Access options
+Access Nature and 54 other Nature Portfolio journals
+Get Nature+, our best-value online-access subscription
+Receive 51 print issues and online access
+Rent or buy this article
+Prices vary by article type
+Prices may be subject to local taxes which are calculated during checkout
+Similar content being viewed by others
+Supplementary information
+This file contains the following supplementary sections: General; Solvents; Reagents; Supplementary Tables; General Procedures for Photochemical Deconstruction of C=C Bonds; Simplified Syntheses of Complex Bioactive Molecules; Mechanistic Investigations; NMR Spectra and Supplementary References
+About this article
+Cite this article
+Luo, X., Ji, CL., Wu, J. et al. Photochemical deconstruction of alkenes into alkylating reagents. Nature (2026). https://doi.org/10.1038/s41586-026-11502-7
+- Received:
+- Accepted:
+- DOI: https://doi.org/10.1038/s41586-026-11502-7

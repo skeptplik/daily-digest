@@ -1,0 +1,7 @@
+The Fitbit Edge will now turn off its display when it detects you’re asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. “Auto bedtime mode” first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings.
+The Fitbit Edge will now automatically turn off its screen when you’re asleep
+Google is launching its first major software update for the lightweight Fitbit Edge.
+This feature is rolling out as part of Google’s first major update for the Fitbit Edge, a lightweight fitness tracker that launched in October for $180. Auto bedtime mode will keep your alarms active while you’re asleep, and it will also turn off as soon as you dismiss an alarm or wake up.
+The update includes several other features for the Fitbit Edge, such as a way to access media controls during a workout by swiping horizontally across your screen. You can now use the Edge’s side button to pause a workout, as well as double-press it during a run to mark an interval complete and start a new one.
+Additionally, the fitness tracker offers a new always-on watch face overlay and a feature that automatically turns the display off when it’s not on your wrist. Google says the Fitbit Edge now has a dedicated tile to manage alarms, a gesture that lets you swipe to clear notifications, and new swim-tracking features, including an automatic water lock.
+You can view the full list of updates on Google’s support page. It’s rolling out to the Fitbit Edge now through the Google Health app.

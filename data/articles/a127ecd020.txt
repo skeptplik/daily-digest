@@ -1,0 +1,20 @@
+Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.
+DoorDash has not disclosed the number of affected users, while HIBP's verification confirmed the data's authenticity and that it was not recycled from older leaks.
+American online food ordering and delivery platform DoorDash disclosed on December 3 that threat actors using AI tools exploited a vulnerability in its systems and gained unauthorized access.
+The attacker checked its systems for vulnerabilities on October 22 and November 25. It is unclear when the hacker breached the systems, but the company confirmed that they stole data such as names, email addresses, phone numbers, delivery addresses, and drop-off locations.
+Passwords, payment card information, full bank account details, and drivers' government-issued identification numbers were not exposed.
+A new ransomware group called ‘The Cabal’ claimed the DoorDash attack on December 4 and published on their extortion site a data sample of 6.9 million rows.
+The threat actor claimed to hold a "row corpus" of more than 300 million consumer records, including names, addresses, emails, emailmd5, and phone numbers.
+HIBP analyzed the received data and confirmed it contains 273.9 million unique email addresses described to originate from the DoorDash breach.
+It should be noted that by the latest statistics, the company has a customer base of 56 million, most of it in the United States.
+According to the breach platform, 56% of the email addresses were already in its database from previous data breaches, leaving approximately 120.5 million newly exposed addresses.
+DoorDash said that it notified all impacted users, but this appears to be true only for partners, and there are no reports of users receiving such communication.
+The food and delivery platform has yet to disclose the number of impacted individuals.
+BleepingComputer has contacted the company with a related request, but we have not received a response yet.
+The Cabal is a new ransomware group that has so far claimed three major organizations in the U.S., Japan, and Canada.
+In its manifesto, The Cabal portrays itself as a clandestine organization that has conducted surveillance for centuries, but has now decided to turn against those it previously served after they commercialized, mishandled, and leaked people’s private information.
+The group presents its data leaks as retribution for institutional failures to protect people’s privacy.
+Despite providing a set of contact details, the terms under its ‘modus operandi’ mention that they do not negotiate or respond to communications.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question
