@@ -1,0 +1,16 @@
+Approximately 274 million email addresses might have been compromised in the DoorDash cyberattack, data breach notification service HaveIBeenPwned (HIBP) says.
+The American food ordering and food delivery company disclosed the incident last week, saying the hackers had access to its systems between October 22 and November 25.
+DoorDash said it contained the AI-assisted intrusion immediately after detection. It also patched the affected systems and notified law enforcement, specifically the FBI.
+During the breach, the attackers accessed contact information, including names, email addresses, phone numbers, and delivery addresses. For Dashers, some delivery information was also compromised.
+The company underlined that no full bank account information, government ID numbers, driver’s license numbers, payment card details, or passwords were affected.
+DoorDash did not share the number of impacted individuals, did not name the threat actor, and did not say whether the hackers contacted it.
+On Friday, an emerging hacking group calling itself ‘The Cabal’ added DoorDash to its Tor-based leak site, claiming the theft of over 300 million records.
+The group published a sample of roughly 6.9 million records allegedly stolen from the company, including names, email addresses, email MD5 hashes, and phone numbers.
+On Monday, HIBP said it received a collection of approximately 274 million email addresses allegedly obtained from DoorDash, nearly half of which were not involved in previous data breaches. The 281-million-row file HIBP received also contained internal DoorDash customer IDs.
+Responding to a SecurityWeek inquiry, DoorDash refrained from validating the hackers’ claims. It should be noted that the company has 56 million monthly active users, most of them in the US.
+Previously, the company said that, for the majority of the affected users, only an email address was compromised.
+DoorDash also said it directly notified users as required, but it appears that some users did not receive notifications. HIBP founder and CEO Troy Hunt said his wife and son did not receive a direct notice, although their email addresses were compromised in the data breach.
+Related: US Power Giant NRG Reveals Customer Data Theft
+Related: Mixpanel Resets Credentials in Response to Cyberattack
+Related: Acquia Data Breach Puts Customer Credentials at Risk
+Related: Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt

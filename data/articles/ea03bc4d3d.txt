@@ -1,5 +1,0 @@
-What's behind growing warnings about AI and quantum risks?
-To display this content from YouTube, you must enable advertisement tracking and audience measurement.
-One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.
-Issued on:
-Over the past week, government agencies and major tech firms have warned that advances in AI and quantum computing could eventually threaten existing encryption systems, urging businesses to immediately adopt “post-quantum” cryptography. Cybersecurity expert Rob Demain, CEO at e2e-assure, tells France 24 there is no need to panic, but it's important to act now. He also says that separately from the encryption threat, AI is already helping hackers launch more sophisticated attacks.

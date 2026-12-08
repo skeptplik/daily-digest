@@ -1,0 +1,17 @@
+Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach.
+This comes after Woolworths announced last week that attackers accessed a database containing the personal information of up to 14 million Australian customers, but said that financial information and credentials are not affected.
+In an Australian Securities Exchange (ASX) notification earlier today, Woolworths said it temporarily took services offline to isolate affected systems after detecting another cybersecurity incident.
+The company says the two cyberattacks have not impacted Woolworths supermarkets and that all stores are open to customers.
+"Customers are able to shop in-store as normal across Woolworths Supermarkets, BIG W and Woolworths New Zealand, but we are monitoring the impact closely," it said.
+"At this time we have taken the necessary but difficult decision to temporarily shut down our online shopping and Everyday Rewards services for Woolworths Supermarkets in Australia and New Zealand, BIG W and Milkrun."
+Woolworths is now working with the Australian Signals Directorate, the National Office of Cyber Security, Government agencies, and external cybersecurity experts to investigate the breach's full impact and scope.
+The company has not disclosed when it discovered the breach or whether the attackers have made a ransom demand, and a Woolworths spokesperson did not reply to a request for comment after BleepingComputer reached out last week.
+While the company has not shared further details about the breach, a cybercriminal using the KrimCo handle claimed the cyberattack on Monday in a post on the Exploit Russian cybercrime forum.
+The threat actor is asking between $100,000 and $200,000 for what they claim to be a 90GB archive of data stolen from Woolworths' systems, containing the names, email addresses, phone numbers, dates of birth, and addresses of over 10 million individuals.
+"With a total population of just under 28M, this is one of the worst data breaches to happen to Australia. Here it is for sale; it was breached on the 4th," they said.
+"The Pil records have now been fully parsed for ease of use. Records containing both an email address and a phone number total 10.3 million. The headers are listed below, along with a sample record. You will also receive a copy of the original file (a 93GB zip) as well as the parsed records. The original also contains records for pet insurance users and similar."
+Founded in 1924, Woolworths has over 190,000 employees and operates a network of nearly 1,900 stores visited by 24 million customers every week.
+While it is not yet known whether the two are connected, the Woolworths data breach comes on the heels of another major cybersecurity incident at Coles.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

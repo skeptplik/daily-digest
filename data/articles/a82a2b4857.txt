@@ -1,0 +1,25 @@
+The European Commission has designated Amazon Web Services and Microsoft Azure as ‘gatekeepers’ under the Digital Markets Act, giving the US tech giants six months to comply with EU rules aimed at improving competition.
+The EU on Tuesday placed the cloud computing services of Amazon and Microsoft under a stricter competition regime due to their dominant market positions, a move that drew immediate pushback from both US giants.
+The European Commission said Amazon Web Services (AWS) and Microsoft Azure, the world's two largest cloud providers, would face tougher obligations under the bloc's Digital Markets Act (DMA).
+"By bringing the biggest cloud providers under the Digital Markets Act, we make sure cloud services compete on merit and that European businesses and users benefit from more choice and fairer prices," European Union antitrust chief Teresa Ribera said.
+The legal step is a major setback for the companies, which had argued the sector was already highly competitive.
+The move also opens the EU to further ire from Washington as the US administration under President Donald Trump has railed against the bloc's digital rules, calling them an unfair trade barrier.
+A spokesperson for AWS said the company would appeal, describing the EU's decision as "wrong on the facts and the law".
+It risked "raising costs for European organisations, slowing access to cutting-edge cloud and AI capabilities, and deterring infrastructure investment," the spokesperson said.
+Microsoft similarly criticised the commission for "ignoring the growing power" of Google, the third-largest player in the sector, with a spokesperson saying the decision risked "distorting competition rather than strengthening it".
+Backbone 'gatekeepers'
+Cloud computing has become the invisible backbone supporting much of the economy and daily activities, with huge data centres used to store information and run services ranging from smartphone applications to AI chatbots.
+US firms dominate the sector, with AWS holding 26% of the global market, while Microsoft Azure and Google Cloud have shares of 19% and 16% respectively, according to the Synergy Research Group.
+The high level of concentration has fuelled calls for stricter oversight in Europe, which grew louder after major outages in recent months that exposed the vulnerability of clients when cloud services malfunction.
+The EU's DMA law seeks to rein in the world's biggest tech firms by forcing them to open up to competition in the 27-country bloc.
+It sets out what the large technology firms it considers "gatekeepers" can and cannot do on their platforms.
+For example, companies have to unlock closed ecosystems and ensure their technologies are interoperable with competing services.
+'Strong dependence'
+The EU's decision to subject AWS and Azure to the DMA follows an inquiry opened in November last year.
+The commission's investigation concluded that while the two firms did not meet quantitative thresholds such as user numbers, a qualitative test established they fell under the DMA scope.
+"The size of AWS's and Azure's operations, together with the breadth of their cloud offerings create a strong dependence on the two ecosystems," it said.
+Technical barriers made it difficult for businesses to switch to alternative providers, the commission added, noting that huge investments in AI were set to strengthen the companies' positions.
+"With AI requiring more and more computing power and resources, the role and importance of cloud services is going to increase further," the EU's tech commissioner Henna Virkkunen said.
+"It is essential for Europe's resilience and competitiveness that the cloud sector remains open and fair," she said.
+The commission gave AWS and Microsoft Azure six months to comply with all DMA obligations.
+Under the law, Brussels can fine tech gatekeepers up to 10% of their global annual turnover for breaches, and up to 20% for repeat offences.

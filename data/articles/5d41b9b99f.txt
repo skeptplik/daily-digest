@@ -7,6 +7,9 @@ Tech safety researchers are now calling for governments to bring in legislation 
 The UK government told the BBC that the UK has strict laws on explosives - and it expects all online platforms to take robust action to stop their systems being manipulated for illegal purposes.
 Andy Burnham last week warned AI is reaching a "tipping point" where it could cause "significant harm" and said he will push world leaders to agree new safeguards when the UK takes over the G20 presidency next year.
 The prime minister said he wanted to start a "new conversation" about global guidelines after he said a cyber-attack on the Department for Work and Pensions was likely to have been carried out using AI tools.
+Why Did AI Help to Build a Bomb?
+8 December 2026
+We investigate the safety of AI chatbots â with some explosive results. We expose some potentially deadly flaws in several major AI platforms, and meet parents who say theyâve paid a tragic price.
 The BBC obtained potentially deadly step-by-step bomb-making guides on versions of Grok, Gemini and some lesser-known AI bots earlier this year.
 We shared our findings confidentially with a former head of bomb disposal for the British Army, and he told the BBC's Why Did AI Help to Build a Bomb? programme the instructions were "credible" for a "viable device".
 "You're getting advice on how to construct it," said former Brig Gareth Collett, whose teams made more than 75,000 devices safe during his 30 years in the forces.
