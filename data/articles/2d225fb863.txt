@@ -1,0 +1,22 @@
+Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware
+GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket reported.
+“In total we identified more than 3,500 malicious repositories across more than 350 accounts,” wrote Socket’s Brian Baskin, the author of the analysis. The company grouped the lures into 220 families and says its numbers are a minimum.
+“Nearly all of the accounts whose registration dates we could see were created in batches between June and September 2026 and then left unused for about two months,” Baskin added.
+A 22-hour burst
+The accounts came to life on November 24 and 25, when about 95% of the malicious repositories went up in a 22-hour window. A script did the forking (copying other repositories), and at one point it produced 162 forks in a single minute.
+Campaign accounts copied each other’s work more than 3,400 times, and some of the original lures picked up as many as 206 stars within a day. Automated commits landed every hour to give the impression of active development. Four older accounts, possibly hijacked, joined in on November 25.
+“The campaign relied upon scale and patience over any new exploit,” Baskin noted.
+A password printed next to the link
+Each repository uses the same template, with a README padded with meaningless technical text and a GitHub Pages site. The download link stays hidden in encrypted text until a script decodes it in the visitor’s browser.
+Visitors who click get a ZIP file of about 5 MB locked with the password “2026,” shown right beside the link. Socket believes the password keeps automated scanners from opening the archive.
+Inside is a Windows installer written in the Rust programming language. When run, it turns off some Windows protections, gains higher privileges and drops a loader. The loader then contacts the attackers’ command-and-control (C2) server and fetches extra components on demand. The malware looks for device drivers that virtual machines tend to use, and its code is obfuscated to slow down analysis.
+AI coding tools on the target list
+Besides game cheats and Roblox executors, the lures offer local AI tools, emulators and crypto trading bots, and some are translated for Turkish, Polish, German and Brazilian Portuguese users.
+Once installed, the stealer goes after browser data, crypto wallets, password managers, two-factor authentication extensions, Discord and Telegram data, and VPN and remote access credentials.
+Gamers lose their Steam data along with saved logins for Epic Games, Riot Games, Battle.net and Rockstar Games Social Club, while users of AI coding tools lose the entire Claude, Codex and Gemini folders from their user profile.
+Thousands of copies left after takedowns
+Every one of the 104 lure archives Socket downloaded held the same installer. GitHub’s counters showed at least 2,446 downloads of the archives Socket could see, a figure that doesn’t confirm any infections.
+GitHub was removing repositories while Socket was mapping the campaign, and by the end of the scan it had taken down 112 repositories and more than 150 accounts. Thousands of copies were still online at that point.
+To help defenders, Socket has also published indicators of compromise.
+“On GitHub, stars, forks and recent commits are not evidence that a project is real, because here all three were produced by the attacker within hours,” Baskin warned.
+“Mops Stealer itself keeps changing. In the last few months it has been delivered as a fake libcurl.dll, through fake AI coding skills, and now through a Rust stub behind game lures, while its C2 infrastructure has moved through several domains. We expect the operators to return with new accounts and new lures in the coming weeks and months,” he concluded.

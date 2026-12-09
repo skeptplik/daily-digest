@@ -1,0 +1,13 @@
+Anthropic tests giving Claude agents their own credentials
+Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents.
+Source: Anthropic
+How agents get access
+When agents share an API key or service account, services can have trouble determining which agent made a request. A shared credential can give agents more permissions than their tasks require.
+Under WAG, a workload identity provider issues a short-lived grant that identifies the agent. The agent presents the grant to the service’s authorization server, which validates it and applies its own policy to decide whether to issue an access token and what permissions to grant.
+“This approach gives enterprises more visibility and control. Each agent can be traced across systems and given only the access required. With no shared key, access can easily be revoked without affecting other deployments,” Anthropic said.
+Early adoption
+Claude Managed Agents issues grants from its credential vault, allowing agents to connect to Model Context Protocol (MCP) servers without storing API keys. In Claude Tag, administrators can choose which Slack channels can connect to a service.
+The company says Datadog and PostHog accept WAG in their MCP servers. Defakto has implemented it in its identity platform, and Okta is developing an integration. An MCP server can use an identity provider as a single point of trust for agents from multiple platforms.
+CVS Health uses WAG to connect agents built on Claude Managed Agents to its internal MCP servers. The setup lets teams build agents without having an administrator configure access for each one.
+Specification and setup
+Engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity submitted WAG to the IETF as a draft. The company published a Claude Tag setup guide and instructions for MCP server developers who want to accept grants. Teams can request access to the Claude Managed Agents beta.

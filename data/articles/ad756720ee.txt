@@ -1,0 +1,19 @@
+Threat actors have started exploiting a new .NET Framework vulnerability right after Microsoft rolled out patches for it, preemptive exposure management firm WatchTowr reports.
+Tracked as CVE-2026-142748 (CVSS score of 9.8) and dubbed NemesIIS, the security defect is described as a code injection bug that could be exploited remotely, without authentication, for arbitrary code execution.
+Microsoft released fixes for the flaw on December 2026 Patch Tuesday, warning that its exploitation does not require user interaction. The company recommends that organizations restart their servers after applying the patches.
+“An unauthenticated attacker could send a specially crafted request to an affected ASP.NET application running on .NET Framework that allows runtime compilation. Successful exploitation could allow the attacker to execute code with the permissions of the affected web application,” Microsoft said.
+The issue, it explains, exists in the ASP.NET runtime compilation pipeline. ASP.NET is the web framework that ships with .NET Framework to support web application development, and the pipeline can be used by third-party applications and web development frameworks.
+NemesIIS was found by Adam Kues from Searchlight Cyber during an in-depth review of Microsoft Internet Information Services (IIS), using Codex and OpenAI’s Daybreak models. Kues and OpenAI reported the flaw on December 2.
+ASP.NET Core and .NET 5 and later are not affected. Ahead of disclosure, Searchlight Cyber and OpenAI deployed coordinated mitigations with Cloudflare and Akamai, and Microsoft published interim Azure WAF rules for organizations that cannot patch and restart their servers immediately.
+The vulnerability, Kues says, is logic-based, does not rely on memory corruption, and can be exploited using a single HTTP request.
+“We confirmed the vulnerability on a fresh Windows installation with IIS and ASP.NET enabled and the default website configuration unchanged. The issue exists in the platform itself rather than in any application hosted on it, so a server does not need to run a custom ASP.NET site to be affected,” Kues notes.
+According to OpenAI, NemesIIS involves a chain of logic flaws in code shared by Exchange Server and SharePoint Server, but has different impacts on the two: on Exchange, it leads to unauthenticated remote code execution (RCE), but requires an account and permission to add or edit site content on SharePoint.
+“For a security team responsible for both systems, that distinction can change which servers they prioritize and how they protect them,” OpenAI says.
+Just hours after Microsoft published its December 2026 Patch Tuesday advisories, WatchTowr warned that threat actors had already started exploiting CVE-2026-142748 in the wild.
+“It’s hard to overstate just how large the attack surface is for a vulnerability like this. ASP.NET on the .NET Framework is everywhere and has been for decades, powering everything from bespoke internal web applications and hobby deployments to some of the largest enterprise applications and software out there,” WatchTowr head of threat intelligence Jake Knott said.
+“For many organizations, the hardest part of patching and remediation will be finding every server it applies to and relying on third-party applications to patch. We recommend that organizations patch internet-facing IIS servers as quickly as possible, restart them as Microsoft advises, and implement mitigating controls for any systems that can’t be patched immediately,” he added.
+According to Searchlight, threat intelligence firm GreyNoise also observed in-the-wild exploitation.
+Related: Chrome, Firefox Updates Patch 387 Vulnerabilities
+Related: Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities
+Related: CISA Adds Exploited Azure API Management Vulnerability to KEV
+Related: Critical PingIDM Vulnerabilities Exploited in Attacks

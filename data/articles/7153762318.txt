@@ -1,0 +1,20 @@
+Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight
+Pomeroy Technologies has announced the launch of SmartCyber, an AI-native managed security offering that embeds agentic AI directly into the delivery of enterprise security services.
+Powered by BanzAI, Pomeroy’s adaptive AI platform, SmartCyber moves beyond generating insights and recommendations to executing approved security tasks, accelerating threat response and reducing reliance on manual processes.
+Despite significant investments in cybersecurity technology, organizations continue to face fragmented security tools, overwhelming alert volumes, resource constraints, and labor-intensive response processes. While AI has improved the ability to identify threats, translating that intelligence into timely, coordinated action remains a challenge.
+SmartCyber addresses this gap by connecting security intelligence across technology environments and deploying specialized AI agents to perform approved security tasks, from alert triage and investigation to containment and remediation. Experienced security professionals oversee operations and guide critical decisions within established governance frameworks.
+“AI has already transformed how security teams identify and investigate threats. The next evolution of cybersecurity is about using AI to change how security work gets done,” said Dan Huberty, Chief Digital and Innovation Officer at Pomeroy. “By combining connected security intelligence, governed automation and human expertise, we can help organizations act faster, operate more efficiently and ultimately prevent security events from becoming business events.”
+Four security disciplines unified through one AI-native delivery model
+SmartCyber brings together four complementary managed security services:
+- SOC as a service: 24×7 security monitoring, intelligent alert triage, threat hunting, investigation and incident response.
+- Managed XDR as a service: Cross-domain threat detection, correlation and coordinated response across endpoints, networks, cloud and identity.
+- Identity & access management (IAM) as a service: Identity lifecycle management, access governance and identity threat detection.
+- Vulnerability management as a service: Continuous vulnerability assessment, risk-based prioritization and remediation tracking.
+Organizations can adopt these services individually or as part of a unified security strategy, benefiting from connected intelligence, coordinated operations and a common AI-native delivery model.
+From security intelligence to intelligent execution
+Rather than rely on security analysts to manually execute every action, SmartCyber orchestrates specialized AI agents to autonomously perform security tasks within predefined policies, approval thresholds and operational controls, reducing reliance on manual intervention without compromising oversight or accountability.
+With Pomeroy accountable for service delivery, performance, and continuous optimization, SmartCyber shifts the focus from managing security technologies to achieving security outcomes, helping organizations:
+- Accelerate threat detection, response and remediation.
+- Reduce security operating costs and manual workloads.
+- Strengthen security posture and business resilience.
+- Maximize the value of existing security investments.

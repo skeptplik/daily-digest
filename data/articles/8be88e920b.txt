@@ -1,0 +1,15 @@
+Two hacking groups claim to have breached Nestlé, one demands $80 million
+Nestlé, the Swiss food and beverage giant, is investigating a possible cyberattack as two hacking groups claim to have breached the company.
+The company posted a short statement on its website on December 7. “Nestlé is currently investigating indications of a cybersecurity incident,” it wrote. “We have engaged third-party cybersecurity experts to work along with our teams to assess its nature and scope.”
+Nestlé said it has found no impact on operations so far, adding that “the investigation is ongoing.” The statement doesn’t mention either group, ransomware or stolen data.
+Nearly a million employee records allegedly stolen
+The first claim surfaced on December 6, when a ransomware group called Emperador asked for $80 million in Bitcoin or Monero, French cybersecurity site Cyberattaque.org reported.
+The gang added Nestlé to its leak site with a 20-day countdown, threatening to publish the data around December 26.
+Emperador says it took 51 GB of data spread over about 360,000 files, including some 987,900 employee records, 138,421 ID photos, 354,000 benefits records, customer personal data and 24.4 million payment-related log messages.
+The French outlet went through a sample archive provided by the group, whose authenticity it couldn’t confirm, and found about 500 accounts from Microsoft Entra ID, the service companies use to manage employee logins and access. About 61% of them appear to belong to external guests. The sample contained no complete card numbers or usable card security codes, and just one ID photo. Log timestamps go back to October 8, 2026, two months before Emperador went public.
+A second claim with nearly the same count
+A day after Emperador’s listing, a group calling itself The Cabal said it had breached Nestlé too, in a claim that remains unverified. The group leaked what it claims is part of the company’s Microsoft Entra directory, a 369 MB set of 987,400 user records with names, email addresses, usernames, job titles, phone numbers, office locations and account statuses.
+The Cabal has little public track record, but Nestlé is already the second big name on its list this month. The group also claimed responsibility for the DoorDash breach, in which Have I Been Pwned says 274 million unique email addresses were allegedly taken.
+Its Nestlé record count is within 500 of the employee figure Emperador gave. Near-identical numbers turning up with two groups can have more than one explanation. Both may have bought their way in from the same initial access broker, the two gangs may be working together, or one may simply be reposting what the other stole.
+For now, there is no confirmed link between Emperador and The Cabal.
+Nestlé hasn’t disclosed whether employee or customer data was taken. “We will take the appropriate steps as the investigation progresses,” the company concluded.

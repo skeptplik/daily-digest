@@ -1,0 +1,18 @@
+It looks like the Nintendo Switch 2 has been using some dedicated upscaling tech to make the games you play look and feel better. According to a new report from software developer and Nintendo dataminer 'OatmealDome', the as-yet-unannounced tech is a "neural network-based spatial upscaler" that has been purpose-built for Switch 2, and is part of the reason games like The Legend of Zelda: Ocarina of Time remake and Donkey Kong Bananza look and perform so well.
+This tool, per the dataminer, is called "NDSR". But what is it? To break it down very simply, "NDSR" is a tool that uses a version of AI to upscale the visuals of a game and make them higher resolution on the screen - whether that's the Switch 2's own LED screen, or the television you're outputting to when the console is docked.
+There's a big ol' technical breakdown at the link that you can read through to get the minutiae of how it all works, but basically there are a few essential things to know about "NDSR". Firstly, "NDSR" is a spatial upscaler, which means it only operates on the image data of a single frame - that is to say, this isn't an AI tool like Nvidia's horrible DLSS 5. Nintendo's take on upscaling tech is more akin to AMD's FSR1 (a tool many studios have used on Switch hardware for years now, in order to make games look and run better).
+Secondly, we've seen a few variations of "NDSR" in games made by Nintendo. The most recent was in the Ocarina of Time remake on Switch 2, which reportedly uses "three different variants of NDSR": "Normal, "VR", and "VR Light". Apparently, the remake most frequently uses the "VR Light variant", whereas most other Switch 2 games tend to use "Normal".
+What's the difference? "When using VR Light, the game provides an image and asks for a specific output resolution. NDSR then calculates the 'real' multiplier and automatically picks the smallest network at or above it," explained 'OatmealDome'. Suffice to say, this seems like a more advanced version of the "NDSR" model, and helps figure out the most efficient way of presenting the most attractive version of the game as you play it. Maybe that's why Ocarina looks so damn good.
+If you're curious about what this all actually means, there's a very good slider tool over on the website linked at the top of the article that helps you see what the "NDSR" does to certain screenshots and in-game environments. Check the screenshot below for an example.
+Additionally, here are all the games that use "NDSR" and the version of the tool that they use.
+- Mario Kart World - Ver. 1.1.0
+- The Legend of Zelda: Ocarina of Time - Ver. 2.3.2
+- Donkey Kong Bananza - Ver. 1.1.0
+- Splatoon Raiders - Ver. 2.3.0
+- Nintendo Switch Sports Resort - Ver. 2.3.0
+- Xenoblade Chronicles X (Switch 2) - Ver. 2.0.0
+- Star Fox - Ver. 2.2.1
+- Kirby Air Riders - Ver. 2.1.1
+- The Legend of Zelda: Tears of the Kingdom - Unknown
+- The Legend of Zelda: Breath of the Wild - Unknown
+Nintendo itself has not formally revealed or spoken about this "NDSR" tech, but 'OatmealDome' has done a stellar report that really breaks down what's going on under the hood of your Switch 2, and shines a light on just how impressive this tech is. The fact Nintendo has managed to orchestrate a way to get games running at agreeable resolutions without compromising GPU resources is deeply admirable - just look at the performance of the recently-released Xenoblade Chronicles 3 as an example (thanks, DigitalFoundry).
