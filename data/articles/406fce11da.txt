@@ -1,0 +1,13 @@
+Cybersecurity firm Previdian on Wednesday reported seeing an exploitation attempt targeting Ivanti IT Service Management (ITSM), a day after the disclosure of a maximum-severity vulnerability in the product.
+The vulnerability, tracked as CVE-2026-126124, is an insecure deserialization issue that allows remote, unauthenticated attackers to execute arbitrary code. It affects ITSM, including on-premises deployments, and has a CVSS score of 10.
+“We have no evidence of these vulnerabilities being exploited in the wild,” Ivanti said on Tuesday when announcing its December 2026 security updates.
+Previdian detected the malicious activity through its honeypot network. The hackers attempted to execute Windows commands using PowerShell and trigger a connection to an external server to test whether remote code execution was possible.
+However, the cybersecurity firm has been unable to determine whether the hackers targeted CVE-2026-126124 or one of two similar vulnerabilities Ivanti patched in September.
+The older vulnerabilities, CVE-2026-12744 and CVE-2026-12745, each have a CVSS score of 9.8 and also enable unauthenticated remote code execution through insecure deserialization.
+Ivanti was not aware of any attacks exploiting the older vulnerabilities when it disclosed them. SecurityWeek has found no other public reports of exploitation involving any of the three flaws.
+Previdian has not classified any of the three vulnerabilities as known exploited based on its findings.
+“We are withholding the deserialization payload pending further investigation and CVE attribution,” Previdian said.
+CVE-2026-126124 has been patched with ITSM version 2026.3.1.3 and the November 2026 security update for on-premises versions 2025.3, 2025.4, 2026.1 and 2026.2.
+Related: Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities
+Related: Ivanti Zero-Day Chain Gave Attackers Root Access to Fully Patched VPN
+Related: Ivanti Patches Two More Zero-Days Exploited in Connect Secure Attack Chain

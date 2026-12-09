@@ -16,7 +16,7 @@ The site would span 60 hectares (150 acres) - about the size of 84 football pitc
 What's the controversy?
 AI is seen by some as the most transformative technology ever made but others have warned there is chance that if the frightening pace of development continues it "could kill all humans" within the next decade.
 But Scotland's data centre debate is not really about the technology inside the building - it's about the scale and impact of the centres themselves.
-At the moment, the biggest data centre in Scotland is thought to be DataVita's site in Airdrie, which has a capacity for 12MW.
+At the moment, the biggest data centre in Scotland is thought to be DataVita's site in Airdrie, which has a current capacity of 16MW.
 The new data centres being proposed are a whole new level.
 If one planned for Chapelcross in Dumfries and Galloway goes ahead, it will have a capacity of 1,000MW - making it one of the largest data centres in the world.
 At Auchtertool, the planned 600MW data centre would be the same size as the neighbouring village.

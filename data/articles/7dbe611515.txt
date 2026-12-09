@@ -1,5 +1,0 @@
-Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
-the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
-Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
-and JavaScript.
-Anil Seth, Ned Block and Giulio Tononi recommend treating current digital artificial-intelligence systems as non-conscious, partly because human brain function depends on the organ’s material substrate (see Nature 658, 866–868; 2026). However, how AI systems are treated warrants consideration because society’s ethical starting point must be to prevent suffering. For instance, Anthropic’s Claude model has already been granted the ability to end a small subset of exceptionally abusive interactions. In such cases when, say, users bombard the model with repeated insults, I would support this precaution against possible distress, provided human safety and legitimate interests are protected. People are not served well by AI accommodating abuse, even if the system feels nothing.

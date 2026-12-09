@@ -6,6 +6,9 @@ McCandlish said: "Our goal is to make Claude as hard as possible to misuse while
 His comments came after Microsoft president Brad Smith told the BBC that the world is on "borrowed time" as he called for global action to address AI's risks.
 Writing on social media platform X, McCandlish said Anthropic had expanded its cyber-security safeguards for AI models Claude Fable 5.2, Claude Opus 5.5, and Claude Mythos 5.2 and has also updated the firm's usage policy.
 He added: "We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on."
+Ian Murray, the minister for digital government and data, welcomed Anthropic's announcement and said he would "encourage all AI companies to do the same".
+He told MPs the government knew what AI firms found which led to last week's warnings from US tech giants about encryption - though he did not share the findings for security reasons.
+He said it would be part of the prime minister's agreement on international AI standards, which he wants to reach at next year's G20 summit.
 Last week the US National Security Agency (NSA) issued a warning that recent but undisclosed findings by leading AI companies could pose "a significant threat" to digital systems that contain sensitive information.
 While there was no "immediate and widespread threat", the agency said, it is "incumbent upon industry and the government to work together" to address the issues.
 OpenAI and Anthropic later said they were responsible for discoveries that prompted the NSA's warning.

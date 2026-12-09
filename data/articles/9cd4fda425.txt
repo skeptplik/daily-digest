@@ -1,0 +1,17 @@
+Japanese opposition party discloses data breach affecting hundreds of members
+Japan’s Democratic Party for the People (DPP) said Wednesday that hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.
+The party said a cyberattack starting December 3 and lasting three days targeted its official website, election and volunteer recruitment platforms, and several online forms used to manage party memberships.
+An investigation found that hackers had exploited a security flaw in one of the party’s registration forms, allowing them to pose as existing party members and supporters and access their personal information.
+The compromised data includes names, dates of birth, gender, residential addresses, phone numbers and email addresses, as well as details about individuals’ membership status, membership categories and affiliations with party organizations. Credit card information, national identification information and account passwords were not affected, according to the party.
+Established in 2020, the DPP is one of Japan’s major opposition parties and holds 28 seats in Japan’s lower house of parliament.
+Speaking at a press conference Wednesday, party officials said they first became aware of the attack on December 4, when one of the party’s regional branches reported fraudulent volunteer recruitment notices posted on a party-managed website.
+The breach occurred shortly after the DPP migrated its membership portal to a new system that had been in development for more than a year to address growing cybersecurity threats and meet the party’s expanding organization, officials said.
+The party said it had fixed the vulnerability and disabled the affected registration form. No further unauthorized access or disclosure of personal information had been detected. The party said it would restore the affected service only after its security had been independently verified.
+While there have been no confirmed instances of misuse of the stolen information, the party warned that attackers could use the data to impersonate party officials or affiliated organizations in fraudulent emails, text messages, phone calls or letters.
+The party has not publicly identified who was behind the attack. It reported the incident to Japan’s data protection authorities.
+The DPP also offered to refund membership and supporter fees to those affected by the breach who wish to withdraw their membership or supporter registration.
+Japanese political parties and government officials have previously been targeted by hackers.
+In October 2024, a cyberattack temporarily disrupted the website of Japan’s Liberal Democratic Party on the opening day of the country’s general election campaign. Pro-Russian hacking groups claimed responsibility for the incident.
+In January 2025, Japanese authorities warned that suspected Chinese hackers had targeted politicians, government officials and other organizations as part of a yearslong cyberespionage campaign.
+Daryna Antoniuk
+is a reporter for Recorded Future News based in Ukraine. She writes about cybersecurity startups, cyberattacks in Eastern Europe and the state of the cyberwar between Ukraine and Russia. She previously was a tech reporter for Forbes Ukraine. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.

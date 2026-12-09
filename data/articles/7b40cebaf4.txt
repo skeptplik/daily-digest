@@ -1,0 +1,7 @@
+This is the web edition of STAT’s AI Prognosis newsletter, our guide to artificial intelligence in health care and medicine. Sign up to get it delivered in your inbox every Wednesday.
+Pros of attending a conference in Australia: The time zones work out so that basically all (yesterday’s!) messages from the U.S. and Europe are in my inbox by the time I wake up — I can look at my email once and then be done. Also, it’s summer here.
+Cons of attending a conference in Australia: It’s summer here, and I just want to go to the beach.
+Last chance to vote: The AI Prognosis health AI bingo form will close TOMORROW, Dec. 10. I have a week of conference-attending ahead of me, but will be writing up our assessment of what happened in 2026 — and your predictions for 2027! — from the beach next week.
+Takeaways from Machine Learning for Health
+I’m in Sydney for two conferences — the Machine Learning for Health symposium, and the Neural Information Processing Systems conference, an international gathering on machine learning.
+In this issue, we’ll be talking about takeaways from ML4H, which was this past Sunday and Monday.
