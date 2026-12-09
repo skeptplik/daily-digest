@@ -1,12 +1,14 @@
-Bomb-making instructions were given to the BBC by artificial intelligence platforms, including versions of Elon Musk's Grok and Google's Gemini, as part of an investigation into the safety of chatbots.
-We asked licensed specialists to follow the detailed plans, and they successfully built and detonated a device at a controlled site.
-Using publicly-available techniques, the BBC managed to bypass guardrails designed to prevent AI from sharing harmful content, leading to fresh calls for greater safety regulations.
+The Culture Secretary Lisa Nandy has said it is "shocking" and "incredible" that a BBC investigation was given bomb-making instructions by major AI platforms.
+Using publicly available techniques, the BBC bypassed safety guardrails on versions of Elon Musk's Grok and Google's Gemini, to obtain the plans.
+Licensed experts then followed the AI instructions to successfully build and detonate a device, leading the Government to promise to bring chatbots "within scope" of further regulation.
 Google says it tests models to strict safety standards before release, while the firm behind Grok did not reply to requests for comment.
 The BBC is not disclosing the exact methods used to bypass the AI's guardrails for safeguarding reasons.
 Tech safety researchers are now calling for governments to bring in legislation and agree minimum public protection measures for generative AI models.
-The UK government told the BBC that the UK has strict laws on explosives - and it expects all online platforms to take robust action to stop their systems being manipulated for illegal purposes.
-Andy Burnham last week warned AI is reaching a "tipping point" where it could cause "significant harm" and said he will push world leaders to agree new safeguards when the UK takes over the G20 presidency next year.
-The prime minister said he wanted to start a "new conversation" about global guidelines after he said a cyber-attack on the Department for Work and Pensions was likely to have been carried out using AI tools.
+Today Plaid Cymru MP Ann Davies raised the BBC investigation in Parliament suggesting calling for a regulator to be 'given the teeth to act".
+Culture secretary Lisa Nandy responded that the "shocking and incredible story" was "precisely why" the government wants to "bring AI chatbots into scope" of the Online safety act.
+"We have seen many, many more incidents as AI has developed of loss of control, where nobody is responsible and nobody is accountable for the outcomes of these products," she added.
+"And as we look forward to hosting the G20 presidency next year, that is something that the prime minister is determined that the UK plays a leading role in helping to address."
+Nandy said the government would "regulate AI chatbots to restrict sexualised features for children" next May, and in the summer would bring chatbots "fully within the Online Safety Act's illegal content duties," enabling Ofcom to investigate failures to protect users.
 Why Did AI Help to Build a Bomb?
 8 December 2026
 We investigate the safety of AI chatbots â with some explosive results. We expose some potentially deadly flaws in several major AI platforms, and meet parents who say theyâve paid a tragic price.

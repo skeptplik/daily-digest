@@ -1,0 +1,10 @@
+Bluefin "Dakotaraptor" beta release
+LWN looked at the Bluefin distribution
+three years ago; since then, the project has decided to drop the Fedora
+base and build its distribution from scratch.  The result has now been released
+in beta form:
+	We believe we can deliver a high-quality desktop using standard
+	Apache and CNCF projects without the need for intermediary legacy
+	distribution tooling. Bluefin should be able to stand on its own
+	feet and push the edge of modern desktop Linux. In order to do this
+	we must use the best tools.

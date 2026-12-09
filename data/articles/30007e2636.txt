@@ -1,0 +1,24 @@
+Ah yes, a chance to unleash my inner Grinch. I promise not to do it too often. December is a time for reflection upon the past year, and let's face it, it hasn't been great at least as far as a lot of hardware prices are concerned. So, here's to another price hike to round out the year, this time reportedly from Samsung.
+According to South Korea's Electronic Times, "industry sources" yesterday said that Samsung has raised its DRAM prices by about 20% in the fourth quarter.
+"Although the increases vary by product, prices of major products rose by 15% to more than 20% compared with the previous quarter," said its source. "Price increases were particularly steep for high-bandwidth memory (HBM) and server DRAM, both considered key types of AI memory."
+Bah, humbug.
+This isn't necessarily surprising, given we're still very much in the midst of an AI boom that is chomping through memory stocks. And despite cracks starting to show in the AI industry, there aren't any signs that biggest AI companies are wanting to massively cut back on their AI spending.
+In fact, TeamGroup's CEO recently said he reckons before long "you may not be able to buy goods at all" due to memory supply constraints.
+New memory fabrication plants take a long time to build, and while the three big memory makers are building new ones, we likely won't see the benefit of production coming out of those for the next couple of years.
+The PC Gamer Circuit Breaker newsletter breaks down the latest PC gaming tech, and finds you the best deals on the best products
+Humbug indeed. Let's end on a positive, shall we? I can't keep up the Grinch act for too long.
+That's the case in the world of DRAM, but in the world of NAND—the kind of memory that goes into SSDs rather than RAM—things are looking tentatively hopeful. That is, assuming recent spot prices for NAND memory are anything to go by. Though, as always, markets are volatile and it's anyone's guess where things will go from here.
+Thankfully, not everything in the PC gamer-verse relies on memory. As far as peripherals and monitors are concerned, for instance, 2026 has been pretty damn great. Let's just hold onto that as we roll towards 2027.
+1. Best DDR5 overall: 
+G.Skill Trident Z5 RGB 32 GB DDR5-7200
+2. Best budget DDR5: 
+Teamgroup T-Force Vulcan DDR5-5200
+3. Best high-capacity DDR5: 
+G.Skill Trident Z5 64 GB DDR5-6400 CL32
+4. Best DDR4 overall: 
+TEAM XTREEM 16 GB DDR4-3600
+5. Best budget DDR4: 
+G.Skill Ripjaws V 16 GB DDR4-3600
+6. Best high-capacity DDR4: 
+Corsair Dominator Platinum RGB 32 GB DDR4-3200
+Jacob got his hands on a gaming PC for the first time when he was about 12 years old. He swiftly realised the local PC repair store had ripped him off with his build and vowed never to let another soul build his rig again. With this vow, Jacob the hardware junkie was born. Since then, Jacob's led a double-life as part-hardware geek, part-philosophy nerd, first working as a Hardware Writer for PCGamesN in 2020, then working towards a PhD in Philosophy for a few years while freelancing on the side for sites such as TechRadar, Pocket-lint, and yours truly, PC Gamer. Eventually, he gave up the ruthless mercenary life to join the world's #1 PC Gaming site full-time. It's definitely not an ego thing, he assures us.

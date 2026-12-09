@@ -1,0 +1,8 @@
+The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US.
+A data center trade group set new standards for companies
+Data center developers pledged to limit the pressure their energy and water-intensive facilities place on local infrastructure.
+The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now committed to limiting the impact their data centers have on energy and water systems, in part by being more transparent about their operations.
+“It’s in recognition of hearing from not just lawmakers at every level of government, but local communities as well,” Dan Diorio, the coalition’s executive vice president for state and government affairs, tells Wired
+Spikes in demand from new hyperscale data centers can put stress on power grids and local water systems. Electricity bills have risen as utilities try to build new infrastructure to meet that demand. The Data Center Coalition says its members will “build, bring, or buy” its own power to keep costs from shifting to other consumers. It also says the companies will pay for water infrastructure serving their facilities, on top of disclosing annual water use. They also pledged to no longer sign any non-disclosure agreements with elected officials.
+The companies say they’ll “minimize” noise, traffic, and bright lights that have become common complaints around data centers. And they’ve pledged to hire locally.
+“These aren’t just priorities. They are necessities. Trust is earned, not given.” the coalition says on its website.

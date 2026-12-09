@@ -1,7 +1,0 @@
-In the version of this article initially published, the western blot image in Extended Data Fig. 5g was inadvertently duplicated from Extended Data Fig. 5b. We have now corrected the corresponding western blot image for Extended Data Fig. 5g and have updated the Source Data accordingly. The error was in presentation only. This correction does not affect the study’s conclusions. The updated Extended Data Fig. 5 and Source Data have now been amended in the HTML and PDF versions of the article.
-Supplementary information is available in the online version of this amendment.
-About this article
-Cite this article
-Wang, K., Fan, J., Chen, H. et al. Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ. Nature (2026). https://doi.org/10.1038/s41586-026-11515-2
-- Version of record:
-- DOI: https://doi.org/10.1038/s41586-026-11515-2

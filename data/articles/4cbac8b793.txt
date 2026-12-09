@@ -1,0 +1,14 @@
+Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes.
+If you are running Windows 10 Enterprise LTSC or are enrolled in the ESU program, you can install this update as normal by going to Settings, clicking Windows Update, and manually running a 'Check for Updates.'
+After installing this update, Windows 10 will be updated to build 19045.7940, and Windows 10 Enterprise LTSC 2021 will be updated to build 19044.7940.
+What's new in Windows 10 KB5134642
+Microsoft no longer releases new features for Windows 10, and the KB5134642 update mainly includes security updates and bug fixes.
+The update also includes fixes released as part of today's December 2026 Patch Tuesday, which fixes a record-breaking 1,541 vulnerabilities across Microsoft's products, including four zero-day flaws.
+The complete list of fixes and changes in KB5134642 is below:
+- [Secure Boot] Fixed: This update addresses an issue that prevents some devices with incomplete manufacturer information from being correctly identified for Secure Boot updates.
+- [Printing] This update addresses an issue where printing might fail for documents containing images with a height or width of zero. The issue was observed when printing Microsoft Word documents using Windows Graphics Device Interface (GDI), but other applications might also be affected.
+- [Windows PowerShell] This update improves security for constrained Windows PowerShell remoting endpoints, including Just Enough Administration (JEA) endpoints and endpoints constrained by App Control for Business (WDAC). As a result, some command sequences that reuse the same remote session might fail with the error, "Creation of nested pipelines is not supported." To avoid this issue, collect the output from the first command before running the next command, or use a separate session. FullLanguage endpoints and existing remote-debugging behavior are unchanged. For more information, see Nested pipeline requests on constrained Windows PowerShell remoting endpoints.
+Microsoft says it not aware of any issues with this update
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

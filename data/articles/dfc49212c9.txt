@@ -1,0 +1,20 @@
+A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution.
+The campaign occurred between October 4 and 9 and targeted a U.S. logistics company, a multinational insurance company, and a U.S. insurance company.
+Cybersecurity company CrowdStrike says that the attacks lasted up to three hours and ran at machine speed using techniques and tooling adapted to each environment.
+Signs of AI use include commands being executed at sub-second intervals, rapid adaptation to failures, systematic testing of multiple alternative attack pathways in quick succession, and increasingly refined reconnaissance and credential harvesting across successive intrusions.
+According to the researchers, the attacker likely exploited an unauthenticated Spring Expression Language (SpEL) injection vulnerability in CAS that allows remote code execution.
+“The likely initial vector was an unauthenticated Spring Expression Language (SpEL) injection vulnerability in Apereo CAS with no assigned CVE, which made it harder for vulnerability scanners and patch management programs to detect or prioritize,” CrowdStrike explains.
+Apereo Central Authentication Service (CAS) is a free, open-source identity management and single sign-on (SSO) platform maintained by the Apereo Foundation.
+Although no CVE ID was assigned to the bug, Apereo released CAS version 7.3.8.3 on September 8, nearly a month before the observed attacks, to address the exploited flaw.
+The vendor notes in the security bulletin that the flaw was discovered almost entirely through AI analysis.
+In the three attacks CrowdStrike observed, the hackers performed the following actions:
+- U.S. logistics firm – Dumped the LDAP directory, changed four account passwords, generated SSO tickets for six applications, and attempted a container escape.
+- Global insurance firm – Exfiltrated approximately 9,000 TOTP seeds, Kerberos keytabs, SAML signing keys, and OAuth/JWT signing material, enabling potential authentication forgery and MFA bypass.
+- U.S. insurance firm – Reverse-engineered a proprietary encryption component in under six minutes, decrypted credentials, accessed Active Directory, performed Kerberoasting against six service accounts, extracted a LAPS password, and stole a wildcard TLS certificate's private key.
+All three attacks succeeded in compromising Apereo CAS servers and stealing sensitive authentication material; however, some subsequent attempts to expand access failed, according to CrowdStrike.
+Still, the theft of authentication secrets, especially in the second case, is particularly damaging as it could enable the attackers to bypass MFA protections, impersonate users, and gain access to federated applications.
+CrowdStrike did not establish whether the attackers attempted to use the stolen authentication secrets.
+System administrators are recommended to update Apereo CAS to 7.3.8.3 or later, restrict outbound access from CAS instances, and monitor for anomalous child processes spawned by the Java CAS process.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

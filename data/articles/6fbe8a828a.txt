@@ -1,0 +1,19 @@
+Woolworths, Australia's biggest supermarket chain, has kept its online operations shut for a second day after detecting a potential cyber-attack, as the government held an emergency meeting with retailers.
+The retail giant said online orders would be refunded but that customers could continue to shop in its physical stores in Australia and New Zealand.
+The supermarket said on Tuesday it had made the "difficult but necessary decision" to shut its websites after a "criminal cyber-attack".
+The move came just days after the company admitted a database containing the information of 14 million customers had been breached. It is not yet clear whether the two incidents are related.
+The outage has also affected the supermarket's Big W department store, Milkrun delivery service, Everyday Rewards card scheme and liquor store BWS.
+"We have notified the Australian and New Zealand Governments," the company said in a statement, apologising to its customers.
+"We continue to work closely with the Australian Signals Directorate, National Office of Cyber Security, government agencies and external cyber experts as we rapidly investigate this attack."
+Store employees in central Sydney told the BBC that their phone systems and desktop computer systems were down, including emails.
+"We're lucky we just received a delivery," one said, but noted that though there is an alternative system for accessing price ticketing information it was not always complete, meaning they could not put all items on shelves.
+"Some of the customers can't scan rewards cards, the gift cards aren't working nor refunds on cash," another said.
+Michael Kaine, national secretary of the Transport Workers Union, meanwhile told the ABC that distribution centres were processing orders manually, but that the system shutdown could lead to stock not reaching shelves.
+"We know that the warehouse management system is down and that's going to have significant effects and it's going to be some time before those effects flow through the system," he told the national broadcaster.
+Home Affairs Minister Tony Burke declined to give any information about who might be behind the attack after holding an emergency meeting with retailers on Wednesday as well as convening the national security committee.
+He reassured Australians that supply lines were open but warned that cyber-attacks that were previously two and a half years in the making could now take just 31 minutes due to hackers having access to tools that were "previously unheard of".
+But he added that AI was not "creating vulnerabilities" but "finding vulnerabilities and finding them fast".
+He told reporters the supermarket had made the right decision to shut down its website and said Australians should protect their online security by using "passphrases" and multifactor authentification.
+On Friday, Woolworths said hackers had accessed the data of up to 14 million customers, including names, addresses, dates of birth and emails. Three days later, the national broadcaster, ABC, reported that the data of 10 million customers had been put up for sale on the dark web.
+The hack is only one of the latest cyber-security incidents around the world in recent weeks, including in supermarkets in France, where hackers spoiled food worth millions of euros by turning up the temperatures in fridges and freezers.
+Australia Post also revealed on Tuesday that data relating to five million customers and 335,000 current and former employees had been affected as a result of an intruder gaining unauthorised access on 4 December.

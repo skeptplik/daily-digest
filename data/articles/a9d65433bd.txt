@@ -7,3 +7,16 @@ Thanks to these efforts, experts cited in the report claim that vehicle makers a
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Stephen is Tom's Hardware's News Editor with almost a decade of industry experience covering technology, having worked at TechRadar, iMore, and even Apple over the years. He has covered the world of consumer tech from nearly every angle, including supply chain rumors, patents, and litigation, and more. When he's not at work, he loves reading about history and playing video games.
+- Some manufacturers are reportedly redesigning their cars to be less reliant on some of the scarcest chips, rewiring models to run on fewer, more centralized systems, rather than using multiple minicomputers to power lots of different features. A move that should've been made during the Covid chip shortages.
+Different worlds and times, but IMO the auto industry has long needed to look at Wozniak's example of how to use as few chips as possible. Why does a car need a "door module" with chips to roll down the window? Reply
+- 
+Sippincider said:A move that should've been made during the Covid chip shortages.
+Different worlds and times, but IMO the auto industry has long needed to look at Wozniak's example of how to use as few chips as possible. Why does a car need a "door module" with chips to roll down the window?I'm pretty sure floppy disks and drives are not the answer. Reply
+- 
+USAFRet said:I'm pretty sure floppy disks and drives are not the answer.
+No but basic switches for power windows, locks, seats and mirrors are. My front windows are tied to the BCM on my F150, which apparently has a short that sometimes causes them not to work, until you take key out of ignition, open the door, and try again. That is just unnecessary/dumb engineering. Vehicle electronics have always been flaky at best, with regards to reliability. Problem is now, said electronics are quite expensive, when they inevitably fail.
+Bring back analog gages, and actual knobs and switches. No turn dial shifter, no touch screens, no push to start. Only "tech" I want is a stereo with bluetooth, 3.5mm jack. and USB, and because of my boat, a backup camera, but not with a giant screen. The little 4.2" like a friend of mine's 2017 F150 has, is plenty. I just need to see my trailer hitch, and boat trailer connection, and any empty trailer behind me. Reply
+- 
+logainofhades said:Bring back analog gages, and actual knobs and switches.Absolutely.
+My 2017 Mini is almost all knobs and buttons.
+My friends Rivian truck....you need to dive 3 levels deep in the touchscreen to change the fan speed. Reply

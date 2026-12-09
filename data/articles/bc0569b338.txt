@@ -1,0 +1,22 @@
+In parts of the US that are far away from data centre hubs, death rates linked to data centre pollution were twice as high.
+The environmental impact of data centres is becoming increasingly clear, but researchers are only now starting to quantify their toll on human life itself.
+A new study led by researchers at the Massachusetts Institute of Technology (MIT) estimates that, in 2023 alone, air pollution from the power plants that supply electricity to data centres contributed to 650 premature deaths in the United States.
+Perhaps more alarming is that some of the worst-affected communities were nowhere near the country’s biggest data centre hubs.
+“Even if you don’t think you are affected because there is not a data centre near you, think again,” says Noelle Selin, a professor at MIT and senior author of the study.
+Why were death rates higher far away from data centres?
+To keep data centres running, power plants often have to burn more coal and natural gas, releasing pollutants that react in the atmosphere to produce smog and tiny airborne particles linked to heart attacks, strokes and lung disease, the authors say.
+Although much of the electricity demand for power came from data centres in Virginia and Texas, the death rates were about twice as high in Midwest states such as Iowa and Kansas. The researchers say that is because of where the electricity comes from and how air pollution spreads.
+Data centres in Virginia, for example, often draw electricity from older, more polluting power plants in the Ohio Valley. The wind carries the pollution they generate across state lines, sometimes hundreds of kilometres away from their source.
+And in farming states such as Iowa, those drifting pollutants can mix with ammonia from fertilisers, creating even more harmful airborne particles.
+Data centres take a growing toll on the environment
+The study is the latest to shed light on the less obvious consequences of the global data centre boom.
+Last month, researchers at Harvard University estimated that the electricity used in a single year by 403 of the largest data centres in the US generated as much CO2 as all of Denmark over the same timeframe.
+Since the EU wants to triple its data centre capacity within seven years, there are mounting concerns about the financial cost on consumers, too.
+Environmental watchdog Beyond Fossil Fuels says the planned expansion may require up to €73 billion in grid upgrades and gas imports between 2027 and 2032, driving up energy bills for Europeans. The report also warns that this could make Europe more reliant on gas-fired power plants, which release pollutants that contribute to smog.
+Although there has not been a study on excess deaths linked to data centres in Europe yet, concerns about water shortages, noise pollution and the destruction of wildlife habitats have fuelled opposition to new developments across the continent.
+Last month, more than 100 organisations across Europe staged coordinated protests, calling for a freeze on new large-scale projects until their impact on the planet is better understood and stronger regulations have been passed.
+Is Europe doing enough to regulate data centres?
+The European Environment Agency (EEA) has warned that the environmental effects of the rapid expansion of AI are still difficult to assess, let alone mitigate.
+Nearly one in five EU data centres is in a region where warmer temperatures have a sizable impact on their cooling requirements, the agency notes.
+That could have implications for water resources in drought-prone places such as Aragón – a region that tech firms and government leaders want to turn into the ‘Virginia of Europe’, the US state home to the world’s largest concentration of data centres.
+And while the European Commission has acknowledged that data centres have a “substantial environmental and climate impact”, it has stopped short of requiring them to be powered by renewable energy or imposing limits on their water consumption.

@@ -1,0 +1,55 @@
+Microsoft has released the Patch Tuesday Windows 11 KB535566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features.
+Today's updates are mandatory as they contain the December 2026 Patch Tuesday security patches for hundreds of vulnerabilities discovered in previous months.
+You can install today's update by going to Start > Settings > Windows Update and clicking on 'Check for Updates.'
+You can also manually download and install the update from the Microsoft Update Catalog.
+This is the last 'Patch Tuesday' release in 2026, and it's based on 24H2, which means 25H2 or 26H2 get the same update. There are no exclusive or special changes. You'll get the same fixes across the two versions of Windows 11.
+What's new in this year's last Patch Tuesday update
+With today's update, Microsoft is adding a modern Windows Run that needs to be turned on from Settings > Advanced, and a new modern Windows Search.
+Here's the full list of improvements and fixes:
+[Windows Search]
+- New! This update introduces a new Windows Search experience with a streamlined design, improved performance, and new ways to complete tasks directly from search.
+  - Streamlined design: Windows Search now displays results in a single, simplified list, making it easier to scan and find what you need. The updated experience also improves performance and memory efficiency.
+  - Inline actions: You can now complete common tasks directly from Windows Search without opening Settings. For example, you can turn on dark mode or Bluetooth, adjust screen brightness, mute your device, or arrange open windows. If you have an Android phone connected through Phone Link, you can also call or text contacts and use phone actions like “Find my phone” and “Do Not Disturb.”
+  - Richer, more relevant results: Preview files directly in Windows Search and see details like when a file was last modified, where it's saved, and who created it. You can also get quick answers about weather, stocks, and facts without leaving search. Windows Search also better recognizes typos and synonyms, so you'll find what you need even when your search terms aren't an exact match.
+- The new Windows Search experience is initially available in English. For more information, see From searching to doing: Building a faster, more streamlined Windows Search.
+[Windows Hello]
+- New! Windows Hello facial recognition can now temporarily brighten your screen to help you sign in when you're in a dark or dimly lit room. To turn on this feature, go to Settings > Accounts > Sign-in options > Facial recognition (Windows Hello) and turn on Automatically adjust screen brightness during face recognition.
+[Run dialog]
+- New! The Run dialog has been updated with a more modern design and improved usability. You can try the new experience by going to Settings > System > Advanced and turning on New Run dialog. For more information, see The new Run dialog: faster, cleaner, and more capable.
+[XBOX Mode]
+- This update brings Quick settings to the Gaming Task View navigation bar in XBOX mode, giving you access to the full set of Quick settings available on the Windows taskbar without having to leave XBOX mode.
+[Widgets]
+- New! Windows can now notify you when a new widget becomes available after you install an app. Select the notification to open the Widgets Board, where the new widget is highlighted so you can quickly add it to your board.
+[Copilot key]
+- On devices where the Copilot key isn’t assigned, pressing the key now helps you find and install a compatible app from the Microsoft Store. The experience varies by region.
+[File Explorer]
+- New! Search from This PC in File Explorer is now indexer-based, making it much faster and consistent with search from File Explorer Home.
+[Settings]
+- New! Discover your account benefits. Windows Settings now makes it easier to find the benefits and services available with your Microsoft account.
+[Screen capture]
+- New! This update changes the border displayed during screen capture from yellow to red, making it easier to identify when a capture session is active.
+[Mouse cursor]
+- New! The new Pointer indicator makes it easier for people with low vision to locate and use the mouse pointer. To turn it on, go to Settings > Accessibility > Mouse pointer and touch and enable Pointer indicator. After you enable the setting, press Windows logo key + Ctrl + Shift + X to turn the pointer indicator on or off. This update also improves mouse pointer performance during screen captures, reducing visible cursor latency in scenarios such as game streaming.
+[Magnifier]
+- New! This update adds a Keyboard shortcut for Magnifier toggle in Settings > Accessibility > Magnifier. It lets you choose whether pressing Windows logo key + Plus (+) starts Magnifier. The shortcut is on by default.
+- New! Magnifier now includes a help menu that makes it easier to discover key features and access relevant support resources. You can also open Feedback Hub directly from Magnifier to share feedback.
+[Narrator]
+- New! Narrator now supports math reading in additional languages: Greek, Hungarian, Indonesian, Norwegian (Bokmål), Polish, Russian, Swedish, and Vietnamese.
+[Live captions]
+- New! Live captions now gives you more control over which audio is transcribed. In Live captions settings, you can choose to caption system audio, microphone audio, or both. This makes it easier to caption an in-person conversation without including system audio or follow audio from your PC during a meeting or while watching a video.
+[Keyboard shortcuts]
+- New! If you accidentally trigger the keyboard shortcut for Sticky Keys, Filter Keys, or Toggle Keys, you can now turn it off directly from the prompt that appears. You can still manage notifications and sounds for these features under Settings > Accessibility > Keyboard > Notification preferences.
+[Voice typing]
+- This update improves reliability of configuring voice typing settings.
+[Web sign-in]
+- New! Web sign-in is now supported on Microsoft Entra hybrid joined devices, in addition to Microsoft Entra joined devices. At the lock screen, you can sign in without a password by using a FIDO2 security key, a passkey on your phone, or a Temporary Access Pass (TAP). After you sign in, Windows gets a Kerberos ticket, so access to on-premises file shares and internal sites continues to work. For more information, see Web sign-in for Windows.
+[RemoteApp]
+- This update fixes an issue that might cause an extra character to appear at the beginning of Japanese text entered in RemoteApp applications.
+[TPM]
+- This update fixes an issue that might cause boot failures or TPM initialization errors on Arm-based systems that use a TPM 2.0 Command Response Buffer (CRB) interface.
+[Security]
+- This update improves the security key sign-in experience. The "Other user" icon has been removed from the PIN entry screen for a simpler appearance. On devices with display-based NFC readers, a new on-screen indicator shows where to tap your security key during sign-in.
+Microsoft is not aware of any new issues with this month's Patch Tuesday.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

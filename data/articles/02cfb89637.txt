@@ -1,0 +1,18 @@
+Abstract
+Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif1-6. In contrast to piperidine and pyrrolidine, the development of azetidine-containing pharmaceuticals has long been constrained by limited synthetic tractability1,2. Cyclisation between a C–H bond and a native functional group is an ideal transformation in organic synthesis. However, the challenge of C(sp3)–H amination with free amines as well as the high energy barrier for the four-membered cyclisation has prevented the realisation of this apparently most direct approach for the synthesis of azetidines. Here, we report the development of a palladium-catalysed cyclative methyl C–H amination of free amines, affording a versatile and stereospecific one-step synthesis of azetidines. The triazole-pyridone ligand is crucial for the formation of the azetidine product. The abundance of diverse amines enables rapid access to broad azetidine chemical space, leading to the synthesis of azetidines representing 5 topologies, including fused and spiro azetidine scaffolds. Both chiral synthon and chiral auxiliary approaches to chiral azetidines were developed. The broad applicability of this reaction is demonstrated by the syntheses of 15 scaffolds found in preclinical candidates, as well as a two-step total synthesis of a nonopioid analgesic agent.
+Access options
+Access Nature and 54 other Nature Portfolio journals
+Get Nature+, our best-value online-access subscription
+Receive 51 print issues and online access
+Rent or buy this article
+Prices vary by article type
+Prices may be subject to local taxes which are calculated during checkout
+Similar content being viewed by others
+Supplementary information
+This Supplementary Information file contains the following sections: 1. General information; 2. Preparation of the triazole-pyridone ligand; 3. Condition screening for the cyclative C(sp3)–H amination; 4. Preparation of the substrates; 5. General procedures for the cyclative C(sp3)–H amination; 6. Characterization data of azetidine products; 7. Synthesis of chiral azetidines via a chiral auxiliary; 8. Synthetic application; 9. Mechanistic study; 10. X-Ray crystallographic data; 11. References; and 12. NMR spectra.
+About this article
+Cite this article
+Lin, YK., Donohoe, M. & Yu, JQ. One-step azetidine synthesis by C(sp3)–H amination of free amines. Nature (2026). https://doi.org/10.1038/s41586-026-11516-1
+- Received:
+- Accepted:
+- DOI: https://doi.org/10.1038/s41586-026-11516-1

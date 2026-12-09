@@ -12,3 +12,6 @@ What’s next?
 Fortra is releasing Cobalt Strike 4.13.1, “which is functionally the same as 4.13 but rejects any 4.13 license and accepts new 4.13.1 licenses.”
 Customers have been advised to migrate to it as soon as possible. Fortra Customer Operations has started sending out new license files and aims to have all customers covered by the end of this week. The Cobalt Strike download service is still offline, but Fortra says it is working to restore it as soon as possible.
 Installations of 4.13 already in use for an engagement will keep working until their 4.13 license expires, the company reassured, and said that customers using the other affected products will be contacted with guidance.
+UPDATE (December 8, 2026, 06:02 p.m. ET):
+Fortra’s Cobalt Strike download server is back online, the company confirmed in an update on the incident status page.
+Customers that have already received their new license key can download and begin using 4.13.1 (and stop using the older version).

@@ -1,0 +1,4 @@
+Firefox 162.0 released
+Version 162.0 of the Firefox web browser has been released, along with corresponding ESR versions. Interesting changes include the ability to support streaming uploads, declarative push notifications, and the --start-maximized command-line flag, which does what it sounds like it does. Copying the current tab's URL via keyboard shortcut will now automatically strip tracking parameters, as well.
+The LWN site is currently under high scraper load, so comment display has been suppressed for anonymous users. If you are a human, you may read the comments by clicking the button below:
+Note: you can avoid this step in the future by logging into your LWN account.

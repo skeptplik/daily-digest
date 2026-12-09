@@ -1,7 +1,7 @@
 Every time you ask ChatGPT a question, read a Google summary or make an online bank payment, a data centre is working behind the scenes.
 Now Scotland is part of a global race to build many more of them - on a massive scale.
 The explosion in artificial intelligence (AI) over the past few years has seen tech firms scrambling to build new "hyperscale" data centres, including some which would rank among the biggest in the world.
-Plans are in place to build at least 23 giant data centres.
+Plans are in place to build at least 21 giant data centres.
 Supporters say they are vital for the future and could bring billions of pounds in investment, as well as thousands of jobs.
 Opponents fear the impact of their size on local communities, the vast amounts of energy they use and even the noise they will make.
 The Scottish government is now set to make a statement on its framework for data centres.
@@ -49,6 +49,5 @@ What are the politics behind it?
 With China and the US hoping to win the AI race, the UK government does not want to be left behind.
 The Scottish government also supports the investment in the AI growth zone.
 In August, it announced that ministers would have to be notified of proposed centres over 50MW in capacity.
-A month later, it rejected the Scottish Greens' call for applications to be paused until new national guidelines are in force.
-However, it said environmental impact assessments would have to be submitted and promised that new guidance would be published by the festive season.
-Those on both sides of the debate expect to find out more when a ministerial statement on Scotland's national data centre framework takes place on Tuesday.
+In December, the government went further - and stated the number of large data centres built in Scotland is to be significantly limited under new proposals.
+Public Finance Minister Hannah Mary Goodlad told Parliament that only "green" data centres would be allowed and she did not expect any planning decisions on large projects to be taken until a six-month consultation is completed.

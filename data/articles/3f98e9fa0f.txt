@@ -20,7 +20,7 @@ For JDK 28, developers are encouraged to report bugs via the Java Bug Database.
 JDK 29
 JSR 404, Java SE 29, was approved this past week to formally announce the four-member expert group for JDK 29, namely Simon Ritter (Azul Systems), Iris Clark (Oracle), Stephan Herrmann (Eclipse Foundation) and Christoph Langer (SAP SE). Clark will serve as the specification lead. Notable dates at this time include a public review from June through August 2027 and the GA release in September 2027.
 Build 0 and Build 1 of the JDK 29 early-access builds were also made available this past week featuring updates to resolve these initial issues. There are no release notes at this time.
-More insights on OpenJDK and the JCP Expert Group may be found in this InfoQ podcast featuring Simon Ritter, Deputy CTO at Azul, published in December 2025.
+More insights on OpenJDK and the JCP Expert Group may be found in this InfoQ podcast featuring Simon Ritter, deputy CTO at Azul, published in December 2025.
 MicroProfile
 The release of MicroProfile 7.2 delivers updates to the MicroProfile Telemetry, MicroProfile API and MicroProfile JWT Authentication specifications.
 - New features in MicroProfile Telemetry 2.2 include: integration of OpenTelemetry 1.66.0 Java APIs and other dependencies; and support for Code Attributes (code.*) attributes in the OpenTelemetry @WithSpan annotation.
