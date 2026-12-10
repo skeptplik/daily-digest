@@ -1,0 +1,13 @@
+Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices.
+In a Windows service alert seen by BleepingComputer, Microsoft says this known issue affects Bluetooth Hands-Free Profile (HFP) functionality and apps that rely on hands-free calling like Microsoft Phone Link.
+"After installing the December 2026 Windows security update [..], some Windows devices might experience issues with Bluetooth Hands-Free Profile (HFP) functionality, preventing users from making or receiving calls through applications that rely on Bluetooth hands-free connectivity," Microsoft said.
+"Affected devices might successfully pair and connect to Bluetooth phones, but hands-free calling functionality might remain unavailable. In some cases, Bluetooth hands-free audio devices, including speaker and microphone endpoints, might be missing or fail to become available,"
+When using Phone Link with iPhones and Android phones, affected Windows 11 users may find that the dial pad is unavailable or encounter error messages similar to "We couldn't connect to your mobile device" in the Calls tab.
+However, other features available in Phone Link and similar apps, such as notifications and messaging, are expected to function normally.
+Microsoft is working to resolve this issue and said it is also updating Phone Link to restore Bluetooth calling functionality. The company also asked IT administrators who need to work around these issues to contact its business support team for temporary mitigation.
+As announced last month, Microsoft is testing a fix for another, long-standing issue that causes significant audio quality drops for Bluetooth headphone users when Windows automatically switches from the headphone (A2DP stereo) profile to the headset profile.
+In early November, Microsoft also fixed USB audio issues that caused USB Audio Class 1.0 devices to fail on some systems after installing security updates released since September.
+Two years ago, Microsoft blocked Windows upgrades on systems with incompatible Intel Smart Sound Technology (SST) audio drivers because of blue screen of death (BSOD) issues and game audio going to full volume when using USB DAC sound systems.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

@@ -1,0 +1,50 @@
+Third-party risk doesn’t stand still. Your vendor review process shouldn’t either
+Most third-party risk management (TPRM) programs begin with a moment in time. A vendor enters procurement, passes a security review, and gets approved with a set of mitigating controls based on its deployment scope and risk assessment.
+Then everything changes.
+This article explains why a point-in-time review drifts out of date, a four-step adaptive approach that updates vendor risk assessments as usage changes, and how you can start this process today.
+What changes after your vendor security review
+After an app is approved, employees invite coworkers and vendors to collaborate. They connect the app to other business apps. They turn on AI features and agents to speed up their work. Meanwhile, the vendor adds data sub-processors, changes its privacy policy, ships new AI features, or has a breach.
+The review was accurate on the day it was done. It just stopped describing reality shortly afterward, and the controls chosen at approval no longer match how the app is actually used.
+Three structural gaps explain why:
+Approvals are treated as permanent. The risk of an app changes when a team adopts it more widely, when an employee grants OAuth access, or when the vendor adds an AI feature. A point-in-time risk assessment at the time of purchase captures none of that.
+Productized security scores miss the point. Outside-in vendor security scores rely on whatever is visible externally, often on properties unrelated to the service you actually use, so they tell you little about the risk your org is carrying. The score is about the vendor. Your exposure is about the data you gave them.
+Vendor coverage is incomplete. Security teams can’t assess vendors they don’t know about, and our data shows that most orgs have 3x more SaaS and AI apps in use than the security team knows about.
+Most apps go around the front door
+Traditional TPRM assumes a centralized path, where every vendor enters through IT or procurement and gets inventoried, assessed, and approved before anyone uses it.
+That isn’t how technology enters the business anymore. Employees can adopt SaaS and AI tools, create accounts, connect integrations, and grant access to corporate data in minutes, without waiting for a security review. Nudge Security data shows that about 90% of new apps are introduced by employees outside IT, and that about 60% of SaaS and AI apps bypass TPRM review.
+Attackers exploit these gaps. Incidents such as the Salesloft Drift breach showed how access granted to a single app can open a path into a much broader environment.
+Continuous monitoring is not the same as adaptive risk management
+Many programs have added continuous monitoring of vendors, which is a useful step. It mostly tracks a vendor’s external security posture, and it assumes IT already knows about every app in use.
+Adaptive risk management, the approach Nudge Security built its platform around, adds the internal context. It combines what is known about the vendor with what is happening in your environment, including usage, configurations, OAuth grants, MCP connections and your compensating controls. It then adjusts risk scores as either side changes.
+What an adaptive TPRM approach looks like
+In practice, an adaptive risk management program comes down to four steps:
+1. Discover apps independently of procurement. If employees can adopt a tool without telling you, your vendor list is incomplete by design. Discovery has to come from signals you can observe, not from requests people choose to file.
+2. Tier apps by business criticality. No team can give thousands of apps the same level of scrutiny. Assign each app a tier (critical, high, medium, or low) based on how widely it is used and how sensitive the data it typically handles is. Deep reviews then go where the stakes are highest, and low-risk apps get a lighter touch.
+3. Score risk from external and internal signals. A useful score combines vendor security, privacy, compliance, and breach history with what happens inside your environment. That includes:
+- How widely the app is used
+- The data and systems it can reach
+- OAuth grants and their scopes
+- MCP connections and AI agents that can act through it
+- Authentication methods, MFA coverage, and SSO enrollment
+- App security posture gaps like disabled security settings and misconfigurations
+- Stale accounts and lingering access of former employees
+Because these inputs change daily, the score has to be recalculated as they change, and it should show which factors moved it so the team doesn’t restart an investigation from scratch.
+4. Rank control gaps and adapt controls. The controls an app needs depend on the role it plays today, not the role it played at approval. When criticality or risk rises, the response might be stronger authentication requirements, broader posture monitoring, a review of high-risk OAuth grants, or remediation routed to the right app owner. When exposure is limited, controls can stay light.
+Where to start
+You don’t need a new program to begin shifting from point-in-time to adaptive. Start with these four steps:
+- Define your tiering criteria. Decide which apps warrant a full review and which warrant monitoring only.
+- Define the events that reopen a review. Examples include a new OAuth grant with broad scopes, a new AI agent or MCP connection, or a vendor breach or privacy policy change.
+- Assign an owner to each control gap. A ranked list only helps if someone owns each fix and can see when it closes.
+- Revisit approvals on a schedule and on a trigger. The calendar catches slow drift. Triggers catch sudden changes.
+How Nudge Security puts this into practice
+Nudge Security takes a modern approach to third-party risk management, applying these five steps as a single workflow:
+- Discover. Nudge discovers every SaaS and AI app ever introduced in your environment on Day One via a single integration with your workspace provider (Google Workspace or Microsoft 365).
+- Assess. Nudge Security then tiers each app as critical, high, medium, or low, and surfaces OAuth grants, API keys, MCP server connections, MFA and SSO gaps, and other risks.
+- Monitor. Risk scores are continuously recalculated from more than 30 internal and external factors, including vendor security profiles, third- and fourth-party breach alerts, and posture and identity findings such as unused, shared, or weakly protected accounts.
+- Govern. Risk-calibrated nudges reach employees in the browser, Slack, Teams, and email, steering them toward approved vendors and prompting them to fix security gaps like missing MFA, unused accounts, and risky integrations.
+- Remediate. Control gaps are prioritized by actual risk reduction and routed to the right owner, admin, or user with step-by-step guidance, so a ranked list of control gaps turns into closed gaps.
+The result is a continuous third-party risk management process that updates as your environment and your vendors change, with humans still making the judgment calls.
+The bottom line
+Employees will keep adopting applications, connecting integrations, and experimenting with AI without waiting for security approval. Vendors will keep changing their products, privacy policies, sub-processors, and security posture. Forcing every decision back through a small security team tends to create more workarounds, not fewer.
+The workable path is to make risk visible as it changes, give security teams enough context to prioritize control gaps, and apply the right control at the right time. That keeps a third-party risk program moving at the same pace as the environment it protects.
+Learn more about adaptive risk management with Nudge Security.

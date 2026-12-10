@@ -1,0 +1,4 @@
+Australia has experienced an unprecedented number of cyber-attacks on businesses this week, with Woolworths’ online shopping still offline days after the supermarket giant suffered an initial attack.
+The government held two crisis meetings after at least 15 Australian companies were attacked this week including Australia Post, Bunnings, Monash IVF, hotels, health companies and a number of other businesses. 
+The personal data of millions of Australians were stolen in the attacks on Woolworths and Australia Post, with the supermarket’s data containing the details of around 14 million customers. National Australia Bank (NAB) has found no evidence of a data breach after it was subject to a DDoS attack, which is where a service is deliberately flooded with traffic from bots.
+Why is this happening now? Who could be behind the attacks, and how are they doing it?

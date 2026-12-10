@@ -8,3 +8,20 @@ The usual advisory against stacking thermal pads is that you're adding more laye
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Zak is a freelance contributor to Tom's Hardware with decades of PC benchmarking experience who has also written for HotHardware and The Tech Report. A modern-day Renaissance man, he may not be an expert on anything, but he knows just a little about nearly everything.
+- 
+USAFRet said:Lower temp, OK.
+They would have been fine.
+Increased performance?No real performance gains, not at the temperatures they were operating at before which were fineish. Unless I read the article wrong. I'm just too lazy to hit the back button.
+It would have been cheaper to build a proper heatsink onto the thing with a scrap metal plate and then shove some foil in the gap lol.
+Oh well, at least it worked for them. That's all that really matters in the end, I guess. Seems like a silly way to go about it, but hey at least the thermal pads were probably cheap. Next time go pull down some copper pipe. He can just flatten that bad boy out and stick it right on top.
+'No real performance gains, not at the temperatures they were operating at before which were fineish. Unless I read the article wrong. I'm just too lazy to hit the back button.
+It would have been cheaper to build a proper heatsink onto the thing with a scrap metal plate and then shove some foil in the gap lol.
+Oh well, at least it worked for them. That's all that really matters in the end, I guess. Seems like a silly way to go about it, but hey at least the thermal pads were probably cheapish. Next time go pull down some copper pipe in your house, it's free. He can just flatten that bad boy out and stick it right on top, repeat till it touches the case.' Reply
+- 
+TechieTwo said:No it realy IS stupid regardless if it actually works for a few days until the pads compress and dry out.The thermal pads on my 1080ti began leaking an oily substance after a few years. I'm not sure if it affected the cooling ability of the thermal pads because my 1080ti didn't monitor the VRAM temps. Reply
+- 
+This is just stupid. Thermal interface material is the weakest link between a chip and heatsink. All he’s done is create a substantially worse heat conducting heatsink out of crappy pads. He gets the benefit of larger heat soak headroom and the expanded surface area of the pads dissipating heat at a marginally better rate. But this is nothing unique or novel or in any way effective. You’d do better to use a single pad and put a $2 generic Amazon heatsink on top of it.Reply
+- 
+80251 said:The thermal pads on my 1080ti began leaking an oily substance after a few years. I'm not sure if it affected the cooling ability of the thermal pads because my 1080ti didn't monitor the VRAM temps.This was exactly my first thought as well. These specific pads hold quite a bit of oil to stay conformable. Dude's going to open the case up one day to find a pool of silicone oil leaving a nice shine on everything it touches plus six inches out. Reply
+- 
+HyperMatrix said:This is just stupid. Thermal interface material is the weakest link between a chip and heatsink. All he’s done is create a substantially worse heat conducting heatsink out of crappy pads. He gets the benefit of larger heat soak headroom and the expanded surface area of the pads dissipating heat at a marginally better rate. But this is nothing unique or novel or in any way effective. You’d do better to use a single pad and put a $2 generic Amazon heatsink on top of it.Agreed that this is dumb. There are plenty of SSD heatsinks on the market if your SSD or motherboard doesn't have one. A heatsinks performance does not degrade over time it is the interface material that does. Reply

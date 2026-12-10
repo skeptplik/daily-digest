@@ -1,0 +1,14 @@
+Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models
+Hirundo has launched ActivationGuard to protect open AI models from the inside, and released nine free guards for three open models.
+Open models now run inside banks, AI agents and coding tools, where they face prompt injection, in which hidden instructions hijack the AI, and cyber misuse, in which the AI becomes a hacking tool. Anthropic, Google and OpenAI protect their own models by watching their internal activity with small detectors called probes. Existing AI security products only check text going in and out.
+ActivationGuard brings that protection to open models. It runs inside the server that hosts the model and stops attacks before any answer leaves it, with no extra model or hardware.
+“Frontier labs already protect their own models from the inside,” said Ben Luria, CEO of Hirundo. “Enterprises serving open models deserve the same protection, and they shouldn’t have to wait for every model maker to build it.”
+ActivationGuard Studio builds guards for any open model, including fine-tuned versions, and for any policy. It built every guard released today, including Qwen4’s, shipped five days after Alibaba released the model.
+Nine free guards
+The guards cover prompt injection, cyber misuse or both, for Qwen4-35B-A3B, Inkling-2-Mini and GLM-5.3. In testing, they:
+- stopped up to 91% of successful prompt injections
+- caught up to 95% of cyber attacks
+- blocked under 1% of legitimate requests
+- added virtually no delay to responses
+They are free for research, and for production use up to 50 million input tokens a month per organization.
+“Hirundo is known for machine unlearning, which is like neurosurgery for a model,” Luria added. “ActivationGuard is more like a brain scan: it watches the model as it works and stops an attack before the model acts on it.”

@@ -1,0 +1,23 @@
+A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems.
+The attack starts on a website showing cryptocurrency prices, where users are displayed a fake CAPTCHA challenge to trick them into running a PowerShell command via the Windows Run dialog.
+Microsoft Threat Intelligence researchers found that the command downloads a tool to install a browser extension on Chrome-based browsers (Chrome, Edge, Brave, Opera) along with the OpenCode application, if not already present.
+The tool also sets persistence through a scheduled task named ‘PDFViewerMaintenance,’ which can download a new copy every hour; it can repair the browser extension, refresh and relaunch the AI task runner.
+Stealthy AI accomplice
+OpenCode is a legitimate, open-source AI coding agent that connects to various large language models (LLMs) to help developers automate tasks, read and modify files, and execute commands on their computers.
+The platform, which had its own security incident in October, can connect AI models to tools, allowing them to perform operations on the user’s computer.
+In the campaign observed by Microsoft researchers, the attacker uses OpenCode as a remotely instructed execution mechanism, configured to use free-tier models.
+Rather than hardcoding every malicious operation into malware, attackers supply natural-language prompts instructing the agent to perform various tasks on the victim’s computer.
+The task runner controlling OpenCode also implements completion checks for the given tasks, automatic retries upon failure, and fallback models to overcome unavailability or other obstacles.
+Also, if the command-and-control (C2) server is unreachable, the runner retrieves a distinct prompt from a GitHub repository.
+When data theft is instructed, the prompt is disguised as an emergency backup operation, instructing the AI agent to collect system information and Chrome and Edge cookie databases, archive them, and upload them to the C2.
+Microsoft also discovered prompts for stealing passwords, cryptocurrency wallet files, seed phrases, private keys, browser sessions, and two-factor authentication secrets, but observed none of them being used in the live campaign.
+Chrome compromised separately
+The malicious Chrome extension, which masquerades as ‘PDF Viewer 1.0.5,’ attempts to steal cookies, browsing history, and data entered in web forms.
+The extension also takes screenshots, injects remotely fetched JavaScript into the webpages the victim visits, and performs cross-origin requests.
+Microsoft found that the extension contains functions related to cryptocurrency exchanges and email manipulation, but the researchers did not elaborate on the capabilities.
+According to the researchers, removing the malicious extension or OpenCode is insufficient to block this attack, as the scheduled task will restore them in an hour; thus, the recommendation is to delete the task first.
+Legitimate CAPTCHA pages never request users to execute commands, so any such instances should be avoided.
+Microsoft also recommends that organizations consider restricting the execution of unauthorized scripts and executables, enabling PowerShell script-block logging, and enforcing Constrained Language Mode where possible.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

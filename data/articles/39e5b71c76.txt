@@ -1,0 +1,9 @@
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+and JavaScript.
+Astronomers have known for more than a decade that the Milky Way, our home galaxy, owes its structure, in part, to massive ‘superbubbles’ — hollowed-out cavities in space filled with low-density gas, which were blasted into existence by star explosions. The Solar System even resides in one of these, called the Local Bubble.
+But few studies have directly measured superbubbles in three dimensions to fully understand their distribution in the Milky Way. Now, researchers have mapped dozens of the structures — the largest collection of its kind ever produced — and reported their findings in Nature on 9 December1. Because superbubbles jostle and sculpt their surroundings, the latest map helps to explain why gas and dust in the Milky Way fragment into complex filaments and webs.
+The research is impressive for its comprehensive coverage of nearby regions in the Milky Way and for expanding the spatial range of existing observations, says Mordecai-Mark Mac Low, a computational astrophysicist at the American Museum of Natural History in New York City. The work maps a 3D region of the Milky Way that is around 7,000 parsecs (roughly 22,800 light years) across.
+Not-so-tiny bubbles
+Superbubbles are carved out of dense gas and dust when tens or hundreds of dying stars in one region of space explode within a few tens of millions of years of one another. These supernovae expel their stellar material outwards, leaving behind cavities containing ultra-hot, but low-density, gas. The dust-rich shells of these superbubbles enable stars to form, spurring a new generation of stellar activity.

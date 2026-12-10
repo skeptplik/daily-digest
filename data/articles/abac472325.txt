@@ -10,5 +10,7 @@ The company currently believes that neither Cobalt Strike customer information n
 Fortra announced on December 9 that it had fully restored its email security services, which had experienced disruptions since November 29. Recovery efforts continued on Wednesday for Brand Protection services, which were shut down on December 4.
 Fortra has not revealed how AI was involved in the incident, how attackers targeted its systems, or why it revoked all Cobalt Strike license keys.
 SecurityWeek has reached out to Fortra for additional information and will update this article if it responds.
+UPDATE: Fortra provided the following statement to SecurityWeek.
+Fortra recently identified an AI-driven cybersecurity event and immediately implemented precautionary measures, including temporarily disabling certain externally facing services. We have engaged an external incident response firm to support our ongoing investigation. While the investigation is ongoing, at this time there is no evidence of customer information being compromised. We are communicating directly with customers as services are being brought back online and will provide updates as more information becomes available.
 Related: Cyberattacks Hit Several Munich Re Group Companies
 Related: HashiCorp Restricts Software Releases Following Cyberattack
