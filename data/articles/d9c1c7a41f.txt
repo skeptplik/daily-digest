@@ -6,8 +6,10 @@ He added that he became aware there was a mismatch between what he was thinking 
 "I realised something was wrong and told a friend that the [chatbot] had recommended I go to the ER - so that's what I did."
 Medics confirmed he had experienced a transient ischemic attack (TIA) - also known as a mini-stroke - that briefly disrupts blood flow to the brain.
 Senior stroke specialist Dr Alona Poplavsky said TIA is a relatively common occurrence, but the fact it was ChatGPT that recommended he go to hospital "is something that surprised all of us".
-Dr Roni Eichel, from the Department of Neurology at Shaare Zedek, said that, to her knowledge, this was the first recorded case of ChatGPT identifying medical issues in an unrelated prompt.
-She said this was "further proof that AI can certainly help in specific medical cases" but warned it is "critical to acknowledge there is no replacement for professional human medical intervention".
+Speaking to the BBC, the head of the Department of Neurology at Shaare Zedek, Dr Roni Eichel, said it was "extraordinary" that the chatbot recognised the problem and communicated it to the patient "by its own motivation".
+He added that, to his knowledge, this was the first recorded case of ChatGPT identifying medical issues in an unrelated prompt.
+In an earlier statement released by the hospital, Eichel said this was "further proof that AI can certainly help in specific medical cases" but warned it is "critical to acknowledge there is no replacement for professional human medical intervention".
 In a post on social media Shaare Zedek shared the message A. received from ChatGPT: "I'm concerned that what you're saying isn't coherent. Call Magen David Adom [Israel's national ambulance service] right now.
 "It's possible that you're experiencing a neurological episode and it's important that you receive immediate attention."
 A. said he had kept ChatGPT in the loop with his medical journey, and added: "If I could tell ChatGPT something, it's that it's a good friend and I'm very lucky that I listened to their advice."
+A.'s daughter told the BBC that her father "used AI all the time" and that since his stroke he had "thanked ChatGPT for saving his life".

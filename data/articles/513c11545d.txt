@@ -1,0 +1,20 @@
+Time magazine on Thursday (December 10, 2026) named Anthropic chief executive Dario Amodei as its Person of the Year, heralding the tech entrepreneur as "author of this dizzying moment" in rapidly expanding AI capabilities.
+"Again and again, the biggest stories of the year led back to AI's exploding capabilities and, remarkably often, to Amodei himself," the magazine's editor-in-chief Sam Jacobs wrote in a letter to readers.
+"More than anyone else, Mr. Amodei is the author of this dizzying moment.”
+"For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race, Dario Amodei is TIME's 2026 Person of the Year."
+Time's Person of the Year selection is an acknowledgement of the year's most influential figure.
+The title last year went to "Architects of AI," highlighting the U.S. tech titans whose work on cutting-edge artificial intelligence is transforming .
+The magazine, which is owned by Silicon Valley billionaire Marc Benioff, justified its selection by noting that AI had emerged as the most impactful technology in the world.
+In previous years, the title went to U.S. President Donald Trump, singer Taylor Swift and Ukrainian leader Volodymyr Zelenskyy.
+Time noted that Anthropic, the maker of Claude and one of the world's leading AI companies, had emerged as "one of the most successful startups in history" in less than six years.
+‘Capabilities have accelerated'
+"Claude, its family of AI models, is now used in warfare and classrooms, in boardrooms and biolabs; it is a fixation of spies and militaries, investors and policymakers," the magazine said.
+"In recent months, its capabilities have accelerated at frightening speed, outsmarting the best human mathematicians and finding vulnerabilities in the encryption systems that undergird the internet."
+Last month, a mathematician at Anthropic said that he had used the firm's Claude chatbot to prove the Riemann Hypothesis, a problem that has eluded mathematicians for more than 160 years.
+But Mr. Amodei's selection comes as pressure to rein in AI is mounting amid growing fears that artificial intelligence tools could slip out of human control — from autonomous bots going rogue online to people using the technology to create bioweapons.
+AI models are growing more powerful, including some that escaped their testing environments this summer and others that have exposed weaknesses in the encryption that keeps everyday online activity secure.
+Mr. Trump has repeatedly rejected calls for wide-reaching international governance of AI, warning it could hold his country back in its race with China.
+Mr. Amodei, who favors slowing down the AI race as long as the restriction applies across the industry, expects to see serious efforts in Congress to boost oversight when Democrats regain control of both chambers in January.
+Last month, Mr. Amodei rejected claims that he wanted humanity to give up its free will to AI.
+"No, I do not believe that we should 'surrender human free will' to AI systems, and it's absurd to suggest that I do," Mr. Amodei wrote in a lengthy post on X.
+"We should never sacrifice legitimacy or self-determination at the altar of efficiency or security," he added in the post, which came a week after Anthropic's record-setting stock market debut.

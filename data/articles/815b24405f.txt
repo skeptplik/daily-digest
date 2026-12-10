@@ -44,6 +44,6 @@ Jerry O'Flaherty
 Most importantly, given the tumultuous recent changes we've seen in the games industry, a new strategy for making games is something that's clearly needed at a time when the old ways are no longer working. O'Flaherty says that up until around five years ago, selling a game was as simple as making a cool trailer. "Suddenly that floor dropped out. It didn't matter how awesome that trailer was that you made, that doesn't equal a successful game. People don't show up just because of that."
 Francis says that the idea of building the community first has been so novel to the games industry that he's been invited to give talks on it at events. Perhaps it's an example of the outside thinking the industry needs. "As somebody who's not from the gaming industry, for me, a lot of this feels almost like common sense," he concludes. "Build a product for an audience, rather than build a product and hope you can find an audience."
 Read this next
+- PlayStation using AI tools in development workflow to improve efficiency, "not as a tool to replace people"
 - Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash
 - CDPR developing internal AI tools for efficiency, "everything the player sees and experiences is created by people for people"
-- Rockstar donates "unique body" of GTA 6 development archive to National Library of France
