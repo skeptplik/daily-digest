@@ -1,0 +1,31 @@
+Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)
+As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts.
+Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched.
+About NemesIIS (CVE-2026-142748)
+CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, unauthenticated HTTP request is enough to trigger it on a default Internet Information Services (IIS) installation with ASP.NET enabled (a very common setup).
+Microsoft revealed the existence of CVE-2026-142748 on Tuesday, when it released .NET Framework security updates that fix it. The flaw affects .NET Framework 3.5 and 4.6.2 through 4.8.1 on Windows 10, Windows 11, and Windows Server 2016, 2019, 2022 and 2025. ASP.NET Core and .NET 5 and later are not affected.
+“Customers should install the .NET Framework security updates listed in this [advisory] on all affected Windows and Windows Server systems, then restart those systems,” Microsoft advised.
+The vulnerability resides in the ASP.NET runtime compilation pipeline, which can also be used by third-party applications and third-party web development frameworks. “Any application using the runtime compilation pipeline could be affected,” the company added.
+NemesIIS – as the vulnerability was dubbed by Adam Kues of Searchlight Cyber, the researcher who discovered and reported it – immediately grabbed the attention of the security community and attackers.
+“The vuln itself is really in ASPnet Web Forms, however it is possible to trigger it easily via IIS over the internet,” security researcher Kevin Beaumont noted.
+He also explained the flaw’s appeal for attackers: it works on all supported versions of Windows, out of the box when IIS is installed, with all default security mitigations enabled, and with zero configuration, even against the default IIS website.
+There are millions of vulnerable endpoints around the world and, according to Beaumont, the list of vulnerable apps is varied: Microsoft Exchange Server, Microsoft RD Web, Citrix Workspace, Symantec Enterprise Vault, and many other large enterprise web apps by third parties.
+Kues published a demo of the exploit, but initially refrained from releasing a detailed technical writeup. VulnCheck researchers published more details and a proof-of-concept exploit Tuesday late, and Searchlight Cyber followed up with the technical writeup on Wednesday.
+Active scanning for the flaw started within hours of disclosure of the exploit.
+What attackers are after
+Widespread exploitation attempts began on Wednesday, December 9.
+“The first identifiable code-injection attempt appeared in Arctic Wolf telemetry at approximately 07:20 UTC,” Arctic Wolf shared.
+“Over the following hours, activity expanded to include thousands of requests targeting internet-facing ASP.NET applications, with payloads ranging from simple execution checks to attempts to establish persistent access and retrieve sensitive application secrets. Arctic Wolf (…) identified payloads designed to write ASPX web shells, extract ASP.NET cryptographic keys, and retrieve additional code through PowerShell,” they added.
+GreyNoise reported observing similar probing and exploit attempts, and so have Huntress, Palo Alto Networks, and others.
+“Attack trends indicate a mix of automated scanning, AI-enabled exploitation attempts and hands-on-keyboard activity,” Palo Alto’s Unit 42 researchers reported, and said that they have identified multiple distinct post-exploitation tool sets, including a remote access tool known as TDGate, an implant named FinalNimAgent, and a command channel that passes commands to the compromised server through a custom HTTP request header.
+Unit 42 saw attackers searching for ASP.NET machineKey values, which can enable forged ViewState payloads for persistent access.
+A stolen key stays valid after the patch is installed. Until admins generate new machineKeys, attackers can keep getting back in with forged ViewState, even on a fully patched server.
+In a later update, Huntress researchers reported attackers going after other secrets: “database connection strings, Windows-held credentials, and API secrets,” as well as AWS, Azure, and Google Cloud workload credentials. The attackers also tried to deploy cryptominers.
+What to do?
+Given how easy and fast exploitation is, many servers have likely already been compromised: Huntress alone has counted more than 2,000 impacted hosts in its telemetry.
+The US Cybersecurity and Infrastructure Security Agency (CISA) has added CVE-2026-142748 to its Known Exploited Vulnerabilities catalog and ordered US federal civilian agencies to fix it by December 12, 2026, and to perform forensic triage on affected systems.
+NemesIIS went from patch to mass exploitation in less than 24 hours, so organizations should treat their exposed servers as potentially compromised, and should:
+- Find their internet-facing IIS servers running ASP.NET on .NET Framework, install the December .NET Framework security updates, and restart them
+- Also install the separate fix for IIS2Bleed (CVE-2026-145705), as the NemesIIS update doesn’t cover it
+- Check the servers for signs of compromise (e.g., unexpected ASPX files, PowerShell downloads, cryptominers), using the indicators of compromise and threat hunting queries shared by the security companies mentioned above
+- Generate new ASP.NET machineKeys, as keys stolen before the patch was installed will keep working after it.

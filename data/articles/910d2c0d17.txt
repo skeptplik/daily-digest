@@ -9,10 +9,10 @@ The font works by changing what sits behind the letters displayed on screen, swa
 The text is deciphered back into the right shape only by the unique copy of the font in the original document.
 Coupled with a free-to-use Google Chrome plugin developed by the Royal Melbourne Institute of Technology (RMIT), the text is legible to sighted readers while encrypting the material and opting it out of AI systems.
 At present, the nascent functionality also affects screen readers, so any protected text via the plugin is inaccessible to readers with impaired sight.
-"It's an unfortunate trade-off," reflected Korkala.
+"It's an unfortunate trade-off," reflected Coull.
 "Accessibility and offering character sets for a wide range of readers are core principles of our practice in digital typography, so we regret that the Sans AI plugin falls short in this area," he continued.
 "It serves a small target group of screenwriters well, but the irony is that while making the text less accessible to bots, it’s also making it less accessible to humans."
-The designers have also sought to make the font more globally accessible by developing a larger character set with support for additional languages – particularly focusing on African languages, which are "heavily underserved" in fonts, according to Korkala.
+The designers have also sought to make the font more globally accessible by developing a larger character set with support for additional languages – particularly focusing on African languages, which are "heavily underserved" in fonts, according to Coull.
 The font must also compete with the indomitable force of AI.
 Users who update published material will not necessarily be able to prevent its ingestion by LLMs. But, if the copy has not already been scraped, updating it with Sans AI will future-proof the material.
 Korkala acknowledged that the font would not keep pace with the development of AI.

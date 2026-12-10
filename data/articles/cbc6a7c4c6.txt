@@ -1,12 +1,12 @@
-Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday.
-An official in an affected state who was not authorized to speak publicly about the situation told the AP the US Department of Labor was told in a meeting with states on Wednesday about the attacks, which began Friday.
-The official said there have been spikes in unemployment insurance claims from deceased people and an unusual number of changes to claimants’ email and banking information. The actions varied by state.
-At one point Wednesday evening, the AP found that sites were offline in at least nine states. It’s not clear that all of them were related to attacks. The states were Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin.
+Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported on Wednesday.
+An official in an affected state who was not authorized to speak publicly about the situation told the AP the US Department of Labor was told in a meeting with states on Wednesday about the attacks, which began on Friday.
+The official said there had been spikes in unemployment insurance claims from deceased people and an unusual number of changes to claimants’ email and banking information. The actions varied by state.
+At one point on Wednesday evening, the AP found that sites were offline in at least nine states. It is not clear that all of them were related to attacks. The states were Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin.
 Some of the states had notices directing people with unemployment claims to call while the sites were down.
 The labor department did not immediately respond to questions from the AP.
-Haywood Talcove, the CEO at LexisNexis Risk Solutions Government, said he believes that the attacks could soon be – or even are already – more widespread, and that government agencies need to block AI agents for now before problems get worse.
+Haywood Talcove, the CEO at LexisNexis Risk Solutions Government, said he believed that the attacks could soon be – or even are already – more widespread, and that government agencies need to block AI agents for now before problems get worse.
 He is particularly worried about the impact on state revenue departments as bad actors – possibly overseas – use AI programs to try to steal from governments.
 “Now we have a situation for the first time that’s generally public where infrastructure is being attacked, and it is going to cost taxpayers and those in need of a lot of money,” Talcove said.
-The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.
-In a span of several days last month, word emerged of cyberattacks on the Canadian government, Britain’s pensions department and an unclassified CIA system.
-The ability of new, powerful AI models to detect vulnerabilities has set off a scramble to patch software before organizations can be hacked. Updates pushed onto sometimes brittle software, in turn, can lead to a different set of glitches.
+The outages follow several high-profile cyber-attacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.
+In a span of several days last month, word emerged of cyber-attacks on the Canadian government, Britain’s pensions department and an unclassified CIA system.
+The ability of new, powerful AI models to detect vulnerabilities has set off a scramble to patch software before organizations can be hacked. Updates pushed on to sometimes brittle software, in turn, can lead to a different set of glitches.

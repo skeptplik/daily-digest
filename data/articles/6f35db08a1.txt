@@ -1,0 +1,12 @@
+ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web.
+According to OpenAI's status page, the incident affects six ChatGPT components and one Codex component.
+You may also experience problems with Dots, Pages, Sites, downloading files, and accessing the Admin Console.
+OpenAI initially reported the incident at 5:03 AM ET on December 10, 2026, saying it was investigating errors loading ChatGPT conversations and Dots, alongside setup failures in ChatGPT Work.
+The company has since identified the cause and is deploying a fix.
+"We have identified the cause of elevated errors affecting ChatGPT on the web and are deploying a fix to mitigate the issue," OpenAI explained in an update to its service status page.
+OpenAI says it will continue monitoring the impact as the fix rolls out, but it hasn't provided an estimated time for full recovery.
+If you're having trouble accessing ChatGPT or Codex Web, the problems appear to be related to this ongoing incident rather than an issue with your account or device.
+This is a developing story...
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

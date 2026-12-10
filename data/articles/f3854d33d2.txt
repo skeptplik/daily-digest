@@ -1,0 +1,34 @@
+Get your daily dose of health and medicine every weekday with STAT’s free newsletter Morning Rounds. Sign up here.
+I think every edition of Morning Rounds should be read until the end. But especially today. We’ve got a full slate of news, and the last item is about as science fiction-y as it gets here at STAT.
+Researchers grew a mouse embryo in a slowly spinning glass jar, no womb required. Scroll down to Megan Molteni’s story to learn more.
+‘Everyone in town thinks that they should run the NIH instead of me’
+Quite a statement from National Institutes of Health Director Jay Bhattacharya, who vowed Wednesday to step down if political pressure prevented him from making space for scientists to do their best work.
+Bhattacharya’s comments — during a live interview with The Atlantic — come amid Trump administration efforts to assert pressure on universities through political appointees exercising greater control over research funding.
+To name just a few: federal officials weighing in on funding for individual grants, the Office of Management and Budget at the White House holding up NIH policy documents in review, and the White House proposing to rewrite a bedrock policy governing federal contracts.
+That wasn’t all that Bhattacharya said at yesterday’s event. STAT’s Daniel Payne and Anil Oza dive into the comments from the leader of the world’s largest public funder of biomedical research.
+White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight
+I regret to inform you that some of the nation’s top state and federal health officials were not able to hash out the future of health AI oversight on Wednesday over a lunch of beef, mashed potatoes, and bûche de Noël. It’s unlikely things will clear up soon, either.
+Representatives from the White House, Food Drug Administration, and Utah’s Office of Artificial Intelligence Policy gathered for a panel at the behest of the Utah governor’s office. The Beehive state has become ground zero for the debate over whether “AI doctor” products that perform clinical tasks autonomously should be regulated by states or the FDA.
+What else did attendees say about this thorny topic? Read on for more insights into health AI regulatory policy, courtesy of STAT’s Mario Aguilar, who flew out to Salt Lake City for the summit.
+Experts update measles vaccination recs for infants
+You might want to get your baby their measles-mumps-rubella vaccine earlier, according to the American Academy of Pediatrics.
+The resurgence of measles in the U.S. means families should consider vaccinating babies as young as 6 to 11 months old if they are living in or traveling to areas with outbreaks, the AAP recommended Wednesday. The group also said early vaccination may be considered for “any long-distance domestic travel on airplanes, trains, or buses.”
+Children typically get their first MMR shot when they are 12 to 15 months old, and a second dose between the ages of 4 and 6. The update comes after two years of measles outbreaks, including nearly 7,000 cases in the U.S. in 2026. Almost all of the cases were in people who were unvaccinated or had an uncertain vaccination history. Read more from STAT’s Elizabeth Cooney.
+90%
+People with Down syndrome have a more than 90% chance of developing Alzheimer’s disease. But they have been excluded from research and clinical trials for decades — until now.
+A recently announced trial funded by the National Institutes of Health will investigate whether a certain drug can slow the cognitive decline of Alzheimer’s in Down syndrome patients. And startups are securing funding and launching trials of therapies designed specifically for Down syndrome patients, too.
+AI is coming for your sperm
+Many cases of male factor infertility can be overcome through in-vitro fertilization. But picking the right sperm to inject into the egg can be tricky: Up to 96% of sperm cells in a typical sample are abnormal, and the process of finding the right ones can be time consuming and quite finicky.
+For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to select and isolate the sperm independently, with no need for a dedicated embryologist. The automated system was in 95% agreement with the selection that a human expert would have made. The process, which was first published in Human Reproduction in July, was done at Hôpital des Diaconesses in Paris, France, and led to two embryos and one pregnancy. The delivery was in September and researchers just announced that three months after the birth, both mother and child are well.
+Although other systems have been able to identify viable sperm, this is the first to both classify and physically pick up the chosen cells to isolate them in a separate droplet. In doing so, it could greatly expand the availability — and affordability — of IVF treatments. – Annalisa Merelli
+The miracle of life — in a dish
+Researchers have successfully reproduced a mouse pregnancy, from fertilization until organ formation, in a dish.
+Two separate teams of researchers — one based in China and another in the U.S. and Israel — have cleared the last remaining barrier of mimicking the process of implantation, according to a pair of preprints posted to bioRvix last month.
+What does this mean for humans? In the long-term, experts want to use this research to help grow replacement human organs, but in the near-term it could provide new insights into what goes wrong in early development and how genetics and environmental factors contribute to the emergence of diseases prenatally.
+Every story Megan Molteni writes feels like the subject of a different Octavia Butler novel. You should read this one, too.
+What we’re reading
+- How I navigate the respiratory (and measles) season, Your Local Epidemiologist
+- ‘A race against time’: Estrogen patch shortage leaves New England women scrambling for medication, Boston Globe
+- Novartis CEO addressed clinical trial deaths in ROL interview, STAT
+- Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’, STAT
+- Trump administration wants the Supreme Court to review Oregon drug pricing transparency law, STAT

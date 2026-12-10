@@ -1,0 +1,14 @@
+GCHQ’s recruitment problem is getting worse, watchdog figures show
+Britain’s cyber and signals intelligence agency GCHQ recruited fewer than half the people it aimed to hire in the financial year ending March 2025, according to figures published this week by the country’s intelligence oversight committee.
+The agency hired 448 people against an initial target of 1,100 according to the Intelligence and Security Committee of Parliament’s annual report. That target was then lowered to 979 “due to recruitment and vetting capacity issues,” but the agency still met only about 46% of the revised goal.
+The data marks the third consecutive year GCHQ has lowered its recruitment target due to challenges, according to previous ISC reports, although the most recent report inaccurately describes it as the second consecutive year of doing so.
+In 2022-23, the agency hired 586 people after cutting its target from 820 to 601. The following year, it hired 774 after lowering its target from 1,131 to 911.
+According to the report, GCHQ’s overall headcount still grew slightly — from 7,549 to 7,636 full-time equivalent staff. Those figures exclude contractors and consultants, whose cost was redacted.
+Recruitment has been a persistent challenge for the agency in recent years, as previously reported by Recorded Future News.
+A former senior GCHQ official previously told Recorded Future News it was important not to conflate recruitment with staffing levels, as contractors fill some roles. The point was echoed by people familiar with the agency.
+Other current and former staff who have spoken to Recorded Future News over the past few years have consistently expressed frustration with the pace of the agency’s in-house security vetting team, although none suggested there was an easy fix for the issue.
+The lengthy hiring process — which involves not just establishing candidates’ skills, but also their personality fit, and then security vetting — can take close to a year, sometimes meaning candidates drop out or accept other opportunities.
+Other British intelligence agencies have had more success meeting their recruitment targets, according to the ISC report. Domestic intelligence agency MI5 hired 655 people against a target of 603, the report shows. Figures for the foreign intelligence service SIS were redacted.
+A spokesperson for GCHQ declined to comment.
+Alexander Martin
+is the UK Editor for Recorded Future News. He was previously a technology reporter for Sky News and a fellow at the European Cyber Conflict Research Initiative, now Virtual Routes. He can be reached securely using Signal on: AlexanderMartin.79
