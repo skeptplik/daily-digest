@@ -1,0 +1,15 @@
+Intel on Thursday detailed an attack method called Etherscape that lets a malicious cloud tenant take control of a physical server from an unprivileged virtual machine (VM) by exploiting vulnerabilities in network card drivers.
+Intel’s INT31 security research team presented the findings on Thursday at the Black Hat Europe cybersecurity conference in London.
+The Etherscape research focuses on hardware acceleration technologies cloud providers use to improve performance by giving VMs direct access to hardware resources.
+Specifically, the attack targets single root I/O virtualization (SR-IOV), a technology that splits a physical network card into multiple virtual functions that can be assigned directly to individual VMs.
+While VMs can access hardware directly, a driver running on the host handles management requests. Intel’s researchers demonstrated that an attacker could exploit weaknesses in this driver by sending specially crafted commands through a virtual network interface.
+“The INT31 team demonstrated a practical, hypervisor-agnostic VM escape,” Intel said.
+The attacker can bypass several security mechanisms and execute arbitrary code with host kernel privileges, potentially gaining access to the data of other cloud customers using the same server.
+A subsequent search for similar vulnerabilities uncovered more than 25 flaws rated high or critical severity.
+Intel said it worked with industry partners to implement patches and mitigations ahead of public disclosure. CVE-2024-23497, a vulnerability referenced in the Etherscape research that affects the Linux driver for Intel 800 Series Ethernet products, was patched in August 2024.
+The tech giant noted, “The attack surface also extends to other hardware assisted accelerators.”
+The findings are particularly relevant as cloud infrastructure increasingly relies on specialized hardware, including GPUs and data processing units (DPUs).
+Intel is releasing an open source fuzzing tool to help other vendors identify vulnerabilities in drivers used to manage virtualized accelerators.
+Related: Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw
+Related: Chipmaker Patch Tuesday: Over 200 Vulnerabilities Addressed by Intel, AMD
+Related: Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities

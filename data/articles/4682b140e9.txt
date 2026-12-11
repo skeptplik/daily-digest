@@ -1,0 +1,18 @@
+Microsoft on Thursday rolled out emergency patches for a high-severity vulnerability in Internet Information Services (IIS) that has been exploited as a zero-day.
+Tracked as CVE-2026-105519 (CVSS score of 8.1), the flaw is described as an improper resolution of path equivalence that could allow unauthenticated attackers to disclose information, access restricted functionality, cause a denial-of-service (DoS) condition, or achieve remote code execution (RCE).
+“Because this vulnerability has been publicly disclosed and is being actively exploited, we’re releasing this update outside our regular monthly schedule so customers can protect affected systems sooner,” Microsoft notes in fresh IIS update guidance.
+CVE-2026-105519’s exploitation, the tech giant notes, requires that the affected application uses ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint. These are administrator-controlled settings that are not present in every deployment.
+“An unauthenticated attacker could exploit this vulnerability without user interaction by sending a specially crafted network request to an affected IIS application,” Microsoft explains in its advisory.
+The tech giant urges customers to apply the security update as soon as possible, prioritizing internet-facing IIS servers and systems running sensitive or business-critical applications.
+Per Microsoft’s guidance, organizations should apply the latest Windows and .NET Framework security updates, restart the affected systems, confirm that the updates were successfully installed, and look for potential signs of compromise.
+“If you suspect or detect threat actor activity on a server running classic ASP.NET on .NET Framework, investigate whether ASP.NET machine keys or other sensitive information may have been exposed. Rotate any compromised machine keys using Microsoft-supported guidance,” Microsoft notes.
+Microsoft also recommends configuring recommended custom Azure WAF rules for Azure Front Door, Azure Application Gateway, or Azure Application Gateway for Containers as a mitigation until deploying the security update.
+According to internet intelligence provider Censys, there are more than 2 million web-accessible hosts running IIS. The company also identified approximately 17.8 million IIS web properties.
+The specific configurations required to trigger the exploited bug, however, narrow the potentially vulnerable population to approximately 72,000 IIS hosts and about 520,000 IIS web properties.
+“Those servers are where an audit for the second condition starts. The signal is consistent with Forms authentication but does not confirm it, and a login served somewhere other than the first response does not show, so the figure is neither a count of applications that use Forms authentication nor of vulnerable servers,” Censys notes.
+On Thursday, the US cybersecurity agency CISA added the security defect to its Known Exploited Vulnerabilities (KEV) catalog, urging federal agencies to patch it by December 13, in line with BOD 26-04 requirements, and to check for signs of prior intrusion.
+CVE-2026-105519 is the third IIS flaw to make the headlines over the past three days, after NemesIIS, a .NET Framework flaw exploited hours after disclosure, and IIS2Bleed, a high-severity issue exposing ASP.NET machineKey values. IIS2Bleed has not been exploited, but could be chained to achieve RCE.
+Related: Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV
+Related: Fortinet Warns of Exploited FortiManager Vulnerability
+Related: F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities
+Related: Cisco Warns of Another Exploited Secure Email Gateway Vulnerability

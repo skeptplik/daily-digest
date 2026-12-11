@@ -1,0 +1,20 @@
+Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)
+Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned.
+The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access restrictions by sending a specially crafted request.
+“Depending on how an application is configured, exploitation could expose sensitive information, allow access to protected functionality, cause a denial of service, or lead to remote code execution,” the company said.
+The attack works only against applications that use ASP.NET Forms authentication together with configuration-based access restrictions on a protected endpoint.
+Censys counts about 2 million hosts running IIS, and around 72,000 of them appear to present a login consistent with Forms authentication, though the company notes that this doesn’t confirm a host is vulnerable.
+“We’re aware of active exploitation and strongly recommend that customers install the update as soon as possible and complete any required restarts,” Microsoft wrote on X.
+Thursday’s emergency update came two days after Microsoft patched NemesIIS (CVE-2026-142748) in .NET Framework. That remote code execution flaw is in ASP.NET, though attackers trigger it with a web request sent to IIS. Exploitation started less than a day after those fixes landed, and Huntress has counted more than 2,000 impacted hosts. Some intruders went after database connection strings, cloud credentials and ASP.NET machine keys.
+Patches, restarts and machine keys
+“And yes, you also need to install the newly released (today) patch for CVE-2026-105519 to fully protect IIS. Microsoft had done a partial fix by fixing the ASPnet vuln but hadn’t fixed an IIS issue,” security researcher Kevin Beaumont wrote on Mastodon.
+His list for admins includes the December 2026 OS security patch and the latest .NET Framework update, both released on Tuesday, along with Thursday’s out-of-band update.
+“It is a mess. You also need to roll machinekeys if you didn’t patch yet,” he added.
+In a follow-up post, Beaumont said the new bug is less severe than NemesIIS, but should still be patched. “Microsoft probably needs to look in depth at IIS to see if it can be hardened again. It has too much attack surface bolted on,” he noted.
+Microsoft recommends starting with internet-facing IIS servers and those hosting sensitive applications or data, then moving on to the rest. Servers stay vulnerable until the restart after installation is complete.
+Organizations that skipped Tuesday’s Windows security updates can install the cumulative out-of-band package instead, which gets them both sets of Windows fixes with one restart. The .NET Framework update that fixes NemesIIS is a separate install.
+For applications behind Azure Front Door, the company offers web application firewall rules as a stopgap, and stresses that they don’t replace the patch.
+“If you suspect or detect threat actor activity on a server running classic ASP.NET on .NET Framework, investigate whether ASP.NET machine keys or other sensitive information may have been exposed. Rotate any compromised machine keys using Microsoft-supported guidance,” the company advised.
+The keys matter because “attackers may use stolen machine keys to maintain access after the security update is installed.”
+“Rotating machine keys can affect authentication and protected application data, so plan changes carefully. If a server may have been compromised, investigate and remediate the affected system. Rotating keys alone does not remove attacker access or replace the security update,” Microsoft cautioned.
+CISA added CVE-2026-105519 to its Known Exploited Vulnerabilities catalog on Thursday and gave US federal civilian agencies until December 13 to fix it.

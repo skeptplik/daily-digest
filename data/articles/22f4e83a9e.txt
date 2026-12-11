@@ -1,0 +1,27 @@
+The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat
+Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records — and why the price has gone up another $17 billion.
+AILSA CHANG, HOST:
+OK, a billionaire tech founder was subpoenaed to testify before a House hearing today, and not the one you're probably thinking of, I bet. It was Larry Ellison of Oracle, who faced a pretty agitated House Committee on Veterans' Affairs. They were asking about his company's $10 billion no-bid contract to modernize the VA's electronic health records, and in particular, about why the price has just gone up an additional $17 billion. NPR's Quil Lawrence covers veterans, watched the hearing and joins us now. Hi, Quil.
+QUIL LAWRENCE, BYLINE: Hi.
+CHANG: Hi. OK, so can you first give us more context around this contract?
+LAWRENCE: Yeah. It's a long - very long - and not very happy tale. It goes back decades of the VA trying to modernize its electronic healthcare system. Most recently, during President Trump's first term, VA went to a company called Cerner to build out the VA's new electronic health system, and it didn't go well. They - it was introduced at just a few VA medical centers. And then - under the Biden administration. And at least four patient deaths were linked to medical errors, thousands of other cases of harm. And so President Biden then froze the rollout of that record for two years, and then President Trump restarted it in his second term.
+CHANG: OK, then where does Larry Ellison, like, one of the world's richest men, the chairman of Oracle, how does he come into all of this?
+LAWRENCE: So Oracle bought Cerner in 2022 - and it was the company's largest purchase ever - to help create Oracle Health. But they quickly ran into trouble, as Ellison admitted today.
+(SOUNDBITE OF ARCHIVED RECORDING)
+LARRY ELLISON: Every VA hospital was different. Nobody knows how to build airplanes when every 747 is different, one from another.
+LAWRENCE: But this complaint was kind of displaying some ignorance about the VA. And the first cliche you hear about the VA is that when you've seen one VA hospital, you've seen one VA hospital.
+CHANG: Well, the Veterans' Affairs Committee is usually pretty bipartisan, right? So I'm curious. Was Ellison getting it from all sides today?
+LAWRENCE: Yes. Both sides of the aisle were asking very pointed questions. They're in a dilemma. There's this sunk cost of $10 billion with this Oracle Health record. So they could either, you know, just give that up and then buy a different system or revamp their own. But the harshest critiques had to do with Ellison's contributions to President Trump in 2024 and afterwards. They could total as much as a hundred million dollars. And after that, he got Trump's VA to accept rising the price on this no-bid contract by $17 billion. Wisconsin Republican Derrick Van Orden told Ellison he thought it was fraud.
+(SOUNDBITE OF ARCHIVED RECORDING)
+DERRICK VAN ORDEN: You bought this horrible dysfunctional system that you would always be able to come back to the federal government well and get more money.
+CHANG: And there's another issue here - like, Ellison's deep interest in artificial intelligence - right? - especially its use in healthcare. Did that come up?
+LAWRENCE: Yeah. Oracle top executives told Congress just last month that they're not going to harvest this incredibly valuable data, 9 million vets who are enrolled in VA healthcare. The problem is, Ellison has spoken in the past about how valuable that data is. And when New Hampshire Democrat Maddie - Maggie Goodlander asked him about it, Ellison hesitated.
+(SOUNDBITE OF ARCHIVED RECORDING)
+MAGGIE GOODLANDER: Will you seek contract terms to use the data of American veterans to train AI in your commercial products?
+ELLISON: Will we seek the terms? If we are - patients are always given a form.
+CHANG: What was the reaction to that?
+LAWRENCE: It didn't appear to reassure either side of the aisle that he won't be trying to profit from all of this health data.
+CHANG: That is NPR's Quil Lawrence. Thank you so much, Quil.
+LAWRENCE: Thanks, Ailsa.
+(SOUNDBITE OF MUSIC)
+Copyright © 2026 NPR. All rights reserved. Visit our website terms of use and permissions pages at www.npr.org for further information.

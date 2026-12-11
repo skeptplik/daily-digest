@@ -1,0 +1,6 @@
+Researcher tells BBC why he wanted to expose security flaws in immigration systems
+A US security researcher has released photos online which appear show redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex.
+Eaton Zveare told the BBC he had exploited flaws in six countries' immigration systems to access the details of millions of people, adding these weaknesses had now been fixed.
+He also said that, in some circumstances, he would have been able to approve and deny visa applications.
+Zveare said he decided to publish the redacted information "because it would show how the impact is not theoretical".
+Asked if he received any payment, Zveare said: "The countries never gave me any type of reward, except mostly 'thank yous'".

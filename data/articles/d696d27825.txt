@@ -1,0 +1,53 @@
+AI cyberattacks are getting cheaper, and security spending has to change
+In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges.
+He also covers how CISOs can talk to boards about risk without hype, why quiet data theft and tampering can do serious damage, and which old habits, like relying on periodic penetration tests, leave organizations exposed to AI-driven attackers.
+If attacks get cheaper and faster, which security investments lose value, and which become more important?
+Many traditional approaches to security were built around the limitations of human attackers: their time, expertise, patience, and preference for familiar techniques. Those limitations are becoming less relevant.
+Investments that rely heavily on predicting specific attacker behaviors may deliver diminishing returns. In our investigations of autonomous AI attacks, we’ve observed the same attacker using substantially different techniques and tooling against different organizations. Defenders should put greater emphasis on detecting underlying malicious behaviors.
+Similarly, vulnerability management programs that prioritize primarily by individual vulnerability severity need to evolve. AI agents are particularly effective at chaining seemingly insignificant weaknesses across different technologies.
+I would prioritize several areas:
+- Discover forgotten infrastructure, exposed development environments, and other assets outside the organization’s primary security focus.
+- Prioritize vulnerabilities based on exploitability, reachable assets, and potential business impact.
+- Reduce standing privileges, long-lived credentials, and unnecessary connectivity between environments.
+- Automate investigation and well-understood containment actions to keep pace with increasing attack volumes.
+- Maintain continuous visibility into infrastructure, business service dependencies, and data exposure, and regularly validate recovery capabilities.
+While prevention remains essential, the value of reducing the consequences of successful compromises is growing. Operational resilience is also critical as accelerated patching, migration to post-quantum cryptography, and other necessary infrastructure changes can themselves cause outages.
+How should a CISO explain this shift to a board without hype or panic?
+I would spend less time explaining what AI can do and more time explaining which business risk assumptions have changed.
+Historically, attackers needed a certain level of expertise, resources, and motivation to compromise an organization. AI is lowering those barriers, making even previously unattractive organizations economically viable targets.
+The board needs to understand three implications: the business may be attacked more frequently, attackers may progress through its environment more quickly, and defenders may have less time to respond.
+CISOs should translate these implications into measurable, business-oriented questions:
+- How long does it take us to detect and contain a compromise?
+- Which exposed assets could provide attackers with a path to critical business services or sensitive data?
+- How much sensitive data could be exposed through the compromise of a single system or identity?
+- How quickly can we remediate widespread vulnerabilities without unacceptable disruption?
+- What percentage of our critical business operations can withstand a major compromise?
+- How long would recovery take, and when did we last validate that?
+Demonstrate where the organization’s existing capabilities fall short and what investments would close those gaps.
+How should CISOs think about attacks that cause no outage at all but still do serious damage?
+An organization can be fully operational and still be severely compromised.
+Corporate data has always been a valuable target, but AI is expanding the opportunities to monetize stolen information. In one of our investigations, we observed an attacker using AI to analyze stolen corporate data, assess the victim’s financial capacity, identify sensitive information that could be used as leverage, and develop an extortion strategy.
+AI isn’t just helping attackers steal information; it’s helping them extract more value from it. Organizations should revisit their data retention practices, restrict unnecessary access to sensitive information, and monitor unusual bulk data access and exports, even when performed using legitimate credentials.
+Data integrity is another major concern. An attacker could modify financial records, manipulate payment instructions, introduce malicious code into deployment pipelines, or compromise the data consumed by internal AI agents. Systems may continue operating normally while producing outcomes the business can no longer trust.
+Organizations should maintain independent audit trails of critical changes and transactions, enforce approval requirements for sensitive modifications, and retain trustworthy historical versions of critical data.
+CISOs should exercise scenarios where nothing visibly goes offline. Can they determine what information was accessed or modified? Can they independently verify the integrity of critical data and transactions? Can they identify a trustworthy recovery point?
+Which conversation should a CISO be having with their CFO or CEO that most aren’t having yet?
+Can our current security operating model keep pace with the changing economics of attacks?
+As attacking becomes cheaper, simply increasing security headcount or expanding the security stack in proportion to attack volumes is unlikely to be sustainable. CISOs should identify where manual investigation, triage, and remediation create bottlenecks and where automation or AI can demonstrably improve their capacity.
+The second part of that conversation is operational risk.
+In our research, we’ve witnessed AI agents deleting backups and making configuration changes that caused outages as unintended consequences of pursuing other objectives. At the same time, accelerated vulnerability discovery and exploitation will require organizations to patch faster, more frequently, and at greater scale. Even the measures taken to protect the business can introduce disruption.
+CISOs should work with executive leadership to define their Minimum Viable Business: the essential capabilities the organization must maintain to fulfill its fundamental obligations.
+Together, they should establish the financial consequences of losing those capabilities, validate whether their infrastructure can meet recovery requirements, and agree in advance on when critical systems can be taken offline for emergency remediation.
+The goal should be to build a security operating model that can scale without either disproportionately increasing costs or compromising business continuity.
+What habit or assumption do you see in experienced security leaders that holds them back here?
+Experienced security leaders have developed considerable intuition about what attackers are likely to do, which assets they are likely to target, and which weaknesses are unlikely to be exploited. That intuition, along with many established security processes, was built through years of dealing with human adversaries.
+In our research, we’ve seen AI agents explore unconventional attack paths, adapt to defensive actions, and return to previously compromised organizations through alternative routes.
+Security leaders should challenge several established habits:
+- Relying on periodic penetration tests without continuously reassessing exposure as infrastructure changes.
+- Operating patching and incident response processes on timelines that assume human-speed attacks.
+- Dismissing nonproduction environments or lower-severity weaknesses as uninteresting to attackers.
+- Assessing the security importance of individual assets in isolation.
+- Treating remediation of the initial entry point as sufficient to close an incident, without investigating alternative access paths or residual exposure.
+- Planning for isolated incidents rather than repeated or overlapping compromises.
+Experience remains invaluable, but the assumptions informing that experience need to evolve. Security programs must increasingly be designed for an environment in which compromises are more frequent, less predictable, and potentially more disruptive.
+Sweet Security: Proactive runtime security for cloud and AI

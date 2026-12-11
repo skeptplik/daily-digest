@@ -1,0 +1,25 @@
+Should organizations be required to maintain a human-controlled kill switch for AI agents?
+AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report.
+Agents are overstepping their boundaries
+Forty-one percent of organizations run more than 1,000 agents in production. Eighty-one percent experienced an agent-related incident in the past year, and 59% experienced more than one. Agents had accessed data or systems outside their intended scope and taken consequential actions without human approval.
+The average is 18,000 agents in widespread production. On average, 39% of new applications include at least one autonomous AI agent.
+Security teams keep finding agents they missed
+Most respondents said their security teams could see every agent in the business and were prepared to detect and respond to a misbehaving agent. They said their policies for governing AI agents were mandatory, consistently applied and enforced through technical controls.
+Share of organizations that discovered an agent i n a dep art ment that security or IT was not aware of, at le ast once. (Source: Harness)
+Sixty-six percent found agents that security or IT hadn’t known about in software development, coding or testing. Sixty-two percent found them in customer service, sales or marketing. Most respondents said shadow agents were a bigger blind spot than shadow IT.
+Agents go live before security can review them
+Organizations use a mix of controls to find agents, map what they can interact with, limit what they can access and govern the actions they can take. The report identifies connections to outside systems as a weak point. Agents use Model Context Protocol (MCP) servers to connect to tools and data, making those servers part of the AI supply chain. Oversight of MCP use was one of the least common controls.
+Companies use automated discovery tools, ask developers what they’ve built and check AI spending with finance teams to find agents. Only 52% said developers give security teams a chance to review agents before they go into production.
+The most common barrier was that security teams couldn’t keep up with the number of agents they needed to review. Respondents cited a shortage of specialist skills, a lack of standards and best practices, limited visibility into what agents do and too little time for developers to prioritize security. Other barriers included limited automation of governance processes, budget constraints and poor collaboration across teams.
+AI writes code as more teams build agents
+Two trends widen the attack surface before an agent runs. AI writes or modifies application code, and teams outside IT build and deploy their own agents.
+Developers are responsible for code they didn’t write and may only partly understand, and tend to trust AI-generated code more than security teams think they should. Some organizations skip additional automated scans or manual reviews of that code.
+Some organizations allow finance, HR and customer service teams to deploy their own agents without formal IT or security approval. Those agents may need access to financial data, employee information or customer records to do their work.
+Owning and paying for agent security
+Developers, platform engineers, security teams and the business units building their own assistants can all have a role in securing agents. Some organizations give a dedicated team responsibility for agent security. Others divide the work across teams. Shared responsibility can slow the response when an agent goes off course and teams have to work out who should intervene.
+Most respondents said organizations should be legally required to maintain a human-controlled kill switch for AI agents.
+“You can’t govern an agent you don’t know exists, and right now most organizations have agents they don’t know about,” said Martin Reynolds, a Field CTO.
+Some organizations let departments build their own agents under centralized governance so security teams can see what’s being deployed. In others, departments build agents in isolation and don’t share information about them.
+Sixty-three percent of organizations have less than $1 million a year to secure AI agents. Some plan to shift money from other areas of the business. Others expect the teams building agents to cover the cost.
+Pressure to get agents into production can lead employees to bypass security controls. Sixty-four percent of respondents said employees bypass controls that slow deployment.
+Sweet Security: Proactive runtime security for cloud and AI

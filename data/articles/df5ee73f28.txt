@@ -1,0 +1,29 @@
+Updated to add Microsoft's statement.
+Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks.
+After publishing this story, Microsoft confirmed to BleepingComputer that the newly disclosed vulnerability was discovered while investigating NemesIIS.
+"During our investigation of CVE-2026-142748, we identified a separate vulnerability affecting Internet Information Services (IIS). We accelerated the development and release of an out-of-band security update to address this issue and help protect customers," a Microsoft spokesperson told BleepingComputer.
+Internet Information Services (IIS) is Microsoft's web server software used to host websites, web applications, and services on Windows and Windows Server systems.
+The vulnerability, tracked as CVE-2026-105519, has a CVSS score of 8.1 and is caused by an improper path-equivalence resolution weakness in IIS.
+The flaw can be exploited remotely by unauthenticated attackers using specially crafted network requests without requiring user interaction.
+However, exploitation requires targeted applications to use ASP.NET Forms authentication and configuration-based access restrictions on servers.
+Depending on the application's configuration, attackers could exploit the flaw to bypass access restrictions, access sensitive information and protected functionality, cause denial-of-service conditions, or execute code remotely.
+"Microsoft rates this vulnerability Critical, and we are aware of active exploitation," the Microsoft Security Response Center posted on X.
+"We strongly recommend that customers install the update promptly, starting with Internet-facing IIS servers and systems that host sensitive or business-critical applications."
+Microsoft has not disclosed when it first detected exploitation, who is behind the attacks, or where the vulnerability was previously publicly disclosed.
+Today's emergency updates come just two days after Microsoft patched another critical IIS remote code execution vulnerability, tracked as CVE-2026-142748 and dubbed "NemesIIS," as part of its December 2026 Patch Tuesday updates.
+Microsoft's initial guidance for today's emergency update listed NemesIIS-related Microsoft Defender Antivirus detections, raising questions about whether the two vulnerabilities were related.
+However, Microsoft has since updated its guidance, replacing those detections with one named "Exploit:Win32/IISMemLeak.BT."
+Unlike NemesIIS, successful exploitation of CVE-2026-105519 requires applications to use ASP.NET Forms authentication and configuration-based access restrictions on protected endpoints.
+Microsoft is also advising administrators to investigate potentially compromised IIS servers running classic ASP.NET on .NET Framework for the theft of ASP.NET machine keys.
+Attackers could use stolen machine keys to maintain access to affected applications even after installing security updates.
+While administrators should rotate compromised machine keys, doing so alone will not mitigate any existing breaches, and compromised systems need to be investigated.
+Organizations that already use Azure Front Door can add a custom Web Application Firewall (WAF) rule to block attacks while they deploy the security updates.
+Microsoft says the emergency updates are cumulative and include fixes for CVE-2026-142748 (NemesIIS) released on Tuesday and today's security fix, allowing administrators who haven't installed this month's Patch Tuesday updates to install both in a single update.
+"You are not protected until the restart is complete," Microsoft warns.
+Microsoft has released the following out-of-band security updates for affected Windows and Windows Server versions:
+BleepingComputer contacted Microsoft to ask whether this flaw is linked to NemesIIS or a completely different bug. We will update the story if we receive a response.
+Update 12/10/26: Microsoft has revised its security guidance to correct the Defender Antivirus detection information, which initially referenced NemesIIS and raised questions about whether the two vulnerabilities were related. This article has been updated to reflect the revised guidance.
+Added Microsoft's statement confirming that the vulnerability was discovered while investigating NemesIIS and updated the article to reflect Microsoft's corrected Defender Antivirus detection guidance.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

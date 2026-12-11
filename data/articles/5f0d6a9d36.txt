@@ -1,0 +1,45 @@
+The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out.
+Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department.
+David Jones became the latest business to fall victim to the attacks when the stricken department store chain said on Friday evening that a “cybersecurity incident” had targeted its customer information system. The attackers had gained access to “names, email addresses, postal addresses, phone numbers, dates of birth and historical purchase details”, the company said.
+“There’s more capability than ever before for these actors – it is as simple as that,” Albanese said in Sydney.
+“To be very clear, this is not Australia being singled out, this is a global phenomenon. We’re determined to win. What we need to do … is to recognise what we’re dealing with [and] recognise that it’s a global issue that every government is dealing with.”
+Australia on Friday was reeling from a spate of online hacks that had affected at least 17 companies. The hardware giant Bunnings was one of the latest victims.
+The federal attorney general’s department confirmed a cyber incident on Friday with unauthorised access to personal information held within the family dispute resolution register, which manages information for 2,500 dispute resolution practitioners.
+Tony Burke, the home affairs minister, said he understood why many Australians were asking: “Why now?”
+Burke said: “What we’ve seen is criminal gangs now have access to new capabilities that they didn’t used to have.
+“That capability is not AI going off acting on its own. It’s AI in the hands of these criminal gangs.”
+Abigail Bradshaw, the director general of the Australian Signals Directorate, said the government’s first priority was fixing broken systems. She asked for patience as investigators worked to determine who was behind the hacks.
+“There are literally hundreds of criminal cyber actors involved,” Bradshaw said.
+“We want to make sure priority one is remediation and getting those systems back online. The second priority is to let us do our quiet work with our international intelligence partners. We’re determined, we are good, we have great partners and we’ll get there.”
+At the attorney general’s department, data accessed included names, emails, phone numbers and addresses. A source said the number of practitioners affected was in the single digits.
+“The department is in the process of notifying a small cohort of practitioners who we can confirm have been affected, as well as all potentially affected individuals, offering advice and support,” a spokesperson said. The attorney general’s office said the incident had been contained and the vulnerability patched.
+The Queensland government said on Thursday evening a malicious actor may have obtained information from the state’s justice department.
+Supermarket shelves may ‘look thin at times’
+Woolworths said on Friday there had been delays at some distribution centres due to the fallout from the attack but supply chains were recovering. While some shelves may “look thin at times”, stock was on the way and stores remained open, the company said.
+“Our primary focus is serving our customers and helping them shop in our stores as we continue to respond to this criminal cyber-attack,” Woolworths said.
+“While there have been some delays in our distribution centres in recent days due to the impacts of this criminal cyber-attack, we’re moving increased volumes each day.”
+The treasurer, Jim Chalmers, had a blunt warning for Australians: this is the new normal.
+“We should expect that these attacks become even more automated, even more aggressive, and even more frequent,” he told ABC radio on Friday.
+“We are putting a lot of time and effort and resources into monitoring and managing these more and more frequent attacks.”
+Chalmers said the hacks would add to the “volatility and the vulnerability” people were feeling.
+“I am really concerned about it,” he said of the breaches. “I’m concerned about the inconveniencing of people. I’m concerned about the potential for economic damage.”
+Andrew McKellar, the chief executive of the Australian Chamber of Commerce and Industry, described the breaches as an “active conflict”.
+“We are being tested constantly,” he said. “Whether it be by foreign state actors or organised crime. So the threat is very real. The instances that we’ve seen reinforce that everybody faces that threat, and that there are vulnerabilities right across the board.”
+Banks urged to upgrade security
+Major financial firms were summoned for an emergency briefing with the Australian Signals Directorate (ASD) on Thursday. The body has urged Australian banks to shift quickly to “post-quantum cryptography” – a move meant to counteract the exploding pace of AI and an “escalating cyber risk environment”.
+“Developments in frontier AI and quantum computing are increasing the risk to traditional cryptography and cyber security systems,” a spokesperson for the Australian Securities and Investments Commission said Thursday.
+“Organisations should follow the ASD’s guidance and act now to ensure they have strong cyber fundamentals and a refined post-quantum transition plan.”
+Burke said rapid advances in hacking capabilities would result in online attacks surging to unprecedented levels.
+“Over this summer, we are going to see an increasing pace of attacks,” Burke said on Thursday.
+“Most of them don’t get through. Sometimes, some of them do. It will often be the case that you’ll go online and what you would normally use is not available for a period of time.
+“And that often won’t be a cyber-attack, it’ll actually be businesses doing what we need them to do, which is to shut down a vulnerability as soon as they find it.”
+The ASD issued a warning on Thursday that reflected that increased threat environment. The agency said Australian businesses were being targeted with fake IT support calls but the attempted hacks were not related to the ongoing spate of cyber-attacks. Businesses should “take action now”, the ASD said.
+Vulnerability named NemesIIS
+The Australian Cyber Security Centre warned on Thursday that a vulnerability in Microsoft’s IIS webserver software was being exploited to allow unauthenticated attackers to remotely send instructions.
+It advised patching vulnerable systems and reviewing device and network logs for suspicious activity because patching wouldn’t remediate compromised systems.
+Experts say the vulnerability, named NemesIIS, was being exploited by hackers on Australian businesses with the help of AI tools to speed up the attacks.
+Cybersecurity software company Bitdefender told Guardian Australia it had “high confidence” some of the recent attacks were exploiting NemesIIS with AI tools. Bitdefender suggested 31% of attacks on Australian companies were driven by artificial intelligence.
+In a blog post on Friday, the company said on Wednesday – the first day the exploit was publicly revealed – hundreds of victims in 62 countries had been attacked.
+Microsoft at the same time released additional guidance for customers to update systems immediately “because this vulnerability has been publicly disclosed and is being actively exploited”.
+NemesIIS was discovered by Melbourne-based security researcher Adam Kues – who used AI tools in the discovery – and first reported to Microsoft on 2 December.
+Albanese said Australia was engaging with artificial intelligence companies and he would continue to do so at a G20 meeting next week in the US.

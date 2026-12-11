@@ -1,0 +1,12 @@
+Microsoft Entra gives admins a way to block unwanted identity changes
+Microsoft Entra resource policy lets organizations block certain identity configuration changes before they take effect, including the accidental deletion of an active Conditional Access policy. The feature is in preview.
+Source: Microsoft
+How Entra evaluates configuration changes
+Part of Microsoft Entra Tenant Governance, resource policy evaluates matching Microsoft Graph requests against rules assigned in a tenant. An enforced assignment can block requests that violate its rules. A report-only assignment logs the results for review. The feature covers supported actions involving application registrations, permission grants, directory roles and Conditional Access policies.
+Source: Microsoft
+Organizations can use the feature in a single tenant without enabling related tenant discovery or establishing a governance relationship. It complements Entra’s configuration management feature, which detects when existing settings drift from a baseline.
+Testing a built-in policy
+“You can start quickly with Microsoft-provided policies in the Microsoft Entra admin center, supplying parameters that fit your organization’s needs and managing assignments directly from the UI,” Dan Kershaw, Principal Product Manager at Microsoft, explained.
+In its quickstart guide, the company shows how to test a built-in policy that requires application names to start with an approved department prefix. Administrators assign the rule in report-only mode and use Microsoft Graph Explorer to simulate requests without creating applications. Creating and activating the assignment requires a Microsoft Entra ID Governance service plan.
+Writing and evaluating custom policies
+Organizations can write custom policies in Rego, the declarative language used by Open Policy Agent, and manage them through Microsoft Graph APIs. Administrators can use report-only mode and review evaluation audit logs to see how a policy handles real requests before enabling enforcement.

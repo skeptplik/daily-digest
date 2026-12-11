@@ -1,0 +1,52 @@
+During Africa's startup funding boom in 2021 and 2022, startups across the continent raised an estimated $10bn (Â£7.5bn), according to Briter Bridges, an African investment research firm.
+Barely four years later, some of the sector's most heavily funded businesses have shut down, leaving thousands of employees without jobs, creditors unpaid and investors facing losses.
+In Kenya alone, 13 startups have shut down, wound up or entered administration over the past five years, having raised a combined $717m, according to a Business Daily analysis.
+The failures have exposed a difficult question: why did so many businesses struggle to turn millions of dollars in investment into sustainable companies?
+The funding boom had been fuelled partly by low interest rates in major economies post covid, which encouraged investors to seek higher returns in emerging markets.
+But as the US raised interest rates to tackle inflation, safer investments such as government bonds became more attractive, making investors less willing to take risks on startups in Africa.
+In Lagos, Nigeria, 54gene was once among the continent's most closely watched health-tech startups. Founded in 2019, it aimed to increase African representation in genetic research.
+Its database was designed to help develop medicines and treatments better suited to African populations.
+After raising $45m, 54gene appeared well positioned to become a major player in African biotechnology.
+But it wound down operations in 2023.
+Dr Abasi Ene-Obong, its founders, says that one of the biggest challenges facing startups at the time was a funding culture that rewarded fundraising and rapid expansion.
+"None of those investors are telling you, 'Slow down, look at the bottom line.' It's all about the top line. Basically, scale, scale, scale, scale," he said.
+In December 2021, 54gene moved into diagnostics through its subsidiary, 7RiverLabs, opening sample collection centres in four Nigerian cities before expanding into Kenya and setting up a laboratory in Nairobi.
+But the expansion was short-lived.
+An investigation by TechCabal, a technology media outlet in Nigeria, found that 7RiverLabs had become a major financial drain, with the cost of laboratory equipment, testing, facilities and genetic-data storage weighing on the business.
+In October 2022, 54gene said it was shifting its focus back to genomic research and "de-emphasising the clinical diagnostic business line".
+However, Abasi cautions that the company's eventual closure cannot be explained by the funding downturn alone.
+Disagreements over its future also played a part.
+Across Africa, other startups have faced similar difficulties, although the circumstances surrounding their struggles vary.
+In Kenya, Twiga Foods - a food distribution company, which raised about $185m from investors including Goldman Sachs is a classic example. In September, the firm was placed under administration after a period of costly expansion.
+The company had built an extensive operation involving farmers, warehouses and delivery networks to supply retailers.
+But maintaining that infrastructure proved expensive, prompting a shift towards a leaner model that relied more on existing distributors than owning and operating the entire supply chain.
+Other casualties included Copia, an e-commerce company that built an extensive rural retail network in Kenya and raised $123m from investors.
+It secured a further $20m in December 2023, but just five months later, its Kenyan business entered administration. The collapse led to 1,060 job losses and, after efforts to revive the business failed, the liquidation of its assets in July 2024.
+In Ghana, mobile money fintech Dash and food procurement startup Vendease also struggled to secure funding for expansion. Dash, which had raised $86.1m, shut down in October 2023 amid a funding shortfall. The company was also facing financial scrutiny after an audit raised concerns.
+Vendease which expanded into Ghana after raising $30m withdrew from the market a year later, saying it could not finance the growth needed to meet demand.
+The closures have raised questions about how well some startups were equipped to survive when investment slowed.
+"Once the funding is not coming in, if you're not structurally sound, then you start to see startups fall apart," said Kelvin Gobo, founder of Startup Graveyard Africa, a platform tracks African startups that have shut down.
+The challenges were particularly acute for businesses such as 54gene, which had to build much of the genomic research infrastructure that was lacking in Africa.
+"There were no labs, there was no sequencing on the continent," Abasi said.
+The company worked with global firms to bring the technology and expertise to the continent.
+Worsening economic conditions in Africa, alongside an improving global outlook, made it harder for the continent's startups to meet revenue targets and sustain investor interest.
+"They are making a lot of returns in their local currency. But when you convert it back to the dollar that they raised the money in, it's not getting to the projected value. So naturally, that's reduced investor appetite," Gobo said.
+In December 2023, Jumia an e-commerce company, announced it was shutting down its food-delivery business in seven African markets, citing profitability challenges. It said it would instead focus on its core e-commerce operations.
+For Kenya's Lami Technologies, the challenge was different.
+Founded by Jihan Abass, the insurance technology company developed a platform that allowed businesses to integrate insurance products into their own services.
+But the business struggled to generate enough revenue to sustain its original model.
+"At that point, we realised that we hit a wall in growth. Our business was not able to scale beyond a certain revenue," Abass said.
+As investment dried up, Lami could no longer rely on further funding to support the business. It shifted its focus to serving insurance agents and brokers but first had to reduce its operating costs.
+"We had layoffs and redundancies at the time as well to restructure and to lower our cost base. We wanted to make sure that we had enough cash to prove that the new business model would work," she said.
+The change brought the company closer to the agents selling insurance, rather than businesses looking to incorporate insurance products into their services.
+"It was so easy to get referrals; agents were recommending it to their friends. That was really an 'Aha moment' for us," Abass said.
+The funding downturn is also changing what investors look for in startups. A promising idea is no longer enough; investors increasingly want evidence that founders can build sustainable businesses.
+"We are moving towards more disciplined investment," said Amma Gyampo, chief executive of the Ghana Venture Capital and Private Equity Association.
+Gyampo also believes African startups need to rely less on foreign investors and attract more capital from within the continent.
+"How do we leverage our own domestic institutional capital? And of course, top of mind are the pension funds, some of the life insurance companies," she said.
+African pension funds and insurance companies hold an estimated $775bn in assets, according to the OECD, citing figures from the Africa Finance Corporation. Pension funds account for $455bn and insurers $320bn.
+However, much of this money is invested in government debt rather than businesses.
+The rise in startup funding showed what African businesses could build when money was readily available. Over time, these entrepreneurs discovered the limits of relying on investments without a viable path to profitability.
+For Abasi, the experience has changed how he approaches fundraising.
+He now leads Syndicate Bio, a health technology company developing genomic datasets and expanding access to genetic testing and precision medicine.
+"You can be selective about the money that comes in, and you can build sustainably," he said.

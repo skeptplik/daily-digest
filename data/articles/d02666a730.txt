@@ -1,0 +1,8 @@
+Google is launching two new AI models for audio transcription, and they’ll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, “deliver higher accuracy” and let users add as many as 1,000 custom terms, according to Google.
+Google’s new Gemini transcription models are built right into the app
+Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours.
+Here’s how Google describes the new Transcribe models:
+Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics.
+Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes.
+Google also claims that Gemini Transcribe 1 can process pre-recorded audio around 30 percent faster than the Gemini 3.5 Transcribe it released in August.
+The launch of these transcription-focused “Gemini Audio” models follows Google’s announcement of two Gemini 4 audio models last week. In addition to availability in the Gemini app, the new Transcribe models will also be available on YouTube “for automatic captions on all videos” as well as in Chrome and Google Antigravity.

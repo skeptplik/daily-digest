@@ -1,5 +1,0 @@
-iPhones purchased through Apple’s new “Managed Financing” program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website.
-Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time
-The iPhone’s ‘Restricted Mode’ blocks access to most apps, though you’ll still be able to use Phone and Messages.
-If Restricted Mode is on, you’ll still have access to several critical apps, including Phone, Messages, Settings, Clock, Passwords, and Wallet, but other apps will be dimmed or “will display a message of ‘App Not Allowed.’” Apple says you “might” be able to request access to more apps by contacting your lender. Earlier this year, code in an iOS 27 beta suggested Apple was working on the Restricted Mode.
-Right now, the option to buy an iPhone via Managed Financing is only available “with participating resellers” in South Africa, Apple says. If you do buy a phone through Managed Financing, you may be required to install certain third-party apps, and those apps can’t be deleted until you meet the terms of the financing contract.
