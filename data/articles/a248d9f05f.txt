@@ -1,0 +1,29 @@
+Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching
+Update December 11, 2026:
+CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026.
+Purpose
+CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 is an improper resolution of path equivalence in IIS that can allow for unauthenticated threat actors to bypass certain application restrictions, allowing for remote code execution. Successful exploitation of either vulnerability could result in cyber threat actors stealing sensitive data and causing disruptions to online services. The vulnerability, CVE-2026-142748, is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. The vulnerability, CVE-2026-105519, is present in multiple versions of Windows Server, Windows 11, and Windows 10. Consult Microsoft’s guidance, .NET Framework Remote Code Execution Vulnerability and Microsoft Internet Information Services Remote Code Execution Vulnerability, for additional information on identifying affected versions and security updates.
+CISA added CVE-2026-142748 to its KEV Catalog on Dec. 9, 2026, and CVE-2026-105519 on Dec. 10, 2026.
+Actions to Take
+CISA urges organizations to immediately take the following actions to help defend their networks:
+- Apply Dec. 8, 2026 .NET Framework and Dec. 10, 2026 Windows and Windows Server security updates and restart affected systems, prioritizing internet-facing IIS servers (including hosts with default IIS/ASP.NET configurations). After restarting, verify the security updates are properly installed and the .NET Framework version is correct. 
+  - If unable to patch immediately, consider restricting access to internet-facing IIS servers where possible by configuring web application firewall (WAF) rules to block known exploitation attempts. Consult Microsoft’s Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations and Customer guidance for the out-of-band IIS security update CVE-2026-105519 for additional guidance.
+  - Note: WAF rules are a temporary compensating control and do not replace patching.
+- Identify third-party applications using vulnerable ASP.NET and apply vendor updates when available.
+  - The vulnerability affects the underlying ASP.NET runtime compilation pipeline, meaning it impacts any dependent third-party applications or web frameworks.
+- After applying patches on internet-facing or potentially exposed IIS servers, rotate ASP.NET machine keys and then restart IIS (or the host) to apply the change.
+- Monitor for signs of exploitation. Review WAF, reverse-proxy, and IIS logs (including HTTPERR logs) for anomalous HTTP requests containing encoded quotation marks, Unicode punctuation variants, or line separators in URL paths.
+Resources
+CISA recommends organizations review the following resources and apply necessary updates:
+- Canadian Centre for Cyber Security (Cyber Centre): Critical vulnerability impacting Microsoft .NET Framework and ASP.NET
+- New Zealand National Cyber Security Centre (NCSC-NZ): CVE-2026-142748 affecting .NET Framework ASP.NET
+- United Kingdom National Cyber Security Centre (NCSC-UK): Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET
+- Searchlight Labs: NemesIIS: The Path to RCE in Microsoft IIS
+- Huntress: Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET
+- Aikido: NemesIIS: Critical IIS and ASP.NET RCE, affected versions and how to fix it
+- VulnCheck: CVE-2026-142748: Microsoft .NET Framework RCE Analysis
+- Tenable: CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework
+- Wiz: NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know
+- Rapid7: NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework
+Disclaimer
+The information in this report is being provided “as is” for informational purposes only. CISA does not endorse any commercial entity, product, company, or service, including any entities, products, or services linked within this document. Any reference to specific commercial entities, products, processes, or services by service mark, trademark, manufacturer, or otherwise, does not constitute or imply endorsement, recommendation, or favoring by CISA.

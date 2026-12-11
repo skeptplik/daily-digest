@@ -1,4 +1,4 @@
-OpenWRT changes its security policy
+OpenWrt changes its security policy
 The OpenWrt project has announced that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like Debian's long-term support service with actual funding.
 Maintaining older releases requires significant effort. OpenWrt release management is handled by a small group of volunteers in their spare time.
 By reducing the number of supported releases, we can focus our limited resources on properly maintaining current versions.

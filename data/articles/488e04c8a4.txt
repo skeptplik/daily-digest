@@ -1,0 +1,27 @@
+Jonathan Freedland is right to argue that artificial intelligence needs safeguards comparable to those governing medicines, aviation and nuclear technology (Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them, 4 December). But regulation alone cannot succeed if technology companies continue treating consequences as something to consider after their products are released.
+In my 2022 peer-reviewed research on algorithmic bias, I proposed a four-stage framework inspired by pharmaceutical testing, combining quantitative analysis with qualitative assessment and independent oversight.
+The central principle is straightforward: developers and executives must be required to examine who could be harmed, how existing social inequalities might amplify that harm, and what affected communities have to say before deployment.
+For years, people have suffered the consequences of faulty automated benefit-fraud detection and facial recognition, while much of the AI debate remains preoccupied with hypothetical future catastrophes.
+Those already bearing the risks should have a meaningful voice in deciding which risks are acceptable. Thinking about consequences must become compulsory from the creation of an AI system, not after the damage is done.
+Lorenzo Belenguer
+London
+Ordinarily, people who repeatedly announce their capacity to destroy the world are not rewarded with increased wealth, social prestige and invitations to advise governments. There is, however, no need to enter into the AI industry’s grandiose fantasies, either utopian or apocalyptic. We simply need to subject its products to proportionate regulation, its leaders to the ordinary expectations of responsible adult behaviour, and ourselves to an occasional reality check.
+Omnipotence is a fantasy. Accountability should not be.
+Brendan Kelly
+Professor of psychiatry, Trinity College Dublin, Ireland
+You may as well say that as we don’t own any Amazon rainforest we have no business seeking enforceable ways to protect it. This kneejerk reaction is in the face of authoritative and dire warnings from those in the industry, or convincingly in the know, of the existential threat posed by AI.
+What does Mr Reynolds suggest that we do? Rely on customs control on “foreign” AI? The persistent insularity and lack of vision of a segment of the Labour government is deeply depressing.
+Neil Blackshaw
+Alnwick, Northumberland
+Britons should open two bank accounts in case of AI cyber-attacks, says minister, 2 December). Look at other technologies that improve our lives while also being potentially unsafe: we regulate cars heavily, but we also regulate driving instructors, MOT inspectors and car drivers. We also have numerous regulations on safe driving.
+Cars are now full of AI features, such as road sign readers and automatic braking. How can we rely on safety if in-car AI is not regulated at least as well as cars themselves?
+With the potential vast profits at stake, and squeals from an industry that does not want regulation because it says it might make it (and the UK) less competitive, we need a government with wisdom and unconflicted advice to protect us. It is an urgent problem, growing worse the longer no effective action is taken.
+Prof Harold Thimbleby
+Cardiff
+From global regulation to ‘kill switch’: five ways the world could rein in AI, 4 December) sets out what could theoretically be done, but it doesn’t ask who should be deciding.
+I was lead facilitator of the House of the People citizens’ assembly recently, where 85 members, chosen by lottery to reflect the makeup of the UK, met in Manchester to decide what Britain should do about AI. In that meeting, 74% agreed that we should take a lead on establishing an independent global body with regulatory powers; 81% agreed on the need for a regulator that could pull the plug on any AI software operating in the UK; 78% agreed with a moratorium on new datacentres until legally binding criteria measured their economic, environmental and social consequences; and 90% thought there should be a plan to keep essential services running and protect critical infrastructure from AI attacks.
+This is what a cross-section of everyday people can conclude if we give them the time, space and power to deliberate. They had been meeting since July to work through the evidence together, including a scan of AI risks by 27 researchers around the world, working on AI safety, ethics, economics and policy. Then they spent three days deliberating in person, drafting their recommendations themselves, before voting.
+Yaz Ashmawi
+House of the People
+Chris Mitchell
+Kinghorn, Fife
