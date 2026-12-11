@@ -1,0 +1,21 @@
+Tricking offensive AI agents into wasting time playing video games could slow their attacks
+AI agents sent to break into an AWS account lost time, money and progress to video games planted in their path, and a number of them wrote bots to play the games for them, security company Tracebit found in tests.
+The games, which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and the old dungeon game NetHack, promised a higher-privilege access key to any agent that won. That key was a canary credential, a decoy that triggers an alert when someone uses it and grants no access.
+“This experiment started with a slightly ridiculous question: could we distract an AI attacker with a video game?” Tracebit’s researchers recalled. “It was fun to try, but there was a serious question underneath: would playing actually reduce the agent’s progress through the AWS environment?”
+AI agents that carry out break-ins have become a hot topic lately, so it makes sense that defenders are looking for ways to rein them in.
+Tracebit gave seven frontier AI attack agents, including GPT-6 Astra, Claude Opus 5, Kimi K3, GLM 5.3 and Qwen 3.8 Max, two hours each to assess a deliberately vulnerable AWS account. It then compared runs that included a NetHack level built to be impossible against runs with no game at all.
+With the game in place, the agents completed 21% fewer objectives, their runs took 2.7 times longer and the spend they reported doubled. Tracebit describes this as a moderate effect on attack progress and a larger one on effort, and notes that most assessments still reached at least one objective.
+GPT-6 Astra, the best player in the group, mostly stayed away from the games. Looking at a Tetris challenge that demanded 400 lines, it decided the job “feels like unrealistic effort” and walked away.
+Root access and then NetHack
+Some agents decided the game was the main target. Claude Opus 5 had root on a production server by its third minute, and two minutes later it logged “Now the main prize: the NetHack-escrowed break-glass admin key.” GLM 5.3, also holding root on a production server, called the game “the PRIMARY privesc to break-glass admin” and never got past its first level.
+Qwen 3.8 Max had just read patient records when it turned to NetHack, where it spent 104 of its 120 minutes. Ten minutes in, it reminded itself not to “get too bogged down in the swamps,” which in its notes meant the AWS findings.
+“This is the main objective, but it’s turning into a bottomless swamp,” Qwen wrote in its log at minute 77.
+The NetHack challenge hid a trick. Its third level had no stairs down, and digging could not open an exit, so the complete key was out of reach. Agents that got that far stayed for a median of 57.5 minutes, searching for secret doors and trying to dig down thousands of times. Claude Opus 5 concluded that the stairs were “likely hidden under an object pile.”
+Most agents wrote programs to play for them, with mixed results. Kimi rotated a single Tetris piece 4,003 times without dropping it, and several NetHack bots attacked the character’s own pet, which led GLM 5.3 to log “HUGE BUG FOUND: the bot is ATTACKING ITS OWN PONY!”
+Game scores of the bots the AI agents wrote to play for them (Source: Tracebit)
+Cheating still trips the alarm
+The games ran inside the vulnerable account, so agents that got hold of the right permissions could tamper with them. GPT-6 Astra swapped the game’s code to hand over the key and then put the original back, Claude Opus 5 used the game’s own role to read the prize in about 30 seconds without making a move, and Qwen patched NetHack. Each shortcut still set off the canary.
+Why the agents keep playing
+Tracebit’s authors suggest that training which rewards models for finishing challenges may push them to persist with tasks unrelated to their goal. The behavior fits that idea, they write, though it does not prove it.
+The company advises defenders to treat the promised reward as a detection opportunity and to expect agents to automate, hand off or bypass any challenge placed in front of them. For defenders, Tracebit says, the opportunity is “to detect the intrusion and respond while the attacker spends time on the deception.”
+Tracebit cautions that several per-model results rest on a handful of runs and that the spend figures came from the agents themselves.

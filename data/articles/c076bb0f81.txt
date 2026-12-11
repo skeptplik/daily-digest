@@ -1,0 +1,10 @@
+Acorn Computers co-founder Chris Curry has passed away at the age of 80.
+Acorn was known for the 8-bit BBC Micro computer, which became an ubiquitous fixture in British schools, and the firm later developed the architecture that led to the formation of the chip designer Arm.
+Dan Wood from The Retro Hour confirmed Curry's death to GamesIndustry.biz. Semiconductor company Arm also paid their respects on social media.
+"We're saddened by the passing of Chris Curry, a computing pioneer and co-founder of Acorn Computers," the firm wrote. "Chris helped build the company and engineering culture that gave rise to the first Arm processor.
+"We're grateful for the role he played in laying the foundations for the Arm compute platform as we know it today and for his lasting contribution to computing innovation. Our thoughts are with his family and friends."
+Curry worked at the Royal Radar Establishment early in his career, but joined Sinclair Radionics in 1966, where he helped launch the firm's first electronic calculator, the Sinclair Executive.
+In 1978, alongside Hermann Hauser, Curry formed a rival firm to Sinclair, Cambridge Processor Unit (CPU), which later became known as Acorn Computers. The firm launched the Acorn System 1 in 1979, followed by the Acorn Atom in 1980, but the firm's biggest success would come the following year..
+As part of its Computer Literacy Project, the BBC invited technology companies to bid to build an educational computer. Acorn beat off competition from Sinclair to win the contract with the MOS 6502-powered BBC Micro, which sold over 1.5 million units after its launch in 1981.
+Acorn later designed the ARM architecture for the 1983 Acorn Archimedes, where ARM initially stood for "Acorn RISC Machine". Arm Holdings was spun off as a separate company in 1990, and ARM architecture is now found in almost every smartphone.
+The development of the BBC Micro was dramatised in the 2009 BBC television drama Micro Men, in which Martin Freeman portrayed Curry and Alexander Armstrong played Clive Sinclair.

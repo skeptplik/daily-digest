@@ -1,11 +1,12 @@
 A US security researcher has released photos online which appear to be redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex.
 Eaton Zveare told the BBC he had exploited flaws in six countries' immigration systems to access the details of millions of people, adding these weaknesses had now been fixed.
 He also shared passports appearing to belong to former prime ministers Sir Tony Blair and Boris Johnson, which he said he accessed through Nigeria, and visa applications for French President Emmanuel Macron and OpenAI founder Sam Altman.
-Nigeria said it had strengthened its online border systems after the 2025 breach, while the UK said it was "urgently investigating".
-The BBC has not independently verified the documentation.
+Nigeria said it had strengthened its systems after the 2025 breach, while Prime Minister Andy Burnham said the hack had "implications for British security".
+He pointed out that the breach happened outside the UK and said the Home Office was conducting a review of the matter.
+The BBC has not independently verified Zveare's documentation.
 In a blog post on Thursday, Zveare said he had found the six different nations - Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka - had "exposed national security and border control infrastructure".
 He told BBC Radio 4's Today programme he was able to exploit them to access information and, in some circumstances, would have been able to approve and deny visa applications in a hack that could expose "wider implications for world travel".
-He added the research took months and was "purely manual, using old-fashioned tools and techniques"
+He added the research took months and was "purely manual, using old-fashioned tools and techniques".
 "If I'd used the current [AI] models, they could have found this stuff in under a day," he said.
 Zveare added he was able to access the passports of high-profile Britons through the Nigerian immigration system. He then posted the redacted passport images on his blog ahead of a talk he gave at the Black Hat Europe security conference in London on Thursday.
 According to the researcher, he reported the flaws in the Nigerian system to the US authorities last year, who then alerted their Nigerian counterparts. He said he had contacted representatives from each country before publishing his findings and that they had been "appreciative".
@@ -14,7 +15,12 @@ Nigeria's immigration service confirmed the breach, which it said had happened i
 Nigeria immigration spokesperson Akinsola Akinlabi told the BBC the country had put new AI-driven software in place to "firm up" its online border systems and "ensure that a cyber-attack does not occur again".
 He added: "There's a need to provide an extra layer of security and that's what we have done.
 "Sometimes you don't know what you need until you are tested."
-Documents purportedly belonging to the Duke of Edinburgh, Microsoft founder Bill Gates and actress Angelina Jolie were also included in his blog post.
+Meanwhile, Ghana said it had already begun replacing its old visa system before it was alerted to vulnerabilities that could have exposed sensitive information.
+The country's Cyber Security Authority told the BBC the new platform underwent security checks before its launch, including vulnerability assessments and penetration testing, to ensure it met the required cyber security standards.
+Documents purportedly belonging to the Duke of Edinburgh, Microsoft founder Bill Gates and actress Angelina Jolie were also included in Zveare's blog post.
+Others whose documentation was seemingly breached and who are named in the report include former US President Joe Biden, former US Secretary of State and First Lady Hillary Clinton, and former Vice President Kamala Harris.
+US authorities have told BBC Africa that its immigration systems have not been compromised.
+In a statement, the US State Department said it is aware of the reports, adding: "We can confirm that neither our passport nor visa systems have been compromised."
 Sri Lanka's immigration services said a multi-department investigation was currently under way into the incident.
 Iraj Chaminda Pathiraja, the immigration service's controller general, told BBC Sinhala alleged breach related to the system used to "facilitate the temporary process of bringing back to Sri Lanka individuals who have been deported from foreign countries".
 "The passport database remains secure," the controller-general said.
@@ -34,4 +40,4 @@ A UK government spokesperson said: "We are urgently investigating a potential br
 "While that investigation continues, it would be inappropriate to comment further."
 Prince Harry and his wife Meghan went on a tour of Nigeria in 2024, while Boris Johnson travelled there when he was foreign secretary in 2017 and also spoke at a conference in Owerri last year.
 Sir Tony travelled to Abuja in 2023 to meet the Nigerian President Bola Tinubu ahead of his inauguration.
-Additional reporting from Joe Tidy, cyber correspondent
+Additional reporting from Joe Tidy, cyber correspondent and Tom Gerken, technology reporter

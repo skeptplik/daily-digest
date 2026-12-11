@@ -1,0 +1,13 @@
+One of the leading figures in British computer science, Chris Curry, has died aged 80.
+He was best known for co-founding Acorn Computers in the late 1970s and developing the BBC Micro computers, which introduced a generation of British schoolchildren to the then-new subject of IT.
+Before Acorn, he worked at Sinclair Radionics alongside inventor Sir Clive Sinclair, who passed away in 2021.
+The semiconductor giant Arm said it was saddened to hear of the death of a man it described as a "computing pioneer".
+"Chris helped build the company and engineering culture that gave rise to the first Arm processor," it said in a statement on X, external.
+"We're grateful for the role he played in laying the foundations for the Arm compute platform as we know it today and for his lasting contribution to computing innovation."
+Curry founded Acorn with Hermann Hauser and Andy Hopper in Cambridge in December 1978.
+As well as making the BBC Micro, the company was well-known for its Archimedes machines.
+Computers made by Acorn were staples of British classrooms throughout the 1980s and 90s.
+But its impact went further than the machines themselves.
+Acorn developed the original Arm processor, first used commercially in the BBC Micro.
+Today, Arm Holdings is a multi-billion pound business in the UK. Its chips are used in countless electronic devices, from smartphones to smart TVs and even cars.
+Curry was portrayed by Martin Freeman in the 2009 BBC drama Micro Men, which tracked his rivalry with Sinclair, played by Alexander Armstrong.

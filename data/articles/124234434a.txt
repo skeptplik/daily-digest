@@ -1,0 +1,19 @@
+The websites of three of Britain’s biggest DIY retailers have been shut down after what appears to be a coordinated cyber-attack.
+On Friday, the B&Q, Wickes and Travis Perkins websites were inaccessible for browsing or transactions, showing only holding messages.
+Travis Perkins’s website said it was “down for maintenance to improve our site and your experience”. However, it has confirmed it is “among a number of organisations named in related claims made by a cybercriminal group”. The site has been down since 2pm on Thursday.
+B&Q – which trades through DIY.com – said: “Sorry, our techies are currently working on diy.com” and Wickes said its site was “down for maintenance”, adding “sorry for any inconvenience and thanks for bearing with us”.
+Wickes’s site had apparently been down for more than two days by Friday morning.
+The retailers have not confirmed they have been attacked, but reports online suggested a hack had been carried out by n0n, a group specialising in data theft with the aim of gaining ransom payments.
+The hack tracking site Ransomeware.live reported that n0n claimed to have accessed some data including 86 staff records at Travis Perkins and shopper search queries at B&Q and Wickes.
+However, the claims of stolen data were posted on Wednesday, before the websites went dark on Friday. It is not known if the n0n’s claimed data hack is linked to the website closures.
+The DIY sites have been affected at a busy time of year for shoppers and small businesses such as plumbers, electricians and builders, as they try to complete work before the Christmas holidays.
+One heating engineer told the Guardian: “It’s a bit of a pain for me, as I use them for materials.” A handful of Wickes customers also complained on social media that they had not been able to chase up orders that had not been delivered.
+A B&Q spokesperson would only say: “B&Q’s websites are temporarily offline. We expect to be back online shortly.”
+A Travis Perkins spokesperson told the BBC: “We take the security of our systems and information extremely seriously.”
+Travis Perkins demerged from Wickes in 2021, while B&Q is owned by the retail group Kingfisher. It is unclear if their physical stores have been affected by the apparent hack.
+The n0n information leak site – a key part of the armory of cyber criminal gangs trying to extort money from victims – claims to have information from approximately 40 UK retailers. Sophos, a cybersecurity firm, said the type of information outlined on the site includes shopper queries and conversations with retail chatbots, indicating that hackers have hit an IT supplier who works with those retailers – rather than picking off the shops individually.
+“Our intelligence suggests these claims could be linked to a compromise at a shared supplier rather than separate attacks,” said Aiden Sinnott, a principal threat researcher at Sophos. “That’s an important distinction. A single breach in the supply chain can potentially expose data associated with numerous household brands, without attackers ever gaining access to those companies’ own networks.”
+The apparent attacks come after a series of hacks on UK retail brands.
+Fashion retailers including the owner of Hobbs and Whistles, TFG London and the online fashion seller Asos have faced cyber-attacks in which customer data was accessed.
+Last year, several other British retailers, including Marks & Spencer, the Co-op and Harrods, were hit by damaging cyber incidents that affected operations for months.
+Wickes and Travis Perkins have been approached for comment.

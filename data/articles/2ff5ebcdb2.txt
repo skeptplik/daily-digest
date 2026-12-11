@@ -1,0 +1,24 @@
+Security flaws exposed passport data of Modi, Macron and other world leaders
+Researcher exposes flaws in immigration systems across 6 countries
+Britain said ‌on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.
+The vulnerabilities, disclosed by independent security researcher Eaton Zveare on Thursday and since fixed, could have allowed unauthorized users to access passport, visa and travel records and, in some cases, approve or reject visa applications or alter immigration system settings, according to Zveare.
+Nigeria's immigration agency said a cyberattack referenced by Zveare occurred in 2025 during a period of system upgrades and maintenance, and that the vulnerabilities exposed by the incident had since been addressed.
+Britain is "urgently investigating a potential breach of British nationals' data from international databases," a government spokesperson said.
+British Defence Minister Wes Streeting told Sky News the data cited by the researcher "weren't gained from U.K. systems," while warning that organizations remained vulnerable through weaknesses ‌in connected systems and human error.
+In a blog post published on Thursday, Zveare shared partially redacted passport images he said belonged to the Duke and Duchess of Sussex, Harry and Meghan, as well as Britain's Prince Edward, Denmark's Queen Mary, OpenAI CEO Sam Altman, Microsoft co-founder Bill Gates and past and present world leaders including Emmanuel Macron of France, Narendra Modi of India, and both Tony Blair and Boris Johnson of Britain.
+Nigeria particularly exposed
+The researcher said millions of people's passports, fingerprints, travel plans and other sensitive information were potentially exposed by the vulnerabilities.
+Buckingham Palace and a spokesperson for the Sussexes declined to comment.
+OpenAI said Altman's passport, which he used during a trip to Nigeria more than three years ago, had since been replaced and there was no indication his data had been misused.
+Representatives ‌for Gates did not immediately respond to a request for comment.
+The vulnerabilities affected immigration and border management systems in Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana, according to Zveare's findings.
+He said Nigeria was particularly exposed, with passport applications submitted through 54 embassies potentially accessible to unauthorized users, who could also approve or reject them.
+- To meet threat from AI and cyberattacks, 'humans, not algorithms, must remain in control,' Carney says
+- FBI hack compromised personal info of at least 100,000 people: lawmaker
+Zveare said he was able to access more than 830,000 passports and over 400,000 visa applications through Nigeria's system.
+Nigeria's Interior Minister Olubunmi Tunji-Ojo told local broadcaster Arise TV on Friday that there had been no recent security breaches this year, although authorities had detected and blocked multiple attempted attacks.
+Tunji-Ojo said the breach referenced by Zveare had been identified and fixed in 2025 and had prompted broader reforms to the country's immigration systems.
+"This incident is not new. This incident is not what we are unaware of," he said.
+The vulnerabilities in Nigeria Immigration Service systems linked to IT provider Newworks Solution could have allowed unauthorized users to alter passport fees, suspend embassy visa services and access passenger manifests and work permit records, Zveare said.
+Newworks, an IT company focused on supporting African businesses, could not immediately be reached for comment.
+Zambia's Department of Immigration, Fitsum Arega, the director general of Ethiopia's Immigration and Citizenship Service, and the governments of Ghana, Fiji, and Sri Lanka did not immediately respond to requests for comment.
