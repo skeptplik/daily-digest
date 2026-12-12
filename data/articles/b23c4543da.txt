@@ -1,0 +1,7 @@
+Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said:
+Ledger tells Taproot users to move funds
+A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed.
+If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today.
+Your secret recovery phrase is not affected.
+Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. This followed users reporting online that their accounts had been drained. Galaxy said that it had identified 22 Taproot addresses that had been emptied in early December that fit the profile of the flaw.
+This is just the latest security issue for Ledger, which saw about $86 million stolen from customers in a supply chain attack in October. In that incident, hardware wallets sold by a third-party were found to have been tampered with.

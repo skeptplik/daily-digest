@@ -24,7 +24,13 @@ Wizz Air, another one of Europe's biggest budget airlines, said an "unauthorised
 The airline said it "acted immediately to secure the affected system and stop the unauthorised access".
 It has asked customers affected to change their account passwords and to be aware of "any unexpected emails, calls or text messages claiming to be from Wizz Air".
 Raised risks
-A growing reliance on digital technology means there are more opportunities for hackers to exploit, potentially made worse by failures to maintain security infrastructure. Many observers are also pointing to the rise of artificial intelligence (AI), which can increasingly help to identify weaknesses in organisations' systems.
+A growing reliance on digital technology means there are more opportunities for hackers to exploit.
+On Wednesday, the UK Atomic Energy Authority (UKAEA) became the latest government body to be hit by disruption.
+The agency, which is responsible for leading Britain's research in the race to achieve nuclear fusion, said it has suspended some of its "Microsoft services as a precautionary measure".
+The incident, which the BBC first reported on Thursday, is "contained", the UKAEA said, adding precautionary measures are likely to remain in place until at least Friday, 18 December.
+"We are working closely with the National Cyber Security Centre and external experts on response," the UKAEA said in an update on Saturday.
+It said all its operational sites and activity remained safe and secure.
+Many observers are also pointing to the rise of artificial intelligence (AI), which can increasingly help to identify weaknesses in organisations' systems.
 However, an "ethical hacker" who grabbed headlines on Friday by showing he had gained copies of the passports of members of the UK royal family and other high profile individuals, said he had not needed to use AI to access the private documents.
 The flood of recent incidents has illustrated how vulnerable many organisations are.
 David Knott, the chief technology officer for the government until last year, told the BBC that even if passwords or payment details are not compromised, breaches can still increase risks for customers.

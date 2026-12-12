@@ -1,0 +1,29 @@
+Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.
+Fenris Creations, formerly known as CCP Games, is the developer of EVE Online, a massively multiplayer online role-playing game (MMORPG) set in a vast, persistent science fiction universe.
+The game features a player-driven economy and political landscape, where players form corporations and alliances, wage wars, control territory, and engage in espionage and infiltration of rival organizations.
+In data breach notifications sent to players, Fenris said a threat actor obtained an internal credential for its login service from one of its websites on December 5 and used it to collect account information.
+The company discovered the breach four days later, on December 9, and revoked access and replaced the compromised credential.
+The exposed information includes players' email addresses, account usernames, character names, full names, and dates of birth.
+While passwords and payment information were not exposed, the stolen data allows the threat actor to identify which characters belong to the same account and link them to a player's real-world identity.
+"Because these were taken together, whoever has them can see which characters belong to the same account and email address, and who the real person behind them is," reads the data breach notification.
+"If you keep your characters separate from each other, or from your real-world identity, please assume those links are now known."
+Fenris says it has found no evidence that anyone accessed players' characters, virtual assets, or in-game currency, known as ISK.
+The breach is concerning for EVE Online players because of the game's competitive nature and the role secrecy plays in its politics, warfare, and economy.
+Many players use multiple characters, known as "alts," and deliberately keep their connections to their primary characters secret. Players can use these characters to infiltrate rival corporations and alliances, gather intelligence, or conduct business without revealing their other in-game affiliations.
+In a Reddit discussion, players expressed concerns that revealing these connections could undermine years of investment in their characters, compromise in-game operations, and expose players to real-world harassment.
+One player highlighted the importance of keeping alternate characters, commonly referred to as "alts," anonymous.
+"People do have years invested in this game. Hidden identities, specialised alts, neutral alts, spy alts, content alts ... you can just add ways and ways people used alts," posted a concerned player.
+"All above based on a simple fact that you could have your alt(s) anonymous."
+While there is currently no indication that the stolen data has been publicly released, its potential disclosure is a valid concern.
+Threat actors who steal data commonly extort breached companies by threatening to publicly release it if a ransom is not paid.
+If that happens, anyone could download the leaked data to find the real identities behind EVE Online characters and determine which characters are linked to the same person.
+However, it is unclear whether the threat actor contacted Fenris or made any extortion demands.
+In response to the breach, the company says it added additional protections to affected services, blocked accounts and network addresses associated with the incident, and launched a review of its systems to identify similar vulnerabilities.
+The company is also notifying the Icelandic Data Protection Authority of the breach.
+Although Fenris says passwords were not exposed, the company is urging players to enable two-factor authentication on their gaming and email accounts, change passwords reused across other services, and be wary of phishing attempts that use their in-game character names to appear legitimate.
+Players who experience harassment, threats, or exposure of their real-world identities as a result of the breach are advised to contact the game's customer support team.
+Fenris has not disclosed how many players were affected by the breach or how the threat actor obtained the internal credential.
+BleepingComputer contacted Fenris Creations with questions about the breach and will update this article if we receive a response.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

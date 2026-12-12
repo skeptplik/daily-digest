@@ -1,6 +1,0 @@
-In the version of the article initially published, in the Fig. 3 legend, the text “…which is about 0.27 × 1011 cm–2 for sample 4” should have read “…which is about 0.27 × 1012 cm–2 for sample 4” and has now been corrected in the HTML and PDF versions of the article.
-About this article
-Cite this article
-Zhao, J., Ji, P., Li, Y. et al. Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide. Nature (2026). https://doi.org/10.1038/s41586-026-11528-x
-- Version of record:
-- DOI: https://doi.org/10.1038/s41586-026-11528-x

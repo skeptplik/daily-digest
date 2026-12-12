@@ -1,0 +1,38 @@
+Intel's unreleased Core Ultra 9 4970K BFC, one of the company's answers to AMD's dominant Ryzen X3D CPUs, has surfaced in Geekbench 7 results. This Nova Lake chip is one of Intel's first to implement its rumored Big Last Level Cache (bLLC) technology, the long-awaited response to AMD's 3D V-Cache parts. But Geekbench 7 may not show the advantages of that massive 144MB cache.
+In at least one set of initial benchmarks, the 4970K BFC is as much as 6.5% faster than AMD's current fastest processor, the Ryzen 9 9950X3D2, in single-threaded results (important for PC responsiveness and high-refresh-rate gaming performance). In the numbers we compared, the 4970K scores 3,366 in Geekbench 6 single-core performance, versus the 9950X3D2 at 3162.
+But this is just one benchmark run, and one can find several 9950X3D2 results that would put these two parts in a single-threaded dead heat.
+Meanwhile, Geekbench 7 reports that the 4970K BFC has 28 cores and 28 threads, and in the benchmark's multithreaded tests (think content creation and code compilation, among other workloads), the Intel chip turns in a score of 27,419 against the AMD chip's 28,111.
+Of course, these are all synthetic results, so we'll have to wait a while yet before we see real-world application performance.
+AMD first introduced its 3D V-Cache tech for enthusiasts with the Ryzen 5000 series. The Ryzen 7 5800X3D became a legendary CPU and an enthusiast mainstay, even getting a 10th anniversary edition this year. Since then, the tech has come to a number of processors, and AMD even brought the Ryzen 9 9950X3D2 to the table with extra cache on both dies.
+In its latest processors, AMD stacks compute chiplets on top of the cache die to add the much larger cache, hence the "X3D" moniker. That extra cache can provide massive speedups in games, although it doesn't necessarily translate to large performance boosts in non-gaming workloads.
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+Intel's bLLC tech will also massively increase the L3 cache size on certain Nova Lake CPUs, and it's likely to deliver large gains in gaming performance over the company's last generation of desktop chips. So far, rumors suggest there are three BFC chips, which will be the retail suffix indicating the use of bLLC.
+Although the fact that this purported Core Ultra 9 4970K only matches AMD's existing 9950X3D2 in Geekbench might be a bit disappointing, there's reportedly another step up. Hardware leaker OneRaichu — who has since locked their X account down — has suggested that the Nova Lake lineup will also include a "4990X BFC" and "4980X BFC." It's been widely speculated that these parts will implement dual-tile configurations that could encompass up to 52 cores and 288 MB of L3 cache.
+There are currently no launch dates attached to Intel's Nova Lake CPUs, but CES 2027 is just a few weeks away. Intel has already teased the launch of this family of chips, so it seems likely we'll learn more about them at the show.
+Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
+Joel Loynds wasn't always this way, but years of writing about bad video games and worse tech have put him on this path. He loves to write about all things retro and off-kilter in the industry.
+- 
+https://wccftech.com/core-ultra-9-4970k-bfc-leaks-geekbench-58-percent-faster-multi-core/
+Wccf weirdly reported this as 58.1% faster in multi-core... than an 8c/16t 9800X3D.
+It does make some sense to compare single tile Nova Lake-S to single CCD Zen 5/6 Ryzen, but I think it betrays that Nova Lake is likely to be more expensive. More silicon, especially in bLLC/BFC form.
+And if Intel's 28-core is a little over 50% faster than AMD's current-gen 8-core, then 12-core Zen 6 is going to beat that easily. Although I don't know how much you can trust Geekbench results in the first place. I prefer PassMark (for non-gaming).
+The true impact of bLLC is yet to be known, but Tom's review found the 9800X3D with 5600 MT/s to be 28% faster than the 9700X at 1080p. bLLC should offer at least a 15-20% improvement. It might be even higher depending on what you test, since it should be a quadrupling instead of tripling of L3 cache (144 MiB vs 36 MiB). Reply
+- 
+Sounds nice but how will it fair against zen 6 x3d with higher core counts, better IPC and most importantly what will cost for that perfomance. That sounds like a lot of silicon and that likely won't come cheap.
+If Intel keeps it competitive across the board, things could get interesting. If not, well I'll be looking at AMD for my replacement cpu... likely be zen 6 or if rumors of zen 7 being am5 are indeed true then I'll wait for that assuming I don't do a gpu upgrade first as my 7950x3d is as low as I would go with a 4090 and 4k high refresh rate... being real I lean on dlss to hit 200+ so rarely at native and thus hitting a cpu bottkeneck more of the time in my testing than I would like. Reply
+- 
+Hmm... why on earth would Intel reuse the model number from an older chip?
+The i7-4970k wasn't much of a winner back in the day, but still... lets not confuse those who've been in the industry for a long time :P Reply
+- 
+atomicWAR said:Sounds nice but how will it fair against zen 6 x3d with higher core counts, better IPC and most importantly what will cost for that perfomance. That sounds like a lot of silicon and that likely won't come cheap.I think AMD is going to end up with a lower price or a better profit margin.
+But this is perhaps the best time in history to "throw silicon at the problem". DDR5 memory wafers are expensive, Intel/TSMC wafers are relatively cheap by comparison. So why not bloat the die sizes?
+Big L3 cache allows you to get away with using cheaper memory too.
+Krieger-San said:The i7-4970k wasn't much of a winner back in the dayhttps://en.wikipedia.org/wiki/Haswell_(microarchitecture)#Desktop_processors
+Check again. There is no such Haswell processor... Reply
+- 
+usertests said:Check again. There is no such Haswell processor...Indeed but there is a i7 4790k... my mind went the same place the first time I saw the name. I would agree with @Krieger-San its not the best naming strategy to avoid confusion. Reply
+- 
+usertests said:I think AMD is going to end up with a lower price or a better profit margin.
+But this is perhaps the best time in history to "throw silicon at the problem". DDR5 memory wafers are expensive, Intel/TSMC wafers are relatively cheap by comparison. They don't use the same processes but if Intel is indeed heading back into dram as hinted (not confirmed) it could change what they allocate to what. But I admit fabs are out of my wheel house by miles. I know what I do from personal interest and work related reasons to follow that 'progress'. So yeah I am not surpised I had a hole in my logic even if I knew better in thoery. I didn't realize my obvious blunder in processes until you said what you did which got me deconstructing my own opinion/argument. Thanks for that! Reply
+- 
+I was just researching a part of AI inference in CPU, where it has to peocess a few specialists before handing them over to the GPU. The bottleneck is RAM speed, but since the size of work is around 130 MB, that work could fit entirely in cache. In theory, it could speed up a lot compared to slower RAM. I think they should work on bigger caches all around, with the right optimizations many things can benefit from it, not just games.Reply
