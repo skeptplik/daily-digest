@@ -1,5 +1,0 @@
-Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack
-Privacy watchdog says company notified it of attack on Friday
-Personal data of about 427,000 people could have been compromised as a result of another cybersecurity incident in Hong Kong, this time involving traditional Chinese medicine company Wai Yuen Tong Medicine, the city’s privacy watchdog has said.
-The Office of the Privacy Commissioner for Personal Data said that it had received notification of a data breach from Wai Yuen Tong on Friday. The company detected what appeared to be an SQL injection attack, which resulted in unauthorised access to members’ personal information.
-An SQL injection attack allows hackers to break into, alter or damage the back-end database, according to the Hong Kong Computer Emergency Response Team Coordination Centre.

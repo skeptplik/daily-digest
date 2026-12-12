@@ -1,0 +1,15 @@
+Cyberattack on investment giant Principal bars millions from accessing retirement accounts
+Customers of financial investment company Principal have been unable to access their accounts for more than a week after a cyberattack forced the firm to shut down many of its systems.
+The Iowa-based company, which manages retirement plans for dozens of Fortune 500 companies and is one of the largest managers of 401k plans in the U.S., said the attack was initially discovered on December 2 and forced its IT team to take down back-end systems.
+“As the investigation progressed, on December 3, we made the decision to take our customer-facing systems offline out of an abundance of caution and in order to protect customer data and accounts. We are continuing to investigate with the help of leading cybersecurity experts,” the company said.
+As of Friday, some customer-facing systems have been restored, but access to accounts is still limited.
+Principal reiterated that retirement savings are safe and remain invested in the market. Some insurance claims will be delayed due to the attack and retirement account-related transactions cannot be processed.
+The company did not respond to requests for comment about whether data was stolen or if the attackers have identified themselves. They urged customers to be wary of any communications purporting to come from Principal, warning that they will never contact customers asking for passwords.
+In a statement on Thursday, Principal said some annuity and pension payments are still going out now that some automated systems have been restored, but payments requiring physical checks are delayed because the company is unable to print or mail checks.
+Principal said it has no confirmed date for when the restoration effort will be completed.
+Many of Principal’s corporate customers notified employees and regulators explaining the outages.
+Some customers filed a class action lawsuit on Wednesday claiming they have been harmed by the outages because they are unable to access critical funds needed to cover rent and other financial actions.
+Principal has 84 million customers and about 19,000 employees, managing about $785 billion in assets. It reported $4.62 billion in revenue last quarter.
+Hackers have repeatedly targeted the companies and platforms managing retirement funds over the last week. Pension funds for government workers in New York City and the state of Alabama were forced to limit access after cyberattacks over the last 14 days.
+Jonathan Greig
+is a Breaking News Reporter at Recorded Future News. Jonathan has worked across the globe as a journalist since 2014. Before moving back to New York City, he worked for news outlets in South Africa, Jordan and Cambodia. He previously covered cybersecurity at ZDNet and TechRepublic.

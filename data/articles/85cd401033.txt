@@ -36,8 +36,9 @@ OpenAI's Sam Altman has replaced his passport, the BBC understands. He had made 
 The team representing Prince Harry and Meghan told the BBC they were making no comment on the matter.
 The BBC has contacted OpenAI and India's Ministry of External Affairs and Fiji's government for comment.
 Defence Secretary Wes Streeting told BBC Breakfast the facts around the breach were still being established and he was not sure whether those who had their passport data compromised had been informed or issued with new documents.
-A UK government spokesperson said: "We are urgently investigating a potential breach of British nationals data from international databases.
-"While that investigation continues, it would be inappropriate to comment further."
+A UK government spokesperson said: "This breach to international databases is understandably concerning but British passport holders who have travelled to these countries do not need to replace their passports.
+"A range of safeguards are in place to prevent a passport being obtained or used to establish a false identity.
+"We are working closely with national and international partners to investigate how British nationals' data was accessed from databases abroad in the first place."
 Prince Harry and his wife Meghan went on a tour of Nigeria in 2024, while Boris Johnson travelled there when he was foreign secretary in 2017 and also spoke at a conference in Owerri last year.
 Sir Tony travelled to Abuja in 2023 to meet the Nigerian President Bola Tinubu ahead of his inauguration.
 Additional reporting from Joe Tidy, cyber correspondent and Tom Gerken, technology reporter

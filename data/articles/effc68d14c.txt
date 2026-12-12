@@ -1,0 +1,7 @@
+The Nigerian government late Thursday (December 10, 2026) confirmed a large-scale data breach of its migration database after a report reportedly exposed high-profile passports across six countries.
+The West African nation said the “cyberattack” occurred in 2025 while it was updating and maintaining its immigration system.
+"The attack exposed vulnerabilities in the border control system. Following the incident, the Service took steps to address the identified vulnerabilities and introduced multiple layers of security to strengthen its border control systems,” the Nigerian Immigration Service said.
+According to a blog post published by Eaton Zveare, a security researcher, passport biodata pages of Prime Minister Narendra Modi, several U.K. prime ministers, Prince Harry and Meghan Markle, French President Emmanuel Macron, the Queen of Denmark, and OpenAI CEO Sam Altman, among others, were accessed. The AP could not independently verify the documents immediately.
+The immigration systems affected were those of Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana.
+The British government said it has launched an investigation into a large-scale data breach of six countries that exposed passport documents of world leaders and high-profile personalities.
+A statement said the government is “urgently investigating a potential breach of British nationals’ data from international databases. While that investigation continues, it would be inappropriate to comment further.”

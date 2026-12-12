@@ -1,0 +1,22 @@
+Maryland’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days.
+Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat.
+“As states across the country, including Maryland, face coordinated AI-driven cybersecurity incidents, we are taking a decisive whole-of-government action,” Moore said in a statement. “This executive order gives us the authority to adapt rules and regulations quickly, mobilize state resources and activate agency emergency preparedness plans.”
+He added: “With technological advancements and AI making cyber threats to our systems the new norm, our top priority is ensuring our public systems advance right along with it and protect Marylanders.”
+With Moore’s announcement, Maryland temporarily suspended access to its unemployment insurance portal.
+The shutdown has left Maryland residents unable to submit unemployment applications or complete their weekly benefits certifications.
+The cyber-attacks in question are suspected of being carried out with the assistance of artificial intelligence (AI) tools.
+According to the governor’s statement, the Maryland departments of labor, information technology and emergency management and other partners are working to resolve the disruption.
+Officials have not provided a timeline for restoring the system. They said updates would be published on the state’s unemployment insurance website as information became available.
+Moore also announced the deployment of Maryland national guard personnel with cybersecurity expertise, and he pressed the federal government to introduce regulations governing AI.
+The attacks come amid mounting concerns over cybersecurity breaches and widespread technology failures as AI capabilities continue to advance.
+The governor urged private companies to strengthen cooperation with state governments while calling for additional federal assistance and resources to counter the escalating cybersecurity threats.
+Reports had emerged in recent days that AI-linked attacks had targeted unemployment systems in at least 17 states over a six-day period. Those attacks prompted at least seven states to disable their online portals.
+Reported irregularities included a surge in unemployment claims filed under the names of deceased individuals – and an unusually high volume of modifications to claimants’ banking details and email addresses.
+Responses to the reported attacks differed across affected states.
+At one point during the period, the Associated Press found that sites were offline in at least nine states. It is not clear that all of them were related to attacks. Those states were Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin.
+On Friday, the Wall Street Journal reported that nine US state health insurance marketplaces had been offline since Thursday night due to a potential cyber-attack on the platform provider Vimo.
+And also on Friday, the US healthcare services company RadNet disclosed that a cybersecurity attack had affected workflow and operations for a “limited set of customers” of its subsidiary DeepHealth, according to Securities and Exchange Commission (SEC) filings.
+In November, hackers infiltrated the US Department of Agriculture and the FBI. Separate major technology disruptions in recent weeks have affected travel, communications and online commerce across the US, with even a top-secret National Security Agency network experiencing disruption.
+Donald Trump had attempted to ease public concerns following the disruptions, with the president urging Americans to “relax”.
+Officials said those separate outages were not linked to criminal activity.
+The Associated Press contributed reporting

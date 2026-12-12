@@ -1,0 +1,24 @@
+Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.
+The airline has suspended payment processing through APEXX and restricted online modifications to affected flight bookings to prevent unauthorized changes.
+In data breach notifications sent to affected customers and seen by BleepingComputer, Ryanair says an unauthorized third party accessed APEXX's database on or around December 3, 2026.
+The exposed information includes passengers' names, contact information, and flight booking references.
+However, the company said that no payment information was compromised in the incident.
+In a statement to BleepingComputer, Ryanair confirmed the number of affected passengers and stressed that its own systems were not compromised.
+"This incident occurred within APEXX’s systems and did not affect Ryanair’s own IT systems," Ryanair told BleepingComputer.
+"Ryanair has been working closely with APEXX to understand the nature and extent of the incident and assess its impact on individuals. We are notifying all affected customers and implementing measures to protect these bookings from unauthorised interference."
+Ryanair warns that the exposed information could be used in targeted phishing attacks, with threat actors impersonating the airline and using flight booking details to make emails, phone calls, or texts look legitimate.
+"Please be cautious of unexpected communications about your booking, particularly those asking you to click on links or provide personal information, even if they appear to come from Ryanair," reads the notification.
+"Ryanair will never ask you for your full card number or security code by email, text, or phone."
+While the incident remains under investigation, Ryanair says APEXX has implemented containment measures and additional firewall protections.
+The airline says it will not resume processing transactions through the payment provider until APEXX confirms that the incident has been fully resolved.
+As a precaution, the airline has also disabled some online booking modification features for affected passengers to prevent the threat actors from making unauthorized changes to reservations.
+This includes changing passenger names, flight dates, times, or routes online, and travelers must instead contact Ryanair's customer service team to make these changes. However, other modifications, such as adding baggage or reserving seats, can still be made online.
+Ryanair says it continues to monitor affected bookings and has reported the incident to Ireland's Data Protection Commission.
+In a statement to BleepingComputer, APEXX confirmed the security incident and said independent security specialists had verified that it was contained.
+"APEXX Global recently identified a security incident affecting part of our systems. We acted immediately to commence our incident response procedures and the incident was quickly contained," APEXX told BleepingComputer.
+"Independent security specialists have since confirmed that it is contained. Our services continue to operate as normal."
+The payment service provider says it is investigating the scope and impact of the incident and continues to monitor its systems.
+APEXX declined to share further details while the investigation remains ongoing.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

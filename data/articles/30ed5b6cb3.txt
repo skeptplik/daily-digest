@@ -1,0 +1,32 @@
+Article updated to include statement from Logitech.
+Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices.
+Logitech has now confirmed to BleepingComputer that it took the Harmony cloud services offline to perform security maintenance and expects to restore services within 24 hours.
+"Logitech took Harmony cloud services offline to perform security maintenance. We are in the final steps of bringing the service back online within 24 hours and will share updates on status.logitech.com," a Logitech spokesperson told BleepingComputer.
+Prior to the statement, Logitech had not provided any public updates on the outage in nearly two days, frustrating customers and fueling speculation that the company may have suffered a cyberattack.
+The Harmony outage began on Wednesday, with customers reporting on Reddit that their remotes had suddenly stopped responding to commands and that the Harmony mobile app could no longer connect to Logitech's servers.
+Others reported that commands were severely delayed, with devices turning on or off or changing channels as much as ten minutes after pressing a button on their remote.
+Logitech first acknowledged the outage at 11 AM PST on December 9, stating that it was investigating the issue.
+Three hours later, the company posted an update stating that it was performing emergency maintenance and that remote configuration, mobile app functionality, and integrations with Amazon Alexa and Google Assistant were unavailable.
+"We are performing urgent system maintenance," reads an update on the Logitech status page.
+"Our team is actively working to restore full service as quickly as possible."
+The company's last update was posted at 2:25 PM PST on Wednesday, stating that it was continuing to investigate the issue. However, no further updates have been posted since then, and the services remain unavailable.
+The outage is impacting numerous Harmony cloud services, including account management, token management, content management, the public API, the support site, and the Pro Portal.
+The MyHarmony.com website is also inaccessible, displaying an Amazon CloudFront "504 Gateway Timeout" error.
+The prolonged outage and Logitech's lack of communication have led customers to speculate that the company may have suffered a cyberattack.
+BleepingComputer learned that some of Logitech's Harmony cloud services utilized Microsoft Internet Information Services (IIS) and .NET technologies.
+The Harmony outage began a day after Microsoft patched a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) affecting Microsoft IIS and ASP.NET.
+Threat actors began widely exploiting the vulnerability within hours of its disclosure to breach corporate networks and deploy malware, including ransomware.
+While Logitech confirmed that it took the Harmony services offline to perform security maintenance, the company did not respond to BleepingComputer's questions about whether the outage is related to the IIS vulnerability or a cybersecurity incident.
+It remains unclear whether the maintenance is a precautionary measure to address security vulnerabilities or is in response to a compromise of its infrastructure.
+Getting Harmony remotes working again
+While Logitech's status updates primarily describe disruptions to cloud-connected features, customers report that the outage is also preventing them from using their physical remotes for basic tasks, such as turning on their televisions or switching between activities.
+The issue appears to stem from Harmony Hubs attempting to communicate with Logitech's unavailable cloud servers, causing remote commands to hang or be significantly delayed.
+Some customers have found that preventing the Harmony Hub from connecting to Logitech's servers, then rebooting the device, restores local remote functionality.
+One workaround is to temporarily disable all Wi-Fi networks the Harmony Hub can connect to, unplug the Hub, wait 30 seconds, and plug it back in.
+Once the Hub finishes booting without a network connection, customers can test whether their remotes work again before re-enabling their Wi-Fi networks.
+Customers with compatible remotes, such as the Harmony Elite, can also try disabling cloud access directly through the remote's settings.
+However, customers report mixed results with these workarounds, and disabling cloud connectivity will prevent integrations with services such as Amazon Alexa from working.
+The outage is also prompting customers to migrate to open-source alternatives, such as Harmony-NG and Melodious, which let them continue using Harmony hardware without relying on Logitech's cloud platform.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

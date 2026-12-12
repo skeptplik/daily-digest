@@ -1,0 +1,26 @@
+A major immigration database breach has drawn global attention after U.S. cybersecurity researcher Eaton Zveare revealed he accessed passport records from six countries: Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana, including passport details of world leaders, royals, celebrities and tech figures during system updates and maintenance in 2025.
+While the Nigerian government described the 2025 incident during immigration system updates as a cyberattack, Mr. Zveare's account resembles an ethical hack, which is used to test an organisation’s cyber defences by uncovering and patching security vulnerabilities.
+Consequently, the British government has launched an urgent investigation into potential breach of U.K. nationals’ data.
+How the breach happened and who were affected?
+Mr. Zveare detailed on his blog how vulnerabilities in border control and electronic migration systems across Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana allowed him to access personal records. This includes passport biodata and photo pages of high profile individuals which he shared online with some details blurred and sensitive information redacted.
+He said he spent more than a year trying to notify authorities, often struggling through official channels before reaching other contact. He also stated that all vulnerabilities have been fixed and there is no active threat.
+The individuals affected in the breach included:
+- Prime Minister Narendra Modi
+- President of France Emmanuel Macron
+- President of Germany Frank-Walter Steinmeier
+- Former U.K. Prime Minister Tony Blair
+- Former U.K. Prime Minister Boris Johnson
+- Queen Mary of Denmark
+- Prince Harry
+- Meghan Markle
+- OpenAI CEO Sam Altman
+- Microsoft Founder Bill Gates
+- Actor Angelina Jolie
+Why passport and biometric data risks matter
+Passports contain personal information such as the full names, date and place of birth and photo of the document holder. Most modern passports also have this information encoded on a chip, which allows travellers to use border control facial recognition gates.
+“Biometric passports contain sensitive personal data which can expose affected people to identity theft or financial fraud. A breach in one part of an interoperable database can endanger people from all over the world,” said Sana Farrukh, advocacy officer at London-based nonprofit Privacy International, to AP.
+Stolen personal info, including details gleaned from passport data, could also be used to create a fake identity, which scammers could then use to take out loans or credit cards.
+Another way criminals could exploit stolen personal information is using it in phishing messages designed to trick people into visiting a website that could infect their device with malware, or steal their bank details, cyber authorities and experts warn.
+Broader wave of cybersecurity breaches
+On the same day as Mr. Zveare’s report, Singapore’s airport operator reported the theft of personal data including passport information, of 1.7 million passengers and that same week, Swiss food company Nestle and British financial firm Hrgereaves Lansdown reported compromised staff and customer data. In another incident on Friday, budget airline Ryanair said that a breach at third party payment provider APEXX, whose clients also include Virgin Atlantic, Jet2, TUI and ASOS, affected about 5,00,000 customers' names, contacts and booking reference numbers, though no payment details were exposed.
+(With inputs from Agencies)

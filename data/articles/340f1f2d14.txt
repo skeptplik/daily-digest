@@ -1,0 +1,5 @@
+Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members
+Privacy watchdog says it received a data breach report from firm on November 18, with names, email addresses and membership numbers taken
+Hong Kong household goods and furniture retailer Pricerite has been hacked, potentially exposing the data of more than 1.3 million members amid a recent wave of cybersecurity breaches across the city.
+The privacy watchdog said on Saturday that it had received a data breach report from Pricerite on November 18. The firm said account data for its members had been illegally accessed on November 9.
+Preliminary information showed the incident could have affected the personal data of about 1.34 million members, with names, email addresses and membership numbers taken. Another 18 members may have had their phone numbers and addresses compromised.
