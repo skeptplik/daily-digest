@@ -94,10 +94,10 @@ for t in d["topics"]:
         continue
     main_n = sum(1 for x in items if not x.get("minor"))
     minor_n = len(items) - main_n
-    if main_n > 5:  # в check_part.py это ошибка (субагент исправит), здесь только предупреждение
-        warns.append(f"тема {tid}: {main_n} основных новостей (в промпте не больше 5)")
-    if minor_n > 4:  # предупреждение, не ошибка: лишние мелкие не повод срывать публикацию
-        warns.append(f"тема {tid}: {minor_n} мелких плиток (в промпте не больше 4)")
+    if main_n > 3:  # в check_part.py это ошибка (субагент исправит), здесь только предупреждение
+        warns.append(f"тема {tid}: {main_n} основных новостей (в промпте не больше 3)")
+    if minor_n > 0:  # предупреждение, не ошибка: лишнее не повод срывать публикацию
+        warns.append(f"тема {tid}: {minor_n} мелких плиток (мелких больше нет)")
     for n, it in enumerate(items, 1):
         where = f"{tid}#{n}"
         total += 1

@@ -10,7 +10,14 @@ from zoneinfo import ZoneInfo
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-today = datetime.now(ZoneInfo("Europe/Warsaw")).strftime("%Y-%m-%d")
+_now = datetime.now(ZoneInfo("Europe/Warsaw"))
+today = _now.strftime("%Y-%m-%d")
+# cron GitHub опаздывает на часы: запуск ночью (до 06:30 по Варшаве) видел бы «дайджеста за сегодня нет» и слал ложную тревогу
+if _now.hour < 6 or (_now.hour == 6 and _now.minute < 30):
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        print("Слишком рано (ночь по Варшаве), проверка пропущена:", _now.strftime("%H:%M"))
+        sys.exit(0)
+
 
 problems = []
 site_unknown = None  # сайт не удалось проверить (сеть/таймаут)

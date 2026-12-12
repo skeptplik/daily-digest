@@ -62,15 +62,15 @@ for n, i in enumerate(items):
         err.append(f"{name}: body должен быть списком непустых строк")
         body = []
     if body:
-        lo, hi = (2, 5) if i.get("minor") else (5, 12)
+        lo, hi = (2, 5) if i.get("minor") else (4, 10)
         if not lo <= len(body) <= hi:
             warn.append(f"{name}: абзацев {len(body)} (ожидалось {lo}-{hi})")
-if main > 5:
-    err.append(f"основных {main} > 5")
-if minor > 4:  # решение владельца: не больше 4 мелких на тему (routine_prompt.md, assemble.py, validate.py)
-    err.append(f"мелких {minor} > 4: оставь 4 самых интересных, остальные убери")
-if minor < 4:
-    warn.append(f"мелких {minor} < 4: добери подходящие из файла темы или объясни в skipped")
+if main > 3:  # решение владельца 12 декабря: в теме не больше 3 главных новостей, мелких нет
+    err.append(f"основных {main} > 3: оставь 3 самых важных для темы")
+if minor:
+    err.append(f"мелких {minor}: мелких больше нет, убери их (или сделай основными, если вошли в тройку лучших)")
+if main < 3:
+    warn.append(f"основных {main} < 3: если в файле темы есть подходящие заголовки, добери до 3, иначе объясни в skipped")
 for c in d.get("curious_candidates") or []:
     cn = f"curious «{str(c.get('title', ''))[:40]}»"
     if not c.get("title") or not c.get("sources"):

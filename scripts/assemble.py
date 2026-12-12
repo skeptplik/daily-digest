@@ -19,8 +19,9 @@ from pathlib import Path
 
 TOPICS = ["ai", "health", "science", "space", "politics", "tech", "dev", "games", "fashion", "security"]
 SERVICE = {"independent", "note", "skipped", "demo"}
-MIN_MINOR = 4  # правило routine_prompt.md: 4 мелких, если материала хватает (только пометка, добора субагентом нет)
-MAX_MINOR = 4  # и не больше 4 (решение владельца 11 ноября); лишние мелкие сборка отбрасывает с конца
+MIN_MINOR = 0  # с 12 декабря мелких нет вовсе (решение владельца: по 3 главных новости на тему)
+MAX_MINOR = 0  # мелкие, если субагент всё же вернул, сборка отбрасывает
+MAX_MAIN = 3   # главных новостей в теме не больше 3
 
 
 def load(parts: Path, tid: str):
@@ -129,6 +130,12 @@ def main() -> int:
             print(f"внимание: в теме {tid} мелких {after}, оставлены первые {MAX_MINOR}, убрано {len(extra)}: "
                   + "; ".join(str(x.get('title', ''))[:50] for x in extra))
         items.sort(key=lambda i: bool(i.get("minor")))  # основные первыми; порядок внутри сохраняется
+        if len(items) > MAX_MAIN:  # решение владельца 12 декабря: в теме ровно до 3 главных новостей
+            extra_main = items[MAX_MAIN:]
+            items = items[:MAX_MAIN]
+            trimmed[tid] = trimmed.get(tid, 0) + len(extra_main)
+            print(f"внимание: в теме {tid} больше {MAX_MAIN} новостей, оставлены первые {MAX_MAIN}, убрано {len(extra_main)}: "
+                  + "; ".join(str(x.get('title', ''))[:50] for x in extra_main))
         if not items:  # тема без материала (файл с пустым items): в итог не идёт
             print(f"внимание: тема {tid} пуста, пропущена ({str(data[tid].get('skipped') or 'без объяснения')[:120]})")
             continue
