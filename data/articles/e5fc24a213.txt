@@ -9,3 +9,18 @@ Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
 - 
 PEnns said:There should be a countdown timer for the Kepler Syndrome......The Kessler Syndrome is one of those fake problems that entered pop mythology primarily to make a point, like long-debunked "nuclear winter". NEO clears debris too fast, and orbital space above that is just too large. Reply
+- 
+Tanakoi said:The Kessler Syndrome is one of those fake problems that entered pop mythology primarily to make a point, like long-debunked "nuclear winter". NEO clears debris too fast, and orbital space above that is just too large.You cant prove anythig you said. Reply
+- 
+Tanakoi said:The Kessler Syndrome is one of those fake problems that entered pop mythology primarily to make a point, like long-debunked "nuclear winter". NEO clears debris too fast, and orbital space above that is just too large.This is what opened my eyes: Sabine Hossenfelder: We are Much Closer to Kessler Syndrome Than We Thought (YouTube).
+There are many facts in this video that you would have to successfully prove wrong to be able to claim that the Kessler Syndrome would be a "fake problem". Reply
+- 
+call101010 said:You cant prove anythig you said.Anyone capable of performing math can reach the same conclusions -- I'll exclude celebrities like Hossenfelder who prefer Youtube royalties to research. The clearing time for satellite debris (as opposed to entire satellites) in NEO orbits from 200-500km ranges from a few years down to a few hours. Most importantly clearing time is based on the mass/surface area ratio, so the smallest pieces (which are much more prevalent and also much harder to track) clear much faster.
+Clearing times for orbits in the 1000+km range are much longer and can run into the centuries or effectively forever, but the volume of orbital space in this range is so astronomically huge we'd take many centuries to lob up enough mass to make it a concern.
+The one single case where a Kessler-type event would be concerning is the thin geostationary band; limited in volume not only by height but orbital inclination and eccentricity of zero. However, technology is rapidly invalidating the value of satellites here; in a couple decades they'll likely be as used as ham radio Morse code is today.
+Finally, I'll point out the elephant in the room: it's not 1975 any longer, where satellites are essentially cars travelling on a superhighway with windshields blacked over with paint. Our optical tracking capacity is improving faster than the rate of orbital debris, and modern satellites are more maneuverable than ever. Reply
+- 
+PEnns said:There should be a countdown timer for the Kepler Syndrome......When they can't even name the overhyped syndrome correctly.
+Tanakoi said:The clearing time for satellite debris (as opposed to entire satellites) in NEO orbits from 200-500km ranges from a few years down to a few hours.I call them VLEOs (very low Earth orbits).
+LEO technically extends to 2,000 km. Over Starlink's lifetime, we've seen SpaceX request lower orbits to increase performance (lower latency, better signal strength, etc). Initial groups are at 540-570 km. The latest set of groups are mostly around 530-559 km, with Group 7 at 525 km, and Group 10 planned for 480 km.
+It's possible that future satellites will be able to "breathe" molecules from the upper atmosphere, use them as propellant, and sustain orbits much closer to 200 km. But it's just a concept. Reply

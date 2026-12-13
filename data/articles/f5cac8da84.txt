@@ -6,3 +6,6 @@ Even if the revealed GPUs are B300s, it’s not proof of wrongdoing due to the r
 The posts that inadvertently provided the evidence in two community code repositories are no longer public, so screenshots are now the main record. B30Zs still appear in Baidu’s code, though, as a change submitted to PaddlePaddle’s main repository still reports its tests passing on that hardware. This incident now suffers from a bit of the “Streisand effect” as the changes have only increased scrutiny while tensions over AI continue to rise between the U.S. and China.
 Follow Tom’s Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+- 
+I could of swore Jensen said this didn't happen. His chips don't get smuggled. Until he did... after being busted by the NY times and awkwardly testistified to lawmakers. For those in the know who watch Steve at GN... he did a piece on it LONG before the NY Times dropped the Alice Haung bomb along with the smuggling charges.
+I can't see this biting him and Nvidia in the arse atm. Or wait sorry I meant I can. Reply
