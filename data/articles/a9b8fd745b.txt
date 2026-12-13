@@ -1,5 +1,0 @@
-Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat
-Bureaus and departments told to list encrypted assets as government also considers special research projects on quantum-resistant security
-The Hong Kong government has told its bureaus and departments to list their encrypted assets and started preparing to adopt post-quantum cryptography (PQC) amid global warnings on the ability of artificial intelligence to compromise cybersecurity.
-Secretary for Innovation, Technology and Industry Sun Dong said on Sunday that the government would also consider calling for special research projects on quantum-resistant security. A task force on emerging technologies would study advanced cryptographic algorithms.
-“Quantum computing … combined with the strong computing power of AI, could solve some mathematical problems that could not be solved in the past immediately. It is like finding the correct key to a safe,” Sun told a radio programme.

@@ -16,3 +16,18 @@ Kunal Khullar is a contributing writer at Tom’s Hardware. He is a long time te
 Said company can only build 3,000,000 devices in the next year. Reply
 - 
 80251 said:Unreal, I don't think anything like this has ever happened in the IT industry (i.e. selling your entire HDD manufacturing capacity in advance).Its all lies. They have not sold it they are projected to sell it but they say it is sold just to increase prices just like the ram cartel has been doing to raise their prices to astronomical levels. All of this is lies to create a market of rich CEOs and investors. They keep saying Data centers that are already built and have been running are running under 50% and the companies building the data centers are going into massive debt because they can't get them online due to power restrictions. So what is it, are these data centers being fully saturated but lying about it or are the companies selling the hardware lying about future production being sold out to boost their stock. To me it is a flaw in the stock market that allows these companies to lie and make billions off projections and create a open inside trading market built on lies. Reply
+- 
+The reason the ceiling has not been hit is because computers have become essential to our lives. Are you really expecting the SMEs whose whole business depends on a computer to trade to go no prices are to high we will just shut down.
+What about the consumer whos drive fails leaving the rest of their pc unusable, will they give up on the device? Some may most wont.
+Computers used to once be a luxury people could take or leave but they are far more than that now. Personally ive not purchased a single drive at these insane prices but thankfully I had a healthy supply of storage in my devices and my nas before they went crazy. If I had a major failure and had to replace one I would but id check the used market and deals etc. Reply
+- 
+Dntknwitall said:Its all lies. They have not sold it they are projected to sell it but they say it is sold just to increase prices just like the ram cartel has been doing to raise their prices to astronomical levels. All of this is lies to create a market of rich CEOs and investors. They keep saying Data centers that are already built and have been running are running under 50% and the companies building the data centers are going into massive debt because they can't get them online due to power restrictions. So what is it, are these data centers being fully saturated but lying about it or are the companies selling the hardware lying about future production being sold out to boost their stock. To me it is a flaw in the stock market that allows these companies to lie and make billions off projections and create a open inside trading market built on lies.That's not a flaw in the stock market. That's how it's meant to be. Stock markets and the rest are just bs schemes to make money out of thin air. Reply
+- 
+Admin said:Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands.
+Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling : Read moreThe greed has hit new all time levels. I still have three limited usage WD 2TB 10 year old blacks that are in good shape.
+Jeff's Blacklist until sanity is restored, if ever.:
+Any vendor pimping Nvidia reference board based video cards.
+DDR4, 5 RAM
+SSD's. NVMe,, SATA
+Motherboards? Meh.
+Does leave a lot to build a new computer list Reply

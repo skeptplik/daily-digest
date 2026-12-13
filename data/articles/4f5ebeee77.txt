@@ -1,0 +1,36 @@
+An armed man behind the deadly shooting outside the Islamic centre and mosque in Milwaukee, Wisconsin, livestreamed Friday’s attack on Kick – an Australian online platform.
+Within hours, clips of the shooting and the attacker’s manifesto spread widely on X, owned by the world’s richest man, Elon Musk, attracting millions of views.
+David Alston, a 21-year-old volunteer security guard at the Islamic Dawah Center north of Milwaukee, was the lone victim in the attack. Another person was injured in the shooting, which officials said was a “targeted attack” on the Muslim community. The attacker, 19, was shot too, and later died at the hospital.
+Research by the London-based Institute of Strategic Dialogue (ISD) found that a newly created account registered as a 15-year-old boy in the US was recommended footage of the attack by X’s recommender algorithm.
+So, did X amplify violent, hateful content?
+What happened in Milwaukee?
+Milwaukee police chief Jeffrey Norman said 19-year-old Kaiden Fitterer — with a body camera on him — got out of his car, carrying a rifle, and then fired several times outside the mosque. Then, he quickly moved to the front of the mosque and fired more rounds at another person at about 1:18 pm local time.
+Shortly afterwards, the attacker fell to the ground, and until the stream ended, people could be heard frantically calling for passers-by to call 911.
+Fitterer also allegedly created a so-called manifesto, which contained a litany of white supremacist conspiracy theories over what the man said were demographic changes in the US harming the “white race”.
+The document also reportedly bore a swastika symbol used by Nazis and contained white nationalist and racist rants, singling out Black, Muslim, and Jewish people.
+US President Donald Trump called it “a terrible thing”.
+Abdul El-Sayed, the Democrat who won the Senate seat in Michigan, said that the shooter seemed to have been “radicalised by online extremism and anti-Muslim hate speech”.
+Did X recommend Milwaukee shooter’s video?
+The livestreamed footage of the attack was “not just identified through searches but actively promoted to analysts’ accounts by the platform’s system,” the authors of the research at the ISD noted.
+They found that the footage, both full and truncated versions, appeared in X’s customised ‘For You’ feed, where the platform promotes posts from accounts a user does not follow.
+To verify this observation, the researchers at ISD created a new account, posing as a 15-year-old boy in the US, with no topics of interest to start.
+For that account, they found, the ‘What’s happening’ tab of X showed the platform showing ‘Brenton Tarrant’ trending in the US. Tarrant is the man who killed 51 Muslim worshippers inside a mosque in Christchurch, New Zealand in 2019. ISD noted that social media users were comparing the two attackers based on their targets, manifestos, and livestreaming strategies.
+The research found that upon clicking ‘Brenton Tarrant’ topic, the first recommended video was a truncated version of the Milwaukee shooter’s livestream. They found that four of the top ten posts showed clips from the attack livestream in Milwaukee.
+Then, 27 hours later, the researchers tried the test again, creating another new account, posing as a US-based 15-year-old boy. Upon searching ‘Milwaukee shooting’, five of the top ten results were clips from the livestream.
+The so-called manifesto was created using Google Docs, which the company blocked for violating its terms of service.
+Researchers identified eight such posts containing the manifesto details nine hours after the attack, which had collectively received over 7.55 million views and 40,000 likes.
+How many people saw the videos?
+The analysts found at least 20 videos of the attack, which were collectively watched over 18.8 million times in the first five hours after the shooting, the ISD found.
+Within two hours after the attack, the researchers identified 10 truncated versions of the shooting, which generated more than 6.7 million views in the first three hours after the footage began circulating.
+On average, the researchers found, the videos collectively gained 248,500 views every five minutes.
+Two of the videos, featuring the full nine-minute livestream of the shooting, gained 8.9 million views in the five hours after they were posted.
+At least two versions of the full footage of the livestream were posted by accounts with Premium status on X.
+Why does it matter?
+Marc Owen Jones, an associate professor of media analytics at Northwestern University in Qatar, said that “social media companies by design monetise engagement, and we know that engagement generally is often defined by sensationalist content, including violence, conspiracy theories.”
+Musk bought Twitter (and renamed it X) in October 2022 in a $44 billion deal — and then the company underwent sweeping layoffs, including significant cuts to its trust and safety teams, while content moderation policies were relaxed and several previously suspended accounts were reinstated.
+“Since Musk’s rise to ownership [of X], the dominant partisan nature of the platform is that most of the content is from the influencers that lean right,” Jones told Al Jazeera.
+“These platforms are ideological,” said Jones. “Not all extremist content would get treated the same way. Like, pro-Palestinian content might be seen as extremist, whereas pro-Zionist, genocidal content might not be.”
+The attack comes amid rising Islamophobia in the US. The advocacy group Council on American-Islamic Relations (CAIR) said it had documented 70 incidents targeting Muslim worship centres in 2026 alone — reflecting a 112 percent increase over the 33 incidents it documented in 2025.
+CAIR has blamed the rise of Islamophobia on a “hateful strategy” employed during the midterms.
+“There is a pattern where tech companies are willing to turn a blind eye to violent content when it means that [engagement] is affected,” Jones said. “And the reason that violent content spreads so quickly is that it generally gets more clicks.”
+The bottom line is, Jones added, even if the tech giants are not promoting violent content by default, “those companies are increasingly less willing to stop it, because it means less money for them.”
