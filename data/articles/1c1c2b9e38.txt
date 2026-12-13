@@ -11,3 +11,7 @@ This only affects one of my machines, but I definitely read that it affects many
 - 
 It would have been nice if they had publicized this more than a week ago before I wasted a day checking my 3 systems, posting about it in the Windows 11 forum, and getting valuable advice from here on how to reconfigure HWiNFO on my 3 systems to deal with it.
 Microsoft seems to be quick on creating errors and problems, and increasingly leisurely on acknowledging and fixing problems. Reply
+- 
+I'm not sure if Windows 11 is different than Windows 10 in this regard, but Windows 10's Task Manager already did not report the correct clock speed if you did any base clock overclocking (at least with my old Phenom II CPUs).Reply
+- 
+I didn't know it ever showed accurate clock speeds in the first place. Perhaps I've just never looked on any of my non-hybrid systems, but on those it always looks like some random made up number.Reply
