@@ -23,7 +23,7 @@ That's why the Army Corps of Engineers, which is responsible for maintaining the
 "What we want to know is — where water resources might be, and how that water resource is going to run off into reservoirs and streams," Reis says.
 Using less water, less electricity
 By continuously measuring soil moisture, cosmic ray neutron sensors can also help farmers grow food in the driest parts of the world.
-About a decade ago, the IAEA started installing stationary versions of the sensors on farms, in countries prone to drought. Places like Ethiopia, Honduras and Sudan — where the sensors can help farmers use the lowest amount of water necessary to irrigate certain crops.
+About a decade ago, the IAEA/FAO joint project started installing stationary versions of the sensors on farms, in countries prone to drought. Places like Ethiopia, Honduras and Sudan — where the sensors can help farmers use the lowest amount of water necessary to irrigate certain crops.
 Traditional measurements like rainfall don't account for humidity, runoff, and evaporation, so the sensors can help prevent farmers from overwatering their crops.
 "In test cases in Ethiopia, we could save between 25 and 30% of water in furrow irrigation systems," says Dercon, who runs a soil and water management laboratory at the IAEA's joint venture with the FAO.
 In contrast to the "rover" style sensor being tested by Colorado State — Dercon's office installs stationary sensors on farms. They're cheaper and can monitor moisture levels in a 200-meter radius.

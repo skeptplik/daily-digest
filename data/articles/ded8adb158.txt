@@ -1,0 +1,8 @@
+The authors have retracted this article. After publication, the authors identified repetitive values and irregularities in the source data for Fig. 1c,f and Extended Data Figs. 1a, 3c, 4f, 7b, 9f, and 10l, as well as image duplication in Extended Data Fig. 6a. The authors have re-examined the data and found that there were data-entry and data-compilation errors during the preparation of these figures. Given the number of these errors, the authors have decided to retract this article.
+The authors have informed the Journal that replicate experiments have produced results consistent with those originally reported. The authors stand by the reproducibility of the findings and will make the validated data available to the research community.
+All authors agree with this retraction.
+About this article
+Cite this article
+Wang, G., Chen, X., Yu, C. et al. Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice. Nature (2026). https://doi.org/10.1038/s41586-026-11517-0
+- Version of record:
+- DOI: https://doi.org/10.1038/s41586-026-11517-0
