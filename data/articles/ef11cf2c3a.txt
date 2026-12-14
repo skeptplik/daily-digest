@@ -1,0 +1,17 @@
+AiSOC: Open-source AI security operations center
+AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later.
+AiSOC takes in data from the security products an organization already runs and checks it against detection rules. It groups related alerts into incidents and hands each incident to an AI agent, which gathers context and proposes a response. By default, a person has to approve that response before it touches any other system. A few managed security service providers (MSSPs) now run AiSOC on live customer data.
+The AI investigates, a person decides
+AiSOC writes every prompt, tool call and verdict to an investigation ledger, and an analyst or auditor can replay it step by step. Teams that answer to auditors can use that record to show how the AI reached each verdict. AiSOC comes with a small language model that runs on an ordinary CPU. That means it works without API keys or a cloud account.
+“Our evaluations of local language models also suggest that autonomous alert closure isn’t something we can reliably justify today. I see the immediate value in correlating alerts, automating investigative work and gathering context, while keeping the final decision with the analyst,” Beenu Arora, CEO at Cyble, and creator of the project, told Help Net Security.
+The numbers so far
+“By design, AiSOC doesn’t collect deployment telemetry, so our understanding of production performance depends on what operators voluntarily share,” Arora said. “We don’t yet have sufficient data to quantify the reduction in analyst workload compared with their previous tools.”
+The one figure he gave comes from a synthetic test. AiSOC grouped 1,000 detection alerts into 755 incidents, a 24.5% reduction, and it never merged alerts from unrelated rules. In practice, an analyst would face about three items for every four alerts.
+The detection rules come with a similar caveat. AiSOC’s library holds 7,409 rules, and 3,027 of them are cleared to run. A rule only gets cleared after it fires on a sample event built to look like real vendor data. “A rule firing against a test event doesn’t necessarily mean it can reliably detect an attack,” Arora said. The project plans to check its detections against simulated attacks and publish the coverage results. “I’m less interested in increasing the number of supported rules for the sake of reporting a larger number. I’d rather ship fewer rules with demonstrable detection quality.”
+Who pays for it
+Cyble funds development. Arora said the company has kept the code separate from its own products: “There are no gated capabilities or mandatory integrations, and even Cyble’s enrichment provider is optional and disabled by default.”
+“My ambition is for AiSOC to become a genuinely community-led project,” he said. Before handing it to a vendor-neutral foundation, he wants maintainers from more organizations. “AiSOC is fully self-hostable, and its open-source licensing, automated testing and CI infrastructure allow development to continue independently of Cyble. However, replacing funded engineering capacity is a separate challenge, which is why building a sustainable contributor community remains important.”
+AiSOC is available for free on GitHub.
+Must read:
+- 20 open-source cybersecurity tools to keep your team ready for anything
+- GitHub Agentic Autofix and the question of who owns a bad AI patch

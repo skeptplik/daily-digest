@@ -9,3 +9,7 @@ Importantly, drills like these illustrate the need for "AI-driven, highly precis
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Mark Tyson is a news editor at Tom's Hardware. He enjoys covering the full breadth of PC tech; from business and semiconductor design to products approaching the edge of reason.
+- 
+Wow that is a connection-heavy and cost-heavy implementation. Sounds impressive of paper, but how would that deal with a combined communication frequencies jamming, and a few UGVs passing closer that would launch drones off them? As simple at that, would be a cheaper attack scenario than this defense method.
+I am not even talking about just sending UGVs with a microwave weapon.
+However, if such conflict happens, the whole world is in a dangerous place as about 90% of drones components are being mass produced in china, with just very few productions in the US, Taiwan, Japan and in Ukraine. Reply

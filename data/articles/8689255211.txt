@@ -1,0 +1,15 @@
+Product showcase: Trustd Mobile monitors network risks and device security
+Trustd Mobile Security is an iOS security app that combines device security checks, Wi-Fi threat detection, and malicious website blocking. It is available for personal and business use.
+Getting started
+When I opened the app, Trustd asked whether I was connecting to an organization. Business users can connect through an organization link or sign in with Microsoft. I selected the personal use option, which allowed me to continue without creating an account.
+The dashboard displays the protection status for Wi-Fi, device security, and web protection. Each section is accessible through the navigation bar.
+Device protection
+Trustd checks whether the device is running an up-to-date version of iOS, whether there are signs of compromise, whether a passcode is set, and whether Apple still supports the device. All four checks passed on my iPhone.
+The app provides operating system update alerts and explains the importance of installing security updates.
+Wi-Fi protection
+The Wi-Fi tab displays the connected network and its security status. The feature is designed to detect rogue and compromised wireless networks. During testing, the app reported that the network was secured and that no suspicious network inspection had been detected.
+Web protection
+Trustd uses a web content blocker to prevent access to websites associated with phishing and malware. After enabling the content blocker, the Web tab confirmed that it was active.
+Trustd Plus extends web protection through its Safe Browsing feature, which uses a local VPN. After activating the subscription, I still needed to configure the VPN. The dashboard indicated this through a warning on the Web Protection card. Once setup was complete, the Web tab showed both the local VPN and content blocker as active.
+Final thoughts
+The dashboard makes it easy to identify which protections are active and which require configuration. Personal users can access the core security features without creating an account, and the interface requires little technical knowledge to navigate.

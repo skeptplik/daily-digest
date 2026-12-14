@@ -1,0 +1,9 @@
+Microsoft announced on Monday (December 14, 2026) that it restored services after an Azure outage that led to over 250 IndiGo flights being cancelled, leaving Indian passengers stranded overnight in airports across the country.
+Microsoft explained that the failure took place between December 13 at approximately 17:20 UTC and December 14 at 04:30 UTC.
+According to the company, there were failures affecting a subset of Azure Storage infrastructure across multiple Azure regions. Affected customers experienced failed storage operations, increased latency, and intermittent availability, per the company.
+Other Azure services, virtual machines, and database services depending on the storage infrastructure were also disrupted.
+Microsoft said it identified failures involving the Host Agent (RDAgent). This is a software component that manages the underlying servers for Azure Storage.
+The software giant’s initial analysis showed no evidence of a cybersecurity incident, with the company stressing that customer data was safe.
+The latest Microsoft Azure outage comes almost a month after the November 13 Microsoft outage that impacted worldwide users of Outlook and Microsoft 365 services.
+Microsoft said it was continuing to investigate the precise change and underlying mechanism responsible for the outage.
+“We’ve restored services following an Azure Storage outage that affected some customers. We recognize the impact this disruption has had on customers and businesses that depend on our services, which is why our teams have worked to restore service as quickly as possible. Our engineering teams remain focused on resolving any residual impact and are continuing to monitor the environment closely,” said Microsoft in a statement.

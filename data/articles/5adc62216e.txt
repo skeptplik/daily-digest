@@ -1,0 +1,10 @@
+Fenris Creations has reported a data breach affecting EVE Online and EVE Vanguard players, exposing email addresses, usernames, and character names.
+As detailed in a blog post, a third party accessed Fenris' login service on December 5 and collected players' account information.
+Passwords and payment information were not compromised, and Fenris has stated there is no evidence that characters, assets or ISK have been accessed. In some cases, full names and dates of birth were exposed, primarily affecting accounts created before June 2019.
+"Whoever has this data can, in many cases, see which characters belong to the same account and, in some cases, who the real person behind them is," the developer said. "If you keep your characters separate from each other or from your real-world identity, assume those links are now known."
+Fenris became aware of the breach on December 9 and has since "closed the vulnerability and replaced the credentials across its systems" and has "added further protections to the affected services and blocked the accounts and network addresses involved."
+In response, the developer has notified the Icelandic Data Protection Authority and has started "a full review of [its] systems to identify and fix any potential vulnerabilities."
+Affected users have been advised to turn on two-factor authentication and to change their passwords if they've used the same password for EVE on other platforms.
+In October, Discord, Capcom, and Warhorse Studios also experienced data breaches. Up to one million email addresses were exposed on Discord, over 11.7 million Capcom ID accounts were compromised, and Warhorse's company systems and data were affected.
+Earlier this month, Fenris announced plans to reduce its workforce in Reykjavik, with similar reductions proposed for its London studio.
+"These decisions affect people we care about, and we don't take that lightly," the developer said. "We're grateful for everything our colleagues have built, committed to supporting those affected, and confident that the team staying can deliver what's ahead."
