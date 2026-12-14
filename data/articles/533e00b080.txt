@@ -1,0 +1,17 @@
+Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency
+The UK’s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident.
+Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country’s national fusion energy research laboratory and leads the development of fusion as a sustainable energy source.
+“We can confirm that following a cyber security incident, we have closed some of our Microsoft services as a precautionary measure. All our operational sites and activity remain safe and secure,” a UKAEA spokesperson said on 10 December.
+“We are working closely with the National Cyber Security Centre and external experts in response,” the spokesperson added.
+UKAEA, which runs sites at Culham, West Burton, South Yorkshire and Cumbria, has not said which Microsoft services were closed.
+“The incident is contained. Recovery work is underway as part of a carefully managed, phased return to normal operations,” the agency stated in a follow-up update on 12 December.
+“Operational needs will vary across UKAEA, so staff are directed to stay in regular contact with line managers about their working arrangements,” the update reads.
+A day before UKAEA confirmed the incident, the National Cyber Security Centre (NCSC) urged UK organizations “to take immediate action” over CVE-2026-142748, an actively exploited vulnerability in Microsoft’s .NET Framework. The flaw affects ASP.NET, the part of the framework that runs web applications on Microsoft’s IIS web server, and successful exploitation may allow an unauthenticated attacker to run code remotely.
+UKAEA’s statements make no mention of this particular vulnerability, and the agency has not indicated whether the two are connected.
+A warning from the NCSC
+The UKAEA incident comes five weeks after the NCSC published its annual State of the Cyber Nation report, which judged it highly likely that AI-powered malware will be used in a ransomware attack on the UK’s critical national infrastructure by 2028.
+In prepared remarks for the speech launching the report, NCSC chief executive Dr Richard Horne warned that AI would make long-ignored weaknesses easier to find and abuse.
+“In the coming months, we face a real prospect of an unprecedented rise in the number of cyber incidents,” Horne said. “But we must be clear that is not because AI has invented new ways to attack us. But because vulnerabilities that have been tolerated for far too long can now be discovered and exploited at a scale that was once unimaginable.”
+He laid the blame on years of weak security and underinvestment, and called this “a moment of choice” for organizations deciding whether to put money into resilience.
+“For decades, we have collectively got away with doing tech on the cheap,” Horne noted.
+UKAEA is still assessing the impact of the incident and will publish more updates, but so far it has not disclosed who was behind it, how it began, whether any data was accessed or taken, or whether ransomware was involved.

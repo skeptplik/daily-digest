@@ -1,0 +1,7 @@
+AI-powered 3D game engine Immens has secured an undisclosed investment from game and tech partners as it debuted its first trailer.
+Announced in May, Immens' core engine, renderer, and toolset have now been built.
+This includes "virtualised geometry, real-time global illumination, world generation, the editor, and dozens of tools like material and particle editors."
+Early access for the Immens engine is planned for 2027.
+GamesIndustry.biz spoke to Immens founders Arjan Brussee, Sjoerd De Jong, and Michal Valient about the engine earlier this year. The trio have worked for Unreal maker Epic Games, Guerrilla Games, Boss Key, and Apple.
+"We're at the point where the industry is facing a number of different challenges, and just continuing to do things as we've done before is not really it," said De Jong.
+"Now we need innovation, not standardisation. That's what we're pushing for. There must be a different way."

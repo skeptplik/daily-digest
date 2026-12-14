@@ -1,17 +1,14 @@
-Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker site Downdetector.
-More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, according to Downdetector.
-Nearly 12,000 users reported problems while using WhatsApp, with Meta’s status page showing “high disruptions” to several functions of its business platform.
-Australian users across social media company Meta’s suite of services began reporting problems soon before 3pm AEDT (4am GMT), as the country grappled with a recent wave of cyber-attacks.
-The incident extends well beyond Australia, with more than 40,000 users in the US reporting problems and thousands more in the UK. The BBC has also reported problems in India.
-On Instagram and Facebook, users reported problems posting content and accessing their timelines, where a default message read, “something went wrong”.
-Facebook Messenger and WhatsApp users flagged problems with messaging and voice calls.
-The extent and circumstances surrounding the disruptions are not yet clear and the US-based social media company is working to patch the problem.
-There is no suggestion the incident relates to a recent wave of AI-enabled cyber-attacks.
-Meta said it was aware “some people are having trouble accessing Meta platforms”.
-“We’re working to get things back to normal as quickly as possible and we apologise for any inconvenience,” a spokesperson said.
-Meta’s official page for tracking the status of its business products showed “high disruptions” to services such as marketing messages before all issues were later listed as “resolved”.
+Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed.
+More than 40,000 users reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector.
+Australian users across Meta’s suite of services began reporting problems soon before 3pm AEDT (4am GMT).
+The incident extended well beyond Australia, with more than 40,000 users in the US reporting problems and users in the UK and Spain also affected. The BBC also reported problems in India and Germany.
+On Instagram and Facebook, users reported problems posting content and accessing their timelines, where a default message read: “Something went wrong.” Facebook Messenger and WhatsApp users flagged problems with messaging and voice calls.
+Meta had said it was aware “some people are having trouble accessing Meta platforms” and apologised for the inconvenience.
+It later said: “We resolved the issue as quickly as possible, and we apologise for any inconvenience.”
+The extent and circumstances surrounding the disruptions were not clear. There was no suggestion the incident related to a recent wave of AI-enabled cyber-attacks.
+Downdetector showed a spike in reports of problems across all the platforms at about 6am GMT, before they eased off.
+Nearly 12,000 users reported problems while using WhatsApp, with Meta’s status page showing “high disruptions” to several functions of its business platform, including marketing messages, before all issues were later listed as “resolved”.
 The disruption comes as an outage on a global Microsoft service forced the Indian budget airline IndiGo to cancel more than 230 flights and delay about 870 on Monday.
-The outages follow a string of coordinated cyber-attacks that hit three of the UK’s biggest retailers – B&Q, Wickes and Travis Perkins – last week.
-This was followed by a spate of data breaches affecting companies including Wizz Air, Jet2, Premier Inn and Gumtree over the weekend.
+The outages followed a string of coordinated cyber-attacks that hit three of the UK’s biggest retailers – B&Q, Wickes and Travis Perkins – last week. This was followed by a spate of data breaches affecting companies including Wizz Air, Jet2, Premier Inn and Gumtree over the weekend.
 Ryanair, Europe’s largest low-cost airline, was also affected after private data affecting 500,000 customers was compromised on a third-party platform.
 At least 20 Australian companies and two government departments have been targeted in recent weeks, including the supermarket chain Woolworths, National Australia Bank and the hardware retailer Bunnings.

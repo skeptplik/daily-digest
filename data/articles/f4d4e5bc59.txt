@@ -1,0 +1,23 @@
+Deloitte breach exposes employees’ bank account numbers, compensation details
+Deloitte has notified an undisclosed number of US personnel that attackers accessed internal payroll data that may include their Social Security and bank account numbers.
+What happened?
+In a sample data breach notification letter dated December 11 and filed with the California Attorney General’s office, the firm says an unauthorized third party got into “certain internal data relating to personnel payroll records”.
+“On September 21, 2026, we identified an incident occurring that day in which an unauthorized third party gained access to certain internal data relating to personnel payroll records,” the company said.
+“Upon discovery, we took immediate steps to block the unauthorized access and launched an investigation of the incident with the support of leading outside cybersecurity experts,” it added.
+Deloitte has also reported the incident to law enforcement.
+A review of the affected files followed and on November 12 – more than seven weeks after the initial detection – it determined that employees’ personal information had been accessed.
+According to the notice, the exposed data may include:
+- Names
+- Social Security numbers
+- Dates of birth
+- Bank account and routing numbers
+- Corporate credit card numbers (without expiration dates or security codes)
+- Compensation details
+In the letter, which was sent out to affected employees on Friday, Deloitte has not said how many people were affected. It’s also currently unknown how the attackers got in, or whether they have tried to extort the firm.
+What now?
+Deloitte says it believes “any risk of harm is unlikely because there is no evidence that the information was published or misused”.
+Nevertheless, affected employees have been directed to sign up for 24 months of free Experian IdentityWorks membership, which includes credit monitoring and identity theft insurance.
+The company also recommends that recipients check their credit reports and accounts for unfamiliar activity, think about placing fraud alerts or security freezes, and report any identity theft to law enforcement, their state attorney general, or the FTC.
+Deloitte is one of the “Big Four” professional services firms and provides audit, tax, consulting and risk advisory services to many of the world’s largest companies and to government agencies.
+This isn’t Deloitte’s first breach notice. In 2017, attackers compromised its global email system and accessed some clients’ confidential emails.
+Help Net Security has reached out to Deloitte for additional information about the compromise, and we’ll update this article when we hear back from them.

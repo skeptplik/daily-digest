@@ -1,5 +1,0 @@
-Hong Kong turns to AI to speed up genetic testing for high-risk prospective parents
-CUHK and the Family Planning Association say AI can cut report turnaround to four to six weeks, with the goal of offering free counselling to 1,250 couples
-Hong Kong is turning to AI to screen the genes of people who hope to have children but face a high risk of passing on hidden genetic disorders, in a scheme targeting more than 1,200 couples.
-The Chinese University of Hong Kong (CUHK) and the Family Planning Association, which jointly run the programme, said on Monday that the technology could cut the time needed to produce a test report to around four to six weeks, down from 10 weeks in the previous phase.
-The programme is entering its second and final phase. AI will help examine the number, size and structure of chromosomes – a process known as karyotyping – to speed up diagnosis.

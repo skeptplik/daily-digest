@@ -1,0 +1,21 @@
+NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers
+Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed.
+Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers.
+From cryptominers to ransomware
+Acronis has counted at least eight distinct operations using the same public exploit, all apparently financially motivated or opportunistic.
+One deploys WinWatchdog, an EDR killer delivered through a Zoom-signed binary that side-loads a malicious DLL (i.e., tricks a legitimate program into loading attacker code). The EDR killer removes Defender and reads LSASS memory.
+Others harvest cloud credentials and machine keys, mine cryptocurrency, or enlist servers in DDoS attacks, mostly against Minecraft servers.
+Sophos has documented two NemesIIS-to-ransomware attack chains.
+In the first, attackers dropped a cryptominer loader, then used an injected notepad.exe to drop and run Weaxor, a revised Mallox ransomware variant, as SYSTEM. Weaxor also encrypted C:\bootmgr and disabled some backup agents. All in all, about 22 hours passed between exploitation and encryption.
+In the second, a SYSTEM scheduled task launched a signed MSBuild.exe with embedded C# code that decrypted and loaded the .sorry ransomware in memory. It stopped SQL Server and MySQL and encrypted database files and backups first.
+Sophos spotted Weaxor on 22 servers at 21 organizations, and the .sorry chain on 27 servers at 25 organizations. The company advises treating miner-only NemesIIS hits as possible ransomware precursors.
+Since spotting the first exploitation on December 8, Huntress has seen at least 3,395 servers at roughly 3,066 organizations impacted (as of December 12, 13:33 UTC). New compromises are down about 98% from the peak.
+The company also saw .sorry deployed on Windows Server 2012 R2 hosts.
+“Servers that were released from isolation before IIS was patched were compromised again within 5 to 15 minutes, sometimes several times in a row,” Huntress’s researchers warned, and pointed out that a server isn’t patched until it has been rebooted.
+“Some servers that were compromised after the update was installed were hit while the reboot was still pending and the vulnerable code was still loaded in memory. If your patch tool reports the update as installed, confirm the server has also restarted,” they advised
+The problem with Windows Server 2012 and 2012 R2 is that there are no updates for them, as they are both past the end of Extended Security Updates.
+“Rebuild them from a known-good backup, take them off the internet or put them behind a VPN, and make migrating to a supported version of Windows Server a priority,” Huntress urged.
+ARTEX and government targets
+Microsoft says ARTEX is used by both nation-state actors and cybercriminals, and that it has observed attackers using it to exploit NemesIIS. In one campaign, attackers went from initial targeting to highly privileged cloud access in under three hours. (Microsoft hasn’t named any threat actor.)
+Infrawatch says a Chinese-speaking actor “almost certainly used ARTEX or a fork” to plant web shells on 81 servers belonging to 65 US government entities, including federal agencies and courts. The researchers traced the intrusions through an open directory on the actor’s staging server.
+Hudson Rock also found two separate exposed NemesIIS workspaces. The first lists 91 hostnames, 90 of them ending in “.gov”. The second lists 527 hosts linked to 273 organizational domains in many countries and sectors. The company however stresses that these are operator records rather than confirmed breaches.

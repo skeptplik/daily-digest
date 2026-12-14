@@ -13,3 +13,5 @@ font_buf = WFONT_BITS_0;
 - While initializing Reply
 - 
 Having used Windows 3.0 back in the day (I switched to Linux in 1993, and using Windows for Workgroups 3.11 on DOS 5.0 by then), I can say Windows proper didn't include scalable fonts but Adobe Type Manager was VERY commonly installed and added support for Postscript Type 1 scalable fonts. (Not that it really mattera for using Word 1 for WebGPU.)Reply
+- 
+Gloriously pointless, love it. Curious how they handle input and saving files though, since a WGSL shader can't do any I/O on its own. There has to be a thin JavaScript layer passing keystrokes in and pulling the document buffer back out.Reply

@@ -1,0 +1,22 @@
+EVE Online players warned their secret identities are no longer safe after data breach
+Data stolen from EVE Online’s account systems can tie players’ in-game characters to their identities, Fenris Creations has warned.
+Fenris Creations, formerly known as CCP Games, is the Reykjavík-based developer of EVE Online, a massively multiplayer online role-playing game (MMORPG) set in a persistent science fiction universe that all players share.
+“We’re sorry this happened,” the company wrote in its security update. “In EVE, who is behind a character can matter as much as the character itself, so we want to be direct about what this means for you.”
+The attacker got into the data using an internal credential for EVE’s login service, lifted from one of Fenris’s websites on Saturday, December 5. The company spotted the activity on Wednesday, December 9, and closed the vulnerability and swapped out the credential the same day.
+Account records taken in bulk
+For most accounts, the stolen records amount to email addresses, account usernames and character names. Older accounts, mostly those registered before June 2019, lost the owner’s name and date of birth too.
+“Whoever has this data can, in many cases, see which characters belong to the same account and, in some cases, who the real person behind them is,” the company warned. “If you keep your characters separate from each other or from your real-world identity, assume those links are now known.”
+EVE Vanguard players may be caught up in the theft, since that game runs on EVE accounts.
+Passwords and payment details were left alone, and nobody gained access to characters, assets or ISK, the game’s currency. “We have found no evidence of any account being taken over,” Fenris noted.
+Player fears spill beyond the game
+EVE players often run secondary characters, known as alts, that they keep separate from their main one. Some use them to scout, trade or spy on rival groups, and their value depends on nobody knowing who controls them.
+On the EVE Online subreddit, one player warned that the theft could wipe out years of that effort. “All those alts that people invested in YEARS of time will be burned instantly,” they wrote, later adding that the bigger damage would come outside the game. “People will know who you are (in RL) based on your characters.”
+Another player, who had received the company’s email, cared less about their in-game holdings. “I’m far more concerned with my irl info being out in the wild.”
+One player also criticized how Fenris broke the news, saying there was no warning in the launcher or in the game and that the notification email landed in their spam folder. “If i would not check reddit i would simply NOT GET the information that my data got leaked.”
+In another thread, on Reddit’s r/Games forum, players worried that grudges from the game could follow people into their offline lives, including through swatting, in which someone files a false emergency report so armed police show up at the victim’s home.
+“Knowing Eve, this might as well be the announcement of a countdown that’ll end with one of their players doing something truly heinous to someone in real life because of an in game slight,” one commenter wrote.
+The user who started the thread said the game would lose its appeal if the stolen data surfaced. “Suspicious login attempt? OK fine, whatever. But it would not be worth playing at all if I knew that any person I killed might start firing off emails to my boss, or my state medical board, or calling the police to my house.”
+A player who says they retired from EVE a decade ago remembered how long the anger can last. “Alliance asset access is temporary, the hurt feelings are eternal.”
+The company’s response
+Besides fixing the hole, Fenris says it put extra protections on the affected services and blocked the accounts and network addresses tied to the attack. The company has started notifying Iceland’s Data Protection Authority, is emailing affected players, and is running a review of its systems.
+Fenris is urging players to switch on 2FA for both their EVE and email accounts, and to change their EVE password if they use it on other sites. Players should be wary of messages that use their name or a character name to look trustworthy, and should never follow login links sent by email or message, sticking to eveonline.com or the launcher instead.
