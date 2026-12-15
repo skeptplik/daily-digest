@@ -6,3 +6,19 @@ Gaming is also enhanced thanks to a side-loading USB port where you can load you
 Follow Tom's Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Stewart Bendle is a deals and coupon writer at Tom's Hardware. A firm believer in “Bang for the buck” Stewart likes to research the best prices and coupon codes for hardware and build PCs that have a great price for performance ratio.
+- 
+"Workbench" is the Amiga's graphical file manager/launcher shell: its counterpart to classic Mac OS's "Finder" and Windows' "Explorer".
+The operating system is called Amiga OS. Most games turned off all or parts of it though, to gain full control of the hardware.
+Most games booted from disk and you'd have to reboot to get out of them. That is why booting to Workbench was considered a separate thing.
+But there did exist games that could be started from Workbench, which also exited by giving control back to the OS, allowing Workbench and other programs to resume running. Reply
+- 
+Admin said:Relive the nostalgia of the Amiga with the A1200 from Retro Games Ltd. Available from today.
+This Retro Games TheA1200 ships in nostalgic chassis with 25 games : Read moreThe chassis isn't nostalgic, it's a faithfull recreation.
+People can be nostalgic towards it but the chassis has nothing done to it to make it nostalgic, it's not a new chassis trying to look like something you remember, it's the same chassis from your past.
+Findecanor said:"Workbench" is the Amiga's graphical file manager/launcher shell: its counterpart to classic Mac OS's "Finder" and Windows' "Explorer".Yeah no.
+Workbench is like windows or macos.
+It is distinctly separated into wb1.x wb2.x and wb3.x ,like windows 3.x 95/98 and nt.
+Findecanor said:The operating system is called Amiga OS. AmigaOS wasn't a think until amiga was on the way out.
+Findecanor said:Most games turned off all or parts of it though, to gain full control of the hardware.They didn't turn anything off, whatever was in the rom was still there and anything else would have to be read from disk to start up, so they didn't turn anything off they just didn't load it up.
+Many games that booted from floppy without workbench also still used workbench libraries, they only had the ones they needed on their disks.
+Findecanor said:But there did exist games that could be started from Workbench, which also exited by giving control back to the OS, allowing Workbench and other programs to resume running.Unless the game was terribly badly coded they never took controll away from workbench, you could drag the game window/screen down and have workbench in the background doing stuff at the same time as the game. Reply

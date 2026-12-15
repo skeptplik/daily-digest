@@ -11,3 +11,17 @@ In any event, Nvidia has already developed a cooling system that runs hotter tha
 But we see a lot of buts in Superheat's business model. The company's prior efforts to harness Bitcoin heat are likely considerably less profitable now that the cryptocurrency has lost roughly half its value over the course of 2026, and there's no telling whether AI inference demand will hold up over time. Interested customers can learn more about the I2C at CES 2027.
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
+- 
+So you can spend $9,600 to rent a water heater, with the "hope" that you can make back $7,200 selling your 4090 tokens, and then only spend $2,400 per year on an appliance that costs most people $500-700 to buy and $500 a year to run.
+Or, according to this article, you can spend $4,000 - $6,500 on a heat pump that costs $250 a year, and be equally environmentally friendly and spend less in just 3 years, assuming you're able to actually sell your tokens.
+Oh, and two 4090's can't actually provide enough waste energy to heat a 50 gallon tank for normal home usage and you have to pay for the electricity to run them so it's actually more expensive than $9,600 a year...
+What kind of terrible business model is this? Reply
+- 
+And I'm pretty sure this is not the first time we've heard about some vaporware purporting to heat your house with waste heat from a GPU.
+The AI here just makes it extra juicy.
+edit:
+oops, yes. Now that I read the article....this is the same people that wanted to do it with bitcoin. Reply
+- 
+80251 said:I hope the warehouses where they're storing this equipment are well secured, because stealing even a few of these systems would net someone $20k or more here in the states.The same could be said of any manufacturing site.
+Car makers, copper wire spinners, inkjet printers, etc, etc, etc.
+Just because it is 4090 GPUs does not make it special. Reply

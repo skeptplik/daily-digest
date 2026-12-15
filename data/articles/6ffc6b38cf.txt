@@ -1,0 +1,19 @@
+Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, potentially exposing data for 500,000 payment cards.
+According to the company, the incident was detected on November 30 and has been neutralized. Redsys improved its monitoring and detection systems to prevent similar incidents.
+Redsys is Spain's leading electronic payment processor, providing the backend infrastructure that connects banks, merchants, and cardholders.
+Its services cover online payment gateways, physical payment terminals, ATM transactions, payment authorization, and fraud prevention.
+According to its website, it is used by 1.6 million merchants and supports roughly 21.5 billion transactions annually.
+Redys says that there is no record of fraud associated with the attack, and it is coordinating with financial institutions and relevant authorities.
+500,000 payment cards impacted
+Although the firm did not share details about the impact of the breach, Spanish media outlets have reported that half a million cards may have been compromised.
+El País reports that the attack occurred at the end of November. Redsys says it delayed public disclosure to prevent cybercriminals from exploiting the information for further attacks or fraud, citing Article 34(3)(b) of the GDPR, which exempts companies from notifying affected individuals when mitigation measures make a continued high risk unlikely.
+The company said it informed Spain's financial, data protection, and cybersecurity authorities.
+A spokesperson for the payment processor told El País that the incident affected only buyers who entered their card details manually and did not impact payments at physical stores, through dataphones, Bizum’s transfer system, or online purchases using previously saved cards.
+Although early reports citing internal banking sources said 3 million payment cards were exposed, Redsys clarified for EuropaPress that about 500,000 could have been compromised, representing .34% of all the payment instruments the company operates.
+According to the same outlet, the exposed data includes payment card numbers, expiration dates, and CVV security codes. Reports conflict on whether cardholder names were also exposed.
+BleepingComputer has contacted Redsys for clarification about the incident, but we have not received a response by publication time.
+During the holiday shopping period, consumers should be extra cautious about their payments as hackers increase their attacks on processors and online shops.
+If possible, consumers should use disposable payment cards, or virtual ones that allow them to be frozen or terminated immediately from their banking app.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

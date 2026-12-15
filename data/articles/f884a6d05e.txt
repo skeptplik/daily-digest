@@ -1,0 +1,5 @@
+In FocusAs the US-China AI race heats up, is Beijing happy playing second fiddle?
+The country is betting that widespread adoption can deliver economic gains without matching US spending, but analysts warn of risks
+In the high-stakes US-China race for artificial intelligence supremacy, many in Silicon Valley and Washington have long judged victory by one elusive milestone: which country will be first to achieve artificial general intelligence (AGI).
+But some analysts argue that Beijing is playing a different game. Instead of matching the US dollar for dollar in a capital-intensive sprint to build the most cutting-edge models, China has prioritised rapidly deploying affordable, open-weight AI systems across its economy – especially to modernise its vast industrial base.
+Under this strategy, finishing second at the technological frontier might not count as a failure, provided the technology can be deployed widely enough.

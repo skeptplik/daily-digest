@@ -1,0 +1,5 @@
+The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT’s articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.
+The New York Times reaches AI licensing deal with Google
+The deal will allow Google to use the NYT’s articles across its AI features.
+This marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It’s also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies’ AI models produce “verbatim” copies of the NYT’s work.
+In October, Google announced that its News AI pilot program — which pays publishers to license and use their content to develop new AI features — now has over 400 members, including Axios, CNN, The Financial Times, and Forbes. Apple has also struck AI licensing deals with several major publications, allowing Siri AI to provide more up-to-date information from across the web.
