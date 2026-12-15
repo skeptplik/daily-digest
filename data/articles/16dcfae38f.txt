@@ -1,0 +1,18 @@
+Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions
+Healthcare company RadNet said it has suffered multiple cyberattacks since October that targeted its own systems as well as those used by its subsidiary DeepHealth.
+The Chicago-based radiology company told the Securities Exchange Commission (SEC) that it is “experiencing a recent increase in AI-driven attempted cybersecurity intrusions.”
+The report lists three incidents in October, November and December — each of which likely exposed patient data, according to the filings.
+RadNet is the largest provider of diagnostic imaging services, running 439 sites in the U.S. and dozens more across 50 countries through DeepHealth. The company reported $638.3 million in revenue last quarter. DeepHealth helps doctors automate diagnostic scans.
+In its SEC filing, the company said hackers exploited a vulnerability in radiology software used by DeepHealth called eRAD during an incident in October.
+The company became aware of another incident in November where hackers breached a third-party integration server used for eRAD’s data exchange in on-premise solutions. RadNet was forced to isolate the server and transfer some services to a different system.
+Investigations into both incidents revealed that patient data was exposed, but the company did not say how many people were impacted.
+RadNet said it discovered a third cyberattack this month involving the cloud environment used by DeepHealth. The company was forced to contain the incident, isolating the environment and taking certain services offline.
+“These measures interrupted operations for a certain limited set of customers of DeepHealth, as well as the interruption of certain clinical and workflow operations of RadNet owned and managed centers,” the company said. “RadNet and DeepHealth are working directly with affected customers and RadNet centers to restore services safely.”
+The investigation into the most recent incident is still ongoing and it is unclear what the impact was to patient information.
+RadNet was forced to hire cybersecurity incident responders to help with the attacks but noted that the breaches did not disrupt company operations.
+A spokesperson for RadNet declined to say how many patients or customers were impacted but said each attack “varied in nature, scope and impact.”
+“Operational disruption has been limited to certain customers, solutions and deployments,” the spokesperson said.
+“DeepHealth has been working directly with impacted and potentially impacted customers to assess the implications, coordinate the necessary actions and provide relevant updates.”
+Healthcare has been among the most-targeted industry in the most recent wave of cyberattacks, with multiple companies reporting incidents to federal and state regulators. More than 1.8 million people had sensitive information leaked after a cyberattack on MPOWERHealth and nearly 2 million patients were impacted by an attack on Proliance Surgeons.
+Jonathan Greig
+is a Breaking News Reporter at Recorded Future News. Jonathan has worked across the globe as a journalist since 2014. Before moving back to New York City, he worked for news outlets in South Africa, Jordan and Cambodia. He previously covered cybersecurity at ZDNet and TechRepublic.

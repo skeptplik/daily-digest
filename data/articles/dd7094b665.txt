@@ -1,0 +1,33 @@
+Vampire Crawlers came out back in April, and while there is a big content update coming sometime early next year, developer Poncle has just released update 1.7.1, bringing some new quality-of-life features to the game.
+Vampire Crawlers 1.7.1 crucially adds cross saves to the game, provided you log in to a Poncle account, which will let you carry on your save across PC, Nintendo Switch, mobile, and Xbox Series consoles. If you noticed PS5 was conspicuously missing from that list, it's because it is; Poncle says that cross saves aren't supported on PS5 yet, but it has found a solution that it'll implement sometime in the future.
+Beyond cross saves, Vampire Crawlers 1.7.1 is adding some more achievements, though they're not tied to any new content. Instead, the achievements have been added to make it easier to track unlocks, some of which were 'silent' in the original game. According to the patch notes, "Many previously silent unlocks now have their own names, descriptions and images, making them easier to track."
+The rest of the patch is focused on cleaning up the interface and the village, and Poncle has changed some of the names and descriptions of the buildings, but their actual purpose hasn't changed. So, if you boot up the game and notice some of the wording on buildings has changed, don't worry, it still works in the same way.
+Poncle also took the opportunity to tease what's coming in the upcoming 'Bone Deep' content update by posting an ominous gif with a burned out building, with candles and skulls in front of it, all under a red, cloudy sky. The developer didn't really say much about the update beyond "something wicked this way comes..."
+Vampire Crawlers 1.7.1 Patch Notes
+Poncle Account
+• You can now login and create a Poncle Account and share Vampire Crawler’s save files on all supported platforms.
+• Except Playstation 5
+Achievements & Unlocks
+• Many previously silent unlocks now have their own name, description and image to better track achievements and unlocks.
+• Silent unlocks and Death Parade achievements are also added to Steam / Xbox / Playstation.
+• Unlocks are now grouped by base game and extras.
+Village
+• Redesigned building info panels, with new building names and descriptions.
+• Better arrow and controller navigation between buildings.
+• Improved swipe and touch controls
+• On Mobile and Nintendo Switch
+Interface
+• Updated the Main Menu layout and button order.
+• Removed the grid view from the Unlocks screen, the Jeweller shop and Options.
+• Arcana are now sorted differently in the Fortune Teller.
+• Crawlers are now sorted differently in the Inn.
+New Trigger Type
+• Reshuffle
+• Triggered when the discard pile is shuffled back into the draw pile
+New Gem
+• Mana Gem
+• This gem is unlocked from the start of the game.
+• Common - “Increases Mana gain on the equipped card”.
+• When equipped, the text “Gain 1 Mana” appears on the card.
+Bug Fixing
+• Minor bug fixing and performance improvements were made to the game

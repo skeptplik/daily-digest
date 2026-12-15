@@ -11,3 +11,6 @@ Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Those using hardware modern enough to support UEFI but configured to use legacy BIOS (CSM) "can likely run the new releases after it is converted to UEFI," says Microsoft. It intends to publish conversion guidance in due course, but you can also check with your device manufacturer about doing a switch in the meantime.
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Mark Tyson is a news editor at Tom's Hardware. He enjoys covering the full breadth of PC tech; from business and semiconductor design to products approaching the edge of reason.
+- 
+Just to point out UEFI doesn't have a graphical UI.. That's entirely up to the vendor, and seperate from UEFI versus BIOS (there were pre-UEFI systems with mouse support in the setup.)
+Anyway, I'm just glad I use Linux so I don't have to worry about removing support for things artificially. Reply

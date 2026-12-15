@@ -13,3 +13,5 @@ Denise Bertacchi is a Contributing Writer for Tom’s Hardware US, covering 3D p
 - 
 Fox News also found “two Pentagon solicitations issued in September” seeking 75 Bambu Lab printers. An Air Force contracting office requested 60 Bambu Lab H2C for the Naval Consolidated Brig in South Carolina, and the Army put in a request for 15 Bambu Lab H2D for a brigade headquarters.
 Wouldn't surprise me if the Pentagon types hurried up and bought more before the deadline!! Reply
+- 
+What is the problem? I work in a company that does a lot of 3D printing. They do not want Bambu Lab printers connected to the internet, but that does not mean you cannot use them. I created an office offline network just for them and a PC with their software; everything works and you can access that computer remotely (but in the same office) using the isolated network Wi-Fi. So I suppose if they ban Bambu, it will be more about data leaking, so just isolate them and keep working.Reply

@@ -1,0 +1,32 @@
+Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials.
+The critical vulnerability, tracked as CVE-2026-142748, has been exploited in widespread attacks since its disclosure on December 8, allowing threat actors to compromise thousands of servers, steal credentials, and deploy ransomware and other malware.
+In a security notice published Tuesday on its Japanese website, Trend Micro confirmed that it was among the organizations impacted by attacks exploiting the vulnerability.
+The cybersecurity company says it identified more than 50,000 assets across its corporate group potentially impacted by the vulnerability and implemented defensive measures.
+While Trend Micro detected and contained attempted attacks early on, threat actors still stole customer information from one of its affected Microsoft IIS servers.
+In a statement to BleepingComputer, Trend Micro confirmed that the compromised server was a resource server for Japan and that the breach was discovered during efforts to patch and mitigate the NemesIIS vulnerability.
+"Through this process, we found that a specific resource server for Japan was impacted. In line with our responsibilities, Trend Micro addressed the issue on the affected server and directly notified the affected parties," a Trend Micro spokesperson told BleepingComputer.
+"Trend Micro is actively ensuring that its SaaS products and services have been properly mitigated and protected."
+The exposed data is associated with the company's partner portal and includes first and last names, company names, email addresses, usernames, and partner portal login passwords.
+Trend Micro's partner portal provides business partners with access to sales tools, training resources, licensing information, and lead generation campaigns.
+Trend Micro says it has since reset all affected passwords and has not detected any unauthorized logins using the exposed information.
+However, the company is urging impacted customers to change passwords on other services where they have been reused and to watch for phishing emails impersonating Trend Micro.
+Trend Micro says the incident has not affected its products, services, or customer contracts, and that it is notifying affected customers individually. It has also reported the incident to the authorities.
+The company has not disclosed how many customers were impacted, when the breach occurred, or whether the exposed passwords were hashed, encrypted, or stored in plaintext. It is also unclear whether the breach impacted customers globally or only those in Japan.
+BleepingComputer contacted Trend Micro with questions about the breach and will update the story if we receive a response.
+Widespread NemesIIS attacks
+NemesIIS is a critical remote code execution vulnerability (CVSS score: 9.8) in Microsoft's Internet Information Services (IIS) web server and ASP.NET Framework that Microsoft patched as part of its December 8 Patch Tuesday security updates.
+The vulnerability was discovered by Searchlight Cyber security researcher Adam Kues with assistance from OpenAI's Daybreak AI models.
+The NemesIIS flaw allows unauthenticated attackers to remotely execute code on vulnerable servers using a single HTTP request without requiring user interaction.
+As the vulnerability is in the underlying platform, it impacts numerous enterprise applications, including Microsoft Exchange's Outlook Web App, Remote Desktop Web Access, and Windows Server Update Services (WSUS).
+Threat actors began widely exploiting NemesIIS within hours of its disclosure, deploying web shells, cryptocurrency miners, credential-stealing tools, and Mallox ransomware.
+Attackers have also stolen ASP.NET machine keys to maintain access to breached servers even after the vulnerability has been patched.
+Some threat actors are using ARTEX, an open-source AI-powered penetration testing framework, to automate exploitation, with cybersecurity firm Binary Defense observing more than 4,000 nodes conducting mass exploitation.
+On December 12, managed detection and response firm Huntress reported that NemesIIS attacks had already impacted at least 3,395 servers across 3,066 organizations.
+Yesterday, ESET reported that threat actors are using self-spreading malware dubbed NemesIIS Autohunt to automatically discover and compromise vulnerable servers across 74 countries.
+The widespread exploitation prompted warnings from both the U.S. Cybersecurity and Infrastructure Security Agency (CISA) and the UK's National Cyber Security Centre (NCSC), urging organizations to secure vulnerable systems immediately.
+CISA also added NemesIIS to its Known Exploited Vulnerabilities catalog, ordering federal agencies to patch affected servers by December 12.
+Administrators are strongly advised to install Microsoft's December 8 .NET Framework security updates and the December 10 emergency IIS updates, and then reboot servers.
+Organizations should also investigate previously exposed servers for signs of compromise and rotate ASP.NET machine keys, as installing security updates will not detect or mitigate previous breaches.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

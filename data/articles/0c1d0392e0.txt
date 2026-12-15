@@ -7,6 +7,7 @@ Known as Full Self Driving Supervised in the US, where it has been available for
 Countries which had previously allowed its use include the Netherlands, Belgium, Croatia, Czech Republic, Denmark, Estonia, Finland, Italy, Latvia, Lithuania, Slovakia and Slovenia.
 Welcoming the approval, Tesla said there was "no further announcement for when the software will come to the UK, however we see this as a positive step towards UK release".
 The company says the system "allows a customer's vehicle to drive almost anywhere with active driver supervision and minimal intervention".
+Tesla chief executive Elon Musk posted on X: "Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called Assisted Driving there)!"
 The approval from EU governments has come despite objections from safety campaigners.
 They have raised concerns about drivers using the system becoming complacent and allowing their attention to wander from the road.
 Tests carried out in Belgium earlier this year showed that a car using the system regularly exceeded speed limits. It also attempted to overtake cyclists in areas where this was banned.
