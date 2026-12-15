@@ -1,0 +1,16 @@
+Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools. Unlike its competitors, Freebuff uses text ads to pay for model usage, instead of subscriptions or requiring users to pay for API access, making it a popular choice among student developers and others who are trying to manage their AI expenses.
+To make the system work, the company uses open-source models under the hood, which Freebuff co-founder and CEO James Grugett says have improved since the first version of the Freebuff software, which was still fairly buggy and underwhelming when it was launched in March. By the time the company retooled its app and relaunched in May, open-source models had seen significant improvements.
+“When I relaunched in May, DeepSeek V4 had come out, and we served their Flash and their Pro models in our app,” says James Grugett, a serial entrepreneur who is now Freebuff co-founder and CEO.
+After building other startups in the AI coding and prediction markets space, Grugett was excited to finally get into the Y Combinator startup accelerator. “I applied like five times,” he says.
+Grugett is joined by co-founders Dawson Chen, Josh Park (CTO), and Sam Park.
+Today, Freebuff can work as an AI assistant with its agent “Buffy” — similar to Meta’s Muse or Instinct — as well as a vibe-coding tool that can build apps, games, or publish websites.
+The combination of being both more capable and free has allowed the app to surpass 1 million users. This includes around 300,000 monthly active users and 50,000 daily active users, many of whom are using Freebuff for their side projects, classes at school, and sometimes contract work.
+“They’re either using us when they ran out of usage, or they’re using us because they’re a student and they just didn’t want to pay,” Grugett says.
+It’s also now seeing a $7.5 million annual run rate, with 10% week-over-week growth, according to Grugett.
+Now that Freebuff has expanded beyond the terminal, it’s seen increased traction with non-developers, who now make up the majority of its user base.
+“We’re trying to build all of the AI consumer apps…we want to be on par with all what the labs are offering users,” says Grugett.
+Making the product available for free has been possible because DeepSeek itself is now more capable and fairly cheap (inference costs have dropped a ton, Grugett notes).
+Meanwhile, the ads themselves are not too obtrusive, as they sit above the composer window and don’t stop or block users’ work. Many of the ads are aimed at developers, like those from developer tool companies. Others come from a third-party ad network.
+Today, Freebuff offers its users unlimited AI usage in 16 countries and five free hours per day in other markets.
+Going forward, the company aims to introduce a new feature it calls “agentic ads,” which is where the user agrees to have the agent do something on their behalf — like integrate an advertiser’s API into their codebase.
+San Francisco-based Freebuff is a team of ten backed by Standard Capital, Y Combinator, and Vercel.

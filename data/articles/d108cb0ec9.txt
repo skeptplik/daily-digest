@@ -1,8 +1,0 @@
-Kernel prepatch 7.4-rc7
-	If it didn't happen before the holidays, it sure as hell shouldn't
-	happen *during* the holidays.
-In fact, just ignore that LLM noise for the season - just delete it. No need to feel guilty about ignoring it. The machines will happily repeat it endlessly later anyway, you're not missing anything important.
-As of -rc7, this development cycle has seen contributions from 3,463
-developers, an astonishing 1,037 of whom are first-time kernel
-contributors.  Subscribers can see the KSDB
-7.4 page for details.

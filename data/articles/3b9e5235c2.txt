@@ -1,0 +1,18 @@
+Hundreds of organizations were targeted with credential-stealing malware in a software supply chain attack on Deutz AG, Microsoft reports.
+Hackers targeted a hosting service the German industrial engine manufacturer uses for distributing updates for SerDia, its official engine-diagnostic software, and pushed malicious updates to harvest credentials from its customers.
+Microsoft observed the first infections on December 2, with widespread malware distribution seen on December 3, and estimates that over a thousand devices across hundreds of enterprises were affected.
+The hackers breached a domain serving updates for Deutz AG’s SerDia software and used it to host malicious content. The official deutz[.]com domain was not impacted.
+According to Microsoft, the supply chain attack was likely automated using AOF, an agentic offensive framework potentially derived from Artex, the open source framework that has been widely used in cyberattacks over the past several months.
+Artex was removed from GitHub in October 2026, but it continues to be distributed through archived copies, community forks, closed sources, and localized versions.
+As part of the campaign, flagged by Field Effect on December 4, the hackers compromised deutz-diagnose[.]de, the domain used to serve updates to the engine-diagnostic software, and directly placed scripts on it. They also used the compromised website as a destination for stolen data.
+Microsoft could not confirm that the specific SerDia update script on the domain was compromised, but believes “this is the likely compromised update path leveraged to get the updater tool to download and execute their malicious payloads.”
+The updater for SerDia was observed writing malicious scripts, a launcher, a shortcut, a PowerShell helper, and DLLs to customer devices. Persistence and malware execution were achieved through the all-users Startup folder and through a script.
+The hackers deployed multiple Visual Basic Script (VBScript) files designed to harvest data from browsers (session cookies, logins, and encryption-key material), Windows’s credential manager, DPAPI files, service-account credential stores, registry hives, VPNs, email clients, and remote access tools.
+The scripts also targeted SSH private keys and configuration, AWS and git credentials, Kubernetes, Docker, and NPM configuration, vault tokens, PowerShell history, unattended-installation files, and SerDia and Sontheim configuration and license files.
+“We observed the revision and re-delivery of the collection script seven times in under two hours, a pace consistent with agentic tooling. Each re-delivery occurred through the compromised updater, allowing the operator to change and re-run collection logic at scale without a new intrusion step,” Microsoft notes.
+Organizations are advised to isolate the potentially affected devices, remove the persistence mechanism, identify accounts that used the affected devices, rotate credentials, keys, sessions, and tokens, and rebuild the compromised endpoints.
+“Block or disable the affected updater until the vendor publishes verified recovery guidance, and suspend it in deployment shares, internal mirrors, and software-distribution workflows. Review devices that received the payloads even if no execution was recorded, because the scripts run at a later sign-in,” Microsoft notes.
+Related: Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents
+Related: US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks
+Related: Microsoft Agent Framework Releases Poisoned With Credential Stealer
+Related: Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States

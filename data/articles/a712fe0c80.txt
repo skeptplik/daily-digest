@@ -1,0 +1,48 @@
+The global energy sector is still creating jobs faster than the wider economy, but hiring is slowing as geopolitical uncertainty grows, the IEA says in a new report. Meanwhile, a shortage of skilled workers threatens to delay energy projects and push up costs.
+Electricity-related jobs continue to surge, and the sector could create millions more by 2035, the International Energy Agency (IEA) said in a report published on Tuesday.
+But finding enough people to fill those jobs is proving increasingly difficult.
+Nearly six in 10 energy companies surveyed by the IEA reported labour and skills shortages, a problem the agency warned could delay energy projects and drive up costs, ultimately making energy less affordable.
+For households, one way those costs could filter through is via electricity bills. Network charges, which help pay for the infrastructure that delivers electricity to homes, accounted for 29% of household electricity bills in the EU in 2025, according to the EU Agency for the Cooperation of Energy Regulators (ACER).
+The IEA estimates that if governments achieve the COP31 target of increasing electricity's share of final energy consumption to 35% by 2035, electricity-related employment could nearly double.
+If governments introduce additional measures under consideration in response to the energy crisis, electricity-related activities could generate 9.2 million jobs by 2035, a 32% increase. These range from generating electricity and expanding power grids to manufacturing electric vehicles and heat pumps.
+A further 3.6 million jobs could be created in energy efficiency, including insulating buildings and installing more efficient heating systems, an increase of nearly 30%.
+Employment in low-emissions fuels, including hydrogen, bioenergy and nuclear fuels, is expected to rise by 28% by 2035 under current policies.
+The forecasts come after a slowdown in hiring across the energy sector in 2025, when geopolitical uncertainty, policy changes and new tariffs weighed on employment growth, which fell to 1.6%, from 2.5% in the previous year.
+However, the sector still outperformed the wider economy (1%), adding 1.3 million jobs to reach 78.2 million.
+Where are Europe's energy jobs?
+In Europe, energy employment grew by around 0.6%, while employment across the wider economy fell by around 0.5% in 2025.
+Of the 10.1 million people working in Europe's energy sector, 3.1m worked in energy efficiency and 3m in vehicle manufacturing and electric vehicle (EV) battery production.
+That compares with 700,000 in oil and gas supply and 300,000 in coal supply. The supply of critical minerals employed fewer than 50,000 people.
+Employment in EV and battery manufacturing grew by at least 15% in Europe in 2025. However, this was insufficient to offset job losses in conventional vehicle manufacturing.
+Restructuring at companies including Ford and Bosch affected workers in the UK and Germany, while several EV factories in Spain, France and Hungary continued to add jobs.
+Overall, Europe accounted for approximately 13% of all energy jobs worldwide. The IEA includes the UK, Norway, Switzerland, Türkiye, Ukraine and Israel, among others, when it calculates the European figures.
+According to the report, jobs in the maintenance and repair of solar power installations are expected to grow in Europe through to 2035, while a recovery in wind power investment has improved the employment outlook for the next few years.
+Which parts of the energy sector created the most jobs?
+Employment across power generation, networks and industries switching to electricity grew by 5.7% in 2025.
+The power sector alone added 1 million jobs in 2025, overtaking fuel supply as the world's largest energy employer, with 24.3 million workers.
+Solar power accounted for one in three new jobs in electricity generation.
+Employment in industries producing equipment that runs on electricity surged by 13%, largely driven by electric vehicle production.
+Employment in gas-fired power saw nearly double-digit growth, owing in part to the rapid expansion of data centres in the United States, while nuclear power, electricity grids and storage also saw steady job growth.
+These gains more than offset relatively flat employment in oil and gas supply, coal supply and energy efficiency in 2025.
+Can AI help fill the gap?
+AI can already perform around a quarter of energy workers' tasks, according to the report, which found that two-thirds of energy companies surveyed use AI, up from fewer than half in 2025.
+Companies are using the technology to forecast energy demand and predict when equipment will need repairs.
+However, more than half of workers surveyed expressed concerns, including job displacement, inaccurate results and cybersecurity risks.
+The report says that the sector is less exposed to AI-driven automation, as specialised physical skills are twice as prevalent in energy jobs as in the wider economy.
+AI may help an electrician identify a fault, for instance, but it still lacks the dexterity to carry out many of the repairs.
+Where are the workers?
+Reports of hiring difficulties among energy companies have increased for the second consecutive year, according to the IEA.
+These companies are increasingly competing with data centres for skilled workers. Demand for electricity-related engineers and technicians has grown by 5% annually since 2019.
+In France, registered job offers outnumbered jobseekers by around six to one for workers who install and maintain power lines and 12 to one for electrical engineers.
+An ageing workforce is adding to the pressure. Nearly 30% of energy workers in advanced economies and China are within ten years of retirement, double the proportion in 2000.
+Meanwhile, women account for just 21% of the global energy workforce, an increase of just one percentage point in a decade.
+The report calls for closer cooperation between governments and businesses to expand vocational training, apprenticeships and retraining programmes.
+In the UK, National Grid has expanded its apprenticeship programme to train engineers and technicians, while in France, grid operators Enedis and RTE have teamed up with schools and industry partners to train workers to expand and maintain the electricity network.
+It may not help that energy wages are growing more slowly than average.
+Despite widespread skills shortages, real wages in the energy sector have risen by an average of 1.6% annually since 2019, compared with 1.9% across the global economy.
+The IEA highlights particularly weak wage growth in the EU, including in vehicle manufacturing.
+How the energy crisis is reshaping hiring
+Globally, uncertainty deepened in 2026 with the disruption to shipping through the Strait of Hormuz, leading energy firms to make greater use of their existing workforce and remain cautious about hiring.
+The IEA expects energy employment growth to slow slightly in 2026 compared with 2025.
+However, this year's energy crisis could temporarily create 800,000 oil and gas jobs in the coming years, as countries rebuild damaged infrastructure and seek alternative supply routes.
+The crisis could also delay the expected decline in coal employment as countries give priority to domestic energy resources.

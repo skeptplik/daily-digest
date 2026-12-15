@@ -1,0 +1,16 @@
+AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade.
+The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for school pupils.
+But it will also set out guidelines for the use of AI in public services, including:
+The UK prime minister’s insistence on making AI a significant feature of the entire 10-year plan will stand in stark contrast to some other reports, including Alan Milburn’s inquiry into youth unemployment, which was criticised for paying insufficient attention to the disruptive power of AI.
+But the proposed expansion of the use of AI in public services and across the British economy is likely to raise concerns about its impact on jobs, especially those of entry-level professionals.
+Burnham will use a speech at the G20 in Miami on Tuesday to push for global safety standards on AI – but he also said his 10-year plan would demonstrate the UK’s ambition to harness the technology to improve public services.
+“AI will shape our future, socially and economically. It is an immense moment, and with our plan for Britain, this country will be ready to seize it,” he said.
+“AI is not a single sector – it will be a foundational layer of our economy and our public services in the decade ahead, and it must be built on principles that make it worthy of trust.”
+On Monday night at Mar-a-Lago, Burnham attended a dinner hosted by Donald Trump with senior tech leaders, among them SpaceX’s Elon Musk, who has been highly critical of the UK.
+Burnham met a group of AI leaders on Sunday evening, including representatives from OpenAI and Anthropic, to begin discussions on a global agreement on AI he hopes to strike by next year’s G20 summit in Manchester.
+Opening the summit, Trump sounded cool on the prospect, saying leaders would discuss “whether or not we should have guardrails, whether or not they should be mutual, whether we should do it together or separately, or whether or not we should have them”.
+Shortly afterwards, Burnham issued a stark warning about the risks posed by AI. “It is clear we are potentially months, possibly weeks away from quite a dangerous incident,” he said. “That’s the fear that people have, and therefore we do need to act.”
+He said he hoped that most countries would sign up to his four principles: preventing the misuse of AI; ensuring human control of the technology; requiring immediate reporting of breaches; and embedding independent evaluation in AI laboratories.
+He hopes to seal the agreement – nicknamed the Manchester Compact – when the UK hosts the summit next year, establishing a set of international safeguards akin to the deal brokered by Gordon Brown at the 2009 G20 summit in London in response to the global financial crisis.
+“We want to promote an AI-for-good approach and we want to capture all of the incredible gains that AI can make for humanity,” Burnham told the summit on Sunday.
+“What could risk those gains, though, is a loss of public trust arising from a catastrophic event, and we all know that is a growing concern among many across the world.”

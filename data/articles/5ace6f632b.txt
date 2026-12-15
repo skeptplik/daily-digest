@@ -1,0 +1,15 @@
+The Council for the European Union on Monday announced sanctions against three Iranians believed to have been involved in the recent cyberattacks on supermarket refrigerators.
+On October 11-12, refrigerators and freezers across more than 700 supermarkets in Europe were affected after hackers exploited vulnerabilities in their controllers and raised temperatures to 50 degrees Celsius (122 degrees Fahrenheit).
+In early November, a second wave of attacks hit over 100 stores and several blood banks in France. These attacks have not been attributed to a known threat actor, although they were claimed by pro-Russian hacktivist groups.
+Shortly after, France blamed the October attacks on the Shahid Kaveh group, a cyber unit within Iran’s Electronic and Cyber Centre of the Islamic Revolutionary Guard Corps (IRGC-CEC).
+Shahid Kaveh also uses hacktivist personas such as CyberAv3ngers, CyberbanNews, Cyber Isnaad Front, Mr Soul, and Soldiers of Solomon and is known for sabotage campaigns targeting Israel and the US.
+On Monday, the EU echoed France’s accusations, placing Shahid Kaveh on its list of designated entities for conducting “large-scale campaigns against industrial control systems for sabotage purposes against France and other countries”.
+The October refrigeration system disruption and attacks against small hydroelectric installations, the Council says, led to financial damage, substantial stock losses, and at least 15 fires.
+Shahid Kaveh, the EU says, is involved in espionage, pre-positioning, and sabotage operations on behalf of IRGC-CEC.
+Additionally, the Council announced restrictive measures against IRGC-CEC leader Hamid Reza Lashgarian and Shahid Kaveh’s leading officers Reza Salarvand and Mahdi Lashgarian.
+The sanctions involve an asset freeze for the three individuals and the entity, and a travel ban for the individuals. European Union citizens are forbidden from providing the designated individuals and entities with funds, financial assets, or economic resources.
+“Today’s decision confirms the EU’s and its member states’ willingness to provide a strong and sustained response to persistent malicious cyber activities targeting the EU, its member states and partners. The EU and its member states will continue to cooperate with our international partners to promote an open, free, stable and secure cyberspace,” the Council said.
+In August, the US announced charges against 17 alleged members of the Iran-based Mabna Institute, which has conducted cyberattacks against hundreds of universities, private companies, and government agencies in the US and abroad.
+Related: In Rare Move, Alleged Iranian State Hacker Extradited to US
+Related: GitHub History Exposes Two Years of Chinese Espionage Orders
+Related: US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks

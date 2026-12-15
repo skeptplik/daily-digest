@@ -1,0 +1,22 @@
+The Akira ransomware’s operations were disrupted in an international effort involving law enforcement agencies in 13 countries and private industry partners.
+Active since March 2023, Akira operated as a closed, structured ransomware group, vetting potential members before assigning them various roles within the operation. Its file-encrypting malware shares code similarities with the Conti ransomware.
+Akira targeted victims via VPN accounts and unpatched edge devices, including Cisco and SonicWall firewalls. Once inside, the hackers disabled security tools, stole sensitive data, encrypted critical systems, and threatened to publish the stolen information unless a ransom was paid.
+Likely based in Russia, Akira operated as a layered cybercriminal enterprise: a few core individuals managed the criminal activities; a group of technicians maintained the malware, exploits, and phishing campaigns and purchased access; and another group specialized in negotiations and extortion.
+Unsealed court documents link Akira’s members to Conti, Karakurt, Royal, TommyLeaks, and SchoolBoys Ransomware, the US Department of Justice says.
+Documents presented during the trial of Deniss Zolotarjovs, a Karakurt negotiator sentenced to 102 months in prison, describe a group of former Conti ransomware leaders as using a network of companies to hide their nefarious operations.
+Security firms track the ransomware gang as Storm-1567, Howling Scorpius, Punk Spider, and Gold Sahara.
+In November 2025, the US estimated the group had made over $244 million. Now, authorities estimate the gang received over $400 million in ransom payments from US victims.
+Authorities have notified more than 1,650 victims in at least 50 countries, including over 1,000 victims in the US, that Akira targeted them.
+Akira is responsible for 1,830 confirmed attacks in the US, including attacks on school districts, financial institutions, hospitals, and critical infrastructure organizations. Worldwide, the group’s attacks impacted over 12,000 businesses, Europol says.
+On December 9, a 25-year-old Ukrainian national suspected of providing bulletproof hosting services to Akira and to other cybercrime groups was arrested in Romania, under an arrest warrant issued by Swiss authorities.
+The suspect joined Akira in August 2025, built and maintained infrastructure spanning hundreds of servers across 25 countries, and received roughly $15,000 per month in cryptocurrency for his services, Romanian authorities say.
+Dubbed Operation Dystopia, the international law enforcement effort targeting Akira’s operations seized or disrupted more than 300 servers and domains, and imaged more than 750 servers. Despite the disruption, the group’s leak site remained operational.
+The investigators also sent more than 600 notifications to internet service providers to flag additional servers potentially associated with the ransomware group.
+They also seized more than €3 million (~$3.2 million) in crypto and fiat currencies. They also seized laptops, storage devices, and crypto hardware wallets, and recovered logs and communications linked to the operation.
+Law enforcement agencies in Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Singapore, Sweden, Switzerland, the UK, and the US, coordinated by Europol and Eurojust, were involved in Akira’s disruption, with support from Bitdefender, Intel 471, Group-IB, and Qintel.
+“The takedown of Akira’s ransomware operation is a major win for defenders, and we commend law enforcement and everyone involved. We have worked closely with law enforcement on Akira since 2023, providing malware analysis, infrastructure mapping, monitoring, and forensics,” Bitdefender senior threat researcher Alexandru Nicola Stoica said.
+“Akira extorted hundreds of millions of dollars from organizations worldwide, including critical infrastructure. This operation shows what public and private sector collaboration can achieve against even the most prolific ransomware groups. The message to threat actors is clear: no operation is beyond the reach of a coordinated, international effort,” he added.
+Related: Suspected Kazu Ransomware Operator Arrested in Morocco
+Related: Authorities Dismantle Chaos Ransomware Infrastructure
+Related: Ukrainian Conti Ransomware Developer Sentenced to 4 Years in US Prison
+Related: ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties

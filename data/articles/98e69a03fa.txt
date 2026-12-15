@@ -1,0 +1,4 @@
+Local privilege escalation via AccountsService and shadow-utils
+Alejandro Colomar has announced a local-privilege escalation (LPE) vulnerability in shadow-utils when used with the AccountsService D-Bus service.
+I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1, 4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1. Upgrade immediately if you're using AccountsService (quite likely, these days), and consider upgrading soon if you're not.
+The bug that enables this LPE is decades old, so you can assume your version of shadow-utils is vulnerable.

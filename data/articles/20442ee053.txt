@@ -1,0 +1,27 @@
+Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands
+For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found.
+SoftSeal attack chain ( Source: Guardio)
+Guardio, which has named the technique SoftSeal, notes that every one of those brands had properly configured its email authentication.
+“The attacker’s setup includes a free Microsoft 365 account, maliciously configured, and a batch of disposable domains — enough to get Microsoft’s own servers to authenticate the forged mail,” said Shaked Biner, a security researcher at Guardio.
+Each message came in through an on-premises inbound connector and carried a spoofed Received: header with an IP address lifted from the target brand’s SPF record. Enhanced Filtering for Connectors trusted that header and marked the email spf=pass.
+The next step involved ARC (Authenticated Received Chain), a standard that lets mail servers pass along the authentication results they recorded when relaying a message, so the next server in line can rely on them.
+“Microsoft cryptographically signed that fake spf=pass verdict with its ARC seal,” Biner wrote. The seal was genuine, even though the attackers had written the result inside it.
+From there, the messages left through the shared outbound pool, with the Return-Path still set to the brand’s domain. Because the brands’ SPF records authorize those outbound servers, Gmail’s own SPF and DMARC checks passed too, and the emails landed in inboxes with no warning.
+101 brands, tens of millions of emails
+Any domain whose SPF record includes spf.protection.outlook.com could be spoofed this way, which Guardio estimates covers about one in six of the world’s top 10,000 domains.
+The company counted more than 50,000 of these emails in its own visibility and puts the worldwide total at tens of millions, reaching over 10 million users.
+Between November 10 and December 9 alone, more than 40,000 messages went out under 76 brands. Among the names used as bait were GitHub, Cisco, Accenture, Hilton, American Airlines and UBS.
+Microsoft’s response
+Guardio reported the issue to the Microsoft Security Response Center on November 9. Microsoft confirmed it on December 5 and, according to Guardio, shipped an out-of-band fix the following day without waiting for Patch Tuesday, after which the campaign went silent.
+On December 10, Microsoft published security advisory ADV260002, which credits Biner and his Guardio colleague Yuval Barkan.
+“Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own,” the company wrote.
+The advisory also notes that the affected brands couldn’t see this traffic in their own Microsoft 365 sending logs, since it came from tenants outside their organizations.
+Microsoft says it rolled out a containment rule worldwide in Microsoft Defender for Office 365 that makes matching mail fail authentication at the receiving end, so the recipient’s system can block or filter it.
+The company also took action against the attacker tenants and keeps watching for variations of the technique. It has found “no evidence of unauthorized access to customer tenants, mailboxes or data.”
+Customers don’t have to do anything to get the mitigations, the company says, and it isn’t asking anyone to switch off Enhanced Filtering for Connectors.
+Checking your own domains
+For extra protection, Microsoft recommends that organizations sign outbound mail with DKIM for every domain and subdomain they send from, including mail sent through on-premises servers and third-party services. Each domain should also have a DMARC record, moved to a quarantine or reject policy once all legitimate senders pass authentication.
+“DMARC aggregate reports, which receiving mail systems send to the address listed in your DMARC record, are the best way to see mail that claims to come from your domain,” Microsoft added.
+“The infrastructure we treat as solved is never 100% bulletproof. SPF, DMARC, ARC, and Microsoft 365 are battle-tested systems that organizations rely on every day as ground truth. Yet SoftSeal didn’t require breaking cryptography or compromising a brand’s network,” Biner noted.
+The attack chained legitimate enterprise features, and each layer assumed the one before it had already verified that the sender owned the domain.
+“When foundational mail infrastructure has a blind spot like that, every company built on top of it inherits the risk — even when they did everything right,” he concluded.

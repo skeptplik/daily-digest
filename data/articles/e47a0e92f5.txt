@@ -1,0 +1,18 @@
+Malware slipped into official Mailbird installers and updates for Windows
+Some copies of the Windows installer and in-app update for Mailbird Next version 4.38.2 carried malware that could give an attacker access to infected computers.
+Mailbird is a desktop email client that lets people read and send email from several accounts in one inbox, similar to Mozilla Thunderbird and Microsoft Outlook.
+“Windows x64 installation and update packages distributed as version 4.38.2 were modified to include malware. Original and modified packages shared the same version number, so not every installation of 4.38.2 was affected. Both direct downloads and in-app updates were potentially affected,” Michael Bodekaer, Mailbird’s CEO and co-founder, wrote in the notice posted on the company’s help center.
+The malicious code was general-purpose and was not built to go after Mailbird email or data, he noted. “We cannot confirm whether that potential access was used on any individual computer.”
+His notice doesn’t say how the packages were modified, how long the tampered version was available, how many users installed it, or which malware family was involved.
+According to Bodekaer, Mailbird took the bad files off its public download links and reported the malware to Cloudflare and DNS providers.
+The company released Mailbird Next 4.39.1, which he says “automatically detects, informs impacted users and removes malware components it finds on the computer.”
+“The patch targets the identified malware. Targeted detection and removal cannot rule out every possible additional change to an affected computer, and no detection does not guarantee that information was never accessed. Do not reinstall 4.38.2 or reuse an old installer,” Bodekaer cautioned.
+“We sincerely apologize that this happened and understand how unsettling it may be to learn about this,” he told customers.
+Change passwords from another device, consider reinstalling Windows
+Users are asked to move to 4.39.1 or later, refresh their antivirus software and run a complete scan without switching off any protections.
+On a different device they trust, users should change the passwords for their email and other sensitive accounts, end active sessions and revoke app passwords, the company advises. Mailbird recommends turning on multifactor authentication too.
+Bodekaer went further, saying “we still recommend a clean Windows reinstall from trusted installation media for additional assurance.”
+Guidance for IT teams
+For administrators, the company listed a primary malware domain, a secondary indicator and the SHA-256 hash of the tampered installer.
+Mailbird wants the domain blocked for every application on the network, browsers included. In Microsoft Defender for Endpoint, that requires Network Protection to be set to block mode.
+For admins who find a hit in their logs, Bodekaer had a word of caution. “A matching log entry is a reason to investigate, but does not by itself prove that information was accessed or transferred.”

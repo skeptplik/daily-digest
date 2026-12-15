@@ -1,0 +1,29 @@
+OpenAI’s Skydive brings voice-driven computer control to ChatGPT
+OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time.
+How Skydive works
+First-time users can activate Skydive by clicking its icon in the bottom-left corner of the ChatGPT desktop app. Subsequent sessions can be started by clicking the Skydive icon in ChatGPT or the Dock, or by using a keyboard shortcut.
+Source: OpenAI
+Users can type or speak their requests and switch between the two input methods during the same session. Skydive often begins working on a task while users are still describing it.
+The feature can click, type and navigate between desktop applications. It can also display text, drawings and annotations directly on the screen to guide users through tasks.
+Users can adjust Skydive’s mouse speed to make cursor movements and clicks easier to follow or allow the feature to operate more quickly.
+They can stop Skydive at any time by clicking the on-screen stop button, pressing the Escape key twice or using the same keyboard shortcut that started the session.
+Safety and data privacy
+OpenAI said it redesigned its safety systems to keep pace with Skydive’s operating speed.
+The safeguards check what Skydive is about to say or do in real time and can block potentially unsafe responses or prevent actions before they occur.
+Skydive prioritizes user input, allowing users to regain control at any time by moving their mouse. It also pauses for several seconds and requests user review before performing certain actions, such as sending messages or permanently deleting files.
+The company says it does not store images, video or audio captured through the Skydive app.
+If its safety checks flag a concern, the company may retain a transcript of users’ instructions, a text-based summary of what appeared on the screen and a record of Skydive’s actions.
+Performance and limitations
+OpenAI evaluated Skydive’s performance using OSWorld 2.1, a benchmark that tests how well AI systems complete tasks in desktop applications.
+“We looked at both how long a task takes and whether the task was completed successfully,” the company said.
+Skydive achieved similar accuracy to ChatGPT’s existing computer use feature, with both powered by GPT-6.1 Terra. Skydive completed tasks more than five times faster, taking around two minutes per task compared with 11 minutes previously. The reported median human completion time was 1.6 hours per task.
+In separate response time tests, OpenAI said Skydive was 17 times faster in Default mode and 26 times faster in Fastest mode than ChatGPT’s existing computer use feature running GPT-6.1 Terra on the Fast tier.
+To improve performance, OpenAI rebuilt its computer use system, optimized its inference stack and redesigned the software connecting the model to the computer.
+Skydive uses a continuous live video feed of the entire desktop, replacing the previous screenshot-based approach and allowing the model to monitor the screen while performing actions.
+Slow-loading web pages and applications that take time to render previews can limit Skydive’s speed. Some applications also restrict how quickly users can interact with them.
+Availability and usage limits
+Skydive is rolling out through the ChatGPT desktop app for macOS to all Pro users outside the European Economic Area, the United Kingdom and Switzerland, as well as to all Business Premium users worldwide.
+OpenAI said it was working to bring Skydive to Windows and to Pro users in the remaining regions.
+Skydive draws on existing ChatGPT and Codex usage allowances while listening or performing actions. All eligible users have access to the Default model speed, while the Fastest option is available exclusively to ChatGPT Pro 500 users.
+Users who devote their entire weekly allowance to Skydive can use it in Default mode for five hours on Pro 100 and Business Premium, 10 hours on Pro 200 and 25 hours on Pro 500.
+Pro 500 users can alternatively use Skydive for 2.7 hours per week in Fastest mode.

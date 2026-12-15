@@ -1,0 +1,5 @@
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+and JavaScript.
+A Comment in Nature advocates for shifting scientific artificial-intelligence workloads away from mega data centres towards smaller, decentralized systems (see C. K. Buhler et al. Nature 656, 296–298; 2026). However, decentralizing computation does not necessarily reduce water-related environmental pressures, which are affected by local water sources, seasonal availability and competing demands in river basins.
