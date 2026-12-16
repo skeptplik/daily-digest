@@ -25,3 +25,11 @@ oops, yes. Now that I read the article....this is the same people that wanted to
 80251 said:I hope the warehouses where they're storing this equipment are well secured, because stealing even a few of these systems would net someone $20k or more here in the states.The same could be said of any manufacturing site.
 Car makers, copper wire spinners, inkjet printers, etc, etc, etc.
 Just because it is 4090 GPUs does not make it special. Reply
+- 
+80251 said:I hope the warehouses where they're storing this equipment are well secured, because stealing even a few of these systems would net someone $20k or more here in the states.https://www.sbsun.com/2026/12/15/200-million-in-reported-stolen-nvidia-chips-recovered-in-inland-empire/ Reply
+- 
+It's a pretty lousy business plan.. but the target investor would be some ai tech who wants a local server to handle processing, but doesn't want to pay the up front $10k or so to buy the server. Still doesn't make sense for most people, particularly because you don't own it while it has any value, meaning they likely own and maintain the software which would counter the purpose of most ai developers.
+Now if a server cloud were installed under an apartment and provided supplemental heating for them, that would make sense.. but not as an investment when the offered rate is a huge financial loss. Reply
+- 
+I can genuinely believe in a goodness of harnessing the generated waste heat power and use it for good.
+But to pay rent for that and hoping for a return? I'd better buy my own hardware and connect it to a decentralized opensource AI inference infrastructure and earn inference cost and heat up my water at the same time, rather than paying someone yet another type of subscription for "hopefully" turn into a 0 loss. Reply

@@ -1,0 +1,18 @@
+A threat actor exploited a critical-severity VMware vCenter vulnerability in an AI-assisted attack five days after public disclosure.
+The exploited flaw, tracked as CVE-2026-123903 (CVSS score of 9.8), is an authentication bypass in the VMware Directory Service.
+On November 24, Broadcom announced that it patched the bug in vCenter versions 9.1.2, 9.0.2.0300, and 8.0 U3m. The company has not shared details on the security defect and has made no mention of its in-the-wild exploitation.
+However, a proof-of-concept (PoC) exploit was published immediately after public disclosure, and an unattributed threat actor started targeting CVE-2026-123903 less than a week later, in an AI-assisted attack, Hive Pro explains.
+On November 29, the hacker cloned the PoC on a rented virtual private server, removing safety checks and automatic rollback to turn it into a persistent attack tool, the company says.
+In line with the PoC, the exploit plants an access token for a claimed administrator identity in a failed LDAP SASL bind. The server rejects the bind but does not clear the claimed identity from the connection, and subsequent attacker requests on that same session run with administrator privileges.
+The attacker targeted an unpatched, web-accessible vCenter appliance in Japan, creating a new user named ‘Service Monitor’ (svcmon) in the built-in Administrators group. They then logged in to the account, which provided them with persistent access even if the appliance was later patched.
+“Within 69 seconds of first exploitation, the actor dumped the entire SSO directory over the same LDAP session, pulling more than 1,500 entries. The haul covered users, groups, service principals, access control lists, certificates, identity provider and relying party settings, and product license keys, giving the actor a complete map of the vSphere identity estate,” Hive Pro says.
+The hacker also extracted raw bytes for the Kerberos master key and the STS SAML signing private key, which could allow them to forge SAML tokens for any vCenter user (but no token forgery was observed). They also harvested SRP password verifiers for 28 accounts, but did not crack the passwords.
+According to Hive Pro, the threat actor failed to gain hands-on control through the vSphere Client, REST API, and appliance management interface (VAMI), as the appliance’s clock and backend services were already broken. They also failed to live-guess the SSH passwords for the root and svcmon accounts.
+“The actor prepared further scripts to gain shell access and repoint the identity provider,” Hive Pro notes.
+On Tuesday, five days after Hive Pro documented in-the-wild exploitation, CISA added CVE-2026-123903 to its Known Exploited Vulnerabilities (KEV) catalog, urging federal civilian agencies to patch it by December 18 and to perform forensic triage, in line with BOD 26-04 recommendations.
+Although BOD 26-04 only applies to federal agencies, all organizations are advised to patch their vCenter deployments as soon as possible. They should also check for rogue administrator accounts, which provide persistent access independent of CVE-2026-123903, and reset all credentials and secrets if they uncover any signs of compromise.
+CVE-2026-123903 is the second critical authentication bypass in the VMware Directory Service patched in November, after CVE-2026-123890, which a suspected Chinese threat actor exploited as a zero-day.
+Related: Vulnerability Exploited in Chrome Among 347 Fixed by Apple
+Related: Critical Vite Vulnerability Exploited Before CVE Publication
+Related: US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks
+Related: Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability

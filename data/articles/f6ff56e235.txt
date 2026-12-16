@@ -15,3 +15,11 @@ Fox News also found “two Pentagon solicitations issued in September” seeking
 Wouldn't surprise me if the Pentagon types hurried up and bought more before the deadline!! Reply
 - 
 What is the problem? I work in a company that does a lot of 3D printing. They do not want Bambu Lab printers connected to the internet, but that does not mean you cannot use them. I created an office offline network just for them and a PC with their software; everything works and you can access that computer remotely (but in the same office) using the isolated network Wi-Fi. So I suppose if they ban Bambu, it will be more about data leaking, so just isolate them and keep working.Reply
+- 
+These things always make me chuckle because the Chinese equipment wouldn't be used in the first place if the budget allowed for the alternatives. This is exactly the same thing that happened with Huawei and TP-Link after the fact as well. Of course those making the decisions to ban them also didn't want to pay to have things replaced either making the whole situation very performative.Reply
+- 
+PEnns said:Fox News also found “two Pentagon solicitations issued in September” seeking 75 Bambu Lab printers. An Air Force contracting office requested 60 Bambu Lab H2C for the Naval Consolidated Brig in South Carolina, and the Army put in a request for 15 Bambu Lab H2D for a brigade headquarters.
+Wouldn't surprise me if the Pentagon types hurried up and bought more before the deadline!!Well I wouldn't blame them ...
+I f hate my Prusa XL and their whole way of thinking and solving problema. The whole printer seems to be full of janky fixes that feel like an afterthought not a well thought-out product. Reply
+- 
+jova123 said:What is the problem? I work in a company that does a lot of 3D printing. They do not want Bambu Lab printers connected to the internet, but that does not mean you cannot use them. I created an office offline network just for them and a PC with their software; everything works and you can access that computer remotely (but in the same office) using the isolated network Wi-Fi. So I suppose if they ban Bambu, it will be more about data leaking, so just isolate them and keep working.70 year olds making decisions about tech they do not understand Reply

@@ -28,3 +28,9 @@ So unless we work 24 hours a day, we won't be able to ever make anything greater
 They don't want the Idea of Faster work, they want faster profits while cutting out the middleman.
 AI doesn't need benefits, doesn't need a paycheck, doesn't need vacation, won't ever try to sue...
 Just saying "AI can do this too, and better!" Is Disingenuous, and driven by forced dependency. Reply
+- 
+salgado18 said:He's still right. But people think a user just has to say "create GTA VII" and astral agents will start working for months, and then the greates game will be created. With just a prompt, it will create only a massive slop. AI has to be directed by humans to be really useful. For example, you first draw the city map (or create with AI, then adjust by hand), then you ask AI to create based on the map, then you go through every area looking for places to improve, then ask it to improve each point in a specific way, then you test etc. It's actually like riding a horse: the horse does the walking, but if you don't direct and command it, it will follow the path it knows or even just stand still. But once directed, you can get the horse to jump stuff, run or even bow down.This is accurate.
+AI is a tool. To be used effectively, it requires a skilled architect directing and controlling it. Otherwise you end up with AI slop.
+A wanna be programmer telling AI to create something is going to get AI slop.
+A wanna be artist telling AI to create a picture is going to get a person with extra limbs and/or fingers.
+(The amount of publicly available slop shows how AI is currently being used by the unskilled.) Reply

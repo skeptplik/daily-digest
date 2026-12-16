@@ -22,3 +22,9 @@ Findecanor said:The operating system is called Amiga OS. AmigaOS wasn't a think 
 Findecanor said:Most games turned off all or parts of it though, to gain full control of the hardware.They didn't turn anything off, whatever was in the rom was still there and anything else would have to be read from disk to start up, so they didn't turn anything off they just didn't load it up.
 Many games that booted from floppy without workbench also still used workbench libraries, they only had the ones they needed on their disks.
 Findecanor said:But there did exist games that could be started from Workbench, which also exited by giving control back to the OS, allowing Workbench and other programs to resume running.Unless the game was terribly badly coded they never took controll away from workbench, you could drag the game window/screen down and have workbench in the background doing stuff at the same time as the game. Reply
+- 
+Man, I remember soldiering on with my A500, I didn't have the money to upgrade it or change up to a new model at the time. The best I could do was the RAM expansion and changing up to WB2.0. I still have the original Kickstart 1.3 ROM in a little ESD case on my desk at work as a keepsake. Oh and the Commodore HDD sidecar that I got from a relative. I so wanted that GVP accelerator/HDD sidecar.Reply
+- 
+alan.campbell99 said:I so wanted that GVP accelerator/HDD sidecar.Now with 100% more raspberrypi.
+You can also do it internally, it's crazy that now you can just stick a pi in your amiga and have it be fully pimped out.
+HJdxt1ft5EsView: https://www.youtube.com/watch?v=HJdxt1ft5Es Reply

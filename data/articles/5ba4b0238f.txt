@@ -1,0 +1,64 @@
+It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence.
+HSTikkyTokky, a divisive social media star with more than half a million followers, whose real name is Harrison Sullivan, had invited two fellow influencers to face off in a boxing ring in Kilkenny, Ireland.
+When the far-right activist Tommy Robinson, apparently there at Sullivan’s invitation, began goading a Muslim fighter known as Mo Deen, the event span out of control.
+The ensuing brawl was broadcast to nearly 2 million viewers on the streaming platform Kick. As the chaos unfolded, the logo of the event’s main sponsor featured prominently, emblazoned across the canvas and every available surface: Rainbet.
+In a little over three years, this crypto casino, ostensibly based on the tiny Indian Ocean gambling haven of Anjouan, has grown from nothing into a global multibillion-dollar enterprise, spurning traditional advertising in favour of attention-grabbing, near-the-knuckle social media content.
+But, as an investigation by the Guardian and Swedish broadcaster SVT reveals, Rainbet’s money-spinning strategy also appears to be founded on breaking the law and lax or nonexistent safeguards to prevent use of the site by children, addicts and money-launderers.
+The findings, based on leaked internal documents, open source data and confidential sources, expose how the casino targets young men by hitching its brand to content creators who parrot far-right slurs and misogynistic “manosphere” ideology.
+And, for the first time, the investigation can reveal the identities of some of the key players who built Rainbet’s exploitative empire and stand to reap its rewards. Rainbet denied breaking UK laws against accepting bets from UK consumers or advertising to them.
+Monetising rage
+As the influencer fight night descended into a near riot, HSTikkyTokky seemed to believe he could still salvage something for his loyal viewers.
+“Let Tommy fight him,” he repeated, apparently advocating an impromptu bare-knuckle bout between Robinson, real name Stephen Yaxley-Lennon, and Deen, real name Mohammad Kubba.
+Sullivan’s career has been forged in the crucible of social media, where such eye-catching stunts attract more followers, who can be leveraged for lucrative brand sponsorship deals.
+The brash persona, which Sullivan claims funds a millionaire playboy lifestyle, has also led to him being accused of sexist and homophobic behaviour. In January this year, he was seen performing a Nazi salute and hurling antisemitic abuse at Jewish bystanders during an alcohol-fuelled livestream.
+None of that appears to have deterred Rainbet, which apparently signed a $15m (£12m) sponsorship deal with Sullivan earlier this year. The US influencer Adin Ross, a vocal defender of the alleged sex offender Andrew Tate, who denies wrongdoing, claims to have been paid more than $50m to promote Rainbet.
+The men promote the casino during hours-long sessions on the streaming platform Kick, where they film themselves playing online slots – roaring at their wins and howling at their losses for the benefit of hundreds of thousands of subscribers.
+In one video, Sullivan claimed to have lost $230,000 in a single sitting – although some have questioned whether Rainbet’s influencers are playing with real money or staging everything for the cameras.
+Kick applies no ID verification to prevent children from viewing these intense and immersive gambling promotions. The company said: “We reject the suggestion that Kick benefits financially from the matters you describe.”
+Sullivan and Ross did not respond to requests for comment.
+Flouting the law
+Social media shock jocks such as Sullivan and Ross are the lifeblood of Rainbet’s strategy, internal documents seen by the Guardian and SVT suggest. The files include a huge list of potential targets for promotional partnerships, ranging from small-time Instagrammers to Formula One drivers.
+Each could earn a slice of gamblers’ losses if they convince their fans to sign up and lose money on Rainbet’s online casino games and sportsbook, documents show.
+Rainbet appears to have deals in place with social media pages focused on the Premier League, including the X accounts Troll Football and Indykaila, with a combined follower count of nearly 6 million users. The gambling website also approached F1 drivers, including former driver and world champion Nico Rosberg, whose team rejected the approach.
+Rainbet appears to have few qualms about how some of its partners behave. In one Instagram video post, the British influencer Beavo emerges from a branch of the high street bookie William Hill having lost £200. He then shows the camera how he quickly made his money back playing blackjack on Rainbet.
+This would be a clear breach of UK licence conditions, which are intended to promote responsible gambling and prohibit encouraging gamblers to chase their losses. But Rainbet does not have a licence to operate in Great Britain.
+In theory, that means it cannot take bets from users in the UK, nor is it licensed in other leading gambling markets, such as the US or Canada. Any visitor to the Rainbet site from those countries, and a host of others, is met with a message saying the site “isn’t available in your region”.
+In practice, however, Rainbet appears more than happy to target users in these countries and take their money. An internal document, seen by the Guardian, shows how the company chooses commercial partners, such as TikTok influencers, who are paid a share of gamblers’ losses for directing new players to the site.
+Rainbet, the document suggests, prefers those whose traffic originates from “profitable regions”. These include the US, Canada and the UK, the document states, even though none of those countries permit Rainbet to operate. In the UK, advertising to consumers and knowingly taking bets from them is a criminal offence under the Gambling Act 2005.
+Rainbet said it “does not accept users from the UK, nor do we sponsor or promote any influencers operating from within the UK”.
+“Access to Rainbet.com is fully geo-blocked for UK IP addresses. We also do not accept deposits in GBP or any UK-issued KYC documents,” a spokesperson said.
+“The fact that social media algorithms may have shown you content featuring Rainbet does not mean we are targeting a UK audience.”
+In one video filmed at an industry conference, a Rainbet staff member gives an insight into how it seemingly flouts the law while claiming to obey it. The casino, she says, is “VPN-friendly”, a reference to virtual private networks, which hide a user’s location, allowing gamblers to access banned casinos. This, the staff member says, “enables us to work in all geos [locations] all over the world”.
+Influencers who get paid commission by Rainbet know this all too well. In one Instagram video, a user called @PullenSpins claims that his followers have won big on Rainbet.
+“Every one of these [is] living in the UK,” he says, adding that he has been paid “referral income” from UK users.
+In a test, the Guardian was easily able to access Rainbet using a VPN, despite giving a home address in London and using a debit card issued by a British bank to change fiat currency into crypto.
+Dark money and where it goes
+Such an efficient promotional system – combined with apparently loose controls on who plays – generates vast income, according to tests performed for the Guardian and SVT by the Complexity Science Hub, a research institute in Vienna that analyses blockchain transactions.
+Test transactions were performed with Rainbet to establish which crypto wallets it used. Researchers then used details of these wallets to trace $3.77bn in deposits flowing into Rainbet’s crypto wallets between May 2025 and November 2026. The funds came from 648,000 wallets that made millions of transactions between them.
+The scale of deposits is probably significantly higher because the tests could only capture a portion of the deposits. In some cases, millions of dollars were deposited with Rainbet and then withdrawn within 24 hours.
+This could be an indication of high-rollers staking large sums, roughly recouping their funds, and then walking away with their money. But experts warn this is also a red flag for money laundering.
+Dylan Kennedy, who has worked for some of the UK’s leading law enforcement authorities, said such transactions “certainly raise concerns”. He said the UK Gambling Commission cites such transactions as a “potential money laundering or terrorist financing risk”.
+Ultimately, he said, there was no way to tell without access to Rainbet’s own records, which could help distinguish between a true high-roller and someone who may be seeking to launder funds.
+It does, however, seem clear that Rainbet’s laissez-faire business model allows it to profit from those who cannot protect themselves, including addicts and under-18s. According to one well-placed source, Rainbet is among several crypto casinos that have been cited by children seeking help at UK problem gambling clinics.
+The Guardian has spoken to adult gambling addicts whose lives have been forever changed by Rainbet’s spinning reels and persuasive incentives to keep playing.
+Craig, a Canadian former Rainbet user, desperately tried to set spending limits, according to messages seen by the Guardian, only to be told by a customer support employee that “we don’t have that feature on our website”.
+As Rainbet bombarded him with bonus offers, he would try to lock himself off the site. On multiple occasions, he closed his account, telling the company about his addiction, only to be allowed to open another with no checks on his ID.
+He ended up losing more than C$130,000, nearly forfeited his home and expects to be repaying debts for decades. “I was suicidal,” he said. “I will never financially recover from this.”
+“It’s sickening, you know, and the people behind it … they know what they’re doing, right?
+Who benefits?
+The multibillion-dollar question about Rainbet is who ultimately pockets its gamblers’ losses.
+In online social media content – and on the professional network site LinkedIn – Rainbet claims that it was co-founded by a man named John Evans, based in New York.
+But Evans appears to have little to no profile in public corporate registries and there is reason to doubt whether he plays a genuine role in the Rainbet story.
+Earlier this year, a huge trove of data about online casinos registered in the offshore haven of Curaçao was published online by an investigative hacker. Buried in the Curaçao files was previously-unseen paperwork documenting the founding of Rainbet’s parent company, RBGaming NV.
+The casino, it said, was ultimately owned by a man named Ali Adnan, an Iraqi-born Swede who claimed to be worth $5m and to have an annual income of $800,000, according to documents supplied to the Curaçao regulator.
+When the Guardian and SVT visited a west London address associated with Adnan, a halal butchers in Hounslow, reporters were asked to leave and told Ali had left town months ago.
+When the Guardian and SVT tracked Adnan down using a UK telephone number, he claimed to have had no involvement in Rainbet for three years.
+But a series of WhatsApp messages obtained by reporters indicate that Adnan was actively involved in procuring new online slot machine games for Rainbet far more recently.
+Another key figure in Rainbet’s rise is Mike Mersereau, the Canadian former chief technology officer who masterminded the development of the Rainbet platform but now claims to have left the business. He refused to say whether he was still a shareholder.
+A Brazilian man called Guilherme Fideles previously described himself as the company’s chief operating officer but appears to have deleted his LinkedIn account in the past month.
+An increasingly prominent figure in the business is an Israeli called Amir Keresh, who appears to be responsible for the casino’s vital influencer strategy, internal documents suggest.
+Online social media content underscores Keresh’s importance as a gateway to high-profile influencers and their followers. He can be seen in one Instagram post posing alongside the US rapper 6ix9ine, a Rainbet affiliate and convicted felon.
+According to one source, Keresh is also a shareholder in Rainbet. Ultimately though, the full shareholder register remains a secret.
+By the time the Curaçao files had leaked, Rainbet had turned its back on Curaçao and now holds a licence from Anjouan, whose sham licensing system the Guardian exposed earlier this year.
+In the past few days, Swedish prosecutors confirmed to SVT that they plan to open an investigation into Rainbet. Yet despite Rainbet’s soaring global popularity, authorities in countries such as the UK, US and Canada have yet to act.
+Adnan, Keresh and Fideles did not respond to requests for comment.

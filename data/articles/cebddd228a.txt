@@ -1,0 +1,17 @@
+Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.
+Tracked as CVE-2023-20867, this flaw was found in the vgauth module and can be exploited only by attackers with ESXi root access.
+"A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine," VMware explained in June 2023 when it released patches.
+A Chinese cyber espionage group (tracked by Mandiant as UNC3886) chained it with a critical vCenter Server vulnerability (CVE-2023-34048) in zero-day attacks since at least late 2021 to escalate privileges, harvest files, and steal sensitive documents from guest VMs.
+As part of the same campaign, the threat actors breached the victims' vCenter servers and deployed VirtualPita and VirtualPie backdoors on ESXi hosts.
+The US Cybersecurity and Infrastructure Security Agency (CISA) added the flaw to the Known Exploited Vulnerabilities (KEV) catalog in June 2023 and gave federal agencies three weeks to apply the patch or stop using the product.
+Tagged as exploited in ransomware attacks
+In a Tuesday update to its list of actively exploited vulnerabilities, CISA said CVE-2023-20867 is now known to be used in ransomware campaigns but didn't provide more details about these attacks.
+"Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable," the cybersecurity agency says.
+"These types of vulnerabilities are frequent attack vectors for malicious cyber actors and pose significant risks to the federal enterprise."
+State-backed hacking groups and ransomware gangs often target VMware vulnerabilities because they affect products widely deployed on enterprise systems that commonly store sensitive corporate data.
+For instance, in September, CISA warned security teams that ransomware gangs had joined ongoing attacks exploiting a critical VMware vCenter vulnerability tracked as CVE-2026-59310 and patched in July.
+Two months later, Broadcom released security updates to address a critical VMware vCenter Server authentication bypass flaw (CVE-2026-123890) that Chinese-linked hackers have exploited in zero-day attacks since September 2026.
+Since November 2021, CISA has flagged 37 VMware vulnerabilities as exploited in the wild, including 12 abused by ransomware gangs.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

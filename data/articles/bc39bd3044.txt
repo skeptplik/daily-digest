@@ -1,0 +1,41 @@
+Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails
+Artificial intelligence is changing how software gets built. AI coding agents can now write code, install software, execute commands, and modify applications with increasingly limited human intervention. Tasks that once required years of engineering experience can now be completed through natural language instructions and automated workflows.
+But as development accelerates, cybersecurity is facing a growing challenge. The same technology making software development faster is also creating new opportunities for attackers and introducing risks that traditional security controls were not designed to address.
+Varun Badhwar, CEO of Endor Labs, believes companies are underestimating the implications. In an interview with Jeff Vaughn of KABC, Badhwar warned that AI agents are emerging as a major insider threat, particularly as organizations give them access to enterprise systems without establishing adequate safeguards.
+His concern extends beyond vulnerabilities introduced by AI-generated code. Autonomous agents can operate continuously, access information across enterprise environments, and make consequential changes using privileges originally designed for human employees.
+Software development is moving faster than security
+For decades, building software required extensive technical training, engineering experience, and careful human oversight. Developers spent years learning programming languages and understanding the systems they were responsible for maintaining.
+AI coding agents are changing that equation. People without traditional software engineering backgrounds can now create applications, automate processes, and modify existing code.
+Badhwar described the transformation through an analogy that captures the industry’s rapid shift. “And all of a sudden, we’ve been given race cars without brakes because everybody can build software now.”
+While the productivity gains are substantial, the speed of development is creating a widening gap between how quickly software is produced and how effectively it can be secured.
+At the same time, AI is becoming increasingly effective at identifying security vulnerabilities. Offensive AI testing agents can discover weaknesses in applications, giving attackers new ways to identify and exploit mistakes before organizations can address them.
+“If you ship with a security bug, it will be found by different AI offensive testing agents,” Badhwar explained.
+The result is an environment in which companies are shipping code faster, but human reviewers cannot examine every change at the same pace. Meanwhile, attackers are gaining increasingly capable tools to discover weaknesses and exploit them.
+AI agents are becoming a new insider threat
+Traditional insider threat models typically focus on employees, contractors, and other individuals with legitimate access to company systems. Badhwar believes autonomous AI agents require even greater attention.
+He pointed to Microsoft CEO Satya Nadella’s warning about AI agents becoming a significant insider risk, emphasizing that their capabilities make them fundamentally different from traditional insiders.
+“Actually, much more significant way,” Badhwar said when asked whether companies should view AI agents through the same security lens.
+One major distinction is their ability to operate continuously. Unlike employees, agents do not need breaks or sleep. They can pursue assigned objectives around the clock, interacting with systems and information their human operators might never have considered accessing.
+Badhwar also highlighted how agents can connect information across different enterprise environments. When an agent assumes an employee’s identity, it may inherit access to multiple systems and datasets. Rather than remaining within familiar workflows, it can explore those permissions and uncover relationships between seemingly unrelated information.
+An agent does not necessarily need malicious intent to become dangerous. Its ability to pursue instructions, combine information, and take action can create consequences that its operator never anticipated.
+The identity and access problem
+One of the biggest challenges, according to Badhwar, is how companies currently manage AI agent permissions.
+Instead of receiving dedicated identities with narrowly defined privileges, many agents operate using the credentials and access rights of their human operators. This creates a mismatch between enterprise identity systems designed for people and autonomous systems capable of taking actions at machine speed.
+“We’re essentially letting them assume our identities, and our identities were built for a world which is fairly static,” he said.
+The risks become more pronounced when agents can move between applications, access source code, execute commands, and interact with production environments.
+Badhwar believes the industry needs to establish dedicated identities for AI agents and compartmentalize their access. Without these measures, organizations risk giving automated systems privileges far beyond what their assigned tasks require.
+He expects the cybersecurity implications to become increasingly difficult over the next several years as AI adoption outpaces the development of appropriate controls and governance frameworks.
+Zero trust and deterministic guardrails
+For companies allowing AI agents to interact with software development environments, Badhwar recommends starting with a zero-trust approach.
+Organizations should assume agents have excessive permissions until proven otherwise. Security teams need to examine whether an agent can read entire source code repositories, modify applications, deploy software, or potentially take down critical services.
+The objective is to restrict agents to the specific actions required for their assigned responsibilities.
+Badhwar also emphasized deterministic, rule-based guardrails. Because large language models are probabilistic, their behavior cannot always be predicted. Companies therefore need controls that prevent agents from taking unauthorized actions, regardless of how they interpret instructions.
+He suggested organizations ask three questions before allowing agents to operate: What guardrails are in place? Where is the kill switch if something goes wrong? And how can the agent be restricted to doing only what it was instructed to do?
+His earlier race car analogy captures the underlying principle: security controls should enable responsible acceleration rather than simply slow innovation.
+“Because once you have the brakes, my argument is you could drive the cars faster around the track than without brakes,” he said.
+Who is accountable when an AI agent makes a mistake?
+As AI agents gain greater autonomy, accountability is becoming another pressing concern. Who is responsible when an agent makes an unsafe change, damages an application, or disrupts a critical service?
+Badhwar acknowledged that the answer remains unclear but believes responsibility should ultimately rest with the people and organizations operating these systems.
+Companies cannot simply delegate decisions to autonomous agents and treat the resulting consequences as the technology’s responsibility. Operators must establish appropriate safeguards, review permissions, and ensure security procedures are not sacrificed for faster deployment.
+“I think we need to make sure that the operators of these agents are ultimately responsible,” he said.
+For Badhwar, the challenge is preserving AI’s productivity benefits without allowing autonomy to outpace security. As coding agents become more capable, organizations will need to rethink identity, access management, and accountability before giving them greater control over enterprise environments.
