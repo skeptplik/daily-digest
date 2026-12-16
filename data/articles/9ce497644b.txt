@@ -1,0 +1,13 @@
+Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks
+Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software.
+Web hosts and server administrators use cPanel & WHM, a control panel, to manage Linux servers and websites. Acronis’ plugin connects it to the company’s cloud platform so that admins can back up their servers and restore individual sites, databases and mailboxes.
+“Exploitation of SEC-12765 and SEC-12778 has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory.
+The advisory identifies the two bugs only by Acronis’ internal IDs and gives no CVE numbers, CVSS scores or technical details.
+Acronis says hotfix build 1.9.3.1036 (HF5), released on Tuesday, addresses six vulnerabilities, one rated high and five medium severity.
+The advisory leaves open whether either exploited bug is the high-severity one, in line with the company’s policy of withholding details of security issues until patches or releases are generally available.
+“If you are running version 1.9.3, update the Acronis Backup plugin to build 1.9.3.1036 as soon as possible,” the company advised.
+For customers on version 1.9.4, Acronis says “a fixed build is being prepared,” and until it ships, it tells them to downgrade to 1.9.3 by running an rpm command with root privileges.
+After updating, admins should look for unexpected changes to protection plans and for unknown pre- or post-commands in Backup Options. If they suspect a compromise, the advisory tells them to replace the API client credentials by deleting the existing local API client and registering a new hosting panel API client with a new client ID and secret.
+Previous flaws
+Earlier this month, attackers exploited CVE-2026-87887, an incorrect authorization bug in the same plugin. The flaw has a CVSS score of 7.5 and allows unauthenticated remote attackers to access sensitive information. It affected the Acronis Backup add-ons for both cPanel & WHM and Plesk, and CISA added it to its Known Exploited Vulnerabilities catalog.
+In September, Acronis warned about CVE-2026-87886, a privilege escalation flaw in the same plugins.

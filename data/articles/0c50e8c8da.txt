@@ -1,0 +1,10 @@
+Airia automates routine AI assessments and flags overdue reviews
+Airia has launched its Governance Action Center, a single inbox that ranks outstanding governance items by risk, explains why they require attention, and identifies the steps to resolve them. Teams address their most pressing risks first while automating routine assessments.
+AI inventories are growing faster than governance teams can review them. Teams must register AI assets, assess risks, assign ownership, and meet review deadlines. Disconnected tools, spreadsheets, and manual processes slow these decisions and create gaps in oversight.
+Airia’s Governance Action Center connects AI discovery directly to governance workflows, removing manual handoffs between tools and consolidating outstanding decisions into a single workspace.
+“Governance teams should spend their time making decisions, not searching for the next one,” said Andrew Clearwater, Chief Trust Officer at Airia. “Airia identifies which decisions require immediate attention and automates routine assessments. Enterprises set the boundaries for automation and retain authority over final approvals, allowing their teams to keep pace with AI adoption.”
+With the Governance Action Center, enterprises can:
+- Address shadow AI: Rank unregistered AI agents, applications, and MCP servers by risk and exposure. Register assets, link them to existing use cases, or dismiss them as out of scope directly from the inbox.
+- Accelerate reviews: Advance use cases through their governance lifecycle, review newly published versions, and resolve related items in bulk.
+- Close gaps in accountability: Assign missing owners, track overdue reviews, and identify reviews due within 72 hours.
+- Automate routine assessments: Activate auto-govern to advance eligible low- and medium-risk use cases through risk analysis, assessment, and mitigation. Airia stops automation when risk exceeds customer-defined tolerance and logs every automated decision and its rationale. Auto-govern is off by default, and a person always provides final approval.

@@ -1,0 +1,14 @@
+Microsoft confirms self-spreading worm is exploiting NemesIIS flaw
+Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.
+The worm, disclosed Monday by cybersecurity company ESET, “expands the threat posed by NemesIIS,” Microsoft said in an update to its guidance on the flaw.
+Several hacking groups have exploited the vulnerability, some deploying ransomware. Among the victims is Japanese cybersecurity giant Trend Micro, which disclosed Tuesday that hackers had stolen passwords and other personal information from its partner portal.
+Cybersecurity company Sophos said it investigated related activity on more than 1,600 servers at more than 1,200 customers worldwide from December 8 to December 13.
+The vulnerability, known as NemesIIS and tracked as CVE-2026-142748, has driven a surge in cyberattacks since Microsoft released a fix earlier this month. It carries a severity rating of 9.8 out of 10, and allows hackers to run code remotely on vulnerable servers without logging in.
+Days after the patch was released, Britain’s National Cyber Security Centre warned that hackers were exploiting the issue.
+The worm, which ESET's researchers named NemesIIS Autohunt, turns infected servers into launching pads for further attacks, allowing it to spread without hackers having to break into each machine individually.
+According to a post by ESET, the malware targets servers worldwide, with a preference for 34 countries including the United States, the United Kingdom, Ireland, China and Russia.
+The worm “appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese,” ESET said.
+The malware also downloads software designed to retrieve additional malicious programs. Neither Microsoft nor ESET identified those programs, said how many servers the worm had infected or attributed it to a known hacking group.
+“Patching does not remove existing malware or persistence,” Microsoft warned. It advised organizations to isolate and recover compromised systems, replace cryptographic keys known as machine keys, install the security updates and reboot their servers.
+Alexander Martin
+is the UK Editor for Recorded Future News. He was previously a technology reporter for Sky News and a fellow at the European Cyber Conflict Research Initiative, now Virtual Routes. He can be reached securely using Signal on: AlexanderMartin.79

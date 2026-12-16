@@ -1,0 +1,17 @@
+Hackers target Israeli company with military ties in destructive cyberattack
+Researchers said a March cyberattack against an Israeli construction and device manufacturing company was carried out by a suspected Iran-linked hacking group that aimed to destroy data and render its computers unusable.
+The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.
+Unlike conventional data-wiping malware, RandReaper is designed to operate during a computer’s startup process, before its operating system loads. It overwrites data stored on both internal and removable drives with random data, making the original files inaccessible.
+ESET did not identify the targeted company but said it has ties to Israel’s defense industry.
+“The targeted company is neither a major defense contractor nor a critical supplier in Israel’s defense industrial base, but it appears to provide indirect support for Israeli military operations,” researchers said.
+ESET attributed the attack to a previously undocumented hacking group named Rusty Boots, which researchers suspect is aligned with Iran.
+During the attack, the hackers replaced the desktop wallpaper on targeted computers with an image containing a message in Hebrew that read: “We do not intend to kill you. Entry to the place is forbidden until further notice.”
+“The imagery and word choice in the Hebrew messages left for the victims suggest that the operation might have been motivated, at least in part, by ideological hostility rather than a sole objective of causing disruption,” said ESET researcher Martin Smolar.
+Researchers have not determined how the hackers initially gained access to the company’s network or whether they successfully executed the data-wiping malware.
+According to ESET, the operation appeared to be relatively unsophisticated. The software the hackers used to install RandReaper contained flaws and failed to properly deploy the malware on compromised computers.
+RandReaper also lacks a trusted digital signature, meaning it should normally be blocked by Secure Boot, a security feature enabled by default on most computers with Windows 10 or Windows 11 that prevents untrusted software from running during startup.
+ESET said it found no evidence in the data collected from compromised computers that the hackers had exploited vulnerabilities to bypass that protection.
+Researchers said the campaign shows that targeting a computer’s startup process — often associated with more sophisticated hacking operations — does not necessarily require advanced technical expertise or complex tools.
+Despite the lack of testing and flaws in the malware’s design, ESET said RandReaper could still have achieved its destructive objective under the right conditions.
+Daryna Antoniuk
+is a reporter for Recorded Future News based in Ukraine. She writes about cybersecurity startups, cyberattacks in Eastern Europe and the state of the cyberwar between Ukraine and Russia. She previously was a tech reporter for Forbes Ukraine. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.

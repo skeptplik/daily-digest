@@ -1,5 +1,0 @@
-How to secure employee-built AI apps without banning them
-In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test.
-Crumbaugh says banning employee-built apps is the wrong lesson. Crumbaugh worries less about the code than about the architecture, including who can open an app and what data it can read or change. He recommends sending every deployment through the company’s repository and pipeline, and choosing one supported tech stack.
-Crumbaugh also describes a sales team that used another AI tool because the approved one did not write good enough emails. He advises asking why before pointing to policy. Crumbaugh ends with a one-page AI policy and blame-free reporting of mistakes.
-Free tool: GitGuardian’s GitHub Security Audit
