@@ -1,6 +1,0 @@
-Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features.
-Bluesky gets an edit button
-If you need to change your Bluesky post after you publish it, now you can.
-The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren’t able to edit images or video, you can edit alt text. The edit history on a post is also public, meaning you can check and compare edits with what’s live on the site.
-I turned on the edit feature for my account. After I published a post, I could access the “Edit post” feature from the three-dots menu, which also showed a countdown of how long I had to edit the post. Clicking “Edit Post” opened up a post composer for me to make changes. If you’re looking at a post that’s edited, you’ll see an “Edited” note on the post, and you can click that note to see the edit history. I also noticed that in a quote post, my original post had a note that said “Post was edited after being quoted.”
-Back in 2022, Twitter (before it was X) announced on April Fools’ Day that it was working on an edit button — a post that turned out not to be a joke a few days later when the company shared more details about the real feature.

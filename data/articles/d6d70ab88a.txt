@@ -20,3 +20,7 @@ Microsoft says that the Autohunt campaign uses two components: the loader and th
 “Observed loader filenames include iis.exe, iisadmin.exe.exe, iisadmin.exe, dllhost.exe, and dll.exe; this list is not exhaustive,” it added.
 According to Microsoft, once the worm compromises a server, it uses remote commands to download and run a malicious iis.exe on the next one. It uses PowerShell and falls back to certutil if that fails. It also tries to create two scheduled tasks that run as SYSTEM.
 The loader then deploys the worm on the newly compromised server, and the cycle starts again.
+UPDATE (December 16, 2026, 07:55 a.m. ET):
+“Following Microsoft’s security update, Trend Micro performed due diligence to patch and mitigate potentially affected servers. Through this process, we found that a specific resource server for Japan was impacted,” a spokesperson told Help Net Security.
+“In line with our responsibilities, Trend Micro addressed the issue on the affected server and directly notified the affected parties,” they added, but did not clarify who the affected parties were.
+They did say that the incident affected only Trend Micro’s Japanese partner portal, and that the company is “actively ensuring that its SaaS products and services have been properly mitigated and protected.”

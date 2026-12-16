@@ -7,3 +7,7 @@ Despite the multiple drawbacks of used memory chips, the excessively high prices
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
+- 
+I see two problems with this:
+- When it comes to de-soldering, there is always a chance of damage. Would they test those chips also? Wouldn't that cost a lot in the long run?
+- Most old chips are useless. Any 10 year old or so phone will be useless. The chips will be low capacity or slow or old gen. And if the memory die is on a SoC, how would you get it out? Reply

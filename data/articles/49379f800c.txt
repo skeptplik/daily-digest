@@ -1,0 +1,15 @@
+Oracle on Tuesday announced the release of 305 new security patches as part of its December 2026 Critical Security Patch Update (CSPU).
+SecurityWeek has counted 797 unique CVEs listed throughout Oracle’s advisory. Of these, approximately 280 appear in the products’ risk matrices. The remainder include additional vulnerabilities addressed by the patches and third-party CVEs that Oracle considers non-exploitable in its products.
+More than 160 patches resolve vulnerabilities that can be exploited remotely without authentication. Oracle’s advisory also lists 40 patches that fix 36 critical-severity vulnerabilities, including CVE-2026-98432, a use-after-free issue in the Linux kernel’s IPv4 networking code.
+Oracle Communications received 110 security patches, including 90 for security bugs that can be exploited remotely without authentication.
+Fusion Middleware received 62 patches (36 for remote, unauthenticated flaws), E-Business Suite 27 (5), Siebel CRM 21 (12), Analytics 15 (6), Virtualization 15 (4), and PeopleSoft 13 (5).
+Database Server, Autonomous Health Framework, Essbase, Autonomous Database Serverless, Application Testing Suite, Commerce, Enterprise Manager, Financial Services Applications, Hospitality Applications, Hyperion, JD Edwards, Supply Chain, Systems, and Utilities Applications received fewer than 10 patches each.
+One of the vulnerabilities that stands out is CVE-2026-127507 (CVSS score of 9.8), a critical integer underflow within the parsing of XML DB (XDB) Authorization headers in Oracle Database.
+Exploitable without authentication, the security defect could lead to remote code execution (RCE) in the context of the service account. The flaw was discovered by Xint’s Taisic Yun, working with Trend Micro ZDI.
+Xint dubbed the issue Oracle24Shell because it remained hidden for 24 years in XDB’s HTTP Authorization parser (not in the Database’s usual login path). It was introduced in Database version 9.2.0.1 and persisted through Database Free version 23.26.3.
+“An unauthenticated remote user who sends a malformed Authorization header triggers an out-of-bounds write, and on 23.26.3 this can be used to run commands as the oracle operating-system account without any database account or password,” Xint explains.
+Xint published technical details and a demo on Oracle24Shell, but says it does not know if the bug has been exploited in the wild. Tenable says an unverified third-party exploit has been published on GitHub after Oracle released patches.
+Related: Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks
+Related: CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day
+Related: Critical VMware vCenter Flaw Exploited in AI-Assisted Attack
+Related: Oracle Patches 950 Vulnerabilities With November 2026 CSPU

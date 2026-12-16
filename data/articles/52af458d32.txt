@@ -1,0 +1,20 @@
+Pocketpair has released Palworld's long-awaited Side by Side update, the first major update since the game's full release. Palworld burst onto the scene in early access in January 2024, when its mix of creature collecting, survival crafting, and base building earned it the shorthand "Pokémon with guns." Since then, it has grown into a sprawling sandbox where you capture Pals, put them to work on your base, and take on bigger and bigger bosses across the Palpagos Islands.
+Side by Side doesn't raise the level cap or add new Pals or islands. Instead, it focuses on new companions, late-game challenges, and a long list of quality-of-life changes aimed at the things players do every day.
+Tower Bosses become companions
+One of the biggest new features is a big change coming to Tower Bosses.
+Zoe is no longer the only boss who wants to be friends. Beating each Tower Boss now triggers a chain of side missions that ends with the option to recruit them. The missions also expand on each boss's lore. Once players reach the World Tree, a second set of missions unlocks significantly more powerful versions of the bosses.
+Defeating a boss also earns their outfit, which can be worn through the new Antique Dresser without changing the stats of equipped armor. The Pals the bosses use can now hatch from eggs too.
+A mystery egg and a new challenge
+After defeating the World Tree Boss, players get a mission in which a "fallen foe" appears on the beach behind the starting area. Helping them recover their memories rewards players with a one-of-a-kind Pal. The developers are keeping the specifics under wraps.
+Veterans get a new Extreme difficulty for Panthalus and the World Tree Boss. A rare Radiant Mutated Egg, which can come from breeding at the Ancient Hatchery, can hatch into inherently stronger Pals.
+Base management gets easier
+Running a base has always been a big part of Palworld, and it's also where much of the game's busywork piles up. Side by Side targets that directly. The new Production Queue lets you line up crafting orders at a station even when you don't have all the materials yet, so you no longer have to return and restart production every time you finish gathering. Batch Change Base Pals pairs well with it: you can register groups of base Pals in the Palbox and swap between them all at once, whether you need a mining crew, a crafting team, or a squad ready for a boss fight. Add in per-chest item filters and the ability to use items on Pals straight from the Palbox, and the day-to-day upkeep gets noticeably lighter.
+Other base changes include:
+- Storage chest filters: Set individual item filters on each chest.
+- New facilities: A more compact Pal Expedition Station (Transmission Type) and the Coralum Quarry, which produces Coralum Ore.
+- Direct egg handling: Place eggs from chests straight into incubators.
+- Cosmetics and exploration
+Skins and exploration
+There are 22 new Pal skins, including Punk Rock Tarantriss, Dancer Sekhmet and Rescue Squad Herbil. Pal skins are applied at the Pal Dressing Facility, which unlocks at Technology Level 2. New furniture, Weapon Mounts for displaying gear, and the long-requested diagonal fences round out the decorating options.
+Exploration is smoother as well. The Wing Pack now uses energy only when boosting or redeploying mid-air, and you can keep gliding after it runs out. Regular swimming no longer drains stamina, and watchtowers are easier to climb. Treasure Maps can now drop from chests and salvage spots, and the Arena lets you take on same-rank opponents back to back.
+The update also adds AMD FSR and Frame Generation support, cuts equipment repair costs significantly, and includes a long list of bug fixes. The full patch notes are available on Palworld's Steam page.

@@ -1,5 +1,5 @@
 A federal judge is considering precisely what it means to share legal documents with an AI system, under what conditions such sharing might violate judicial orders, and whether a pro se litigant should pay Airbnb for violating those orders.
-The case involves 44-year-old Alan Tillman, a small business owner from Overland Park, Kansas. Tillman, who does not have an attorney and is representing himself, has been using ChatGPT to fuel all of his legal arguments in a yearslong trademark dispute with Airbnb.
+The case involves 44-year-old Alan Tillman, a small-business owner from Overland Park, Kansas. Tillman, who does not have an attorney and is representing himself, has been using ChatGPT to fuel all of his legal arguments in a yearslong trademark dispute with Airbnb.
 “Everything has been with AI assistance, most everything authored entirely,” he told Ars via text message on Monday.
 The case, Airbnb v. Tillman, is a strange example of how AI lets ordinary people engage with the legal system in new ways—and how it can trip them up.
 Earlier this month, Magistrate Judge Jennifer B. Wieland issued an order finding that Tillman violated a protective order by allowing OpenAI’s Codex to access Airbnb’s confidential files that were shared with Tillman as part of the lawsuit. (This December 2 ruling was first reported on by Legal AI Weekly, a Substack publication.)
