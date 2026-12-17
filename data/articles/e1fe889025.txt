@@ -18,3 +18,5 @@ Zhiye Liu is a news editor, memory reviewer, and SSD tester at Tom’s Hardware.
 - 
 Maybe not very impressive, but it's an early result so w/e.
 One nice aspect is that the 8P+12E gets the full 36 MiB L3. I guess Intel doesn't need to be stingy with cache slices when the flagships have bLLC. Reply
+- 
+This is going to come down to price and availability. Intel deciding to switch sockets again and leave behind 1851 users hasn't done them any favors. That could have been an easy win for any 1851 early adopters looking for a cpu upgrade. Now it's a new CPU, a new motherboard, and potentially expensive ddr5 if you aren't upgrading from am5 or lga 1700 with ddr5. Speaking of LGA 1700, I'm sure Intel is not the happiest with the fact that it is hanging around due to its ddr4 compatability.Reply

@@ -39,3 +39,6 @@ Log in or create an account to continue
 - Anthropic. Risk Report: August 2026 (Anthropic, 2026).
 - Wijk, H., Cotra, A. & Greenblatt, R. Brief Independent Investigation of Agents’ Behavior, Reasoning and Collaboration in the OpenAI/Hugging Face Hacking Incident (METR and Redwood Research, 2026).
 - OpenAI. OpenAI – Hugging Face Incident Technical Report (OpenAI, 2026).
+- Fully funded PhD in Shenzhen with interdisciplinary research, English-medium curriculum, and a degree awarded by Tsinghua or Westlake University.
+- Located in Shenzhen, a leading innovation hub near Hong Kong and home to technology leaders such as Tencent and DJI, SMART is part of the city’s rapidly growing biomedical research ecosystem.
+- Shenzhen Medical Academy of Research and Translation

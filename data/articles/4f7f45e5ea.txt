@@ -1,0 +1,18 @@
+Google opens its new zero-day hunting AI to vetted defenders only
+Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners.
+Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks.
+Access comes with vetting
+Titanium is available only through Fairwind Beacon, a new tier of Google’s Fairwind cyber defense program. The tier is more tightly governed, with extra vetting and the company’s strongest security controls.
+Beacon is open to critical infrastructure operators, allied governments, and authorized red-team and security research providers. Through the API, the model costs $6 per million input tokens and $30 per million output tokens.
+More partners, government agencies and critical infrastructure providers will get access as the rollout continues. Google is also working to offer Titanium beyond Beacon through agents such as CodeMender and Red Agent.
+Chromium bugs and a cloud bypass
+The Chrome security team ran Titanium through CodeMender on Chromium’s C++ codebase. It found five times more verified vulnerabilities than competing models in its class, including 140 previously unknown ones. Its patches were better than those from other leading models in over 97% of cases.
+At Wiz, Titanium found an undiscovered route buried in a JavaScript file and chained it through an internal proxy allowlist bypass. In a single run against one target, it went from the first clue to a complete bypass in 15 minutes. Earlier agents had spent more than 370 hours without producing one top-severity finding. Wiz is putting the model into production, including in its Scan for Good program.
+Mandiant ran simulated exercises in which the model rebuilt nearly 99.05% of a standalone program byte for byte. Google’s previous cyber model managed less than 1%. On a test network of nine computers with 37 vulnerabilities, Titanium found all known privilege escalation paths in under two hours.
+Early testers
+The zero-days from the pre-launch test are all going through responsible disclosure. Companies in the Beacon tier also tested the model, among them Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake and Zscaler.
+Guardrails
+Protections against chemical, biological, radiological and nuclear threats stay active, along with anti-distillation controls, which are meant to stop others from copying the model by training on its output. Beacon partners can configure the cyber misuse controls for authorized security testing.
+Titanium was built to resist prompt injection. On Gray Swan’s Indirect Prompt Injection Benchmark 2.0, attacks against it succeeded 0.3% of the time, compared with 2.3% for Google’s Gemini 4 Neon.
+Source: Google
+“As AI transforms both the opportunities ahead and the threats we face, we’re focused on continuing to push the frontier of AI-powered defense, securing our own systems, and partnering with trusted defenders, researchers, and critical infrastructure partners to improve security for the world,” concluded Popa.

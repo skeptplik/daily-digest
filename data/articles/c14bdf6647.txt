@@ -1,0 +1,33 @@
+Why Howard Lutnick's testimony to Congress about Nvidia will be worth watching
+Trump's commerce secretary is about to face same Senate committee that roasted Jensen Huang
+U.S. Commerce Secretary Howard Lutnick's job could be on the line Thursday when he faces a crucial Senate committee hearing into the growing Nvidia chip scandal.
+Lutnick, a central figure in U.S. President Donald Trump's cabinet, is due to testify about whether he played any role in allowing China to access Nvidia's most advanced microchips, which power artificial intelligence.
+He'll face the same senators who grilled Nvidia CEO Jensen Huang earlier this month in what some observers described as the roughest ride for a corporate executive at a Congressional hearing in recent memory.
+Here are the key questions about what's at stake in Lutnick's hearing.
+How will Trump view Lutnick's performance?
+There's precedent to suggest that Lutnick's job security depends on how he handles the hearing — or more specifically, on what Trump thinks about how he handles the hearing.
+In March, Trump fired then-secretary of homeland security Kristi Noem just two days after she faced a grilling from lawmakers on Capitol Hill. Multiple U.S. media outlets, including NBC News and The Hill, attributed Noem's firing to Trump's displeasure with her performance.
+Lutnick sees Trump as his main audience for his testimony, the New York Times reported on Wednesday.
+Thus far in the Nvidia scandal, Trump has stood by Lutnick.
+However, the controversy over China getting its hands on advanced AI chips has turned into what the Wall Street Journal calls "a bitter shadow war inside President Trump's administration," pitting Lutnick against Treasury Secretary Scott Bessent.
+That could soon force Trump to pick a side.
+Was U.S. national security at risk?
+As commerce secretary, Lutnick oversees U.S. export controls that are supposed to restrict the sale of cutting-edge chips for reasons of national security.
+The members of the Senate banking committee will want to know whether Lutnick played a role in delaying a Commerce Department investigation into whether the Singapore-based company Megaspeed was siphoning Nvidia chips to China.
+Megaspeed was led by Alice Huang, a woman whom U.S. intelligence reports alleged was a Chinese spy having an affair with the Nvidia CEO.
+Lutnick is signalling that he'll vigorously defend himself at the hearing.
+"My Department of Commerce export control enforcement agents work every day to stop the illegal diversion of America's best chips," Lutnick wrote in a lengthy X post on Tuesday
+"There is not a single credible source attributed for the completely false and bogus allegations being published by the legacy media."
+How will Republican senators treat Lutnick?
+When Huang appeared before the Senate banking committee, the pummelling he received was noticeably bipartisan.
+It will be worth watching whether Republican senators on the committee go after Lutnick with the same tenacity, given his status in Trump's inner circle and their general reluctance to challenge the president since his return to the White House last year.
+The Republican senators may not pull their punches with the commerce secretary. Not only are they largely hawkish when it comes to China, several have made comments suggesting they're not particularly fond of Lutnick.
+Republican Sen. John Kennedy is indicating he's ready to rumble when it's his turn to pose questions.
+"Export controls are leaking like the Titanic and that's not acceptable," he told reporters on Capitol Hill on Wednesday.
+Why might the hearing matter for Canada?
+A range of sources have told CBC News that Lutnick has proven to be a major impediment to Canada's attempts to get relief from Trump's tariffs.
+His shifting demands were reportedly at the heart of the breakdown in trade talks in August.
+When the two sides were discussing the terms of a potential deal in Shenzen, China, last month, Lutnick yelled at Prime Minister Mark Carney and made a comment about Canada being the 51st state, an industry source told CBC News. The Globe and Mail first reported this encounter.
+Lutnick was also reported to be the driving force behind Trump's threats earlier this year to block the opening of the Gordie Howe Bridge between Windsor, Ont., and Detroit.
+As commerce secretary, Lutnick oversees the administration of Section 232 tariffs that target Canadian steel, aluminum and auto exports.
+While it's anything but certain that Trump will fire Lutnick, the hearing could prove pivotal for Canada if it leads to a change in leadership at the U.S. Department of Commerce.
