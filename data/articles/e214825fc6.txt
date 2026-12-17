@@ -1,0 +1,22 @@
+Let's face it. It seems like the memory crisis is going to continue for at least a little while, and hardware manufacturers are going to have to make compromises until then. Some have opted for less speedy drives and memory modules; others for less capacious ones. But in 2027, it seems like 50 million smartphones might end up using refurbished memory to cut down costs.
+That's according to a report by Counterpoint Research, which estimates phones with refurbished memory will more than double in 2027, from 20 million in 2026. That means the global shipments of phones with refurbished memory would jump from 1.9% to 4.9%.
+The problem here is the pricing of memory, thanks to constrained supply. Demand is sky-high, and memory manufacturers have been unable to keep up, explaining why the memory, storage, and even the graphics card in your rig are nearly impossible to buy at reasonable prices.
+And the memory demand is coming from everywhere. As a PC gamer, my rig, handheld, and laptop all need memory to function, but so do all kinds of electronic devices. And that's before mentioning AI, which is the single biggest vacuum of memory right now.
+Counterpoint notes that LPDDR4 DRAM, eMMC and UFS NAND flash, and MCPs for entry-level/low-end smartphones are the focus of refurbished memory, and this means there's not that much crossover with the tech we have in our laptops, handhelds and gaming rigs. But wider adoption of refurbished memory in the mobile market could prove to be a vital training ground for refurbished memory in gaming hardware.
+Counterpoint points out that manufacturers could move beyond their current scope of refurbished memory, saying: "others are evaluating it for a very small portion of their shipments."
+The big gaming memory manufacturers tend to use new DRAM chips, though TrendForce noted the influx of reused server DRAM chips back in 2023. Previously used DRAM chips can lead to less predictable performance than new chips, though that doesn't mean refurbished is inherently bad.
+The PC Gamer Circuit Breaker newsletter breaks down the latest PC gaming tech, and finds you the best deals on the best products
+Even if we don't get refurbished memory in more gaming devices next year, doubling the amount of refurbished memory in mobile devices (especially if more expensive and capacious phones start to use refurbished memory) might mean more memory for the rest of us. Or more for AI to continue hoovering up. Hopefully the former.
+1. Best overall: 
+Razer Blade 16
+2. Best budget: 
+Lenovo LOQ 15 Gen 10
+3. Best 14-inch: 
+Asus Zephyrus G14
+4. Best mid-range: 
+MSI Vector 16 HX AI
+5. Best high-performance: 
+Lenovo Legion Pro 7i Gen 10
+6. Best 18-inch: 
+Alienware 18 Area-51
+James is a more recent PC gaming convert, often admiring graphics cards, cases, and motherboards from afar. It was not until 2019, after just finishing a degree in law and media, that they decided to throw out the last few years of education, build their PC, and start writing about gaming instead. In that time, he has covered the latest doodads, contraptions, and gismos, and loved every second of it. Hey, it’s better than writing case briefs.

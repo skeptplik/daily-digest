@@ -1,0 +1,6 @@
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+and JavaScript.
+The magnetic structure of altermagnets, the unusual qualities of which make them attractive for controlling electrons, have been imaged with atomic-scale resolution.
+Electrons have a property called spin that makes them behave like tiny magnets. Spintronics is a field that aims to build circuits that control the spins of electronic currents. One of the most promising classes of material for these circuits are altermagnets, which can control electron spin more efficiently than can conventional magnetic materials. The properties of altermagnets arise through phenomena on the nanoscale. Now, two papers in Nature (Mu et al.1 and Wang et al.2) report surface imaging of the magnetic structure of altermagnets at the level of individual atoms.

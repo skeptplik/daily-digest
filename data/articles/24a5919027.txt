@@ -10,6 +10,11 @@ Trend Micro did not immediately respond to SecurityWeek’s request for addition
 NemesIIS (CVE-2026-142748) is an unauthenticated remote code execution vulnerability affecting ASP.NET on .NET Framework running under IIS.
 Exploitation of the critical vulnerability started within hours of Microsoft releasing patches. Attackers have deployed web shells and cryptocurrency miners, and ransomware attacks have also been observed.
 Cybersecurity firm Huntress reported Tuesday that NemesIIS exploitation affected at least 3,722 servers across roughly 3,354 organizations.
+UPDATE: A Trend Micro spokesperson provided the following statement:
+Trend Micro is aware of recent media reports regarding NemesIIS (CVE-2026-142748), a Windows Server vulnerability. Following Microsoft’s security update, Trend Micro performed due diligence to patch and mitigate potentially affected servers.
+Through this process, we found that a specific resource server for Japan was impacted. In line with our responsibilities, Trend Micro addressed the issue on the affected server and directly notified the affected parties.
+Trend Micro is actively ensuring that its SaaS products and services have been properly mitigated and protected.
+We remain committed to the security of our customers and partners.
 Related: US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks
 Related: Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations
 Related: Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents

@@ -1,0 +1,20 @@
+Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.
+According to a notification sent to affected customers, the compromised module connected the brand's online store to payment providers. The attacker accessed customer data associated with orders placed between 2017 and 2021.
+The potentially compromised information includes:
+- First and last names
+- Email addresses
+- Telephone numbers
+- Purchase amounts
+OMEGA confirmed that no payment card details, bank account information, or passwords were compromised.
+Part of the Swatch Group, OMEGA is one of the world’s largest and most recognizable luxury watch brands, also known for its association with NASA’s Moon missions and the James Bond franchise.
+Upon discovering the breach, the company shut down its online store, fixed the vulnerability, and implemented measures to prevent further unauthorized access.
+The company warns potentially affected customers that the exposed information could make them more vulnerable to phishing attacks and advises them to remain vigilant.
+“Based on our investigation, the main risk arising from this incident is the potential use of the affected information for phishing attempts,” reads the notification.
+“We therefore recommend that you remain vigilant when receiving unsolicited emails, refrain from clicking on suspicious links, and never disclose personal or payment information to unverified senders.”
+OMEGA also recommends that customers monitor their MyOmega accounts for suspicious activity and change their passwords there, as well as on other online accounts where they may be using the same credentials.
+At the time of writing, no threat groups have claimed responsibility for the attack, so the perpetrators are unknown.
+Also, OMEGA did not disclose the number of affected customers, when the breach occurred, or whether the incident impacts only the U.S. market or additional countries.
+BleepingComputer has contacted Swatch Group for more information about the incident, but we did not receive a response by the time of publication.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

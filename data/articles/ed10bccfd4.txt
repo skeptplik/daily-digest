@@ -1,0 +1,27 @@
+Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)
+Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today.
+The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they’ve seen from this vantage point.
+A bypass of a previous fix
+FortiWeb is Fortinet’s web application firewall (WAF), used for shielding internet-facing web apps and APIs from attacks. Organizations can deploy it as a hardware appliance, a virtual machine, or a cloud/SaaS service.
+CVE-2026-142383 is a path traversal vulnerability affecting the graphical user interface in FortiWeb versions 8.0.2 through 8.0.5, 7.6.5 through 7.6.9, 7.4.10 through 7.4.13, and FortiWeb 7.2.12. It allows unauthenticated attackers to bypass the authentication and execute requests as an administrator.
+The vulnerability was discovered by a Fortinet researcher with the help of Claude Mythos, fixed in newer FortiWeb versions, and disclosed on December 9, 2026.
+It didn’t take long for PoC exploits to surface, along with a technical deep-dive by security researcher Peter Gabaldon.
+CVE-2026-142383, it seems, is a bypass of the fix for CVE-2025-64446, which was exploited as a zero-day in October 2025.
+How the attack unfolded
+“We first noticed exploitation on December 15. A day later, an intruder logged in with a backdoor account planted through the vulnerability, and less than two hours later it had stolen the device’s configuration, recovered the passwords stored in it, and signed in to an internal application behind the WAF,” Michael Katchinskiy, Lava’s Head of Security Research, and security researcher Shaul Rachmani shared.
+Lava researchers’ write-up tells the story of the most extensive attack, which started with a successful exploitation of the flaw, which allowed the attacker to access the WAF and create a new admin account.
+Next, the attacker printed the device’s configuration, then tried to reach internal servers behind the WAF.
+“An hour after logging in, it downloaded the full configuration backup. That single file holds the administrator password hashes, the passwords of the directory and backup accounts, and the TLS private keys of the protected websites,” the researchers noted.
+Next, they made the WAF open the internal websites to it, then signed in to an internal web application with two accounts and the respective passwords that were stored (the latter in encrypted form) in the configuration backup.
+Finally, they tried to upload a file to and access an internal application server’s admin console.
+Who’s behind the attacks?
+The exploit attempts on Lava’s FortiWeb honeypot seem to be coming from different threat actors, Katchinskiy told Help Net Security.
+“They come from unrelated source addresses, use different tooling and user agents, and plant backdoor admins with their own naming and password patterns. The post-exploitation differs too: some only plant an account, some log in and look around, and one went on to steal the device configuration and sign in to internal systems. That one also worked at machine speed, with commands about 1.5 seconds apart and each burst adapting to the previous output, which is consistent with an automated, possibly AI-driven, operator,” he noted.
+It’s difficult to say how widespread these attacks are, he says.
+But their honeypot was set up on a freshly provisioned IP address and was not yet catalogued by scanner indexes such as Shodan. Still, they were found and exploited within hours.
+“Attackers are not working from old lists of known FortiWeb devices. They are actively scanning the internet for this vulnerability,” he added.
+Mitigation, investigation, remediation
+Lava has listed the IP addresses from which the attacks were coming and the usernames of the backdoor admin accounts the attackers created.
+The researchers advised FortiWeb admins to update their instances to one of versions with the fix (8.0.6, 7.6.10, 7.4.14, or 7.2.13), take the management interface off the internet, and set trusted hosts on every administrator.
+But they should also check whether they have been compromised. Unknown admin accounts may point to compromise, and should be removed.
+“If you find one, assume the configuration was taken. Rotate the admin, directory, RADIUS, SNMP and backup credentials stored on the device, and reissue the certificates whose private keys it holds,” they added.

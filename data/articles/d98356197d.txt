@@ -1,0 +1,17 @@
+City of Omaha and surrounding county government offices closed after cyberattack
+Nebraska’s largest city and county have been forced to close several government offices in response to a cyberattack that caused phone and internet outages starting on Monday.
+On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack. A county Board of Health meeting was canceled and jurors were told not to report to court on Wednesday.
+City and county leaders held a press conference on Tuesday afternoon, telling the public that the cyberattack initially started on Sunday and that it is an “ongoing event.” State and federal authorities have been notified of the attack and are involved in the response.
+While emergency services are still operating, the city police chief said they are experiencing issues with backend systems. Officers now have to do many tasks, including booking suspects, by hand with pen and paper. The city’s impound lot is also closed on Wednesday but will reopen on Thursday.
+Omaha is home to more than 488,000 people and is the largest city in Nebraska. The surrounding Douglas County has another 150,000 people living along the state’s border with Iowa.
+Omaha Mayor John Ewing and Douglas County Board Chairman Roger Garcia said they are prioritizing public safety systems but could not provide a timeline for when systems will be restored.
+The attack brought down everything from phone systems to printers and computers, slowing government services to a crawl since Monday, according to Garcia.
+The city and county declined to answer questions about the nature of the attack when reached by Recorded Future News.
+Derek Kruse, chief information officer for Douglas Omaha Technology Commission (DOTComm), called the incident an “active criminal investigation” during the press conference.
+Kruse said they plan to restore systems in a staggered approach but warned that there may be further disruptions. He said it may be days or weeks before systems are restored.
+According to Kruse, the number of attacks they now face are “unprecedented” and threat actors have tools that are “supersized” due to AI.
+“You’re all looking at the news. There are events happening at scale across the country and across the world,” Kruse told reporters. “We are being inundated with attacks.”
+Dozens of city, state and federal agencies have reported cyberattacks over the last month, snarling critical systems used by millions of people. The states of Maryland and Missouri declared emergencies after several cyber incidents and Virginia’s governor mobilized the National Guard to address cyberattacks.
+Earlier this week, more than a dozen states reported attacks on unemployment insurance websites as well as state health insurance websites.
+Jonathan Greig
+is a Breaking News Reporter at Recorded Future News. Jonathan has worked across the globe as a journalist since 2014. Before moving back to New York City, he worked for news outlets in South Africa, Jordan and Cambodia. He previously covered cybersecurity at ZDNet and TechRepublic.

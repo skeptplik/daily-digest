@@ -1,9 +1,0 @@
-In the version of this article initially published, the same empty-vector dataset (designated Vector 1) was displayed in Fig. 3g, Extended Data Fig. 1e and Supplementary Fig. 4c without explicit identification of the shared measurements. C161A was removed from Supplementary Fig. 4c; this mutant was measured in a separate experiment and is shown in Fig. 2g. The updated Source Data file now explicitly identifies these shared vector control measurements and includes a control-comparison panel showing the individual normalized measurements. Figure 3g, Extended Data Fig. 1e and Supplementary Fig. 4c have been updated accordingly. Mutant groups were compared with the WT within the same batch; vector controls were not used as the normalization reference, and no vector values were subtracted from mutant measurements.
-Also in the original article, Extended Data Table 1 incorrectly reported zero non-hydrogen atoms for PDB entries 9UO2, 9UNV and 9UO1. The corrected counts are 7,322, 7,068 and 7,238, respectively. The water count for 9UO1 has also been corrected to two. Ligand and component identifiers have been updated to match the deposited PDB entries (Extended Data Table 1). The deposited coordinates remain unchanged.
-These corrections did not affect the scientific results or conclusions in any way. The changes are made in the PDF and HTML versions of the article. For comparison, the original figures are available as Supplementary Information accompanying this amendment.
-Supplementary information is available in the online version of this amendment.
-About this article
-Cite this article
-Yang, X., Cui, N., Li, T. et al. Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism. Nature (2026). https://doi.org/10.1038/s41586-026-11514-3
-- Version of record:
-- DOI: https://doi.org/10.1038/s41586-026-11514-3

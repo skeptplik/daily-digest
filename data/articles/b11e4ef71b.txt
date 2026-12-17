@@ -1,0 +1,20 @@
+A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation.
+The malware can target computers using either UEFI or legacy BIOS firmware, adapting its data-wiping techniques depending on the compromised system.
+While ESET previously disclosed the March 2026 attack in its May APT Activity Report, the cybersecurity company has now published a detailed technical analysis of the malware.
+Wiping disks before Windows loads
+While ESET could not determine how the attackers gained initial access to the company's network, they successfully deployed the RandReaper malware on multiple computers.
+The RandReaper data wiper consists of a Windows-based installer named 'Outlook_Installer.exe' and a malicious UEFI application named 'uefi_eraser.efi'.
+Depending on the firmware used by the Windows computer, the data wiper uses two different wiping methods.
+On older BIOS systems, it attempts to erase the primary disk and replace the master boot record (MBR) with code that displays a destructive attack notification after a reboot.
+On UEFI systems, the malware attempts to replace legitimate bootloaders so that the wiper executes before Windows starts.
+Regardless of whether installation succeeds, the malware changes the Windows desktop wallpaper to display a message in Hebrew, stating "We do not intend to kill you. Entry to the place is forbidden until further notice".
+The UEFI component uses the processor's RDRAND instruction to generate random data, which it uses to overwrite fixed and removable storage devices. If the processor does not support RDRAND, the malware does not wipe the drives.
+To hide the data-wiping attack, RandReaper displays a fake CHKDSK screen while overwriting data, making the process look like a legitimate Windows disk check.
+However, ESET discovered that coding errors in how the installer handled Windows file handles prevented it from locating the EFI System Partition, causing it to skip installing the UEFI wiper.
+Instead, the researchers discovered standalone copies of the wiper in various locations on compromised computers, including the root of the C: drive and users' Desktop and Documents folders.
+ESET believes the attackers realized the installer was not functioning correctly and tried to deploy the wiper manually instead.
+Another issue is that RandReaper is unsigned, so UEFI Secure Boot prevents it from executing. ESET found no evidence of the attackers exploiting vulnerabilities to bypass Secure Boot and could not determine how the wiper was executed.
+To defend against these attacks, ESET recommends that organizations enable Secure Boot, install firmware updates, retire unsupported hardware, and monitor for unexpected changes to the boot chain and EFI System Partition.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

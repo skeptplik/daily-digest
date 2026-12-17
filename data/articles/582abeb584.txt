@@ -1,0 +1,26 @@
+Hardly a day goes by without a data hack affecting a well-known organisation.
+The investment platforms Hargreaves Lansdown and AJ Bell have been hit by cyber-attacks that exposed the personal information of some clients. Retailers New Look, B&Q, Wickes, Travis Perkins, Tesco and Sainsbury’s have also been attacked by criminals.
+And the private details of 500,000 Ryanair passengers have been compromised after a data breach at one of its third-party payment service providers.
+So what should you do if you find out that your data has been caught in a hack?
+Understand what data they have
+Different hacks have exposed different amounts of data. What data criminals have managed to steal during a hack may dictate how likely you are to be exposed to fraud in the future.
+Individual pieces of personal data, such as a date of birth, may have limited use to fraudsters, but when they are combined with other details such as a national insurance number, they can be used to convince victims that they are talking to a legitimate caller claiming to be from a bank.
+The Hargreaves Lansdown cyber-attack resulted in the names, dates of birth, national insurance numbers, contact details and account balances of an undisclosed number of clients being stolen.
+This prompted concern that they could be the target of fraud for years to come or that the combination of data may be used to create fake identities and credit profiles, which in turn can be used to apply for credit cards or other borrowing.
+Change your passwords
+If you are contacted by a company, bank or investment platform to say that they have been hacked or that your data may have been compromised, your first step should be to change your password.
+Then you should change the details on any other accounts where you have the same password. Criminals are aware that people will often use the same password across accounts and will try the details they have stolen on multiple sites.
+The National Cyber Security Centre advises against using the same password repeatedly and suggests using three random words together – such as “coffeetrainfish” – instead.
+Or you can use a password manager, which are often integrated into web browsers. Apple has iCloud Keychain, while Android has Google Password Manager, both of which can suggest and save complicated passwords.
+Enable two-factor authentication (2FA) on all accounts that support it, giving an extra security step before your details can be accessed.
+Keep an eye on your bank and credit records
+If you buy from online retailers, check your bank statements and credit card bills for any unusual activity. Immediately alert the bank to any purchases that you do not recognise.
+Set up bank account alerts on your banking apps so that you can see transactions in real time on your phone.
+Check your credit report – which records your credit activity and accounts you hold – for any new searches or accounts that you did not apply for. Every credit reference agency – Equifax, Experian and TransUnion are the main ones in the UK – is legally required to give you your statutory credit report at no charge.
+Be suspicious
+Be alert to new approaches over the phone, email, text or through the post, no matter how credible they appear to be. If criminals have your data, they may contact you claiming to be from your bank in the hope that they can convince you to move money from one of your accounts to theirs, for instance. Or they could try to convince you to download malware to record your passwords, which they can then use to access your accounts.
+If contacted, don’t click on links from unexpected emails, texts or social media posts. If you are in any way suspicious of an unexpected call, simply hang up the phone and search for an independent contact number – such as on a website or on the back of a debit card – and call back using it.
+Criminals often use urgency to try to make you act without thinking a decision through. For example, they may contact you to say that your bank account has been hacked and you need to change your password to stop money being taken from it.
+Don’t get complacent
+When data is stolen, it often circulates among criminals for years, being sold and resold and used for different scams. People who find their data has been stolen often report being contacted repeatedly in frauds that vary in their approach and sophistication.
+Unfortunately, this means you may have to be alert for some time after a breach if your data has been stolen.

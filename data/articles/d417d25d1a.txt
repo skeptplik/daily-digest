@@ -1,0 +1,21 @@
+Trevor Howland
+Guiseley, West Yorkshire, UK
+This is something I’ve thought about recently, and the consequences of the answer go way beyond the question itself. If the answer is yes, does that mean we can hand over theoretical physics to frontier AI? After all, if an AI can reach general relativity from the corpus of knowledge available in 1905, there is no reason it couldn’t jump beyond our current understanding of physics to the next breakthroughs and beyond.
+Advertisement · Scroll to continue
+I suspect the answer is yes. Given the information available pre-Einstein, an AI could take the unresolved questions of physics at the time and make the leap to the self-consistent explanation of the universe that resolved them. Not because AI has some hidden knowledge of the world to tap into, but because it can conjure up an army of researchers to explore every possible hypothesis until it has mapped the entire theory-space available. It doesn’t get tired, it can hold huge amounts of data at once and it can reason over that data – a capacity for persistent exploration it has already demonstrated by solving multiple long-standing mathematics proofs recently.
+I suspect than an AI wouldn’t be able to make the necessary leap of imagination to come up with relativity
+The great thing about this question is that it is effectively testable. Train an AI exclusively on pre-1905 texts, point it at the outstanding physics problems of the era, and see if it comes up with the solutions Einstein did. If it does, that serves as proof of principle that AI may become the primary driving force for the advancement of physics going forward.
+Jonathan Sakula
+Sandgate, Kent, UK
+It is perhaps implicit in this question that, if Einstein hadn’t come up with the theories of relativity, no one else would have done it in the meantime. I think that this is at least partly erroneous, because the building blocks for his 1905 special theory were already there, in the form of James Clerk Maxwell’s equations and the Lorentz transformations. What Einstein did was to reconcile the constancy of the velocity of light with the general equations of relativity for all moving bodies. Of course, it was great that he did this, but I think someone else could also have done it not long after.
+The general theory is, however, more far-reaching, and it required a real leap of imagination. Undeniably, AI could do that now, because it would have access to all the post-Einstein information and discussions.
+The difficult question is whether AI could have come up with the general theory in 1915, if AI had existed then. I suspect that an AI wouldn’t have been able to make the necessary leap of imagination that showed the relationship between gravity, time and space. The problem is that, if one were to ask the hypothetical question of an AI now, the reference to the general theory in the phrasing of the question itself would give the game away to the AI.
+Matthew Dorman
+Via email
+AI hasn’t come up with anything remotely as significant as Einstein’s general and special relativity. As it stands, AI has solved already-existing maths problems, ones that had been worked on for years, which isn’t exactly revolutionary. It has generated music, but that is based on the work of millions of songwriters, nothing original. It hasn’t yet come up with a significant problem to solve, and then solved it. In sum, no, it couldn’t come up with Einstein’s great theories now.
+Its most significant contribution is more of a disservice: massive data centres, and the noise and pollution they contribute to.
+To answer this question – or ask a new one – email lastword@newscientist.com.
+Questions should be scientific enquiries about everyday phenomena, and both questions and answers should be concise. We reserve the right to edit items for clarity and style. Please include a postal address, daytime telephone number and email address.
+New Scientist Ltd retains total editorial control over the published content and reserves all rights to reuse question and answer material that has been submitted by readers in any medium or in any format.
+Want to send us a question or answer?
+Email us at lastword@newscientist.com Questions should be about everyday science phenomena Full terms and conditions at newscientist.com/lw-terms
