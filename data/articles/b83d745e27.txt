@@ -1,0 +1,17 @@
+What you type can leak when AI agents train on your device
+AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not.
+The agents were trained with federated learning, a method proposed to protect privacy. Each device trains on its own data and sends back changes to the model, and a central server blends those changes together. A typed code can then get out through the shared model or through the server that collects the updates.
+Chen’s team tested two AI models, groups of nine to 99 simulated participants, and activity logs from 83 Android users. The attacks ran on public datasets.
+Surprising text sticks
+Screenshots look like the obvious worry, since they show messages, accounts and documents. In these tests, typed text was what the models memorized.
+A model learns most from what it can’t guess. Say you ask an agent to search for a fairy cake recipe. It can copy those words from your request, so there is little to remember. A login code that isn’t in the request has to be stored.
+The team trained models on one user’s data, showing them each secret 10 times. All 54 typed secrets then ranked first against 100 decoys, and the models wrote out 41 of them in full. Those are lab conditions. The screenshot result could also change for agents trained to describe what they see.
+The server gets the clearest view
+With 99 participants, none of the nine secrets planted 10 times made the shared model’s top five out of 101 candidates. Smaller groups offered less cover. In one nine-participant run, the easiest six-digit code to guess would still have taken an attacker roughly 14,000 tries. In another, where three users’ data held secrets, the shared model wrote out seven of 51 repeated secrets in full.
+The server sees each person’s update before the blending starts. In the last round of the 99-participant test, one user’s updated model ranked four of six repeated secrets first.
+Real typing was exposed too. In a test following three users, a server that already had the right text could confirm it 44.3% of the time, and it wrongly flagged 4.4% of texts that weren’t in the training. The attacker still has to supply the guess.
+Skip the risky text before training
+The team’s fix runs on the device. A public model reads the typed text, and training skips the pieces it finds hard to predict. Without the fix, 11 to 13 of 17 repeated secrets landed in the shared model’s top five. With it, the count was zero. The agents’ success rate slipped by half a point, within the normal wobble between training runs.
+If a vendor tells you its agent learns on the device, ask whether its server can see individual updates. Ask about secure aggregation, which lets the server see only the combined total. Then ask what typed text gets left out of training, because secure aggregation doesn’t clean the shared model.
+A server that knows the rest of a user’s training data and can replay the training can still identify the text, even with the fix in place. A stricter version replaces the risky text with a placeholder, but the original can still show up on the next screenshot.
+Sweet Security: Proactive runtime security for cloud and AI

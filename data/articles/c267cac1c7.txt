@@ -10,6 +10,7 @@ Lava warned that patching previously compromised FortiWeb devices is insufficien
 “Upgrading closes the vulnerability but does not remove accounts that were already planted,” the company explained.
 Organizations should check for rogue administrator accounts and, if any are discovered, rotate credentials stored on the appliance and reissue certificates.
 A similar FortiWeb authentication bypass vulnerability, CVE-2025-64446, was exploited roughly one year ago.
+*updated with link to Lava blog post
 Related: Critical VMware vCenter Flaw Exploited in AI-Assisted Attack
 Related: Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks
 Related: CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day

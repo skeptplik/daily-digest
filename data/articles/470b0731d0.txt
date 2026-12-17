@@ -1,0 +1,17 @@
+You may be paying for a small business’s last hack
+Small businesses that get hacked often pass part of the bill to their customers. Of those breached in the past year, 44% raised prices to help cover the cost, the same share as the year before.
+The Identity Theft Resource Center (ITRC), a U.S. nonprofit that helps victims of identity crime, calls this a “cyber tax.” This fall it surveyed 556 owners and leaders of businesses with fewer than 500 employees, and seven in 10 had been breached in the past year. That’s down from about eight in 10 a year earlier, but most of the breached businesses were hit more than once.
+It usually starts with someone pretending
+The attacker emails as the boss, or calls as a supplier. Most breached businesses said a fake message or call was the first way in. The trade calls it social engineering, which is a polite name for lying to people until they let you in.
+AI has made the lying easier. Among businesses that answered questions about AI scams, most of which had already been through an incident, more than two-thirds had received a call or voicemail in a cloned voice. Nearly half had run into a video call with a deepfake of someone they know. So if your boss calls asking for an urgent transfer, hang up and ring back on a number you already have.
+The worst cases paired a good lie with a technical gap, such as software that was missing updates. Those attacks were far more likely to end with stolen data published or used for extortion.
+Source: ITRC
+Staff are using AI tools the boss hasn’t approved
+Employees at most of these businesses use AI tools that management never signed off on, and a written policy doesn’t seem to stop them. Among businesses that have one, 83% say it happens anyway.
+More than a quarter have given an AI tool access to their banking or payment accounts. Nearly all of those businesses reported a breach, compared with about six in 10 of the rest. That doesn’t prove the AI tool was to blame, but it’s a good reason to check which of your accounts yours can open.
+Owners are dipping into their own savings
+Businesses with 11 to 50 employees have it hardest. They get breached about as often as much larger companies, with fewer resources to absorb the hit. After a breach, nearly one in four used the owner’s personal savings or credit to cover costs, and some thought about closing for good.
+The cheap fixes get skipped
+Businesses that used password managers, antivirus software, automatic updates or passkeys reported fewer breaches. A passkey lets someone sign in with a fingerprint, face scan or PIN, and it works only on the real site, so a fake login page has nothing to steal.
+James E. Lee, the ITRC’s president, wrote that “there is no need to guess at what works.” The ITRC is careful to call this a link, though, since other differences between the businesses could also play a role.
+After an incident, most businesses went shopping for new security products. More than half took none of six basic steps, a list that includes testing backups and adding a check before payments go out.

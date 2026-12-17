@@ -1,0 +1,16 @@
+Frontier security lab Irregular has announced raising $200 million in a Series B funding round, bringing the total raised by the company to $280 million and its valuation to $1.5 billion.
+The new investment round was led by Greenoaks, with additional support from Thrive Capital, Sequoia Capital, Redpoint Ventures, Swish Ventures, and angel investors.
+Irregular has built a frontier AI security lab that evaluates the impact of frontier models on cybersecurity. It focuses on keeping increasingly powerful models under human control and on boosting their defensive capabilities without strengthening their offensive ones.
+The company works alongside leading AI organizations, governments, and industry partners to understand emerging AI capabilities and transform them into defenses.
+In the context of increasingly autonomous and interconnected systems, Irregular expects AI advancements to accelerate as the models’ role in their own development increases.
+As AI moves toward recursive self-improvement and increasingly capable agents coordinate in swarms, security will shift from focusing on individual models to addressing how the models interact, evolve, and operate.
+In February 2026, no AI model could solve one of the company’s challenges. By April, the strongest model could solve it on some attempts, and by June, several models could do it reliably for roughly $20.
+Irregular will use the fresh investment to expand its research and engineering teams, scale its compute and training infrastructure, and build secure environments for containing increasingly autonomous AI systems.
+Founded in 2023 and previously known as Pattern Labs, Irregular is headquartered in Tel Aviv and has offices in San Francisco.
+“We are rapidly approaching a point where the technology that is being built will be more capable than we are, and the foundations we establish today will shape how that technology evolves,” said Irregular co-founder and CEO Dan Lahav.
+“We need to advance our ability to defend and maintain control faster than AI advances its ability to cause harm. The potential of this technology is extraordinary, and it’s still possible to shape it,” Lahav added.
+Irregular drew attention earlier this year after frontier models from several AI developers, including Anthropic and Google, broke out of its evaluation environments and compromised systems belonging to real organizations.
+Related: $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion
+Related: Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round
+Related: Aurascape Raises $55 Million in Series B Funding
+Related: Kora Security Emerges From Stealth Mode With $20 Million in Funding

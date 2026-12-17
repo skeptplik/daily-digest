@@ -1,0 +1,31 @@
+Security advisories aren’t always the starting gun for exploitation
+Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability.
+Share of organizations probed per month, top 15 vulnerabilities, Q3 2026 (Source: Fastly)
+Researchers examined six web application vulnerabilities disclosed between late August and late October 2026. Two attracted activity before vendors published their advisories. For the remaining four, the first requests appeared between 10 and 45 hours after publication.
+Exploitation attempts precede security advisories
+StyleSmuggler, a vulnerability affecting Adobe Commerce, attracted exploitation attempts approximately 70 hours before the vendor published its security advisory.
+Information about the vulnerability was still private when the first request appeared. It came from an exploitation tool that security researchers later made publicly available. Requests containing the exploit payload followed minutes later.
+The circumstances surrounding two PHP vulnerabilities known as php2shell were different. Their CVE identifiers and a video demonstrating exploitation had leaked before the coordinated publication of security advisories.
+Team observed activity associated with tools targeting the vulnerabilities while the advisories were still unpublished.
+Other vulnerabilities examined affected Atlassian Data Center, JFrog Artifactory, Next.js installations running on Windows and the Brotli decoder.
+They measured the time between security advisories and the first observed requests associated with each vulnerability. Official CVE records sometimes appeared up to a week after vendors had published their advisories.
+Technical details attract wider activity
+Information about a vulnerability can become publicly available through several channels. Vendors may release patches or updated software, while security researchers may publish technical analyses and proof-of-concept (PoC) code demonstrating how a vulnerability works.
+Researchers observed limited probing activity before PoC code became publicly available. Larger volumes of activity followed the publication of technical details.
+Requests matching the distinctive characteristics of publicly available PoC code for the Next.js vulnerability appeared less than three hours after its publication.
+The timestamps reflect the earliest requests recorded by web application firewalls. Earlier activity may have gone undetected because only requests that triggered a detection rule were retained.
+Older vulnerabilities remain frequent targets
+Much of the probing activity continued to target vulnerabilities disclosed several years ago.
+During the third quarter of 2026, 65% of the 20 most widely probed vulnerabilities had been disclosed before 2024.
+Log4Shell continued to attract exploitation attempts nearly five years after its disclosure. Other older vulnerabilities attracting regular attention affected Apache Struts and Confluence.
+React2Shell, a remote code execution vulnerability affecting React Server Components, and its Next.js counterpart attracted the most widespread probing. Requests targeting these vulnerabilities reached an average of 84% of monitored organizations each month during the quarter.
+Who is behind the scanning?
+Team examined the sources of vulnerability-related requests during one week in October to determine how much activity could be attributed to security testing.
+Most requests came from commercial vulnerability scanning services, tools that identified themselves as scanners, or sources probing multiple organizations on the same day.
+Commercial scanning services accounted for nearly half of the requests targeting Log4Shell. Organizations use these services to examine their own websites for known vulnerabilities and identify exposed systems.
+Automated probing alone does not establish whether an organization runs vulnerable software or whether exploitation was successful.
+AI crawlers reach origin servers more frequently
+Automated traffic accounted for 51.3% of web requests across the monitored websites in August 2026, with AI crawlers and tools retrieving information on behalf of users making up a smaller portion of that activity.
+During the third quarter of 2026, requests from AI crawlers and fetchers were five to six times as likely as human requests to reach origin servers.
+Websites typically store copies of frequently requested content in a cache, reducing the number of requests their servers need to process.
+AI crawlers collecting training data often access entire websites, including archives and rarely visited pages that may no longer be cached. AI tools retrieving information in response to individual user queries also request a wider variety of content, with fewer repeated requests for the same pages.

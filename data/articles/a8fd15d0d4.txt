@@ -1,0 +1,16 @@
+Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on "artificial intelligence-driven cyberattacks."
+Founded in 1931 as a Sears subsidiary, Allstate is now an independent Fortune 500 company that sells property and auto insurance across the United States and Canada.
+The insurance giant told the US Securities and Exchange Commission (SEC) on Tuesday that it took some apps and systems offline after detecting suspicious activity on November 18, causing a prolonged outage for agents and customers.
+"Beginning November 18, 2026, The Allstate Corporation [..] identified periods of suspicious activity in its technology environment, which the Company now believes were artificial intelligence-driven cyberattacks. Allstate activated its cybersecurity incident response process to investigate, contain and remediate the incident, and engaged external forensic experts and other outside experts," Allstate said.
+"As part of its response process, the Company took applications offline and suspended access to certain systems. These measures temporarily disrupted customer service, agent support and new business sales functions. We instituted operational resilience and backup plans to handle claims, deliver roadside assistance and minimize impact on property-liability and protection services customers."
+Allstate notified law enforcement and regulatory authorities of the incident and is investigating the full scope of the attack, adding that it doesn't expect the incident to impact its operations or financial condition.
+The company has also promised to cover customer losses resulting from service disruptions and said that affected customers would not be charged late fees or lose coverage.
+While Allstate said on December 1 that virtually all its customer support services are back up and running, some apps and systems are still offline, as shown by a maintenance note on its website.
+Allstate has not yet said whether the attackers gained access to its systems or whether any customers' information was exposed in the cyberattacks. It has also not attributed the attacks, and no ransomware operation or extortion gang has claimed responsibility before publication.
+An Allstate spokesperson was not available for comment when BleepingComputer reached out for more information on these cyberattacks.
+This follows a series of attacks against US insurance companies in recent months. For instance, Principal Financial Group was forced to take all systems offline following a breach, causing an outage that affected its website, online customer portals, mobile app, and call centers.
+Liberty Mutual leaked their stolen personal information online.
+Most recently, on Tuesday, MetLife confirmed that it was forced to take some of its systems offline after a breach of its US group benefits portals.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

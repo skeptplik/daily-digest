@@ -1,94 +1,66 @@
-Woolworths sheds $7bn in value as fallout from double cyber-attack extends
-Shares in Woolworths have tumbled 3% in morning trade today, extending the supermarket giant’s slide to 14% since the day before the first of two cyber-attacks was disclosed on 4 December.
-The sell-off has wiped more than $7bn from the company’s market value.
-The latest drop follows confirmation that the attacks, which compromised millions of customer records and crippled internal systems, will keep online shopping offline until at least 2027, while supply chain disruptions continue to leave shelves bare.
-Analysts are warning the prolonged outage could result in enduring problems, with Citigroup saying Woolworths may “struggle to quickly regain the momentum it was enjoying once services are restored”.
-UBS estimates rival Coles will pick up roughly half of Woolworths’ lost sales, with analysts tipping the supermarket giant’s total hit to run into the hundreds of millions of dollars.
-ANZ customers ‘absolutely safe’ with no sign of cyber hack, says CEO The chief executive of ANZ, Nuno Matos, has said its customers can bank as usual, with none of its services affected by the spate of cyber-attacks in Australia. Matos told the bank’s annual general meeting in Perth on Thursday that he was aware cyber-attacks on more than 30 companies and government agencies had elevated concerns over the safety of personal information. He said:
-Amid these recent events, we have not identified any impact to ANZ’s services or customers to date. However, we remain vigilant and continue to closely monitor developments.
-As always, we encourage all customers to take extra precautions against fraudulent activity such as scams calls and phishing attempts, however our customers are absolutely safe to bank as usual.
-Matos said ANZ’s systems were secured by 24/7 monitoring, additional authentication measures and real-time fraud detection.
-No advice from RBA on NZ bank’s call to open a second account
-The Reserve Bank of Australia has declined to back its New Zealand counterpart’s request that households open a second bank account in case of cyber-attacks.
-The UK prime minister Andy Burnham is now among those warning global tech disruptions could cut off access to bank accounts. The Reserve Bank of New Zealand issued a statement on Friday urging people to have accounts with at least two banks. One of its directors, Scott McKinnon, said:
-Cyber-attacks and other operational incidents can happen, and these may temporarily affect people’s ability to access their accounts or make payments.
-Maintaining a relationship with a second deposit taker is a sensible precaution. Having another account with some money available could help people continue to meet their everyday financial needs if their primary bank experiences an outage.
-We asked Australia’s Reserve Bank whether the same principle applied, but it declined to comment.
-The Australian government has separately steered clear of urging citizens to stock up on food and essential supplies, unlike governments in the UK and New Zealand.
-Woolworths sheds $7bn in value as fallout from double cyber-attack extends
-Shares in Woolworths have tumbled 3% in morning trade today, extending the supermarket giant’s slide to 14% since the day before the first of two cyber-attacks was disclosed on 4 December.
-The sell-off has wiped more than $7bn from the company’s market value.
-The latest drop follows confirmation that the attacks, which compromised millions of customer records and crippled internal systems, will keep online shopping offline until at least 2027, while supply chain disruptions continue to leave shelves bare.
-Analysts are warning the prolonged outage could result in enduring problems, with Citigroup saying Woolworths may “struggle to quickly regain the momentum it was enjoying once services are restored”.
-UBS estimates rival Coles will pick up roughly half of Woolworths’ lost sales, with analysts tipping the supermarket giant’s total hit to run into the hundreds of millions of dollars.
-Woolworths CEO says online services will be back ‘ideally well before Easter’
-The Woolworths chief executive, Amanda Bardwell, says a criminal investigation is under way over the cyber-attack on its services.
-She told ABC News:
-We know that there has been various posts on the dark web, but no, we’re not across the specifics of the details there … It’s this ongoing criminal investigation that – unfortunately, and I know it’s frustrating - will take some time, to clearly understand what lays behind this.
-Woolworths has been granted an interim injunction in the New South Wales supreme court to try to protect “potentially impacted data”.
-As she continued to do the rounds on breakfast TV, Bardwell was asked on Nine’s today program whether the supermarket’s online services would be back before Easter, replying:
-Yeah, look, certainly I would say weeks and ideally well before Easter, that’s for sure. It’s really about making sure that we meticulously check all those systems.
-‘Perfectly appropriate’ for Woolworths boss to face Senate grilling – Paterson
-The shadow defence minister, James Paterson, said once the immediate crisis phase from the cyber-attacks had passed, it was “perfectly appropriate” for senior leaders from the affected companies to give evidence at a parliamentary inquiry about what happened and any legislative gaps.
-He told News24:
-In addition to having the CEO of an affected company, it’s critically important that we also have senior government officials appear before the committee to understand what they did and whether or not they were well prepared and whether or not our defences were adequate.
-Paterson said there were AI models available for cyber defence, particularly frontier models from leading labs in the US.
-There are only a limited number of those licences for Australia, though. And the question is, what has the Albanese government done to make sure that systemically important critical infrastructure businesses like Woolworths have had access to them to defend their networks? It’s not clear to me that they’ve done much at all.
-The UK prime minister, Andy Burnham, last week revealed he was stockpiling bottled water and pet food in preparation for threats ranging from cyber-attacks to military conflict.
-I think we do need to take Britain’s resilience incredibly seriously over the next decade. And it’s about understanding that the threat may be less from traditional military conflict, but more from hybrid attack, cyber-attack, a whole range of threats that Britain has got to deal with and be ready for.
-In October, the UK launched its Be Ready campaign, which urges Britons to stock up to nine litres of bottled water and three days’ worth of food to ensure households can survive emergencies.
-Australia needs a national approach to combatting cyber-attacks – McKellar
-The Australian Chamber of Commerce and Industry chief executive, Andrew McKellar, said the federal government has resources and expertise through the signals directorate and the cybersecurity centre to be able to track and monitor threats.
-He told ABC News Radio:
-So here, I think this is why individual state governments trying to protect their own patch is not something that’s going to work. It really requires that expertise across the spectrum.
-We’ve got to organise ourselves around where are those threats, where are the greatest areas of vulnerability, and how do we work together to ensure that we are counteracting those threats.
-Parliamentary inquiry weighing up Australia’s preparedness in face of crises
-Liberal senator Dave Sharma, who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important.
-“Whether you’re talking globally in terms of your trading partners or domestically in terms of your supplier networks and your retail networks, diversification is in and of itself a form of resilience,” he told ABC’s RN.
-In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance.
-But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks.
-Government advice issued in New Zealand for residents to stock up on three days’ worth of food, toilet paper and cash to ensure they are prepared for a significant cyber-attack is “not about panic” but about being “prepared for the cascading effects” of possible disaster, the country’s emergency chief said.
-The head of New Zealand’s National Emergency Management Agency, David Gawn, told ABC TV this morning:
-The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these events and cyber is just a new sort of more prevalent and public threat right now, but the cascading effects of those can take out a sector or a system and all of the critical infrastructure that we take for granted everyday.
-You can read more about the NZ government advice here:
-Australia won’t urge UK-style stockpile in face of cyber-attacks
-Tess Ikonomou
-As governments across the world including the UK advise citizens to have a small stockpile of food and essentials in case of disruptions, the industry minister, Tim Ayres, said that wasn’t the advice of the Australian government.
-Ayres told ABC RN:
-It’s really important now that Australians shop normally.
-Be cooperative, and treat supermarket staff with respect and kindness. They are working around the clock, staff in the supermarkets and in the distribution centres, to deliver the best possible outcome here.
-We know that supply in relation to some goods has been patchy in some parts of the country but everybody across the system, Australians in these firms, their suppliers, the producers, the farming community itself, are working as hard as they can.
-Ayres said the government’s supply chain management approach was working in response to the cyber-attacks the same way it did after the peak of the strait of Hormuz crisis during the Iran war.
-As millions of Australians reel from a succession of major data breaches, the fallout doesn’t end at leaked fragments of personal data.
-Stolen details become material for social engineering – scammers manipulating human trust for profit, often by impersonating legitimate customer service agents.
-It is a violation Max Sharam knows all too well. In 2024, she put her savings into a Robinhood Securities account after seeing an email promoting a 5% interest offer on cash deposits.
-A performance artist, Sharam was living in Manhattan at the time. After opening the account in 2016, she had until then allowed it to sit dormant, intending “to take advantage of what appeared to be a straightforward cash-interest offer,” she says.
-When the promotional window ended in August 2024, she tried to withdraw her savings but couldn’t log in through Robinhood’s website.
-Searching online for a customer-service number, she ended up calling what she now believes was a fraudulent phone number.
-Chaos behind the scenes at one Woolworths supermarket after double cyber-attack
-Woolworths staff across the country have been dealing with no deliveries for a week, manual rosters, hand-printed labels, store phones not working and offline CCTV.
-Our reporter Achol Arok spoke to staff at one Woolworths in Victoria who said the “chaos” in stores was “new territory for everyone”.
-Coming into Christmas, things are supposed to ramp up, but it’s like being thrust into the dark ages. It shows how much technology is relied on.
-Deliveries usually happen daily – but nothing arrived for a week after the cyber-attacks. Produce, meat and dairy were hardest hit.
-No deliveries for meat or fruit. Cool rooms are completely empty, it’s only what is on the shop floor.
-Woolworths says it has applied for a NSW supreme court injunction after “unconfirmed” reports the stolen data was being sold on the dark web.
-A spokesperson for the supermarket chain said late on Wednesday night it was aware of “unconfirmed” reports data claiming to relate to the business had been published online.
-These claims are unverified at this stage but are part of our ongoing investigation.
-Woolworths has been granted an interim injunction in the NSW supreme court, which puts protections in place over the potentially impacted data.
-What we know so far about the wave of data breaches
-The affected businesses include: Woolworths, Big W, Endeavour Group (Dan Murphy’s and BWS), Australia Post, Bunnings, NAB, Regional Australia Bank, Monash IVF, 4WD Supacentre, Boost Juice, TFE Hotels (Adina and Hotel Kurrajong), Crown Resorts, McPherson’s (Manicare and Swisspers), Regis, Estia, PetSure, Cabrini, Megaport, DoorDash, Chemist Warehouse, David Jones, SABA, Medmate, Origin Energy, Austin Health, NIB travel, Kathmandu, Roxy, PE Nation, Sheet Society, Nala, Simone Perele and AFG. The federal attorney general’s department and the Queensland justice department were also affected, as was Tafe NSW, the NSW police website, Legal Aid NSW, the Australian Charities and Not-for-profits Commission, NSW Corrective Services and multiple unions, including the Media, Entertainment and Arts Alliance and the National Tertiary Education Union.
-Online shopping likely to return in first weeks of 2027
-The Woolworths chief executive, Amanda Bardwell, says she cannot provide a specific date in the new year that online shopping will return – but said it would likely occur within weeks.
-Speaking to ABC, Bardwell said engineering teams, cyber experts and government officials were working on the issue “literally around the clock”.
-I think it’s more weeks in terms of online services, but we need to go through this systematically and make sure at every single stage.
-Bardwell also said experts had not yet verified whether data published online was authentic.
-We know that there has been various posts on the dark web, but no, we’re not across the specifics of the details there.
-And again, this ongoing criminal investigation, that unfortunately, and I know it’s frustrating, will take some time, to clearly understand what lays behind this.
-Woolworths CEO says cyber-attack is ‘bitterly disappointing’
-Amanda Bardwell has acknowledged it was a “disappointing time” for the supermarket’s customers and suppliers, as shelves lay bare in some stories across the nation in the fallout of the double cyber-attack.
-There are different experiences across the country, we’ve got fruit and vegetables and meat in some areas like south-east Queensland, Melbourne and Adelaide, where it is particularly challenging, where the shelves are just not full quite often when our customers are visiting, and that is an extremely disappointing experience.
-For our suppliers, it’s just bitterly disappointing. It is the busiest time of the year, and many of them rely on Woolworths, and so we’ve been working individually with each one of our suppliers.
-The chief executive said the supermarket had been encouraging suppliers to work with with other retailers and acknowledged Woolworths had a “big job” ahead to to rebuild trust back with customers.
-We’re working around the clock to do exactly that.
-Hello and welcome to our live coverage of the cyber-attacks targeting Australian businesses and government agencies.
-A wave of cyber-attacks targeting more than 30 Australian businesses and organisations, as well as a number of government departments and agencies, in recent weeks has exposed the personal data of tens of millions of Australians.
+Supply lines stretched but Australians should only buy what they need, Burke says
+The cybersecurity minister, Tony Burke, has said it will take some time for supply lines to return to normal.
+He told reporters:
+Supply lines are stretched.
+It’s going to take some time to be able to catch up because we have gone from the efficiency of a fully automated system, to an older system, where a whole lot of these supply lines are running manually.
+But new stock does continue to move, and people should be purchasing what they need.
+Obviously, we are at a time of year, where even when supply lines run perfectly, you end up with some stocks running out. That happens at this time of year, even without a cyber-attack.
+- Online shopping will probably return at Woolworths in the first weeks of 2027, its CEO, Amanda Bardwell, said as a criminal investigation into the supermarket’s cyber-attack gets under way
+- One of Australia’s big four banks has revealed its cyber defences have blocked “increased attack activity”, with ANZ chair, Paul O’Sullivan, maintaining its defences “have stayed strong”
+- The federal cybersecurity minister, Tony Burke, has urged Australians to only buy what they need as stockpiling would create further problems
+Woolworths has provided an update on its stock in each state and territory.
+While stores in the ACT, WA and Tasmania maintain availability of fresh food and groceries, every other state and territory has supply gaps.
+In NSW, there are gaps in some fresh fruit, vegetables, meat, and deli products, and in Victoria, there are gaps in fresh fruit, vegetables, meat, poultry, milk and eggs.
+But both states are beginning to see small improvements in fresh food and grocery supplies in regional areas.
+In SA, there are gaps in fresh fruit and vegetables, meat, poultry, eggs, deli products and other items, and in Queensland, there are gaps in fresh, vegetables, meat, poultry, milk and other groceries.
+The NT has supply gaps in some fruit, vegetables, meat, poultry and other chilled products.
+A spokesperson said:
+Our stores are continuing to experience gaps in supply of fresh food and groceries, with the largest impacts across products in south east Queensland and South Australia, and fresh food and meat in Greater Melbourne and GreaterSydney.
+We are working hard to get stock on shelves, but we recognise this is going to be an inconsistent experience for our customers over the days ahead.
+Attempted cyber-attack on Surf Life Saving Australia
+Surf Life Saving has experienced a data security incident, where an attempt was made to access member information.
+In a statement, the organisation’s CEO, Adam Weir, said:
+We are aware of a data security incident involving attempted unauthorised access to certain member information held by the organisation.
+We take the privacy and security of our member information extremely seriously. We understand that incidents of this nature can cause concern, and we sincerely apologise for any distress or inconvenience this may cause.
+There is no evidence that members’ personal information has been accessed.
+Tell us: how have recent cyber-attacks affected you?
+At least 60 Australian businesses and millions of their customers have been affected by data breaches so far in December, with Woolworths’ online shopping services still unavailable.
+Many who live with disability, are older or do not have the time or resources to shop in-person often rely on online retailers and supermarkets for the basics. How are you coping with being unable to order your groceries to your home or workplace? What services are you turning to instead?
+Have you been affected by the data theft from Australia Post, Monash IVF, or other organisations?
+The cybersecurity minister, Tony Burke, has said the government’s message is clear:
+We have seen what happened with fuel, we have seen what happened with toilet paper. I’m not going to give any message that would in any way encourage something like that to happen with our food supply.
+It is very important that Australians deal with this calmly, it is very important that Australians keep themselves to what they need.
+It will have a direct impact on their neighbours, if we start seeing sorts of purchases which are not required.
+The cybersecurity minister has been asked about warnings from the UK government, which is urging households to have an emergency supply of cash in case bank withdrawls are unavailable during a hypothetical cyber-attack.
+Tony Burke backed Australia’s financial institutions:
+First of all, there is more cash in the Australian system than we previously had – there’s plenty of cash in the system.
+Second thing I’d say – and I have a very good line of sight of this … you will not find better cybersecurity preparedness anywhere in Australia than our banks.
+Our banks are second to none in terms of the cybersecurity work that they’ve done.
+Stockpiling would ‘create problems beyond’ current supply issues: Burke
+The cybersecurity minister, Tony Burke, has been asked about the New Zealand government urging its citizens to stock up with three day’s worth of supplies in preparation for cyberattacks.
+He responded:
+The message here has to be: buy what you need.
+We do not want to create a situation where there is a message from government telling people to purchase more than they need, that would actually have the potential to create problems beyond what people are currently experiencing.
+Supply lines stretched but Australians should only buy what they need, Burke says
+The cybersecurity minister, Tony Burke, has said it will take some time for supply lines to return to normal.
+He told reporters:
+Supply lines are stretched.
+It’s going to take some time to be able to catch up because we have gone from the efficiency of a fully automated system, to an older system, where a whole lot of these supply lines are running manually.
+But new stock does continue to move, and people should be purchasing what they need.
+Obviously, we are at a time of year, where even when supply lines run perfectly, you end up with some stocks running out. That happens at this time of year, even without a cyber-attack.
+After speaking with Woolworths CEO, Amanda Bardwell, the federal cybersecurity minister, Tony Burke, said the supermarket is facing some supply challenges in south-east Queensland, Melbourne, and Sydney.
+But additional stock is moving from Victoria and Western Australia, he said.
+The advice to people is to only buy what they require.
+We do not want to see a situation where shortages are created, and people aren’t able to get stock because one or two people start to hoard …
+Signals directorate urges businesses urged to reduce exposure to internet
+Tony Burke has said the Australian Signals Directorate is urging businesses to take four steps to increase their defences against cyber-attacks. These are: reducing how much of their business is “exposed to the internet”, making sure they have incident response plans, lowering thresholds for decision-making when responding to cyber incidents, and reporting attacks immediately.
+The federal cybersecurity minister tells reporters in Canberra:
+If there are parts of a business that do not need to be exposed to the internet, then now is not the time to have them up.
+ANZ says it has fended off surge in hacking activity
+Luca Ittimani
+The ANZ chairman revealed the bank’s cyber defences have blocked “increased attack activity”, warning businesses “can never relax” as hacking surges.
+Paul O’Sullivan, the chair, told the bank’s AGM this afternoon:
+ANZ’s defences have stayed strong. We have seen increased attack activity but our defences have seen that off. However, we’re not complacent. We remain very vigilant …
+The overall learning is, as you’re seeing right across Australia, every organisation is vulnerable and every organisation has to invest very strongly to strengthen its defences. You can never relax.
+O’Sullivan warned “a lot” of personal details were now “out there”, raising the risk of scams. He told customers:
+ANZ will never ask you to disclose your PIN or your password in a phone call or a message or in an email. We don’t send those. So please, if you get that sort of approach, do not respond.
