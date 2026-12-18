@@ -1,0 +1,5 @@
+Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target
+Surging daily revenue from HappyWan helped the Chinese tech giant hit its financial year target for AI products three months early
+Alibaba Group Holding’s annualised recurring revenue (ARR) from artificial intelligence models and application services has surpassed 30 billion yuan (US$4.47 billion), hitting its financial year target three months ahead of schedule on the back of its latest video generation model.
+The momentum was driven by the launch earlier this month of HappyWan, which was billed as the world’s first AI video model capable of generating 45-second clips in one continuous run.
+Daily revenue from Alibaba’s video models surged 250 per cent a week after launching HappyWan, Chinese media 36Kr reported on Thursday. Alibaba owns the South China Morning Post.

@@ -7,6 +7,7 @@ Receive 51 print issues and online access
 Rent or buy this article
 Prices vary by article type
 Prices may be subject to local taxes which are calculated during checkout
+Similar content being viewed by others
 Supplementary information
 The PDF contains 83 figures, 11 notes, 13 tables and supplementary references on substrate heterogeneity, Lewis-base design, perovskite crystallization and tandem device performance.
 MD simulation of precursor distribution on REF-CIGS (seed 188). Distribution and aggregation of precursor Pb and I near the model interface.

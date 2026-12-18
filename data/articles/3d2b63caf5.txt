@@ -1,0 +1,25 @@
+New York architect Havard Cooper’s use of Programa’s project delivery software to renovate a Greenwich Village maisonette is detailed in a new video.
+Programa's Schedules enabled Cooper's studio to record and share the specifications needed by each of the six contractors engaged on the project, right down to the profile of a plaster moulding.
+“Programa was super helpful when it came to collaboration with the client, advisors, designers and the co-op board,” Cooper said.
+In the film, Cooper explains that specification can be challenging across historic renovation projects because of the volume of details.
+For instance, where a panelled wall in the Greenwich Village duplex – a row house built in 1845 – may appear to be a single continuous piece, it is actually made up of 12 pieces, some of which are restored originals.
+“I feel like in a space where you’re juxtaposing new and old, it’s all the more important to be extremely specific,” he said.
+“So every single moulding profile throughout this project was selected and picked and put into Programa – so the client, myself, the contractors, the interior designers could all make a decision that this was the right move.”
+Programa offers an alternative to cumbersome and fiddly spreadsheets for tracking specifications on projects, while offering far more functionality.
+Its recently added Presentations feature meant Cooper was able to pin products from the schedule directly onto the floor plan.
+Clients are therefore able to easily see exactly what product will go where, how much it will cost, when it will be delivered and who the supplier is.
+“This feature has really been a game-changer, because now I can have one presentation that connects onto a floor plan that then connects to a product,” Cooper explained in the video.
+“So inspiration, particular product, specified product, purchasing the product, and getting the product shipped and paying for the product is all in one platform.”
+Cooper also singled out the new SketchUp extension, which links products placed in a SketchUp model directly to Programa’s schedule.
+He said this helped clients prioritise in situations where their budget may not stretch to everything they want.
+In the case of the Greenwich Village project, it meant that when the client was considering moving a bank of kitchen cabinets by six inches, Cooper was able to demonstrate the impact on the rest of the kitchen, including the fridge size. His original design intent was ultimately retained.
+The feature runs as an extension from within SketchUp, reducing time spent doing repeated data entry.
+Cooper’s practice kept two Programa schedules for the project, with materials, finishes and fixtures in one, and furniture and lighting in the other. Both could be easily shared with the rest of the project partners.
+The renovation involved replacing an old staircase at the heart of the duplex with a spiral leading from the living spaces to garden-level bedrooms.
+Modelling the new staircase required precise checking of the headroom along its curve, and confirmation that the railing met the building code.
+A previous renovation had fitted lower ceilings, which were removed by Cooper’s team to reveal the original coffers. The cornice profiles could then be recorded in Programa.
+Other features of the finished project include herringbone oak floors, for which Cooper specified board width, thickness and laying angle, as well as the need for engineered timber because of underfloor heating.
+Including these details in the schedule early allowed the contractor to price the floor accurately.
+Interior design on the project was led by RKV Design and LP Creative, with styling by Elvis Maynard.
+Structure NYC handled construction, while Martos Engineering advised on structural engineering and Tan Engineering oversaw building services engineering.
+Programa offers a free trial for all studios. To learn more, visit its website.

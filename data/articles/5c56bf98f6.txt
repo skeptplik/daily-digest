@@ -1,0 +1,20 @@
+Steal a session and many ZTNA setups won’t ask who you are again
+Many companies that have moved to zero trust network access, or ZTNA, still run it a lot like the VPN it was meant to replace. They check who you are at the door, then leave you alone for the rest of the visit. A thief who steals your session gets the same courtesy.
+Versa surveyed 293 security and IT leaders whose organizations have at least some ZTNA in place. The idea behind the technology is simple enough: connect people to the specific applications they need, and keep checking that they should be there. Versa looked at eight parts of doing that well. On each one, fewer than half of the respondents had reached the top level.
+Source: Versa
+People wanted a better connection
+Researchers expected security to top the list of reasons for leaving the VPN behind. User experience beat it comfortably, 47% to 37%. Anyone who has reconnected to a VPN for the third time before lunch will understand.
+Healthcare and financial services leaned the other way, with security as the bigger draw. Treat that as a hint, though, because only 33 people from those two industries were in the comparison.
+The original motive matters because a project pitched as a better VPN can end up being exactly that. People get connected faster, and the old trust rules stay put. Yet about two-thirds of respondents now judge ZTNA on security or risk results, including many who bought it for a smoother connection.
+One login, then a lot of trust
+Where does it fall short? Start with what happens after sign-in. Just over half of respondents verify identity once, at login, and leave it there. Most of that group uses multifactor authentication, the extra code or prompt on your phone. That helps at the front door, but it does little about a session stolen later.
+Then there’s the matter of how far a login reaches. About a third of respondents still open up whole sections of the network, the way a VPN would. Picture a contractor who needs one billing app and gets the entire floor it sits on. Whoever steals that contractor’s login gets the floor too.
+It also helps to keep applications “dark,” meaning hidden from the network until the person and their device have been checked. Fewer than a third of respondents do that fully. Everyone else leaves applications reachable after login, where an intruder can find them.
+Cutting people off is going better
+The picture improves once something looks wrong. Around six in ten respondents can pull access right away, or close to it, when a user or device becomes risky. About two-thirds also limit movement between applications, the hopping around that turns one stolen account into a much bigger problem.
+Fast shutoff still depends on somebody, or something, spotting the trouble. The most common use for ZTNA logs is storing them for compliance, which is handy for an auditor and less so in the middle of an attack.
+Try it on your own setup
+If you already run ZTNA, sign in as an ordinary user. Then ask what would end that session if the laptop turned out to be infected.
+Keep the survey in proportion, too. The respondents chose to take part in a survey about ZTNA, so they were already interested in it.
+ZTNA is already running at these companies, at least in part. Most of the work left is in the rules: check identity more than once, open one application at a time, and keep the rest out of sight.
+Why CISSP matters: See the career impact

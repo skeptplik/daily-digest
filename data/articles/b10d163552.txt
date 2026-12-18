@@ -1,0 +1,2 @@
+Can AI Break the Locks Protecting Your Data?
+AI labs say they’ve found weaknesses in some of the cryptography that protects the internet, and the details are being kept secret. The locks behind banks and chats rest on math nobody has proven unbreakable, and now AI is hunting for shortcuts. The NSA says speed up the upgrade, and the public proof is still locked away. Al Jazeera’s Basel Ghazoghli picks the locks and finds out how safe we really are.
