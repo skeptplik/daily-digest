@@ -1,0 +1,11 @@
+Imposing the largest fine yet under the Digital Services Act, the European Union ordered TikTok to pay $2 billion for failing to assess harmful impacts of the short-video app’s addictive design.
+In a press release, the European Commission (EC) said that TikTok must make changes to protect 189 million users in the EU, “a significant share of whom are minors.”
+Features like infinite scroll, autoplay, and personalized “for you” feeds make it “extremely difficult” for users to log off. The EC cited data showing “users can easily watch more than 500 videos per day, while 15 percent of minors spend more than four hours a day on the platform.”
+Such excessive or compulsive use can have serious consequences, the EC said:
+“Research has linked such excessive, compulsive, or addiction-like use to serious negative consequences on the mental and physical well-being of users. Such consequences can include a loss of self-control, poorer attention spans and sleep deprivation. Addiction-like use has also been associated with loneliness, lower self-esteem and symptoms of anxiety and depression.”
+Further, “studies indicate that 29 percent of minors aged 13 to 17 spend far more time on TikTok than they intend, often logging in at night, which has a negative impact on their sleep,” the EC said.
+Steps that TikTok previously took to discourage harmful impacts, such as setting screen-time limits, did not go far enough to protect EU users, the EC said. The commission ordered TikTok to disable “key addictive features such as infinite scroll,” implement effective “screen time breaks,” and block minors from scrolling TikTok at night.
+TikTok plans to appeal
+A spokesperson told Ars that TikTok plans to appeal. In a blog, TikTok said that it “strongly” disagreed with the EU’s decision, which it dismissed as “political.”
+“We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence,” TikTok’s spokesperson said.
+When the EU’s probe began in 2024, TikTok claimed it was being singled out for an industry-wide problem and defended its platform as pioneering features and settings “to protect teens and keep under-13s off the platform.”

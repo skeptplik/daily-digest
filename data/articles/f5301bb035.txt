@@ -1,0 +1,19 @@
+Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity vulnerability recently patched in the Windows HTTP.sys kernel driver.
+Dubbed IIS2Bleed and tracked as CVE-2026-145705, the flaw stems from an out-of-bounds read weakness that can allow unprivileged threat actors to crash or gain remote code execution on Microsoft Internet Information Services (IIS) servers.
+Malicious actors can exploit IIS2Bleed to steal ASP.NET machineKey encryption and validation keys, backup files, database connection strings and passwords, and more in attacks targeting ASP.NET applications such as SharePoint and Outlook on the Web in on-premises Exchange Server.
+Microsoft released security updates to patch the flaw during this month's Patch Tuesday, on December 8, tagging it as an information disclosure security issue.
+"An attacker who successfully exploited this vulnerability could view heap memory from a privileged process running on the server," Microsoft said in a security advisory released on December 8.
+In a Wednesday update, Microsoft confirmed attackers are actively exploiting CVE-2026-145705, saying that it has "reliable evidence of exploitation of this vulnerability" as of December 16.
+During the December 2026 Patch Tuesday, Microsoft also patched a critical ASP.NET vulnerability (tracked as CVE-2026-142748 and dubbed NemesIIS) that is now widely exploited in attacks.
+While Microsoft didn't share any further details regarding the IIS2Bleed attacks, cybersecurity firm Lupovis reported on Monday that a threat group, which began testing an IIS2Bleed exploit just one day after the patches were released, later used it to target and breach the networks of victims in the financial services sector.
+Ethereum blockchain search engine Etherscan revealed earlier this week that its web servers were breached by attackers using IIS2Bleed and NemesIIS exploits on December 9.
+Federal agencies ordered to patch within three days
+The US Cybersecurity and Infrastructure Security Agency (CISA) also added the flaw to its Known Exploited Vulnerabilities (KEV) Catalog and ordered Federal Civilian Executive Branch (FCEB) agencies to patch servers by Saturday.
+IT administrators who can't immediately deploy patches for CVE-2026-145705 can disable both HTTP/2 and HTTP/3 in http.sys as a temporary workaround.
+Additionally, patching does not invalidate previously stolen ASP.NET machineKeys, so they should also rotate potentially exposed secrets after addressing the underlying security issue.
+On Tuesday, the Exchange Team released a dedicated script (Reset-ExchangeAspNetKeys.ps1) to help Exchange Server administrators automate the rotation of ASP.NET keys used by Exchange web applications.
+"The script is written and tested for Exchange Server Subscription Edition (SE) RTM and Exchange Server Subscription Edition (SE) CU1," Microsoft said. "It does not block Exchange Server 2016 or 2019, which are out of support, but it is not tested on them and displays a warning when run there."
+Update December 17, 08:50 EST: Added details on IIS2Bleed attacks.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

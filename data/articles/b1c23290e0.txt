@@ -1,8 +1,0 @@
-This new image from NASA’s Hubble Space Telescope builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.
-The observation is part of General Observer Program 17410, which takes advantage of the multiwavelength coverage of Hubble’s instruments to look at exploding stars in different types of light. Called Type Ia supernovae, these exploding stars serve as reliable distance markers (or “standard candles”) that astronomers use to measure the Hubble Constant. Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is.
-In this program, Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light to help astronomers separate the effects of the galaxy’s dust from the true color, and in turn, true brightness, of the supernova. The goal is to make these stellar explosions more reliable tools for measuring the expansion of the universe.
-This image shows an edge-on view of spiral galaxy ESO 480-G11 with Type Ia supernova 2023ONO—the small blue dot below the galaxy’s bright center. Hubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color.
-Media Contact:
-Claire Andreoli
-NASA's Goddard Space Flight Center, Greenbelt, MD
-claire.andreoli@nasa.gov

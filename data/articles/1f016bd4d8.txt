@@ -1,0 +1,23 @@
+PHP on Thursday rolled out new security updates as part of its regular four-week release cycle, addressing 15 vulnerabilities, including five critical bugs.
+The first two critical-severity issues, CVE-2026-151113 and CVE-2026-150630 (CVSS score of 9.2), impact PHP running as an Apache module. Both affect the apache2handler SAPI, commonly called mod_php.
+In both cases, the code runs with the Apache worker’s privileges, but each vulnerability requires specific conditions to be met. Command execution has been demonstrated for both, PHP says.
+The former is a use-after-free issue that could lead to a denial-of-service (DoS) condition or arbitrary code execution.
+“PHP running as an Apache module can start and shut down a second PHP request while an earlier request is still active. The nested shutdown frees memory and request state that the first request continues to use,” PHP says.
+The latter is an invalid state issue leading to memory corruption, process memory disclosure, or arbitrary code execution.
+“PHP running as an Apache module can continue executing a script after a PHP script that it included through virtual() or SSI was aborted. The aborted include leaves shared variables and the VM stack in an invalid state,” PHP explains.
+Tracked as CVE-2026-151070 (CVSS score of 9.3), the third critical flaw is a MySQL string escaping bypass in PHP’s MySQL native driver (mysqlnd) leading to SQL injection. It does not require authentication or user interaction, but requires the gb18030 character set in MySQL string-escaping operations.
+“Successful exploitation lets the attacker change the SQL statement that the application runs. Depending on the statement and the privileges of the database account, the attacker can read or modify data in the database and bypass checks that are implemented in SQL, such as a login query,” PHP notes.
+The fourth critical defect is CVE-2026-128988 (CVSS score of 9.2), a shell escaping bypass with legacy charsets that could allow unauthenticated attackers to execute arbitrary shell commands with the PHP or web-server user privileges. No user interaction is required.
+“Applications that pass request-controlled data to mail()’s fifth argument, or use escapeshellcmd() before executing a shell command, may allow an unauthenticated attacker to run arbitrary commands with the privileges of the PHP process,” PHP notes.
+CVE-2026-150691 (CVSS score of 9.2) is the fifth critical bug patched in PHP on December 17. It is described as a JIT memory corruption that could lead to remote code execution (RCE).
+The flaw requires OPcache JIT to be enabled (it is disabled by default), multiple PHP processes to share one OPcache instance, and a PHP process to be terminated during compilation. An attacker cannot directly cause a process to terminate, but could exploit an unrelated crash.
+The fresh PHP updates also resolve three high-severity security defects leading to denial-of-service (DoS). They include a bug that can exhaust disk space or inodes, an issue that can consume CPU or reach PHP’s hard memory limit, and a flaw that can take worker threads out of service one by one.
+They also patch seven medium-severity vulnerabilities that can lead to cross-site scripting (XSS) attacks, memory disclosure, path existence disclosure, and process crashes.
+PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 were rolled out with patches for all security issues. Users are advised to upgrade as soon as possible.
+Users running PHP 8.2 should note that the branch reaches the end of security support on December 31, 2026. They are advised to transition to a newer supported release.
+“Given the attention PHP has had over the last few weeks, we expect attackers to be outrageously fast to diff the patches and try their luck at exploiting these vulnerabilities in the wild, alongside unvalidated, vibe-coded proof-of-concept exploits driving headlines and sending the industry stir crazy,” WatchTowr head of threat intelligence Jake Knott said.
+“Resist the temptation to panic. Organizations have been through this already, and now have battle-tested plans. As always, we recommend patching affected systems, starting with those that are Internet-facing, and, once PHP publishes the technical details, prioritizing those that meet the prerequisites required for exploitation,” Knott added.
+Related: Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability
+Related: Code Execution Flaw in Cisco Firewalls Exploited in Attacks
+Related: Recently Patched FortiWeb Vulnerability Comes Under Attack
+Related: Oracle Patches 797 Vulnerabilities With December 2026 CSPU

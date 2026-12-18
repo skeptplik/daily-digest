@@ -1,0 +1,15 @@
+Suspected Chinese hackers use Telegram to target organization in Belarus
+A suspected Chinese hacking group previously known for its attacks in Asia has targeted an organization in Belarus, suggesting a possible expansion of its operations into Eastern Europe, researchers have found.
+Russian cybersecurity firm Kaspersky said in a report released this week that it had discovered the operation in October and attributed it with medium confidence to a threat actor known as Silver Fox, which has been linked to both financially motivated cybercrime and espionage.
+The attack began with a phishing message sent via Telegram containing a malicious archive disguised as an urgent purchase order. Silver Fox has previously used popular messaging platforms, including Telegram, WeChat, QQ and WhatsApp, to approach victims and distribute malware.
+The hackers infected the victim’s computer with ValleyRAT, a malicious program that allows attackers to remotely control compromised devices, collect system information, take screenshots, execute commands and install additional software.
+Although ValleyRAT is used by several hacking groups, Kaspersky said the methods used in the Belarus attack were consistent with those observed in previous Silver Fox campaigns.
+“The choice of victim is notable. Silver Fox mainly targets Asian countries, and we have previously reported on its campaigns against Russia,” researchers said, adding that the attack in Belarus may indicate a growing interest in Eastern Europe.
+Kaspersky did not identify the targeted Belarusian organization.
+Although the group has expanded its reach, researchers found little evidence that it had tailored its malware to victims in Belarus. The version of ValleyRAT used in the attack was still designed to collect data from QQ and TIM, two Chinese messaging apps that are not widely used in the country.
+Researchers also identified similar attacks in China but found no evidence that the hackers had used Telegram to distribute the malware there.
+Kaspersky said the findings suggest that the group is varying its methods of gaining access to victims’ computers rather than developing tools for specific targets.
+Silver Fox, also known as Void Arachne and SwimSnake, has been active since at least 2022. The group was initially known for financially motivated attacks against Chinese-speaking users but has since expanded its operations to other countries, including Russia, India and South Africa.
+Researchers have also linked the group to suspected cyberespionage campaigns, though it remains unclear what motivated the attack in Belarus.
+Daryna Antoniuk
+is a reporter for Recorded Future News based in Ukraine. She writes about cybersecurity startups, cyberattacks in Eastern Europe and the state of the cyberwar between Ukraine and Russia. She previously was a tech reporter for Forbes Ukraine. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.

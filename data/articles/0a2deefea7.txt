@@ -1,0 +1,30 @@
+Roughly 22 hours passed between the first signs of NemesIIS exploitation on an IIS server and an attempt to encrypt it. The researchers did not see encryption spread to the wider network in that case. It didn’t have to. If that server runs a customer portal or a critical internal application, an attack on a single machine can still interrupt business.
+When ThreatLocker published its first technical report on December 9, much of the activity we saw in customer environments was reconnaissance. Ransomware is now a documented outcome.
+For IT teams, that makes this more than an urgent patching job. You also need to establish what happened while the server was exposed and whether it’s safe to put back into service.
+What changed after the first NemesIIS reports
+NemesIIS (CVE-2026-142748) is a critical remote code execution vulnerability in classic ASP.NET on the .NET Framework when hosted on Microsoft Internet Information Services (IIS).
+It allows an attacker to run code on an affected server without signing in. Microsoft released the fix on December 8.
+In our early response, we saw attackers checking what they could reach or do on exposed servers. Later reports documented activity that went well beyond those checks. In addition to ransomware, researchers reported attempts to steal ASP.NET machine keys and other secrets.
+ASP.NET uses those keys to protect application data. Stolen keys can give an attacker a way back in even after the server is patched.
+Huntress reported on December 12 that it had seen ransomware follow exploitation in a limited number of cases on Windows Server 2012 R2.
+The affected hosts had been isolated and later returned to service before the ransomware was deployed. Those systems no longer receive security updates and did not have a NemesIIS fix.
+If you can’t patch a server, putting it back on the internet restores the exposure that isolation removed.
+A patched server isn’t necessarily a clean server
+“If you’re exploitable now, you may not see immediate damage,” ThreatLocker CEO Danny Jenkins told The Register.
+His point was that an attacker can leave behind a way to return without disrupting the service right away. A site that loads normally after an update isn’t proof that nobody got in.
+Don’t close the incident just because the patch shows as installed. Use IIS logs, endpoint telemetry, and network records to look for unexpected activity during the exposure window. Check for changes the application shouldn’t have made, processes the web server doesn’t normally start, and signs that credentials or application secrets were accessed.
+If you suspect compromise, keep the host isolated, preserve evidence, and follow your incident response process. Microsoft’s guidance calls for replacing ASP.NET machine keys when compromise is suspected.
+Visibility and control are what counter the speed of AI-driven threats.
+See how Zero Trust AI Control, together with Allowlisting, keeps you in command from the first AI app to the last agent action.
+Learn More
+What to verify before restoring public access
+Start with internet-facing IIS servers running classic ASP.NET, including older applications that don’t appear in your public website inventory. Ask hosting providers and managed service partners to confirm what they’ve updated rather than assuming their maintenance window covered your application.
+Install the applicable December 8 .NET Framework security update for NemesIIS and, where applicable, the separate December 10 emergency Windows update for another IIS vulnerability, CVE-2026-105519. Then reboot the server and verify that the updates took effect.
+At the software company Sophos investigated, seven IIS servers had the NemesIIS update installed but hadn’t restarted, so the fix wasn’t yet active. Restarting IIS alone is not enough.
+Where no fix is available, keep the affected service off the public internet while you move it to a supported platform.
+If the service is essential, provide an alternate way for people to reach it rather than returning an unpatched server to its previous role. Apply the same checks to machines restored from backups or older images.
+Limit what an approved web server can do
+IIS needs permission to run the application it hosts. It doesn’t need permission to launch every tool installed on the server or connect to every system on the network. Application allowlisting can block unapproved software from running.
+ThreatLocker Ringfencing™ can also limit what an approved application such as IIS can launch and where it can connect, based on what the application actually needs to do.
+Those controls don’t fix NemesIIS or replace an investigation. They reduce what an attacker can do if a trusted application is compromised. Patch the entry point, investigate the time it was open, and put limits on what the application is allowed to do when it comes back online.
+Sponsored and written by ThreatLocker.

@@ -1,6 +1,0 @@
-In the originally published version of this article, we described our estimate of the intrinsic phonon contribution to κxy as a conservative lower bound. The sentence has been revised to read: “This estimate accounts for only one of the three acoustic branches and a single viscosity tensor element; the total intrinsic phonon contribution to κxy could therefore be substantially larger, depending on the contributions of the other branches and viscosity tensor elements”. We have also changed the wording in the sentence that immediately follows from “is sufficient” to “could be sufficient”. This clarification does not affect the experimental results or the estimate itself. We thank Xiang Li and Zheshuai Lin for bringing this point to our attention.
-About this article
-Cite this article
-Shragai, A., Horsley, E., Kim, S. et al. Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl3. Nature (2026). https://doi.org/10.1038/s41586-026-11526-z
-- Version of record:
-- DOI: https://doi.org/10.1038/s41586-026-11526-z

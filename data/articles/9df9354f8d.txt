@@ -1,0 +1,30 @@
+TikTok hit with record fine of more than $2B US by EU regulators
+Social media platform said it plans to appeal penalty
+European Union digital regulators hit TikTok with a record 1.9-billion-euro ($2.9 billion Cdn) fine on Thursday for addictive design features such as infinite scroll and autoplay, which they say are harmful to users of the video-sharing platform, including many children.
+The EU's executive arm said its investigation found that TikTok neglected to assess the "serious risks" that its design posed to its 189 million users in the 27-nation bloc, especially minors and vulnerable adults.
+The company must now make changes to mitigate those risks, including disabling key addictive features like non-stop scrolling, adding effective screen time breaks and preventing minors from using the app at night so they can sleep.
+TikTok said it "strongly" disagreed with the European Commission decision and will file an appeal with the EU courts.
+"We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence," the company said in a statement.
+TikTok has until May to submit its plan on changes, or else it faces unspecified "periodic penalty payments." TikTok is also facing parallel EU investigations into its recommendation algorithm and child privacy practices.
+- EU fines Alphabet $1B US for Google Play, search infractions
+- EU fines Apple 500M euros, Meta 200M euros for breaking competition rules
+'Serious well-being risks'
+It's the biggest penalty issued by Brussels since the bloc's wide-ranging Digital Services Act first took effect in 2023. Under the rulebook, also known as the DSA, social media and other online platforms are required to do more to protect users from harmful content and dodgy products or face hefty financial penalties.
+"We cannot accept that social media platforms put profits over well-being, and today's decision proves it," Henna Virkkunen, the European Commission's executive vice-president for tech sovereignty, security and democracy, said in a statement.
+"TikTok's addictive design poses serious well-being risks to all users. The app functions like a slot machine, that even minors can access 24/7. To protect EU users' well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards."
+Brussels had signalled its intent to crack down on TikTok when it released preliminary findings earlier from its two-year investigation that found the platform's design resulted in compulsive use by children.
+The EU decision is part of a wider global movement to pressure social media companies to do more to protect young users.
+The European Commission has levelled similar charges at Meta Platforms, accusing the company of addictive design features to get users hooked on Facebook and Instagram. In the U.S., Meta Platforms agreed to pay up to $18 billion US and add stronger child-safety measures to its platforms as part of a landmark legal settlement with nearly every state.
+Australia introduced a world-first ban on children under 16 holding social media accounts and other countries have followed suit with similar legislation, or plan to do so.
+- TikTok allowed to keep business in Canada under new rules
+- Vance says TikTok settlement to be leveraged for Trump's Washington construction projects
+China's ByteDance still owns TikTok's underlying recommendation algorithm that operates in Europe and some other parts of the world.
+In the U.S., a security debate played out over TikTok's algorithm. After wide bipartisan majorities in Congress passed — and president Joe Biden signed — a law that would ban TikTok in the U.S. if it did not find a new owner in place of ByteDance, the platform was set to go dark on the law’s January 2025 deadline.
+Video-sharing platform is jointly owned
+On the first day of his second term as president, Donald Trump signed an executive order to keep it running while his administration tries to reach an agreement for the sale of the company. Three more executive orders followed, as Trump, without a clear legal basis, continued to extend the deadline for a TikTok deal.
+A new TikTok U.S. joint venture was eventually announced and made official in January. ByteDance remains a minority investor at 20 per cent, with half of the joint venture owned by the U.S.-based tech company Oracle, American private equity firm Silver Lake and the Emirati investment firm MGX.
+Another 30 per cent is held by affiliates of existing ByteDance investors, which include the investment firms formed by Michael Dell, founder of Dell Technologies, and AOL co-founder Steve Case.
+Democrats, who will gain control of Congress, have promised to investigate after it was learned recently that the Trump administration was diverting $300 million US from the TikTok legal settlement to help fund construction projects in Washington, D.C., that Trump desires.
+Trump's administration has criticized EU fines for American tech companies in the past, with the president calling them a "form of taxation."
+In 2024, Canada's Industry Ministry ordered TikTok's business be dissolved, citing national security risks. But Canada's federal court in January overturned ‌the government order, allowing the short-video app to keep operating, and told Ottawa to review the case.
+The federal government allowed the app to continue to operate. The platform agreed to implement enhanced protection ‌for Canadians' personal information, including new security gateways and privacy-enhancing technologies to control access to Canadian user data, according to Industry Minister Mélanie Joly.

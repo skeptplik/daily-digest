@@ -1,0 +1,3 @@
+X.Org Xservers 26.1.0 released
+Version 26.1.0 of Xwayland, as well as version 26.1.0 of all of the non-Xwayland servers (Xorg, Xephyr, Xnest, Xvfb, Xwin, and Xquartz) have been released.
+Some of the major features in the Xorg release—mentioned in the first release candidate announcement in August—include addition of the DRM platform for BSD, multiple CRTC support, and many bug fixes. Notable new features in Xwayland include defaulting to the output resolution in rootful fullscreen mode, support for the Wayland system-bell protocol, and more.

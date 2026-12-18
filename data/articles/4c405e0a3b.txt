@@ -1,0 +1,34 @@
+The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.
+However, the critical vulnerabilities only affect servers running PHP as an Apache module (mod_php) under specific configurations. Servers using PHP-FPM or PHP-CGI are not affected by the two flaws.
+In a pre-announcement published yesterday, the PHP security team warned that it was addressing vulnerabilities in all supported versions of the scripting language.
+"The issues rated CRITICAL require either non-default configuration or uncommon setups," reads the PHP announcement.
+The first critical vulnerability, tracked as CVE-2026-151113, is a use-after-free flaw that occurs when Apache internally redirects a request to another PHP handler while an existing PHP request is still being processed.
+One example attack targets Apache servers configured to use PHP scripts to generate custom HTTP 400 error pages using the ErrorDocument directive. A malformed HTTP request can trigger memory corruption, allowing an unauthenticated attacker to crash the Apache worker process or potentially execute arbitrary code.
+The vulnerability can also be triggered on servers configured with PHP-based HTTP 500 error pages if an application adds attacker-controlled data to a response header that Apache then rejects.
+While command execution has been demonstrated using the HTTP 400 error handling mechanism, the attack still requires bypassing address space layout randomization (ASLR).
+As a temporary workaround, administrators can configure Apache to use its built-in or static error pages instead of PHP scripts. However, this does not protect against all potential exploitation paths.
+The second critical vulnerability, tracked as CVE-2026-150630, is a memory corruption flaw affecting applications that use PHP's virtual() function or Apache Server Side Includes (SSI) to execute another PHP script while one is already running.
+If an attacker can prematurely terminate the included script, the original script may continue executing with corrupted memory, potentially leading to crashes, memory disclosure, or code execution.
+Command execution has also been demonstrated for this vulnerability, although exploitation depends on the application's behavior and knowledge of the deployed binaries.
+Both vulnerabilities received a critical CVSS severity score of 9.2 and can be exploited without authentication.
+According to the advisories, the underlying flaws have existed for more than two decades: CVE-2026-151113 dates back to PHP 4.4.1 and PHP 5.0.5, and CVE-2026-150630 dates back to PHP 4.3.4.
+In addition to the two critical Apache module flaws, PHP update also fixes 13 other vulnerabilities:
+- CVE-2024-8928 – Disk exhaustion caused by temporary files not being removed after aborted requests.
+- CVE-2026-150739 – Denial of service due to an infinite loop in timezone transition processing.
+- CVE-2026-150387 – Cross-site scripting (XSS) in the PHP-FPM sample status page.
+- CVE-2026-151070 – Potential SQL injection due to a MySQL string escaping bypass involving the gb18030 character set.
+- CVE-2026-151083 – Out-of-bounds memory reads when processing MySQL protocol packets.
+- CVE-2026-150691 – JIT memory corruption when a process is terminated during compilation.
+- CVE-2026-150690 – OPcache type confusion that can cause PHP worker processes to crash.
+- CVE-2026-151112 – Exposure of uninitialized memory when retrieving Firebird database BLOBs.
+- CVE-2026-150728 – Disclosure of whether filesystem paths exist through PHP's session file handler in strict mode.
+- CVE-2026-151055 – PHP crashes when processing self-referencing SOAP WSDL schema attributes.
+- CVE-2026-151056 – PHP crashes due to unrestricted recursion when resolving SOAP WSDL schema groups.
+- CVE-2026-128988 – Potential command injection due to a shell escaping bypass involving legacy character sets.
+- CVE-2026-150185 – Requests can hang due to improperly retained multibyte state during shell escaping in thread-safe PHP builds.
+Administrators are urged to upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1, depending on their installed version.
+The updates also fix other security vulnerabilities, including SQL injection, command injection, cross-site scripting (XSS), information disclosure, and denial-of-service flaws.
+Administrators are urged to upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1, depending on their installed version.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

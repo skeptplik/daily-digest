@@ -1,0 +1,31 @@
+Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better. When we use AI, we should check our assumptions and be curious, Seemin Suleri suggested in her talk Presence without Performance at Compass AI & Tech Summit. Factors like the environment that we work in and psychological safety in our teams contribute to the performance of technology teams.
+Suleri referred to the International Safe AI Safety Report which states that three things need to happen before a catastrophic scenario can happen: sufficient capabilities, harmful propensity, and an enabling deployment environment. The capability to do things relates to superintelligence, which is defined as any intellect that greatly exceeds the cognitive performance of humans in virtually all domains of interest.
+Navigating humans requires things like trust, intention, relationships, conflicts, cooperation, belonging, power, etc. As humans, we feel these dynamics, Suleri explained:
+Imagine you entered a room and you said, "The conversation was very good, but there was an undercurrent, and everybody was uncomfortable." Have you ever felt like that? You can’t measure it.
+We think together, and the sum of that is bigger than us individuals, Suleri said. Collectively, people can work better than individually, she added.
+Suleri presented the luminary framework that she has developed. It consists of:
+- Narrative shift: You look at things to understand things around you and figure out what you are assuming and what might be the real meaning.
+- Emotional literacy: You understand how you feel, what others are feeling, what is happening between us, and what isn’t being said.
+- Systemic clarity: The systems that are around you, the environment and everything.
+We have taught AI systems to mimic the way we talk to each other. We end up thinking that AI is more intelligent than it is, Suleri said. She suggested doing a narrative shift by checking our assumptions and being curious about what AI presents to us.
+Teams that are more aware of their feelings and emotions can, if they are panicking, say it to their peers, Suleri explained:
+When a critical crisis happened, they were able to have more conversations with each other and stay calmer than the people who did not have the emotional literacy or the language to speak to each other.
+Systemic clarity comprises things like the environment, workload, information, incentives, process, and the psychological safety within which we operate. These factors contribute directly to increasing the performance of technology teams, Suleri said.
+AI can make us faster. Whether we become wiser is still our responsibility, Suleri said. We have everything it takes, given to us by the collective intelligence passed on from generations and the way we evolved. It’s in our DNA. We hold a lot more than we believe we do, she concluded.
+InfoQ interviewed Seemin Suleri after her talk.
+InfoQ: How do we feel human dynamics, and what can we do to become better at it?
+Seemin Suleri: I think we underestimate how much information we are capable of processing as human beings. Think about walking into a room and knowing that something is not quite right without anyone having said a word to you. We have evolved over thousands of years to be able to do that.
+What we perhaps haven’t developed to the same extent is the language to articulate what we feel. This is where emotional literacy comes in. Can I recognise what I am feeling? Can I articulate it? Can I distinguish between what I am feeling and what is actually happening?
+We also spend an extraordinary amount of time thinking about how we are being perceived by others. What if, for a moment, we weren’t concerned with that? How much more of another human being would we be able to see?
+InfoQ: When interacting with AI, how can we check our assumptions and stay curious?
+Suleri: I think we need to be curious about our own thinking before we can be curious about what AI presents to us.
+We all carry narratives about ourselves, other people and the world around us. These narratives influence the questions we ask and, consequently, the answers we receive. What concerns me about AI is how easily we can find intellectual validation for almost anything we already believe.
+One of the things we can do is consciously ask AI to challenge our narrative rather than strengthen it. But before that, we need to ask ourselves whether we are genuinely open to discovering that we might be wrong.
+There is something quite beautiful about the human ability to change our minds. We can hold a belief for years and then, through a conversation or an experience, develop an entirely different understanding of something.
+I wouldn’t want us to lose that ability simply because we now have access to a technology that can articulate our existing beliefs more eloquently.
+InfoQ: How does psychological safety impact the performance of tech teams?
+Suleri: I often wonder how much intelligence exists within an organisation that the organisation itself never gets to benefit from.
+We hire incredibly intelligent people and then place them within systems that sometimes inhibit their ability to contribute that intelligence.
+If an engineer is spending more cognitive energy thinking about the consequences of challenging a decision than thinking about the problem itself, surely we are not making the best use of that person’s intelligence.
+Psychological safety is not about making everyone comfortable. Some of the most meaningful conversations we have as human beings are deeply uncomfortable. It is about being able to have those conversations without fearing what they might cost us.
+I believe that the performance of a technology team is not simply the sum of the intellectual capabilities of the individuals within it. It is also a function of how freely those individuals are able to share, challenge and build upon each other’s thinking.

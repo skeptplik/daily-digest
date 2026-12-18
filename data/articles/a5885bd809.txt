@@ -1,0 +1,8 @@
+Systemd v263
+has been released. Noteworthy new features include the addition of a pseudo-TTY
+broker, ability to restrict display of boot menu items using UKI profiles with
+systemd-boot, new metrics providers for systemd-report, and
+much more. The release also includes a large number of feature removals
+and incompatible changes, as well as the announcement that inotify-backed device
+watch support will be removed in a future release. See the release notes for the
+full list of changes.

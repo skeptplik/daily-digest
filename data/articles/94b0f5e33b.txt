@@ -1,0 +1,27 @@
+A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices.
+The fake investment operation, AuroraEx, also distributes an iOS malware strain dubbed DarkSwordBroker that steals Keychain and cryptocurrency wallet data.
+AuroraEx is believed to be part of romance-baiting scams, in which fraudsters build relationships with victims to lure them into fraudulent investments, often involving digital assets.
+Victims are often denied access to their funds or asked to pay additional fees or taxes to process withdrawals.
+ESET researcher Lukáš Štefanko discovered both pieces of malware and says that neither was distributed through official app stores; instead, victims were tricked into sideloading them onto their devices.
+The researcher estimates that GhostBroker distribution began in late October, initially targeting Chinese users, then expanding to Western markets.
+GhostBroker rooting Androids
+The GhostBroker malware bundles 133 exploit profiles targeting various Android device models, firmware builds, and kernel versions, including recent flagship smartphones.
+It exploits two local privilege escalation vulnerabilities, CVE-2026-43499 (GhostLock) and CVE-2026-43284 (Dirty Frag), to gain root access, which it maintains until the device reboots.
+“To the best of our knowledge, GhostBroker is the first publicly documented Android malware observed in the wild to incorporate an exploit targeting GhostLock,” ESET says.
+Rooting an Android device grants administrator, or superuser, privileges. It allows users to bypass certain security restrictions and gain extensive control over the operating system.
+However, it can also weaken the device's security by disabling built-in protections from Android, Google, and the manufacturer.
+While users may intentionally root their devices for customization, malware can achieve the same through privilege-escalation exploits to gain unrestricted access to the host device.
+After rooting the device, GhostBroker enables accessibility services, device administrator privileges, and screen-capture functionality without needing user approval, then activates live screen streaming and remote device control.
+While ESET does not clarify what the malware targets on infected devices, the researchers believe the operator's goal is likely to steal funds.
+DarkSwordBroker targets cryptocurrency
+The DarkSwordBroker iOS malware masquerades as a free VPN application called AuraTunnel, part of the AuroraEx toolset.
+The app targets keychain data, Apple Notes, and the data containers of more than 150 cryptocurrency wallet applications.
+The iOS keychain is a system-level database that stores sensitive information such as passwords, authentication tokens, cryptographic keys, certificates, and other application credentials.
+Sideloading apps on iOS requires the device to be jailbroken, the equivalent of rooting an Android’s. However, ESET says that the malicious VPN can also be sideloaded onto non-jailbroken devices, depending on the iOS version.
+Štefanko says that ESET detected few compromises with DarkSwordBroker and GhostBroker, and attributes this to "the invitation-only nature of AuroraEx."
+The researcher explains that potential victims may be targeted individually through social engineering.
+"The Chinese-language elements identified in the campaign, including the user interface of the malicious iOS app, suggest that Chinese-speaking users may be among the primary targets of the scam, with its operators subsequently expanding their activities to target Western victims," the researcher added.
+To minimize these risks, users are advised to avoid sideloading apps from outside official stores. If installing an app from an unofficial source is necessary, users should first check if the publisher is trustworthy.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

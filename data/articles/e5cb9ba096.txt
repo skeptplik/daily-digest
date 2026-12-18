@@ -1,0 +1,23 @@
+Coles has urged customers to get their Christmas grocery shopping done this weekend, as supply lines are stretched even further while Woolworths struggles to recover from cyber-attacks.
+About 30% more milk, bread and fresh produce was being pushed into Coles stores ahead of the pre-Christmas weekend, which the company said was traditionally one of the busiest shopping weekends of the year.
+Coles’ chief operations officer, Matt Swindells, said on Monday that the company had pre-positioned extra supplies in strategic locations regionally to help with additional store deliveries.
+“Customers should expect that the Christmas shopping experience may look different this weekend,” Swindells said.
+“We’re encouraging customers to shop early and buy only what they need to help ensure there is enough for everyone this Christmas.”
+Swindells said that supply could not be guaranteed at usual volumes closer to Christmas Day.
+“We do need people to spread that [Christmas] shop and come earlier,” Swindells said in an interview with the Daily Telegraph. “Please don’t leave it because we won’t be able to meet that volume on the 23rd, 24th or potentially on the 22nd.”
+Meanwhile, supplies at Woolworths remained patchy on Friday, with the company reporting ongoing issues with the availability of fresh fruit and vegetables, meat, poultry, eggs and chilled products in many states.
+“Our stores are continuing to experience gaps in supply of fresh food and groceries, with the largest impacts across products in south-east Queensland and South Australia, and fresh food and meat in greater Melbourne and greater Sydney,” a Woolworths spokesperson said late on Thursday.
+“We are working hard to get stock on shelves, but we recognise this is going to be an inconsistent experience for our customers over the days ahead.
+“However, we are beginning to see small but important improvements in the supply of fresh food and groceries to our stores in regional Victoria, regional New South Wales and the ACT.”
+The calls from Coles to shop early came a day after the cybersecurity minister, Tony Burke, sought to reassure the public there was no need to panic-buy or stockpile essentials.
+“We’re asking people to be responsible,” Burke said on Thursday.
+“It is very important that Australians deal with this calmly, it is very important that Australians keep themselves to what they need. It will have a direct impact on their neighbours, if we start seeing sorts of purchases which are not required.”
+Separately, big-four bank NAB on Friday reported issues with customers being unable to view account balance or transaction history. The company denied the issue was related to any cyber-attack and said the service was working again later on Friday morning. Payments and other channels were unaffected.
+Retail sector hit via third-party platform
+The wave of cyber-attacks on Australian businesses has also continued to affect the broader retail sector, with a swathe of businesses revealing this week that their customers’ information had been affected by an attack on third-party marketing platform, Yotpo.
+Yotpo is used by businesses to manage customer rewards programs, product ratings and reviews. Its platform is integrated into online stores so that when customers purchase products, some of their information may be shared with the third-party platform.
+A large number of fashion and lifestyle brands reported to customers that their personal information may have been leaked through the Yotpo breach. They include David Jones, Saba, Roxy, Bonds, Kathmandu, Rip Curl, LSKD, Nala, Simone Perele, Mizuno, Quad Lock, Nudie Jeans and many more.
+Some merchants suggested their customers’ data was affected even though the brand was no longer using Yotpo’s platform, indicating the third-party provider had not deleted customers’ personal information.
+A Yotpo spokesperson said in a statement they became aware of a cyber-attack on 10 December.
+“Based on our investigation to date, supported by external cybersecurity experts, we have determined that a third party obtained unauthorized access to certain internal data systems and downloaded data from them,” the spokesperson said.
+“As of December 14, our external cybersecurity experts have advised that the unauthorized access we identified has been contained.”
