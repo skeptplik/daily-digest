@@ -1,0 +1,89 @@
+How we stopped a global crypto scam powered by AI code
+CBC visual investigation discovered code behind AI-driven crypto-scam that left Canadian man out thousands
+The countdown clock on his screen was ticking. If Shawn Spicer didn’t pay $3,000 US in the next 35 minutes, his money would disappear.
+It was March 2026, and Spicer, who lives in Calgary, had been trying to withdraw his earnings from a cryptocurrency trading platform called Win-tradex. Yet when he tried to get money out, he was often hit with a series of questionable "recovery" fees. He almost always paid.
+What he didn’t know was that across the world, a Nigerian university student was using AI tools to create this high-pressure situation to scam thousands of dollars from him, a CBC News visual investigation uncovered.
+"I hate thieves, I hate people that try to steal," said Spicer after CBC revealed its findings. "I feel like I've really been taken advantage of."
+Using victim chat logs, tools analyzing website infrastructure, crypto wallet transactions and, most revealingly, publicly accessible records of instructions and AI-written code, the investigation demonstrates an alarming trend in the scam industry — where almost anyone can execute a highly effective money-stealing scheme with just a few prompts.
+By finding the code, CBC was able to see how the scam was carried out in real time using AI tools. For example, as Spicer was asked to pay $3,000 over chat, someone had been on the coding website GitHub prompting the platform’s AI-coding tool to create a countdown clock for Win-tradex.
+One of the countdown clocks Win-tradex scammers created using AI-written code to pressure victims into paying fake recovery fees. (CBC)
+"The scammer really had no fear of repercussions," said Katie Paul, director of the U.S.-based Tech Transparency Project.
+AI-powered scams are the fastest-growing cyber scams threat, surging more than 1,200 per cent in 2025 over the previous year, according to California-based cybersecurity firm Vectra AI. Some estimates say losses could reach $40 billion US by 2027.
+"We're seeing incredible applications [with AI], but clearly it's being weaponized," said Ritesh Kotak, a cybersecurity analyst based in Toronto. "These platforms need to take responsibility."
+In early December, CBC contacted one of the main people behind this particular operation — the computer science student — Silas Danladi Mashat.
+In an email, he acknowledged "the seriousness of the matters raised" and was "currently seeking independent legal advice so that I can properly understand the issues and provide an accurate and responsible response."
+The Win-tradex site went offline the next day.
+Silas Danladi Mashat was one of the main people behind the Win-tradex operation, according to digital clues left in emails, chats, metadata and online accounts. (Scribd)
+'Vibe-coding'
+The Win-tradex operation that lured in Shawn Spicer began on a Sunday afternoon.
+On Oct. 19, 2025, a blank project was opened on Lovable, a Swedish "vibe-coding" platform that builds apps and websites from typed requests. In vibe coding, a person describes what they want in plain language and an AI model writes the code.
+About two hours later, the project had a login page, a dashboard with charts, deposits, withdrawals and an owner's control panel.
+It was a mockup for the Win-tradex cryptocurrency investment platform. Nothing in it placed a trade. Profits were a number the administrator typed in. The charts on the customer dashboard were random numbers, labelled in the code as "mock" data.
+CBC uncovered this mockup of the Win-tradex site design on Lovable, made using AI tools. (Lovable)
+Nearly all of the code was written by AI tools: Lovable's own and GitHub Copilot, the AI assistant on the code-sharing site GitHub.
+The human user was asking for features, often in broken English:
+"Make all transactions on shawn spicer account with $15000 should sow proccesing waiting for blok confirmation." Also: "improve html an css with m,ordern aminations."
+The code had two contact points: a generic email address and a misspelled chat handle @nikitashacdevCEO imitating a real person, Nikita Sachdev — a person Spicer believed he was speaking to.
+GitHub user playx1345 used AI tools to manage the Win-tradex platform, according to code uncovered by CBC. (Illustration: CBC, Github)
+'Just pay the amount'
+By late 2025, Spicer believed he had been corresponding with Win-tradex’s Nikita Sachdev on a daily basis. He invested thousands of dollars and within months it had grown to more than $840,000 US ($1.1 million Cdn).
+The messages from Sachdev were sometimes suggestive. She would tell him "you look good and handsome," or "can’t wait to see you soon."
+Spicer had his suspicions and pressed to meet her in person. She finally agreed to meet him in Calgary during a conference, but never came.
+Shawn Spicer invested thousands into Win-tradex. It grew into more than $840,000 ($1.1 million Cdn) within months. (CBC)
+"I went there to meet her in the lobby and she never showed up," Spicer said.
+She told him by text she would not come out unless he sent her crypto.
+"Just pay the amount," Sachdev wrote on Dec. 10, 2025. "700$."
+Sachdev demanded $700 to her crypto wallet to meet Spicer in person, according to chat logs. (CBC)
+The cat-and-mouse game went on for several more months. Sachdev and associates would send PDFs and Microsoft Word documents of forged International Monetary Fund (IMF) and Internal Revenue Service (IRS) documents to show Spicer his money had been held up, only to be released after a fee.
+Having already sunk so much money into this, he paid several more times, hoping he would be able to retrieve a portion of his investment.
+Win-tradex would send forged International Monetary Fund and Internal Revenue Service documents to Shawn Spicer. (Illustration: Froilan Untalasco/CBC)
+Nikita Sachdev does exist — but has no connection to Win-tradex.
+She said in an interview with CBC News from Dubai that because there aren't a lot of women in the blockchain and emerging technology space, she is often impersonated.
+Sachdev is a former model and the founder and CEO of Luna PR, a public relations firm. She says she’s never heard of Spicer or Win-tradex, and has posted warnings on her social media about other incidents.
+She emphasized, "I don't have a product. I'm not a trader."
+Sachdev estimates about 300 people have contacted her about someone impersonating her.
+"Once every week or two someone's DMing me saying, 'You stole my money,'" she said.
+Nikita Sachdev says she is constantly being impersonated, estimating about 300 people have contacted her about this. (nikitasachdev5/Instagram)
+The digital clues
+Spicer shared chats, emails, documents and photos pertaining to Win-tradex with CBC.
+The name Silas comes up numerous times, including in a screenshot with an email handle silasplayax.
+A search using Darkside and OSINT Industries — open-source tools that search breached data and online presence — revealed that the silasplayax email linked to a Pinterest account with a Win-tradex avatar.
+A screenshot sent by Win-tradex showed the names and emails of crypto transfers, including one connected to email handle silasplayax64, which CBC confirmed was connected to Silas Danladi. (CBC)
+One of its folders had a web address ending in "BTC recovery scam," a fraud where scammers demand a fee to release investors' money.
+"They even call it a scam in the file name," Katie Paul of the Tech Transparency Project told CBC News. "It's rare that you see scams explicitly stated as scams, even in the documentation from the person that's driving it."
+The title of the report matches variations of the monikers 'playax' or 'play x' used by Silas Danladi Mashat. (Scribd)
+After CBC News reached out about silasplayax’s profile and the "Btc-Recovery-Scams" URL, Pinterest immediately took down the account.
+That email was also connected to a user on Scribd, a popular document-sharing site. A document named "IT report play x" detailed training by Danladi Silas Mashat, a computer science student at a polytechnic institution in Nigeria.
+A Pinterest account connected to Mashat’s email had a Win-tradex avatar. (Pinterest)
+The Scribd account also stored fake IMF and IRS documents similar to the ones Spicer received.
+When CBC reached out to Win-tradex, a person named "Silas Tomson" answered a voice call on Telegram. "Silas Tomson" was referenced multiple times in chats and emails with Spicer. When CBC asked if he was Silas Danladi Mashat, he hung up. In follow-up texts, he said he was not Silas Danladi and knew nothing about the scam.
+"Please don't disturb me," he wrote.
+The Pinterest account connected to Mashat’s email had a URL with 'Btc-Recovery-Scams.' (Pinterest)
+Unlocking the code
+Running Win-tradex and related URLs through DomainTools and URL Scan, platforms that analyze internet addresses, led to a GitHub account: playx1345.
+That account held the AI-written code that was key to unlocking the entire scam.
+Every change made to the Win-tradex platform carried a time stamp, which allowed CBC to line up the code with Spicer's chats. On Nov. 30, 2025, for example, "Nikita Sachdev" wrote to Spicer: "Don't let anyone know I am only helping you because I love you."
+That same evening, someone typed this prompt into GitHub's AI: "create a user name SHAWN SPICER."
+From then on, the chats and the code run in tandem.
+On Dec. 5, as Sachdev pressed Spicer to pay a $400 verification fee, a new line of code was written: "Add $400 KYC verification fee."
+KYC stands for "know your customer," a policy financial institutions use to prevent fraud, money laundering and terrorism financing, often by requiring government ID or proof of residence. They do not, however, charge a fee for KYC.
+On Dec 5, 2025, as Spicer was pressured into paying a $400 verification fee on Win-tradex, a user on GitHub was prompting the AI tool to create the fee on the website. (Illustration: Froilan Untalasco/CBC; GitHub)
+In early March, the user requested that the AI tool create code for a $3,000 "restriction fee," a 48-hour clock and a reset of Spicer's password.
+On March 6, an account in Spicer's chats warned: "If this processing is not resolved within 48 hours … the funds will be permanently lost." That week, he was told his account was restricted, that he owed $3,000 and given "your new password."
+On March 15, Spicer asked: "Why did last withdrawals get rejected." That same day, by the code's clock, a plan was written to reject his $30,000 withdrawal without returning the money to his balance.
+"All these fictitious countdowns to create a sense of urgency," Spicer said when CBC showed him the code. "It's just so deceitful."
+- How to stay safe from winter holiday scams
+- Meet the woman whose stolen images were used to scam men out of thousands
+In looking at the code, CBC discovered that other people had likely also been victimized by the Win-tradex scam.
+On April 1, a plan for a countdown read: "Shawn Spicer gets $50, Yuri gets $200."
+In the code, "YURI" is a Win-tradex customer whose balance in March went from $216,674 US to $108,000.
+Yuri is a real person: a 64-year-old retired engineer in Ukraine who lives on a pension roughly equivalent to $290 Cdn a month, according to chats with CBC News.
+Win-tradex contacted both men from the same phone number, with a Canadian area code, and gave them the same crypto wallet addresses to pay fees into. Yuri was promised withdrawals of $162,337 that the site's own admin page shows were rejected three times.
+GitHub, Scribd, Lovable, Pinterest remove accounts
+GitHub has since taken down Mashat’s profile. In a statement to CBC News, the site says it "disabled user accounts in accordance with GitHub's Acceptable Use Policies, which prohibit posting content that directly supports fraudulent or inauthentic activity such as phishing."
+In an email to CBC News, Lovable wrote that it has "removed the accounts and all related projects," adding that it is "looking at how to strengthen" its fraud detection.
+Scribd also took down Mashat’s account, saying in a statement that content "is uploaded by members, and is not subject to pre-approval from Scribd. We leverage a combination of upload rules, automated tools, user reporting, and dedicated teams to help prevent content violations."
+Katie Paul at the Tech Transparency Project said Win-tradex is an "example of how these types of AI tools can really democratize the ability to scam, to where anybody, anywhere can do it."
+Cybersecurity analyst Ritesh Kotak wants "global co-operation" in combating these scams, with platforms held accountable.
+"Pass legislation that says if you want to operate within Canada, there's certain requirements that need to be met," he said. "If the money is being transferred through financial institutions, flag the transactions."
+For any tips related to this investigation, contact visual investigations: vi@cbc.ca

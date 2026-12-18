@@ -1,6 +1,0 @@
-A Gentle Introduction to Xenomai (Sigma Star)
-	Xenomai doesn't try to make Linux a realtime kernel. It tames Linux
-	instead. From an application's point of view, it still feels like
-	programming for Linux.
-Xenomai places its own realtime kernel, called Cobalt, inside the Linux kernel and lets it run side by side with Linux.
-Both kernels share the same hardware, so somebody has to decide who gets to handle an interrupt first. That's the job of the interrupt pipeline. It's what makes realtime happen on a Xenomai system.
