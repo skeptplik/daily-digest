@@ -14,3 +14,7 @@ Joel Loynds wasn't always this way, but years of writing about bad video games a
 - 
 "Things are so bad – at least from the buyers’ perspective – that the RAM company doesn’t believe “future supply” will ever be able to meet demand."
 It might be nice if there was some good news once in a while. Reply
+- 
+Say in year bought 100,000 AI accelerators with micron HBM chips. HBM memory is about 10 times denser than amount on Videocard. So to satisfy 100000 AI accelerators is the same like to satisfy production of say 1,000,000 geforce RTX 5600 GPUs. I didn't knew so many people satisfied with they current graphic card and upgrading on eBay old models or making upgrade once in 10 years. Because about 500,000,000 people interested in videogames and newer GPU by the look at them. Even after 10 years gap upgrade 49 from 50 people don't care about computers. AI enthusiasts buying AI accelerators can be counted on fingers.Reply
+- 
+Geef said:I know. If I was running a memory company I'd definitely setup some kind of pre-pay setup for memory sales to AI companies. They want to fail? Go for it... AFTER they pre-paid me. 😁Registering a sale before it's happened is certainly enronesque Reply

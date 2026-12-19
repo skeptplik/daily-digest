@@ -1,0 +1,23 @@
+A suspected Intel Nova Lake die shot has been doing the rounds since it popped up as the profile pic for a noted leaker. Some folk have been doing some less-than-helpful AI upscaling on the image to try and get a 'better' look at what's in the die shot itself, but thankfully Jaykihn has now published the full-resolution version on X.
+Also, helpfully, the High Yield account has now published a breakdown of what all those little blocks are in the render (presuming it's accurate, of course) based on a similar analysis of a real Arrow Lake die shot.
+And the thing that really sticks out to me? That big chunk of cache on the bottom tile of the chip. That massive section of logic is not the cores for what is looking like a 28-core Nova Lake desktop chip, no, that is the bLLC, or big last-level cache. And from the looks of the marketing, at least, that's also going by BFC, or big f-ing cache.
+Essentially, this is the massive 144 MB of extra L3 cache Intel is slapping on its most gaming-focused variants of the Nova Lake/Core Ultra Series 4 desktop chips. Think AMD's 3D V-Cache or X3D chips and you'll get the idea. These are CPUs that come with extra cache, because if there's one thing a processor can have that helps games run gud, it's a lot of fast memory real close to the silicon that does the processing.
+AMD either sticks the extra cache on top of the cores (as in the previous generations) or now slots it in underneath a chiplet's cores as with the Ryzen 9800X3D et al. Intel's approach here is to put it directly in the compute tile, right in between all the serious processing cores so they have almost instant access to it.
+And that compute tile, we are being told, is going to be manufactured on Intel's leading edge node, 18A-P. That makes Intel less reliant on TSMC for doing the more complex tiles on its chips and potentially says good things about how robust its 18A-P process is and that the yields on chips must be decent.
+I'm rather excited about the potential for Nova Lake. If Intel can pitch it right, and maybe even follow the pricing example it set in the Arrow Lake refresh—with the excellent Core Ultra 7 270K Plus—and offer us an affordable BFC chip for gaming, that will really take the fight to AMD.
+The PC Gamer Circuit Breaker newsletter breaks down the latest PC gaming tech, and finds you the best deals on the best products
+Which itself has new chips coming in 2027, with its Zen 6 CPUs launching sometime in the new year, with a potential unveiling at CES in January. And surely there will be some tasty new 3D V-Cache chips in that lineup, too.
+Basically, 2027 is shaping up to be a great year for gaming CPUs. I just hope you've already got the memory lying around to slap in a new board 'cos module pricing still sucks thanks to those AI chatbots' big datacentre demands.
+1. Best overall: 
+AMD Ryzen 7 9800X3D
+2. Best budget: 
+AMD Ryzen 5 5500
+3. Best mid-range: 
+Intel Core Ultra 5 250K Plus
+4. Best high-end: 
+AMD Ryzen 9 9950X3D
+5. Best AM4 upgrade: 
+AMD Ryzen 7 5700X3D
+6. Best CPU graphics: 
+AMD Ryzen 7 8700G
+Dave has been gaming since the days of Zaxxon and Lady Bug on the Colecovision, and code books for the Commodore Vic 20 (Death Race 2000!). He built his first gaming PC at the tender age of 16, and finally finished bug-fixing the Cyrix-based system around a year later. When he dropped it out of the window. He first started writing for Official PlayStation Magazine and Xbox World many decades ago, then moved onto PC Format full-time, then PC Gamer, TechRadar, and T3 among others. Now he's back, writing about the nightmarish graphics card market, CPUs with more cores than sense, gaming laptops hotter than the sun, and SSDs more capacious than a Cybertruck.
