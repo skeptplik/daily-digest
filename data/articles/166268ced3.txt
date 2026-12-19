@@ -11,3 +11,6 @@ Supply for consumer-level hardware won’t be made in these, instead dedicated t
 Consumer hardware has been the most impacted by the rise of AI and data centers. Price hikes are across the board, and now major players like Nvidia are having to reintroduce old hardware to fill gaps in the market. With news like this out of Micron, it doesn’t look as if things will ease off in 2027. The other question remains: who is using all of this expensive memory? Recent reports out of Texas show that two-thirds of planned data centers don’t even have customers yet.
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Joel Loynds wasn't always this way, but years of writing about bad video games and worse tech have put him on this path. He loves to write about all things retro and off-kilter in the industry.
+- 
+"Things are so bad – at least from the buyers’ perspective – that the RAM company doesn’t believe “future supply” will ever be able to meet demand."
+It might be nice if there was some good news once in a while. Reply
