@@ -1,5 +1,5 @@
-How we stopped a global crypto scam powered by AI code
-CBC visual investigation discovered code behind AI-driven crypto-scam that left Canadian man out thousands
+How a Nigerian student used AI to scam a Canadian man out of thousands of dollars
+CBC visual investigation discovered code behind AI-driven crypto-scam
 The countdown clock on his screen was ticking. If Shawn Spicer didn’t pay $3,000 US in the next 35 minutes, his money would disappear.
 It was March 2026, and Spicer, who lives in Calgary, had been trying to withdraw his earnings from a cryptocurrency trading platform called Win-tradex. Yet when he tried to get money out, he was often hit with a series of questionable "recovery" fees. He almost always paid.
 What he didn’t know was that across the world, a Nigerian university student was using AI tools to create this high-pressure situation to scam thousands of dollars from him, a CBC News visual investigation uncovered.
@@ -10,7 +10,7 @@ One of the countdown clocks Win-tradex scammers created using AI-written code to
 "The scammer really had no fear of repercussions," said Katie Paul, director of the U.S.-based Tech Transparency Project.
 AI-powered scams are the fastest-growing cyber scams threat, surging more than 1,200 per cent in 2025 over the previous year, according to California-based cybersecurity firm Vectra AI. Some estimates say losses could reach $40 billion US by 2027.
 "We're seeing incredible applications [with AI], but clearly it's being weaponized," said Ritesh Kotak, a cybersecurity analyst based in Toronto. "These platforms need to take responsibility."
-In early December, CBC contacted one of the main people behind this particular operation — the computer science student — Silas Danladi Mashat.
+In early December, CBC contacted one of the main people behind this particular operation — a computer science student — Silas Danladi Mashat.
 In an email, he acknowledged "the seriousness of the matters raised" and was "currently seeking independent legal advice so that I can properly understand the issues and provide an accurate and responsible response."
 The Win-tradex site went offline the next day.
 Silas Danladi Mashat was one of the main people behind the Win-tradex operation, according to digital clues left in emails, chats, metadata and online accounts. (Scribd)

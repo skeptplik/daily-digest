@@ -2,8 +2,13 @@ Take a look at the image above. Each logo is from an organisation that's been af
 It seems no sector is safe in what is an unprecedented global surge in hacks.
 Crucial government services, including the UK's Department for Work and Pensions (DWP), have been hit.
 So have big brands, travel and transport firms, financial and medical organisations and even cyber-security companies, with varying amounts of damage, disruption or data stolen from them or their suppliers.
-"I've never seen anything like this in my 25 years of reporting on cyber-security," said podcaster Patrick Gray on his latest Risky Business show.
-"I just keep rubbing my eyes. It's never got to a point where I can't keep up with what's going on until now."
+The Information Commission's Office (ICO) says it is set to receive more reports of cyber incidents in 2026 than ever before.
+It said in the months leading up to September, it received 3,270 reports - just 49 less than the record high for a full year, which was recorded in 2023.
+Ian Hulme, group director of cyber at the ICO, told BBC Radio 4's PM programme the figures were "a wake-up call for organisations".
+"It's showing businesses that cyber resilience is key, cyber attacks are escalating in scale and frequency," he said.
+He added that it means "no organisation can assume it won't fall victim to an attack".
+Meanwhile, podcaster Patrick Gray said on his latest Risky Business show he had "never seen anything like this in my 25 years of reporting on cyber-security".
+"I just keep rubbing my eyes. It's never got to a point where I can't keep up with what's going on until now," he said.
 So what has happened to explain this surge?
 The main reason appears to be the arrival of a new powerful AI hacking tool: Artex.
 What is Artex?

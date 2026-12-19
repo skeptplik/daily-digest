@@ -1,0 +1,18 @@
+Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.
+FreshBooks provides accounting, invoicing, payment processing, expense management, and payroll services to businesses and accounting professionals.
+BleepingComputer has received numerous tips from FreshBooks customers since Thursday, reporting that they couldn't access their client information, invoices, accounting records, and other business-critical services.
+The company initially said the outage was due to emergency maintenance on its status page, posted at 9:21 AM ET on December 17.
+After issuing multiple updates throughout Thursday without providing a recovery timeline, FreshBooks said that services would remain unavailable through Friday, with a potential weekend restoration.
+On Friday morning, FreshBooks confirmed that the outage was caused by a security incident that prompted the company to take its systems offline as a precaution.
+"On December 17, 2026, we identified a security threat attempting to target our system. We took action to isolate the systems as a precaution and our team is working around the clock to restore service," FreshBooks said.
+In a separate security notification sent to customers and shared with BleepingComputer, FreshBooks said it was conducting a full review of the incident and had so far found no indication that customer account information was impacted.
+"The security of your data is our top priority. When we identify a potential threat, we act quickly, including taking FreshBooks offline to secure our systems," reads the notification.
+"Based on what we’ve confirmed to date, we have no indication that information on your account was impacted."
+According to the company's status page, the outage affects its accounting platform, payment processing, automatic expense imports, Android and iOS apps, payroll, free invoice creator, website, billing, and customer support services.
+FreshBooks has not disclosed the nature of the security threat, whether its systems were compromised, or whether the incident involved ransomware.
+In a statement to BleepingComputer, FreshBooks acknowledged the impact of the prolonged outage on businesses that rely on its platform to get paid and manage their cash flow.
+"Our team is working around the clock to restore services safely. We are currently targeting restoration over the weekend, although we cannot yet provide a definitive timeline," FreshBooks told BleepingComputer.
+The company did not provide any additional details about the nature of the security threat or whether its systems were compromised.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

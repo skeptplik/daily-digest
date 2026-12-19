@@ -1,0 +1,9 @@
+In the first correction issued for this article1, representative images included in the corrected figure were mistakenly selected from an incorrect set of reconstructed image files and therefore did not correspond to the experimental conditions indicated in the correction. Re-examination of the archived source data and figure preparation files identified the origin of this error and the appropriate images corresponding to the experimental conditions represented in the correction. The images inadvertently included in the first correction derive from a separate ER-morphology dataset. These images were subsequently published with their supported experimental assignments in Naon et al., Science (2023)2. This re-examination also identified an additional image-assignment error in the original 2008 Fig. 1a. During preparation of the final figure, the representative image for the Mfn2−/− + MFN2ΔRAS condition was inadvertently replaced by the image belonging to the Mfn2−/− + MFN2IYFFT condition. All three earlier figure versions recovered from the initial submission and revision process at Nature preserve the appropriate, distinct MFN2ΔRAS representative image. Figure 1 below presents the corrected Fig. 1a with the appropriate representative images and therefore replaces the figure published with the earlier correction.
+References
+- de Brito, O. & Scorrano, L. Correction: Corrigendum: Mitofusin 2 tethers endoplasmic reticulum to mitochondria. Nature 513, 266 (2014).
+- Naón, D. et al. Splice variants of mitofusin 2 shape the endoplasmic reticulum and tether it to mitochondria. Science https://doi.org/10.1126/science.adh9351 (2023).
+About this article
+Cite this article
+de Brito, O.M., Scorrano, L. Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria. Nature (2026). https://doi.org/10.1038/s41586-026-11216-w
+- Version of record:
+- DOI: https://doi.org/10.1038/s41586-026-11216-w

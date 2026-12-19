@@ -1,9 +1,0 @@
-Russian agents allegedly used phishing messages posing as Signal Support or trusted contacts to target government employees working on foreign and security policy, according to Finland’s intelligence service.
-Russian intelligence services have tried to hijack the Signal accounts of Finnish government employees who work on foreign and security policy, Finland ’s Security and Intelligence Service said Thursday.
-“Intelligence-gathering in instant messaging applications has increased in 2026, targeting employees of the Finnish government, societal influencers, and private companies of interest to foreign intelligence services,” the SUPO wrote in a statement.
-“SUPO is aware of several phishing campaigns during which Russian intelligence services have attempted to gain access to the accounts of Finnish users on instant messaging platforms,” it added.
-The attackers either sent messages purporting to come from Signal Support or posed as someone the target knew and sent a link or a QR code to scan, the agency said.
-Finland, which shares a 1,340-kilometer (830-mile) border with Russia, has been wary of possible hybrid or conventional attacks from Russia since Moscow launched its full-scale invasion of Ukraine in 2022. Finland joined NATO in 2023 after decades of military nonalignment.
-Russia is most likely to use military force against NATO in the Baltic Sea region, according to an annual assessment by the Danish Defence Intelligence Service published on Wednesday.
-The assessment said Russia is gradually sending more troops and equipment to the Baltic Sea region, particularly to Kaliningrad, a Russian exclave on the Baltic Sea between Poland and Lithuania.
-Russia is building barracks and military depots and is likely to station more combat aircraft in and around the region in 2027, the assessment said.

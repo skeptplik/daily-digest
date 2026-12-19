@@ -1,6 +1,0 @@
-Epic Games chief operating officer Daniel Vogel has said that "none" of the features in Grand Theft Auto 6 are "out of reach of AI."
-As spotted by Eurogamer, Vogel wrote on Twitter/X: "GTA is a masterpiece of decomposable features, but none of them are out of reach of AI."
-"On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe," Vogel continued. "I'm leaving a few months after to hone the fun and with a large enough fleet of agents and hardware, you should be able to iterate on the whole game holistically and very quickly."
-Epic CEO Tim Sweeney added his own thoughts, writing: "It's true! Everyone seeing what's happening with Gemini Neon and Astra 6.3 knows that the debate is not about whether it will happen, but about when: a few weeks or a few months?"
-Sweeney has also been vocal in his support of AI in game development. In June, he said Valve's decision to label Steam games that use AI was "really irresponsible," arguing that it makes it "much, much, much harder for a game developer to have a chance of success."
-According to the latest GDC State of the Game Industry report, published in November, 40% of developers are now using generative AI in their work, while 55% of respondents said AI is having a negative impact on games.

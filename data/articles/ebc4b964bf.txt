@@ -1,0 +1,15 @@
+Paradox Interactive has reportedly made generative AI "a company direction, not a personal choice" with a new policy mandating its use among employees.
+According to an AI town hall presentation viewed by Vertical Slice, the new policy requires "mandatory use" of the technology and states that "refusing has consequences."
+Employees must allegedly "be ready to show where AI is part of your work and to explain where it is not."
+"What we no longer accept: Opting out. Waiting it out. Hoping AI goes away. Choosing not to build the skill. None of these will do," the presentation reportedly read.
+Serge de Gosson de Varennes, Paradox vice president of data, analytics, and AI, reportedly acknowledged on the developer's Slack server that "the tone [of the presentation] landed badly" for some, but stated that "it would be dishonest not to make it clear that these expectations come with consequences."
+One employee said that Paradox management has "been extremely patronising" toward those voicing concerns about the policy. Others claimed that AI usage is now being considered in performance evaluations.
+"If AI usage is part of your evaluation, your manager could theoretically use your unwillingness to use it to deny promotions and pay bumps," one worker said.
+"Hell, you could be put on a PIP [Performance Improvement Plan] for it. I have not heard of people officially getting in trouble yet, but the fact that the possibility is there, paired with the aggressive messaging from management, is making people very nervous."
+In response to Vertical Slice's report, a spokesperson from Paradox said: "Over the last year, Paradox has held a series of optional town halls to discuss how teams can effectively use AI. In a town hall today, regrettably, some of the language and tone used in parts of the presentation was unnecessarily aggressive. The language chosen there was not appropriate and does not reflect how we want to communicate."
+"We expect them to explore and test how these tools can add value to their work and benefit our players, and the teams have flexibility and freedom in how to test and implement in a way that makes sense for them and their work."
+"However, we do want them to utilise AI and have a plan for it, as we believe it is a tool that can support us."
+Last week, several leads at Paradox outlined how the company uses AI following backlash over its use in DLC for Crusader Kings 3.
+Paradox Development Studio head Thomas Johansson stated that while "developers use AI as a tool to assist them, it is their creative vision and hard work that makes our games what they are."
+"PDS is a group of highly independent studios, and each has taken their own approach suited to a team's strengths and the specific challenges and requirements of their game."
+"Ultimately, no matter what tools we use, we believe that great games are the results of human collaboration, hard-earned skills, and a strong creative vision. We have always made the games we want to play ourselves, and that won't change."

@@ -1,0 +1,4 @@
+Want to stay on top of the science and politics driving biotech today? Sign up to get our biotech newsletter in your inbox.
+Good morning. Today, we look at the approval of a new drug with an interesting brand name. I’m reminded of this video STAT made years ago about how drug names are created.
+Claude ‘conjectures’ some very weird biology
+From STAT’s Jason Mast: Two years ago, Anthropic CEO Dario Amodei predicted that AI could “10X” the rate of field-altering biological discoveries, “giving us the next 50-100 years of biological progress in 5-10 years.” Yesterday, Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.

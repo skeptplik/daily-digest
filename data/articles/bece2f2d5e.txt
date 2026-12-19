@@ -1,0 +1,11 @@
+Fiorano AI Shield detects malicious requests before they reach critical business systems
+Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications.
+Enterprises are adopting agentic digital transformation faster than they can secure it. Prompt injection, jailbreaks, data leakage and suspicious logins now sit alongside traditional application risks that most existing cybersecurity products are not built to address.
+Fiorano AI Shield covers:
+- Application and API attacks: the full OWASP Top 10, including injection, broken access control and server-side request forgery. It catches malicious commands, injected scripts and attempts to reach private files or data.
+- Attacks on AI assistants: prompt injection, jailbreak attempts and resource exhaustion attacks designed to manipulate an assistant’s behaviour.
+- AI-agent tool misuse: detects when an agent is being steered into misusing its tools, whether accidentally or deliberately, and blocks the action before it causes damage.
+- Suspicious login activity: repeated failures, replayed sessions and automated attempts across accounts.
+“Once AI agents can interact with customer records, payment systems and operational workflows, enterprises need control over the requests those systems receive. With Fiorano AI Shield, we’re putting threat protection into existing business flows, while keeping sensitive traffic inside the customer’s network,” said Mr. Atul Saini, CEO, Fiorano.
+It runs on multiple built-in machine learning models like Fast Screen and Deep Inspect. Fast Screen quickly flags suspicious content, and Deep Inspect identifies the attack type as required. Each request returns a verdict with a confidence score, enabling the calling system to Allow, Block or Review.
+Available at a fixed subscription with no token costs or per-call charges, Fiorano AI Shield runs fully on-premise, so no traffic is sent to an external AI provider.
