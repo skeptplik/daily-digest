@@ -1,0 +1,38 @@
+"We are experiencing a high volume of calls at the moment."
+This has been the stock recorded message greeting frustrated people on customer service phone lines for years.
+But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.
+All a human has to do is type out a few instructions, and the AI gets to work.
+It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.
+According to security company Pindrop more than 2.6 million calls made by AI - instead of humans - have been made to the businesses it monitors since July in the US alone.
+The trend is in its infancy but I experimented with one service and found great potential - and some pitfalls - of this new wave of AI assistance.
+I tested one called OsmO which works as a plugin through ChatGPT.
+I wanted to give the bot an easy task so I got it to phone my local BBQ restaurant, famous for sticky ribs and sloppy burgers.
+"Call them and ask what vegan options they have," I asked, hoping it might make for a bit of back-and-forth.
+The bot dutifully made the call and kept me updated on how it went.
+It was surprisingly fun and almost voyeuristic - as the phone call was going on, I could read the transcribed call in real-time.
+I was also impressed when the bot asked to double-check that the chicken burger really was vegan. "Yeah, it's a plant based substitute," the bartender said.
+As part of the experiment, I then phoned the restaurant back to see what they thought about me delegating the phone call to AI.
+"I could tell it was AI and it was good, I didn't really mind," the busy bartender said with the loud restaurant in the background.
+Other companies though are not sure how to handle this new trend.
+Like many AI developments, businesses in the US are feeling the wave hit earlier as the new feature has rolled out there first.
+Loretta Worters from the US Insurance Information Institute (III) said its members are trying to gauge how to deal with automated callers while maintaining service levels for customers who prefer to speak directly.
+According to Worters there is also a challenge when attempting to authorise a customer's identity through their bot.
+For example, what is the policy if a bot tries to confirm a human's postcode or the last four digits of their phone number?
+As a direct response, US bank Wells Fargo has updated its terms and conditions to explicitly make customers responsible for any activity that bots do - either online or on the phone - as first reported by Wired, external.
+"Any instructions, actions, or transactions initiated by the AI agent are deemed to have been initiated and authorized directly by you, without further verification, and we have no obligation to investigate the validity or scope of such authority," the new policy reads.
+HSBC users this week were also greeted with a warning not to share login details with AI bots.
+With this in mind I set my AI bot a more complex task - to call my broadband provider and find out how much my monthly bills are set to go up in the new year. I gave it my customer identifier, name and address and off it went.
+But the chat log showed the call handler wasn't comfortable with this level of delegation and hung up after asking the bot to get me on the line.
+Like many AI agents, the bots are only as helpful as the permissions and power you give them over your life, and that comes with increasing levels of jeopardy.
+The UK Association of British Insurers (ABI) described bot calls made by customers as an emerging issue that could put users at risk.
+"As AI firms aren't subject to the same level of regulation as insurers, we'll be engaging with regulators to determine what safeguards might be needed to protect consumers," a spokesperson said.
+The ABI warned consumers about delegating important admin over calls to bots saying: "Make sure you understand both the advantages and risks of this new technology, and always read policy documents yourself."
+Meta announced last month that its AI agent Muse is now able to make calls and Pindrop says it has seen a small but noticeable uptick in the number of calls made by bots as a result - rising to more than 1,000 a month for the businesses it looks after.
+Milos Fulton, chief operating officer at AI call detection company Reality Defender, says it has also recorded a rise in the last year.
+It was hired by a major US healthcare provider that wanted to find a way to screen these calls, which were clogging up the lines and slowing down how long calls take due to confused handlers who weren't sure if they were talking to a human or not.
+The healthcare firm has seen the share of bot calls grow to 3% for consumer calls and 20% for business-to-business calls. The company has had to adapt to the change.
+"The response is evolving going into 2027," said Fulton. "Instead of ending the calls from bots, they're now looking at ways to route AI calls either to low priority queue or to an internal AI agent that receives the signal that it will be speaking to an external agent."
+Nicholas Holland from Pindrop says businesses are weighing up the costs of letting customers use AI bots or not.
+"The effort used to be on the consumer to make the call and wait in line but now that is going away so we are starting to see phone lines clogged up with very thorough and chatty bots. But if you hang up and turn them away that could lead to customers going elsewhere," he said.
+Pindrop's own statistics show that the vast majority of calls being made are non-malicious but concerns are growing that the tech might be misused, for example to disrupt call centres with a flood of bot calls.
+The firm also tracked one bot being used to call 60 financial institutions more than 350 times in total for unknown but likely nefarious reasons.

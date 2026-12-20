@@ -1,9 +1,0 @@
-Spanish rail operator Renfe says it has been hit by a cyberattack that has compromised the personal information of users registered on its website.
-The state-owned company confirmed on Saturday that it had detected what it described as “unauthorised access to certain corporate systems by a third party” at the start of the week. The cyberattack is believed to have begun on December 11.
-“From the moment of its detection, the planned response and containment procedures were immediately activated, limiting the detected access and deploying additional security measures,” Renfe said in a statement on its website.
-It added that an “investigation is ongoing to determine the full extent of the incident”.
-Renfe has not confirmed how many people were affected by the cyberattack but has asked users to take precautionary measures, including changing the password they use to log in to the site. It also recommended they change their passwords for other services if they use the same one.
-Renfe said there was no evidence that credit card data was accessed during the cyberattack.
-There has been a sharp rise in cyberattacks in Europe. Last month, refrigerators and freezers were targeted in hundreds of supermarkets across the continent, destroying large quantities of food.
-An investigation by French officials concluded that Iran was behind the attack. Tehran denies responsibility.
-Earlier this week, the European Union imposed sanctions on an Iranian military cyberunit and its leaders over the attacks.

@@ -1,6 +1,0 @@
-SYDNEY — A scientist from Google’s artificial intelligence research laboratory DeepMind made a bold claim at the Neural Information Processing Systems international machine-learning conference.
-“I’m actually really excited to share with this room, for the first time, a landmark genetics discovery I made last night,” said Natasha Latysheva, a staff research scientist at Google DeepMind. Even before she revealed the slide, some in the audience began chuckling.
-Latysheva, who specializes in applying machine learning to the field of genomics, unveiled a slide that described a link between the gene OR6A2 and Alzheimer’s disease.
-This article is exclusive to STAT+ subscribers
-Unlock this article — and get additional analysis of the technologies disrupting health care — by subscribing to STAT+.
-Already have an account? Log in

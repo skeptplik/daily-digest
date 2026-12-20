@@ -1,0 +1,20 @@
+SpaceX is gearing up for its next test flight on Sunday (December 20, 2026), when it will try once more to catch both stages of its next-generation Starship rocket.
+Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas.
+SpaceX has caught the other piece, the lower-stage booster, a handful of times since first doing so in late 2024. But last month, the booster aborted the attempt on its descent and splashed down in the Gulf of Mexico instead.
+Pairing the two accomplishments would mark a milestone in the space industry’s decades-long pursuit of a fully reusable rocket system that would cut costs and allow for more frequent launches.
+“If successful, this will mark the first full recovery of an orbital launch system,” SpaceX said in a statement.
+A 75-minute launch window for Flight 16 will open at 3:00 pm local time (2100 GMT), with backup dates on Monday and Tuesday, then January 4.
+Standing 124 meters (407 feet) tall, Starship is the world’s biggest and most powerful rocket system.
+It is key to Musk’s long-term vision of colonizing Mars, with one version set to act as a Moon lander during upcoming NASA Artemis missions.
+Other versions are intended to deploy Starlink internet satellites — as Starship has successfully done in prior tests -- and, more ambitiously, orbital data centers.
+Sunday’s (October 20, 2026) orbital flight is set to last about 22.5 hours, capped by another spaceship catch.
+The booster catch attempt was to take place about six minutes into the mission.
+SpaceX said it had identified “low fuel mass” in the booster as the reason for scratching last month’s attempt to catch it, and had implemented fixes.
+SpaceX will deploy 24 Starlink satellites, three equipped with cameras to watch the spaceship’s all-important heat shield, which allows it to safely re-enter Earth’s atmosphere, and gather data on its performance.
+There is still work to be done for the project that is significantly delayed.
+SpaceX said it was incorporating lessons from past flights to improve the heat shield, such as a curved design for the tiles that reduces heating in the gaps between them.
+A highly robust heat shield is key to quickly turning around spaceships for re-use.
+A forthcoming challenge is the unresolved problem of transferring fuel to the spaceship in orbit, a requirement for journeys beyond low-Earth orbit to the Moon or Mars.
+The idea is to place one Starship in orbit then have it refueled via multiple “tankers.”
+But because the fuel is super-cooled, heat from the Sun will cause some to evaporate, with the rate of that loss key to whether the platform is viable.
+SpaceX’s next launch, Flight 17, will be the first from Florida as the company looks to scale its operations and increase launch frequency.
