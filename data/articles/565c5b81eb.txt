@@ -1,4 +1,4 @@
-As data centers boom in Brazil, some Brazilians worry about climate impacts
+Data centers are booming in Brazil. A climate fight is brewing
 SAO PAULO – In a hilly neighborhood in São Paulo, a data center from California-based Equinix looms behind a fence with barbed wire on top. Microsoft, Google, and Amazon also have data centers scattered across Brazil's most populous city.
 These U.S. tech companies are expanding and ramping up data center construction all over the world. In Latin America, the leading destination for data centers is Brazil.
 The main reason is the promise of renewable power. With plentiful hydropower, solar, and wind energy, Brazil's electricity mix is roughly 87% renewable energy. That's enticing for tech companies with sustainability goals, says Rosana Santos, executive director at the Brazil-based think tank E+ Energy Transition Institute.

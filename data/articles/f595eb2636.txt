@@ -1,0 +1,38 @@
+Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware.
+The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among several other projects.
+In at least one case, the developer who filed the bug report appears to have run the command.
+Replies written for each bug
+A researcher who asked not to be named told BleepingComputer they identified 50 malicious comments from 36 accounts across 45 repositories.
+BleepingComputer reviewed comments on Codex, Claude Code, Bambu Studio, and v2rayN, a proxy client with more than 123,000 stars on GitHub.
+All four point to the same domain. A fifth, on Audacity, was deleted by maintainers after a collaborator flagged it.
+Each reply is written for the issue it sits under. It claims to have hit the same bug, offers an invented root cause that reuses error strings and version numbers from the original report, and says the fix worked.
+The replies arrive fast, in some cases within minutes. On v2rayN, the bug report is in Chinese, while the fake fix is in English and correctly references details from the Chinese text and logs.
+The researcher says the personalization suggests the comments may be AI-generated, though this is unconfirmed.
+One command, one domain
+Each comment tells the user to open PowerShell and paste a one-line command.
+The command (shown below) assembles the domain syslog[.]sbs from fragments, so it never appears as plain text, then fetches and executes its contents in memory.
+Note: Readers should not copy-paste or run the command:
+The fragments are split differently from one comment to the next, likely to evade filters.
+At the time of writing, seven of the security vendors on VirusTotal flag the domain, while more than 50, including Google Safe Browsing, rate it clean.
+According to a ThreatFox entry, the domain only responds to requests with a PowerShell user agent. It serves a base64 and XOR-encoded loader that downloads a ZIP archive from a second server at 135.126.63[.]96.
+The archive contains runtime.exe, an executable posing as Microsoft's Sysinternals WinObj utility, which the loader launches.
+ThreatFox classifies it as an "Unknown Loader," and BleepingComputer has not yet determined the final payload.
+Issue author says the fix worked
+On the Claude Code issue, the developer who reported the bug replied to the fake fix.
+"I'm now seeing task lists after running this and restarting Claude. Why does this work?" they wrote.
+The malicious comment tells users to fully close and restart Claude Desktop after running the command, which may explain why the problem appeared to go away.
+The comments were hidden as "abuse", and the thread has since been locked.
+Responses elsewhere vary. Audacity's maintainers deleted the comment within about an hour of it being flagged.
+On Bambu Studio, the issue author warned others that "the response above is malware," but the comment itself remains visible, as do those on the Codex and v2rayN issues.
+Not limited to AI tools
+The targets are not limited to AI coding tools. Bambu Studio is a 3D printing slicer, Audacity an audio editor.
+A Reddit post describes bot accounts replying to issues on game recompilation projects with PowerShell commands disguised as GPU fixes. One commenter says they ran such a command "a couple weeks ago."
+The command was removed from the post, so BleepingComputer could not confirm whether it is part of the same campaign.
+GitHub has been abused this way before.
+In 2024, BleepingComputer reported on malware hosted through GitHub comments on Microsoft repositories, and on a fake "GitHub Scanner" campaign that used bogus issues to push the Lumma Stealer.
+The tactic is not unique to GitHub either. That year, cybercriminals also posed as helpful Stack Overflow users to push malware.
+Anyone who ran a command from one of these comments should treat the device as compromised and rotate credentials and tokens from a clean machine.
+BleepingComputer has reached out to GitHub, Anthropic, and OpenAI for comment.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

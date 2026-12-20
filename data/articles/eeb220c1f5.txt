@@ -1,0 +1,21 @@
+A fan project based on Westwood's seminal RTS title Dune II has been released 24 years after the original laid the foundations for the real-time strategy (RTS) genre. Dune 20K brings the old 2D pixel art title fully into the 3D theater. However, the original four-floppy distribution would have to be expanded to 5,000 diskettes (7.7GB) if it were not for the magic of digital downloads, according to Germany's ComputerBase [machine translation].
+Dune 20K is a complete and thorough work of modernization. Every original campaign map has been "rebuilt 1:1 in 3D," as have the factions, units, multitudes of animations – and there's a polished modern UI (optional), too. You can enjoy your single-player shenanigans in the new title, just like it was the original early 90s masterpiece, but with 2020s-era resolution-independent graphical crispness.
+Though the new 3D engine is a major feature, it is notable that the developers underline that gamers can "press SPACE mid-battle and you're back in the original graphics." Yes, for some people there's never a way to improve their nostalgia-tinted original experience. If that's you, perhaps don't waste roughly 5,000 floppy disks' worth of data to get this remake.
+The Dune 20K devs boast that this lovingly put-together remake/mod is packed with handmade artwork. "The majority of 3D models were modeled by hand," it is explained in the video comments. That doesn't mean AI wasn't used in various places, though. Some AI-assisted development has helped the 7+ fleshy humans create Dune 2K, but it isn't made clear exactly what the machine brains were tasked to do. ComputerBase also notes that Dune 20K is at least partly based on DuneCity, which is itself based on the open-source project called Dune Legacy.
+So, you can (re)enjoy the Atreides, Harkonnen, and Ordos campaigns now, with release version 0.1.0 of Dune 20K on Windows 64-bit platforms. It is free, but the devs have made sure not to irk Westwood, EA, or various roaming lawyers by making this release a mod which is reliant on gamers owning the original Dune II data files.
+You can grab the Dune 20K project now via the link in the intro. Have your original Dune II data files ready, and follow the install notes in the 7.7GB ZIP file. Just remember, if the new 3D graphics are too much for you, just hit that space bar to transition back to the original pixelated view of the action unfolding on the desert planet Arrakis.
+Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+Mark Tyson is a news editor at Tom's Hardware. He enjoys covering the full breadth of PC tech; from business and semiconductor design to products approaching the edge of reason.
+- 
+ashburner said:1992 feels like quite a bit longer than 24 years ago! One of my favorite games ever, but I have no idea where my original disks are.Yes, same here, Ik don't think many gamers will still have the original disks. Reply
+- 
+Grrrrrene said:Yes, same here, Ik don't think many gamers will still have the original disks.I'm pretty sure they're expecting you get it from "somewhere". They just don't want to be the ones distributing the copyright content. Reply
+- 
+call101010 said:I think in 2030 or so , AI would be able to remake any old game by itself ... Given major game engines allows it. interesting times to come.It could reconstruct game engines even without code by watching gameplay footage. Reply
+- 
+bit_user said:I'm pretty sure they're expecting you get it from "somewhere". They just don't want to be the ones distributing the copyright content.I mean it's not even a rare game, you can get a floppy or cd rom version from ebay for $30-40 plus shipping.
+If you mind it so much not to get it from somewhere.
+Or you can lend it legally from your local library for the duration of you "testing" it out.
+Your local library...
+https://archive.org/details/dune-2 Reply

@@ -1,5 +1,7 @@
-The launch of the MetOp Second Generation-B1 (MetOp-SG-B1) weather satellite, scheduled on 18 December (17 December in French Guiana) aboard an Ariane 6 rocket from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.
+Due to unfavourable weather conditions (high-altitude wind conditions), today's launch is rescheduled. The launch is now planned on Tuesday 22 December at 01:36 CET (21 December at 21:36 local time).
 Once in orbit around Earth, MetOp-SG-B1 will join its sibling MetOp-SG-A1, launched in August 2025. Developed by the European Space Agency on behalf of Eumetsat, the satellites carry complementary suites of instruments that provide high-resolution measurements of atmospheric and environmental variables, including temperature, precipitation, clouds and winds, supporting weather forecasting and climate research.
+Tune in and learn more about the MetOp-SG mission and witness the next step in Europe’s commitment to advanced weather forecasting, as well as insight into the Ariane 6 rocket.
+Watch live on ESA YouTube or ESA Web TV Two
 Media modal
 About MetOp-SG
 Building on the legacy of the first-generation MetOp satellites, the MetOp Second Generation mission ensures the continued provision of essential data for global weather forecasting and climate monitoring for more than two decades, with significantly enhanced observational capabilities.
@@ -17,7 +19,6 @@ Ariane 6 comprises three stages: two or four boosters, a main stage and an upper
 The main stage and solid rocket boosters power the first phase of flight. The main stage is driven by the Vulcain 2.1 engine, fuelled by liquid oxygen and hydrogen, while the P120C boosters provide the main thrust at liftoff.
 The upper stage uses the reignitable Vinci engine, fuelled by cryogenic liquid oxygen and hydrogen. It will fire twice to reach the mission’s required orbit. After payload separation, a final burn is planned to deorbit the upper stage and reduce space debris.
 Ariane 6's eleventh flight is designated VA272. It will use two P120C-based solid-propellant boosters to launch MetOp-SG-B1 into polar orbit. This is Ariane 6’s second MetOp-SG mission, following the launch of MetOp-SG-A1 in August 2025. ESA oversees the Ariane 6 programme, led by prime contractor and design authority ArianeGroup. French space agency CNES manages the range operations at Europe’s Spaceport in French Guiana. Arianespace is the launch service provider for this flight.
-Media modal
 Media modal
 Media modal
 stay updated
