@@ -1,0 +1,15 @@
+Australia’s Department of Home Affairs says it is investigating a “cyberincident”, the latest in a wave of cyberincidents in the country.
+The department was “responding to a cyber incident affecting a limited number of non-core online services”, it said ‌in an alert on its website on Sunday.
+It is the latest in a string of cyberincidents affecting Australian organisations that Prime Minister Anthony Albanese said last week was being investigated for links to criminal groups.
+The Home Affairs Department, which is responsible for national cybersecurity policy as well as immigration processing, said there was limited disruption from the incident.
+“As a precaution, the department has taken some online forms and portals offline while investigations continue.
+“Where possible, alternative arrangements have been put in place to allow people to continue accessing affected services.”
+The department handles everything from border security to visa and citizenship applications.
+Home Affairs Minister Tony Burke has previously warned the nation should prepare for a new era of relentless cyberattacks enabled by artificial intelligence (AI).
+“The time it used to take from finding a vulnerability to exploiting it used to be two and a half years,” he said earlier this month. “At the start of the year it was 10 hours. And it’s now 31 minutes.”
+Australia’s largest supermarket chain Woolworths estimated it has lost more than $100m after hackers disrupted online services.
+The company has warned that online shopping would not return until next year.
+Discount supermarket chain Aldi, which holds about 10 percent of the Australian grocery market, has also suffered an unspecified cybersecurity incident in recent days.
+More than 90 Australian organisations have been hit by cyberincidents in December, according to a list compiled by Australian cybersecurity company IronSights.
+Fertility clinic Monash IVF, National Australia Bank and hardware chain Bunnings are among the organisations to disclose breaches.
+Government agencies – including the federal Attorney-General’s Department, the Queensland state Department of Justics and the New South Wales Corrective Services – have also been affected.

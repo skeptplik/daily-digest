@@ -1,0 +1,20 @@
+Australia's Home Affairs department, which handles matters such as border security and visa applications, said on Sunday that some of its services had been disrupted by a "cyber incident," causing it to take a portion of them temporarily offline.
+The incident comes amid a wave of cyberattacks that have targeted supermarkets, banks and other government agencies across the country.
+What has the Home Affairs department said of the incident?
+The department, which is also responsible for national cybersecurity policy, said the disruption had been limited in scope.
+"The Department of Home Affairs is responding to a cyber incident affecting a limited number of non-core online services," it said in a statement.
+"As a precaution, the department has taken some online forms and portals offline while investigations continue," the statement said.
+"Where possible, alternative arrangements have been put in place to allow people to continue accessing affected services."
+The incident comes shortly after the minister in charge of the department, Tony Burke, warned of the growing threat posed to the country by cyberattacks facilitated by the increasing powers of publicly available artificial intelligence tools.
+"The time it used to take from finding a vulnerability to exploiting it used to be two and a half years," he said earlier this month.
+"At the start of the year it was 10 hours. And it's now 31 minutes," he said.
+AI was also behind a noncriminal incident in June in which Australia's universal health insurance program, Medicare, was autonomously hacked by an AI agent built by US firm OpenAI during testing procedures.
+Widespread cyberattacks in Australia
+According to the Australian cybersecurity firm IronSights, more than 90 Australian organizations have experienced cyber incidents in December.
+They include state and federal government agencies, a fertility clinic, two major banks and the hardware chain Bunnings.
+The country's largest supermarket chain, Woolworths, has also seen its online services disrupted, putting the loss incurred as a result at AU$155 million (€93.69 million; $100 million).
+The company says that online shopping services would be out of operation until some time in 2027.
+Some Woolworths stores have run low on supplies amid problems with ordering new products to fill the shelves, prompting officials to warn against panic buying to avoid unnecessary shortages.
+"It is very important that Australians keep themselves to what they need. It will have a direct impact on their neighbours, if we start seeing sorts of purchases which are not required," Burke said on Thursday.
+Discount retailers Kmart and Aldi have also reported unspecified cybersecurity incidents in recent days.
+Although Australia has been accused of being lax on data protection in the past, making it easier for criminals to breach online systems, cybersecurity experts say the country is by no means alone and that most nations are experiencing a similar cyber threat.

@@ -1,0 +1,108 @@
+Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware
+Here’s an overview of some of last week’s most interesting news, articles, interviews and videos:
+Digital identity bribery is possible with EU wallet credentials, researchers show
+Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other.
+AiSOC: Open-source AI security operations center
+AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection rules.
+Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find
+Vigilo is CERT-EU’s free open-source tool for testing your apps. You point a team of AI agents at an application you run, they try to break into it, and you get back a report on every problem they managed to prove.
+Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming
+In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn’t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch Tuesday. 
+0security: Open-source AI security agents
+0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them.
+Three things a CISO should do when an AI agent goes live in 30 days
+Greg Frank, Chief Scientist of Mace AI, explains what security leaders should do before an AI agent goes live. He starts with three steps: list everything the agent can reach, put limits outside the system prompt, and log every tool call where the agent can’t touch it.
+Some tools tell AI agents to report on your work without asking you
+Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites.
+CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived
+Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber insurance loss records.
+The scam invoice that got almost everything right
+In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead.
+NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers
+Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also said its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers.
+Deloitte breach exposes employees’ bank account numbers, compensation details
+Deloitte has notified an undisclosed number of US personnel that attackers accessed internal payroll data that may include their Social Security and bank account numbers. In a sample data breach notification letter dated December 11 and filed with the California Attorney General’s office, the firm says an unauthorized third party got into “certain internal data relating to personnel payroll records”.
+Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)
+Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warned.
+NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers
+Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed. The compromised data includes partners’ first and last names, company names, email addresses, usernames, and partner portal login passwords.
+Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)
+Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications.
+Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)
+Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned. The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they’ve seen from this vantage point.
+Cloaked phishing kit built for live vishing calls targets customers of some 40 banks
+Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor. The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays, Santander and others, the urlscan Threat Research Team has found.
+The critical need to update open-source security defenses
+AI is accelerating vulnerability discovery, shrinking exploitation timelines to hours while remediation can still take weeks. Mehran Farimani, CEO of RAPIDFORT, explains how the Linux Foundation’s Akrites initiative aims to close this gap through coordinated disclosure, maintainer support, and upstream remediation.
+How to secure employee-built AI apps without banning them
+In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test.
+The real challenge isn’t the deadline, it’s knowing your exposure
+Meeting vulnerability remediation deadlines starts with knowing whether exploitable flaws are present, running, and reachable in your environment. Berk Bucukoglu, VP of Public Sector at RapidFort, explains why continuous exposure assessment, automation, and risk-based prioritization are essential to effective vulnerability management.
+Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you
+CI workflow lockfiles help protect build pipelines from supply chain attacks, but they don’t guarantee the security of the code being executed. Ankit Kumar Honey, Senior Engineering Manager at GitHub, explains what workflow lockfiles protect against, where they fall short, and how security teams can address the remaining risks.
+Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources
+Malware analysis requires visibility into how suspicious files and URLs behave in real time. This product showcase explores how ANY.RUN’s Interactive Sandbox helps security teams investigate threats, analyze malware behavior, and accelerate incident response.
+Three controls to consider for third-party vendor risk
+In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls.
+Job seekers hesitate to ask the questions that could protect them from scams
+Nearly one in three US professionals say they have been taken in by a job scam, with Gen Z reporting the highest rate of any generation, LinkedIn found in its latest Safe Job Search Guide.
+Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency
+The UK’s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident. Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country’s national fusion energy research laboratory and leads the development of fusion as a sustainable energy source.
+EVE Online players warned their secret identities are no longer safe after data breach
+Data stolen from EVE Online’s account systems can tie players’ in-game characters to their identities, Fenris Creations has warned. Fenris Creations, formerly known as CCP Games, is the Reykjavík-based developer of EVE Online, a massively multiplayer online role-playing game (MMORPG) set in a persistent science fiction universe that all players share.
+Police disrupt over 300 servers and domains used by Akira ransomware
+Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday.
+Malware slipped into official Mailbird installers and updates for Windows
+Some copies of the Windows installer and in-app update for Mailbird Next version 4.38.2 carried malware that could give an attacker access to infected computers. Mailbird is a desktop email client that lets people read and send email from several accounts in one inbox, similar to Mozilla Thunderbird and Microsoft Outlook.
+Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands
+For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found.
+Cyberattack attribution has a consistency problem
+Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor’s attribution hard to line up with another’s, according to a joint report by the Cyber Threat Alliance (CTA) and the Stimson Center.
+One in ten chats with Google’s AI is about work, and your security team may not know
+Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google’s enterprise accounts.
+Allstate blames AI-driven cyberattacks for widespread system outages
+The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks.
+Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks
+Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software.
+What you type can leak when AI agents train on your device
+AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not.
+Google opens its new zero-day hunting AI to vetted defenders only
+Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks.
+Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)
+Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday.
+Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties
+A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET.
+Old OT vulnerabilities can stay dangerous for years
+Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public.
+Booking.com discloses second breach this year, customers’ ID verification data exposed
+Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at “an independent identity verification service provider used by Booking.com,” the company said in a data breach notification shared by a Reddit user.
+Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars
+A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison.
+Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)
+A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices’ own log files has been exploited in the wild, Barracuda confirmed in a security advisory.
+Healthcare’s median ransom payment hits $1.5 million
+Compromised credentials were the leading technical cause of ransomware attacks reported by healthcare organizations, accounting for 32% of incidents, according to Sophos’s State of Ransomware in Healthcare 2026. The survey drew on responses from IT and cybersecurity leaders whose organizations had experienced ransomware attacks in the previous year.
+Product showcase: Trustd Mobile monitors network risks and device security
+Trustd Mobile Security is an iOS security app that combines device security checks, Wi-Fi threat detection, and malicious website blocking. It is available for personal and business use.
+Half of GitHub’s popular new hacking tools are built to use or break AI
+Hack The Box researchers analyzed 6,055 cybersecurity research publications from 646 sources and found that supply chain compromise was the most studied attack technique in the first 10 months of 2026, followed by phishing.
+AI’s benefits in cybersecurity depend on your rank
+Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide.
+Apple 27.3 updates expand Siri AI’s reach into personal data
+Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data.
+OpenAI’s Skydive brings voice-driven computer control to ChatGPT
+OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time.
+Unapproved AI commands wipe directories, drop databases and overwrite shared code
+AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace.
+Google’s new test for AI agents: Don’t take their word for it
+Ask an AI agent to audit an expense report and it might tell you everything checks out. But did it get the total right? That’s the problem Google is tackling with a new feature on its Gemini platform. Now in public preview, it lets companies run AI agents in isolated environments, then check both how they worked and what they left behind.
+You may be paying for a small business’s last hack
+Small businesses that get hacked often pass part of the bill to their customers. Of those breached in the past year, 44% raised prices to help cover the cost, the same share as the year before. The Identity Theft Resource Center (ITRC), a U.S. nonprofit that helps victims of identity crime, calls this a “cyber tax.”
+Security advisories aren’t always the starting gun for exploitation
+Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability.
+Steal a session and many ZTNA setups won’t ask who you are again
+Many companies that have moved to zero trust network access, or ZTNA, still run it a lot like the VPN it was meant to replace. They check who you are at the door, then leave you alone for the rest of the visit. A thief who steals your session gets the same courtesy. Versa surveyed 293 security and IT leaders whose organizations have at least some ZTNA in place. 
+NIST wants forensic labs’ deepfake findings to stand up in court
+The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation framework and best practices for identifying manipulated images, videos and audio recordings.
+Cybersecurity jobs available right now: December 15, 2026
+We’ve scoured the market to bring you a selection of roles that span various skill levels within the cybersecurity field. Check out this weekly selection of cybersecurity jobs available right now.
