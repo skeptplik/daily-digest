@@ -1,4 +1,0 @@
-How many more data breaches before companies in Hong Kong act?
-The language surrounding victims must change. Being attacked should not itself be shameful. The real shame lies elsewhere
-A Hong Kong business owner recently told us what happened when ransomware attackers broke into his company and stole confidential client records. The word he used was not “anger”. It was “shame”.
-He had not reported the breach to the authorities or spoken publicly. As far as Hong Kong’s official statistics and newspaper headlines were concerned, it never happened. He is not alone. We were later brought in to secure another well-known company after a breach.

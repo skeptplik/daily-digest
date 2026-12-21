@@ -15,4 +15,4 @@ What Zhou called a "notarized pull" gives engineers a trusted starting point whe
 The fifth lesson was that human approval in continuous deployment "is dying." A performance agent investigates regressions while a second, adversarial agent challenges its conclusions, and agents widen each rollout as release criteria that engineers set in advance are met.
 In the Q&A, Zhou said people stay in the loop where rules such as SOX require it, because "humans are the ones who take responsibility." Zhou also expected incidents to rise as volume grows, and called context engineering "still one of the largest unsolved problems."
 Zhou closed with a challenge: having shortened the time from idea to release, organizations should now shorten the time from release to realized customer value.
-Developers interested in learning more can watch InfoQ in the coming weeks for video of the session.
+Developers interested in learning more can keep an eye on InfoQ in the coming weeks for a video of the session.

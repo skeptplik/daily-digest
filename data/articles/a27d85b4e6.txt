@@ -22,3 +22,20 @@ I don't see the problem. They would covered under the builders warranty not the 
 - 
 Faiakes said:Is that even legal?If it is advertised as using used RAM, of course it is. Only time it's not is if it claims everything is new when some components, eg the RAM, are not. Since this is a special product line (Memory Re) specifically advertising having used RAM in it... yes. It's very much legal anywhere in the world. Here is the original article cited in this article here:
 https://pr-cast.jp/en/releases/11619 Reply
+- 
+hotaru251 said:given ram fails....i wouldnt buy anything using "used" stuff.Are you still using DDR2 ram?
+At work have about 800 staff and patron computers across 15+ library branches
+In 14 years across 1000s of computers, I've never seen a DIMM fail.
+2.5 inch hard drives, when we still bought them, used to fail all the time ... one or two a month.
+Power supplies ... they also go out occasionally.
+Random motherboard failures ... yep.
+Samsung 990 Pro dies 3 months after boss gets his new laptop ... it happens! Reply
+- 
+derekullo said:Are you still using DDR2 ram?
+At work have about 800 staff and patron computers across 15+ library branches
+In 14 years across 1000s of computers, I've never seen a DIMM fail.
+2.5 inch hard drives, when we still bought them, used to fail all the time ... one or two a month.
+Power supplies ... they also go out occasionally.
+Random motherboard failures ... yep.
+Samsung 990 Pro dies 3 months after boss gets his new laptop ... it happens!This.
+Of any PC component you could possibly source used, RAM is one of the only I'd consider going with. Reply
