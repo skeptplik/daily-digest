@@ -1,0 +1,13 @@
+Native Instruments discloses customer data breach caused by an unrevoked credential
+Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed.
+The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor.
+“On 1 December 2026, Native Instruments identified that a technical access credential belonging to a related party had been used to copy a limited set of customer account information from our systems without authority. The credential had not been deactivated when that individual’s personal access was withdrawn. It has since been revoked and removed,” the company wrote.
+In emails sent to affected customers, Native Instruments said the copying took place in November and that, depending on the account, the information may have included names, postal addresses, email addresses and Native Instruments license serial numbers.
+The company has not said how many customers were affected, who the related party is, or when that person’s access was withdrawn.
+Payment data and passwords not involved
+According to the company’s investigation to date, the copied data does not include payment card or bank account details, passwords or login credentials. None of it falls under Article 9 of the GDPR, the EU’s category for especially sensitive personal information such as health records, religious beliefs, ethnic origin and biometric data.
+Customer accounts were not accessed, the company added, and products, licenses, subscriptions and billing are unaffected.
+“We have no evidence, or reason to believe any unwarranted use of the data has or will occur,” Native Instruments noted.
+The company has tracked down where the copied data is held and asked for it to be deleted, a step it is still verifying. The incident has been reported to the competent data protection authority, and Native Instruments is reviewing why the credential was left active and changing the process that allowed it.
+Customers are warned in the emails that the most likely result is unsolicited marketing contact, though someone could also use their names and contact details to make a message look more convincing.
+“Treat unexpected messages about your Native Instruments account with care, particularly any that ask you to enter or confirm payment details,” the company advised. “We will never ask you to do that by email.”

@@ -1,0 +1,20 @@
+The Microsoft CEO's comments come days after hackers exploited a flaw in Microsoft's own software to target government agencies across the United States.
+Microsoft chief executive Satya Nadella has questioned the cybersecurity research priorities of leading artificial intelligence labs and the way they price cyber defence tools, amid growing concern that AI is being used to exploit technological weaknesses.
+In an article titled "The asymmetry of fire and new physics of cyber", posted on X on Sunday, Nadella, who also chairs Microsoft's board, echoed warnings from other industry leaders that the barrier to sophisticated cyberattacks is getting ever lower.
+"The floor for cyberattacks has fallen," he wrote. "Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state."
+Nadella opened the piece by citing JPMorgan Chase chief executive Jamie Dimon, who recently compared paying frontier AI labs for cyber defence to "buying a fire extinguisher from the arsonists".
+"We must fundamentally change the balance between offence and defence to give defenders a structural advantage," he wrote.
+To achieve that, Nadella set out a number of policies he wants to see adopted across the industry. He argued that labs should give those working on defence against AI incursions "trusted early access to the most advanced AI capabilities while restricting their use by malicious actors", an approach leading developers have already taken up.
+A "permanent tax on the world"
+Beyond access, Nadella also took aim at the cost of defending against malicious use of AI.
+"We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before," he wrote. "Left unchecked, every advance in AI capability raises what everyone else has to spend on defence, imposing a permanent tax on the world."
+Avoiding that ever-rising bill, he said, would mean building systems in which people protecting against AI-assisted cyberattacks can "mix and match models to deliver the best possible defence at the lowest possible cost".
+Nadella went on to promote a cyber model system that would draw on all leading frontier technology, priced at the cost of the processing power and computing resources it requires.
+Such a shift would require "industry standards and market incentives that force an outcome like this," he added.
+Microsoft is an investor in, and a strategic partner of, both OpenAI and Anthropic.
+Under a restructuring deal announced in October 2025, Microsoft's stake in OpenAI's for-profit arm was valued at about $135 billion (€126.3 billion), or roughly 27% of the company. As part of that agreement, OpenAI committed to buy an additional $250 billion (€233.9 billion) of Microsoft's Azure cloud services.
+Pushback from Epic Games' Tim Sweeney
+Not everyone welcomed the intervention. Tim Sweeney, chief executive of Fortnite maker Epic Games, replied to Nadella's post on X: "I hope this isn't coded advocacy for government commissars overseeing AI model creation and operation, stifling competition from startups and open models."
+He also challenged Nadella's central argument. "Surely the core thesis that defending is more expensive than attacking misses the larger economic point: scaled businesses acting lawfully have far more resources available to gainfully invest in their defence than attackers can gainfully spend to compromise them," he wrote.
+Sweeney argued that attackers struggle to profit from cyberattacks, because few respectable companies pay blackmail demands and law-abiding firms cannot buy stolen data.
+"That leaves nation state adversaries and, simply put, they aren't going to obey anyone's regulations," he wrote.
