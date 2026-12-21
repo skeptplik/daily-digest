@@ -1,0 +1,23 @@
+Your browser tabs can spy on each other through the GPU
+Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox.
+The team, from Ruhr University Bochum and the Max Planck Institute for Security and Privacy, reported the problem to Google, Mozilla, and Apple. All three acknowledged the risk. They are putting other kinds of vulnerabilities first, though, and have decided against an immediate fix. That leaves people who open a booby-trapped page exposed for now.
+Your tabs share one graphics chip
+Browsers work hard to keep tabs apart. A page in one tab isn’t supposed to know what you’re doing in the next. But those tabs still send their drawing work to the same graphics chip, or GPU, where the jobs wait in line.
+GPUScope keeps dropping tiny jobs into that line and timing them. When another tab is busy, they take longer. Different sites and videos cause different patterns of delay, and a machine learning model can learn to tell them apart.
+Think of standing in line at a coffee shop. You can’t see what the person ahead of you ordered, but a long wait tells you it wasn’t a black coffee.
+This is called a side channel, meaning information that leaks through how a system behaves. A VPN won’t help, because the leak happens on the device.
+It’s good at guessing, until you open more tabs
+The researchers gave GPUScope a list of 100 popular websites and had it guess which one was open. It was right about nine times out of ten, after watching for only a few seconds.
+Videos were harder. It needed about half a minute to recognize a popular YouTube music video, and the results varied a lot from one computer to the next.
+Real browsing is messier than that, so the researchers tried again with a handful of extra tabs open. Accuracy dropped sharply, though GPUScope still did far better than random guessing.
+Attackers have homework to do
+First, someone has to get the code in front of a victim. A malicious ad would do it, and so would a compromised third-party script. The page can then sit in a background tab.
+The attacker also needs a computer set up like the victim’s to train the model, which can only name sites or videos it has already seen. Browsers help with the setup by telling web pages which GPU a computer has.
+All of that suits someone with a short list of things to look for, such as a censor checking who is watching a banned video.
+Using a second browser may not protect you either. In one test, GPUScope ran in Firefox and could usually tell which site was open in Chrome.
+Today’s defenses don’t stop it
+Browsers made their clocks less precise after Spectre, a processor flaw that attackers could exploit through careful timing. GPUScope still works with those blurrier clocks. Tor Browser’s clock is far coarser and blunted the attack in simulations, but a clock that coarse also breaks websites that need accurate timing.
+“Our probe is not designed to be stealthy,” the authors write. It sends jobs to the GPU far more often than ordinary web pages do, and no current browser checks for that.
+The team suggests capping how often a page can send work to the GPU, then asking the user’s permission for anything above the cap, much like a camera prompt. Where to set that cap is still an open question.
+Until browsers change, the practical step is to limit whose code gets to run. If you manage a website, review its ads and third-party scripts. If you’re just browsing, close tabs you don’t trust.
+The researchers are still working with the browser makers on remedies. They also plan to publish the attack code.

@@ -1,0 +1,4 @@
+Chinese AI developers tailor models to domestic chips as US curbs tighten
+Recent updates from DeepSeek and MiniMax show how their AI systems manage memory and process data around the limits of Chinese chips
+Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the US tightens export curbs on advanced chips amid rising scrutiny of Nvidia.
+Recent updates from leading developers including DeepSeek and MiniMax show Chinese firms fine-tuning how their AI systems manage memory and process data around the limits of Chinese semiconductors, according to analysts.

@@ -1,0 +1,12 @@
+GitHub AI Scan now flags weak cryptography by default
+GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps.
+A search for algorithm names across repositories shows where they appear, but it cannot tell a reviewer whether the code uses one to secure a connection, verify a signature, or run a test. Organizations planning a move to post-quantum cryptography (PQC), the newer algorithms meant to hold up against quantum computers, feel that gap first. They have to sort out which uses carry real traffic before they can rank the migration work.
+Two kinds of alerts
+AI Scan flags selected uses of two categories. The weak category covers cryptography that may need swapping out or a stricter configuration. The classical category covers code that may need review during a PQC migration, even where the algorithm is not considered weak today.
+Both kinds of alert land in the repository’s code scanning alerts. GitHub expects teams to rank fixes and migration work there.
+What the alerts leave out
+The alerts are a starting point, GitHub wrote, “not a complete cryptographic inventory or a compliance assessment.” AI Scan flags selected uses of cryptography, so an empty alert list means the repository cleared the checks AI Scan runs, and that is all it means. Teams preparing an audit or a PQC plan will likely need a fuller map of their cryptography than these alerts provide.
+Who gets it, and what it costs
+Public repositories can use AI Scan, and so can private or internal organization repositories that have GitHub Code Security or GitHub Advanced Security. GitHub Enterprise Server does not support AI Scan, so organizations on that product cannot use the new alerts.
+A GitHub Copilot license is not required. The credits and the minutes are: each scan uses Code Security AI credits and GitHub Actions minutes.
+Free tool: GitGuardian’s GitHub Security Audit

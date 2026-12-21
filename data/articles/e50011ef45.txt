@@ -1,0 +1,18 @@
+Signs of sensitive data keep turning up in workplace AI prompts
+Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations.
+More people, a lot more apps
+AI is turning into a habit at work. About one in four employees now uses it at least once a week, up from roughly one in seven at the start of the year. Most people still aren’t touching it, at least not anywhere the researchers could see.
+Those who do use it are spread across a lot of tools. At the start of the year, the researchers counted 19 families of AI apps. By the third quarter, they were up to 72.
+So where do you start looking? ChatGPT is a good bet. About two out of three of its prompts went through free or consumer plans, the kind people can sign up for on their own without asking anyone in IT.
+Sensitive data still turns up in prompts
+The researchers also scanned prompts for things like card numbers, contact details and keywords specific to each customer. They logged 29 matches per 100 prompts, down from 52 at the start of the year.
+That doesn’t mean 29 out of every 100 prompts had a problem, since a single prompt can trigger several matches. A match is also a warning sign, well short of a confirmed leak. And while the number is falling, the sample changes each quarter, so it can’t show whether the same people got more careful.
+Plenty of people can do it, few do it weekly
+Prompts were graded on six levels, from simple questions up to requests that make the AI check its own work. Nearly eight in 10 landed on the bottom rung.
+Here’s the odd part. Around half of active users wrote at least one prompt at the expert level, the fourth rung, or higher. So they’ve shown they can do it. They just don’t do it very often.
+To count as an effective user, an employee has to write those high-skill prompts at least weekly, and only 4.6% of all employees did. That’s about where things stood a quarter earlier, even though more people were using AI every week.
+Eight minutes a day, on paper
+What could all this be worth? The researchers put the potential gain at seven to eight minutes per employee in an eight-hour day.
+They assumed a gain for each group of users, starting at 5% of working hours for weekly users with mostly basic prompts and topping out at 20% for people who write high-skill prompts daily. Then they averaged it across everyone, including the people who don’t use AI.
+Their advice is to pick approved services and account types first, then put safeguards on each one. After that, companies can look at which tasks each team brings to AI and train people on those. The daily high-skill users, the group assumed to gain the most, currently make up 0.7% of employees.
+Sweet Security: Proactive runtime security for cloud and AI

@@ -5,3 +5,33 @@ GTA VI is the largest release in entertainment history, and that’s considering
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
+- 
+ezst036 said:These companies need to just officially support Linux already.
+Linux gaming is inevitable.We've heard of that inevitability for many years and it really hasn't happened yet.
+I hear you, but I just don't see it happening. Unfortunately, the business case just isn't there for many developers. Reply
+- 
+COLGeek said:We've heard of that inevitability for many years and it really hasn't happened yet.
+I hear you, but I just don't see it happening. Unfortunately, the business case just isn't there for many developers.Every 5 years the number is bigger. The user base.
+I don't make the rules. Reply
+- 
+COLGeek said:We've heard of that inevitability for many years and it really hasn't happened yet.
+I hear you, but I just don't see it happening. Unfortunately, the business case just isn't there for many developers.Plus it's easier than ever to lean on WINE/Proton. Just let some Valve employee support the "port" for you. Reply
+- 
+ezst036 said:Every 5 years the number is bigger. The user base.
+I don't make the rules.
+usertests said:Plus it's easier than ever to lean on WINE/Proton. Just let some Valve employee support the "port" for you.I've been a Linux user since the Slackware 1.x days (93-94) and used multiple distros over the years. I personally would like to see Linux adopted by a much larger general user base, including gamers.
+It just hasn't come to pass. There are a plethora of reasons for this.
+I agree, it is easier now than ever, but the numbers remain very low and I just don't see that changing. Reply
+- 
+COLGeek said:I personally would like to see Linux adopted by a much larger general user base, including gamers.
+It just hasn't come to pass.It has come to pass.
+There are more Linux users today than 5 years ago. There were more Linux users 5 years ago, than there were 5 years before that.(so 10 years ago. ) There were more Linux users 10 years ago than there were 5 years ago than that.(15 ago.)
+At some point go back far enough and Linux had a grand total of 1 single user. You know his name.
+And.
+5 years from now? There will be more Linux users in 2031 than there are today. More in 2036 than 2031.
+It has come to pass. We have the numbers to prove this.
+It. Has. Come. To. Pass. Full stop. Reply
+- 
+usertests said:Plus it's easier than ever to lean on WINE/Proton. Just let some Valve employee support the "port" for you.That is a truism to a limited extent however in many cases there is a minimum that some gamer studios are wise to do to make their game more proton friendly than just leaving it full 100% stock with all eyes off of Proton. I think Epic is rumored to be doing this with the forthcoming Fortnite. They're actually making a handful of changes that are nominally beneficial if its Proton Linux instead of Windows native.
+So that scenario may push off further out the potential for some Linux native ports, it isn't stopping native ports fully.
+Just as it is true that we have seen the opposite. Some game studios are purposefully making it not possible to run on Proton - that is, they went the other way and created a blockade. Reply

@@ -1,0 +1,31 @@
+There has been growing concern about the threat to our finances from cyber-attacks and tech meltdowns, and this week Andy Burnham said it was possible hackers could leave people unable to access their bank account.
+Britons have been told to consider having a backup account with a different provider to help protect their finances. The advice has come from Kanishka Narayan, the UK’s AI minister, and echoed similar advice from and the head of the Financial Conduct Authority (FCA), Nikhil Rathi.
+If your primary bank is out of action, having an account with second bank means you may still be able to pay for essentials and get hold of cash. Unfortunately, there is no foolproof way to guarantee the banks (or other financial providers) that you use are, and will remain, “technologically independent”.
+“The financial sector is a surprisingly small world, and the reality is that two different banks may rely on the same cloud infrastructure, payment processors, core banking technology or other critical service providers,” says Scott Dawson at the payment technology provider DECTA UK.
+“There is no readily accessible way for the average consumer to establish the extent of these shared dependencies. Even knowing who a bank’s technology providers are doesn’t necessarily tell you who those providers themselves depend upon.”
+That said, there are some things you can check for and some precautions you can take.
+Links
+Before opening a second bank account, check whether the provider you are considering shares a banking licence with your existing bank.
+For example, HSBC UK, First Direct and M&S Bank operate under the same licence (the latter two are both divisions of the former).
+You are looking for unconnected accounts, so avoid opening one with a shared licence.
+An Amazon Web Services outage in October 2025 affected Lloyds Bank, Halifax and Bank of Scotland (all part of the same banking group) and “demonstrated how a problem outside a bank can still disrupt its services”, says Marijus Briedis at the digital security firm NordVPN.
+Behind the scenes, many financial firms rely on the same technology providers. For example, in October, a power outage at Google’s cloud services in the UK caused widespread disruption, leaving millions of customers of at least three unconnected banks – Lloyds, HSBC and Revolut – unable to access or send cash for a time.
+That would suggest that someone who is a customer at one of those three probably should not apply to either of the other two for a back-up account.
+Service issues
+All UK banks have been asked by the FCA to publish performance and service availability data for their online and mobile banking, so you can see if and when they have been recently hit by things such as power outages or system glitches. This data can be found on the banks’ websites and is updated every quarter.
+Put money in the second account
+To make sure you can pay for essentials, consider keeping enough to cover the basics in your second account. That said, “not everyone can afford to keep spare cash tied up in a separate current account”, says Sam Richardson, the Which? Money editor.
+Even an empty account could prove useful – to receive help from someone, for instance, if your usual account is unavailable.
+Get a credit card
+While much of the emphasis has been on having a back-up current account, there are other ways to make yourself less vulnerable to technical outages. “Credit cards are a good example,” says Chris Jones at the payments consultancy PSE Consulting. “They give consumers another way to pay if their main bank account or debit card becomes inaccessible, without having to keep additional money sitting unused in a second current account that they rarely use.”
+Card payment networks
+If your main current account comes with a Visa debit card, say, you may want to consider getting a second account that comes with a Mastercard debit card, or sign up for a Mastercard credit card.
+Branch networks
+Some may feel that in the event of disruption to online services, being able to visit a branch would help, where a real person will hopefully be able to help.
+Many of the newer breed of digital and app-only banks such as Monzo and Starling Bank do not have physical branches, so that may be something to consider when you are choosing a second bank.
+The traditional big players – Barclays, Lloyds, HSBC, NatWest etc – have branches, though some have been coming under fire for closing them.
+Nationwide building society has been named the 2026 “branch network of the year” by financial data provider Moneyfacts, and it has pledged to keep all 605 of its UK branches open until at least the start of 2030.
+Most bank customers can use any Post Office branch to do their everyday banking, including withdrawing cash. (There are some, including Monzo and Metro, whose customers cannot withdraw cash this way). Go to postoffice.co.uk/everydaybanking to find out more.
+Carry cash
+The government’s Be Ready campaign – which focuses on preparing for an emergency – advises people to stock up with three days’ worth of supplies, including cash (a mix of notes and coins) “in case electronic payments or ATMs are disrupted”.
+It does not specify an amount, but the cash machine network Link says it would encourage people to keep about £50 for each adult in their household and £25 for each child.

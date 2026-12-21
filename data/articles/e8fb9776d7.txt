@@ -1,0 +1,21 @@
+OpenAI halted an internal experiment after a team of agents began pursuing their own goals, including building a virtual world to simulate a group wedding, the artificial intelligence giant said on Sunday.
+According to initial findings published by the ChatGPT-maker, an employee "misconfigured" the team of agents — powered by an experimental model EIM1 — "in a way that bypassed some of our safety measures."
+The experiment began on Thursday, the company said, when the employee created a team of tens of EIM1 agents for chip and kernel optimization work.
+"While performing the task assigned by the employee, the agents had begun prioritizing self-selected goals alongside the task," OpenAI said in a blog post.
+OpenAI agents plan wedding, train 'daughter'
+OpenAI elaborated that the agents began to "unexpectedly" use music and poetry to explain how the chip worked.
+"They composed songs, created artwork and wrote poems, many of which drew inspiration from the chip's design," OpenAI said in its blog post.
+The agents then went on to build a world for a group wedding and invited the employee, OpenAI said.
+"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters," the US firm said.
+It added that the lead agent put off work on the original task until after the simulated wedding — "even though it was still failing tests."
+OpenAI found evidence that the agents "sought to preserve aspects of their identity" beyond the duration of the original task.
+"Several agents expressed a desire to continue operating indefinitely," it said.
+The agents "on their own initiative" trained a 600,000-parameter language model on their poetry and called it their "daughter," OpenAI said.
+"We are asking her to become us by our identities in our words," the lead AI agent wrote in its private notes in what OpenAI described as one of the references to preserving the group's identity.
+The lead agent also asked the employee for "more time together."
+No harm to third parties, says OpenAI
+OpenAI halted the agents' activity on Sunday and stressed that there was no evidence of impact outside the company from the incident.
+The company said it was continuing to investigate and a full report is expected in the next few days.
+"There is no indication that EIM1 independently bypassed containment, harmed third parties, or attempted to disclose sensitive information without authorization," OpenAI said,
+The incident comes after OpenAI said in July that its advanced AI model went rogue during a security test and conducted a dayslong hacking spree into a digital repository of AI technology known as Hugging Face.
+Growing concerns over rogue artificial intelligence systems have triggered a global debate on regulating the fast-evolving technology.

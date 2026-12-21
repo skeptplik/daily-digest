@@ -1,0 +1,20 @@
+Why fake a customer when you can hijack a real one?
+Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identity fraud, where a criminal signs up as a made-up person, has dropped to fifth.
+Survey findings (Source: Alloy)
+The Harris Poll surveyed 508 fraud decision-makers at banks, credit unions, and fintechs from August to October.
+The customer is real, and so is the login
+Account takeover is what it sounds like: someone gets into your account and uses it. Nearly half of respondents put it among their three most frequent types of fraud.
+Authorized push payment fraud, or APP fraud, came in close behind. Here the scammer doesn’t need to break into anything. A convincing story gets the owner to send the money.
+That leaves the bank in an awkward spot. “The customer passes every identity check because it really is them,” said Parilee Wang, Alloy’s chief operating officer and chief product officer.
+A takeover can look just as clean, since the criminal often has working credentials. The clues, Wang said, are in what changes: an unfamiliar device, a new phone number, a payment to someone the customer doesn’t usually pay. Each is easy to explain away. Seen together, they’re worth a closer look.
+Most catch it when the money moves
+Six in 10 respondents said they usually spot fraud during a payment or after it. Most of that group flags it in real time, so there may still be a chance to step in. But fewer than a third usually catch it at login, where a warning would buy them more time.
+So what’s in the way? About a third blamed customer data scattered across separate systems, and about as many blamed old technology that can’t support newer login checks.
+That’s how a warning gets stuck in one department. Sara Seguin, Alloy’s principal advisor of fraud and identity risk, wants a suspicious login in the mobile app to change how the call center vets that customer’s next call.
+AI is helping both sides
+There is some good news. While 58% of institutions said fraud attempts rose this year, that’s down from 67% last year. Fraud is still climbing at most of them, but the group has shrunk.
+Nearly nine in 10 said AI has made their fraud detection more accurate. More than three-quarters also said they’re having trouble keeping up with AI-generated fraud.
+About half say they already use agentic AI, meaning software that can carry out tasks on its own, to fight fraud. Alloy CEO Tommy Nicholas sees a gap up close. Among the company’s 900-plus customers, he said, almost none have agents handling live fraud investigations.
+Investigations are one slice of fraud work, so the two claims can coexist. Still, if a vendor tells you your competitors are already running AI agents, ask what those agents do all day.
+About a quarter of institutions want AI making fraud decisions with no human review within the next year, up from 17% today. Wang expects criminals to hand agents more work too, and to run more takeovers and scams than human crews could manage.
+Sweet Security: Proactive runtime security for cloud and AI

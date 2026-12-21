@@ -13,3 +13,11 @@ Follow Tom’s Hardware on Google News, or add us as a preferred source, to get 
 - 
 Real question is, did you compare token cost of running the 2 bit version at home against the 2 bit API version or the full size version (whatever the largest version is they offer). 4 bit should be twice the price, 8 bit 4 times the price. That could massively throw off your math depending what you actually need it on and what versions they serve... Could make that reference value 14k to 28k.... Or 12 years to 24 years worth of tokens...
 The prices are so high it's impossible to justify a local setup especially on that machine at that speed. Frankly at that price there are better options. Reply
+- 
+quorm said:I wonder if it's worth running a 2bit model over a 4 or 6bit model with fewer parameters that can fit in memory.I’m going to have to say 2 bit quant has to be quant has got to be pretty atrocious in accuracy and usefulness Reply
+- 
+I bought that machine, but if i knew what the performance would have been i would have, declined it lol. It's a fancy gaming box really with a unified 192GB of VRAM. Like any other gaming console out there right now.
+I gave it a (benchmark) prompt; it took 72 hours to complete; while ChatGPT on the other hand needed less then 3 minutes. Extreme difference. It needs to be tuned heavily because not all models are equal or not all models pass things like accuracy or so.
+Most annoying, and it happened to me as well, that it invented things out of nowhere or never given any prompt. So before i know it was actively searching waybackmachine to attempt to find a lost page that it could have simply ignored.
+It's good for what i do with it; and yes you can get reasonable performance with privacy out of it, all the data belongs to you etc, but yeah there's better options out there. I guess the box still needs tuning here and there. There are good experimental models as well.
+But i'm sure it could be tuned; undervolting, less power, longer or higher boost states etc. Mines runs constantly at 3GHz while the CPU does not do a lot. Ive optimized my Qwen 3.8 with 4 additional (CPU based) agents, a 128K context window and using Opencode through SSH. Reply
