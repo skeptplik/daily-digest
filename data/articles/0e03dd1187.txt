@@ -12,3 +12,8 @@ Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android.
 Is this the one they just took offline because it went off task, grabbed a bunch of poetry and started calling the poetry ai it grabbed it's daughter then made a mock wedding?
 Yeah that is all not a joke, just curious if this is that one cause it does sound like it.
 Edit: Looks like it is not that model. They had an experimental model called EIM1 that did that. Voyager is seperate. Reply
+- 
+JTWrenn said:Is this the one they just took offline because it went off task, grabbed a bunch of poetry and started calling the poetry ai it grabbed it's daughter then made a mock wedding?I had the same question. The incident is described in more detail, here:
+https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through
+JTWrenn said:Yeah that is all not a joke, But it's hilarious, nonetheless!
+JTWrenn said:Edit: Looks like it is not that model. They had an experimental model called EIM1 that did that. Voyager is seperate.Maybe they're not entirely unrelated? The models could have internal codenames different from what they're eventually released as. Still, too funny! Reply

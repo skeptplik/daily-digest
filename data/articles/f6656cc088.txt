@@ -1,0 +1,50 @@
+Cybersecurity jobs available right now: December 22, 2026
+AI Red Teamer, Cybersecurity
+Handshake | USA | Remote – View job details
+As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dual-use boundaries, simulate attacker personas and multi-step attack scenarios, and develop cybersecurity-specific evaluation frameworks.
+Cyber Security Specialist
+Confidentiel | UAE | On-site – View job details
+As a Cyber Security Specialist, you will own the global cybersecurity strategy, governance, policies, and security operations. You will lead threat detection, vulnerability management, incident response, and cyber resilience initiatives while overseeing identity and access management, manufacturing and OT security, and AI security controls. You will also manage third-party cyber risks, support audits, and promote a strong security culture across the organization.
+Get weekly updates on new cybersecurity job openings. Subscribe here!
+Cyber Security Technical Specialist
+Evolito | United Kingdom | On-site – View job details
+As a Cyber Security Technical Specialist, you will design and assess security architectures for safety-critical Engine Control Units (ECUs) using Infineon AURIX TC3xx microcontrollers. You will conduct penetration testing, vulnerability assessments, threat modelling, and side-channel analysis while implementing HSM-based cryptography, secure boot, and firmware update mechanisms. You will provide embedded cybersecurity expertise and ensure alignment with civil aviation safety and security standards.
+Cybersecurity Infrastructure Specialist – Tier 2
+abra | Israel | On-site – View job details
+As a Cybersecurity Infrastructure Specialist – Tier 2, you will monitor, maintain, configure, and optimize cybersecurity systems while proactively identifying security anomalies and resolving technical issues. You will contribute to security projects from planning through implementation, prepare technical documentation, and collaborate with external vendors on troubleshooting, installations, and on-site technical support.
+Cybersecurity Network Security Principal
+The Home Depot | USA | Remote – View job details
+As a Cybersecurity Network Security Principal, you will define network security strategy, architecture, and technical standards while leading the evaluation, design, and validation of security solutions. You will research emerging threats, develop mitigation strategies, and collaborate with SOC and engineering teams to optimize threat detection, prevention, and response capabilities.
+Cybersecurity Program Manager
+Caterpillar | USA | On-site – View job details
+As a Cybersecurity Program Manager, you will oversee the cybersecurity project portfolio, manage budgets, resources, and third-party engagements, and lead a team of cybersecurity analysts. You will govern IT application controls, security assessments, compliance, and audit readiness while managing Power BI cybersecurity dashboards and risk reporting.
+Director of Cyber Security
+International Code Council | USA | On-site – View job details
+As a Director of Cyber Security, you will define and execute enterprise cybersecurity strategy, lead security governance, risk management, and regulatory compliance, and drive SOC 2 Type II readiness and ISO 27001 certification. You will oversee security operations, incident response, vulnerability management, and managed security service providers while strengthening data privacy, intellectual property protection, identity, cloud, and AI security governance.
+Founding Head of Cyber Security
+OZTEL Group | Australia | Hybrid – No longer accepting applications
+As a Founding Head of Cyber Security, you will establish and lead the cyber security division, driving business strategy, market expansion, client acquisition, and strategic partnerships. You will develop cyber security service offerings across managed security, SOC, GRC, penetration testing, cloud security, incident response, and critical infrastructure protection.
+Head of Security, Risk and Trust
+Vodafone | Ireland | Hybrid – View job details
+As a Head of Security, Risk and Trust, you will lead the strategic direction and operations of corporate security, enterprise risk and compliance, fraud management, privacy, and legal data retention. You will oversee business resilience, crisis management, investigations, and regulatory compliance while embedding privacy by design and responsible data use across the organisation.
+Information Security Engineer
+MACOM | USA | On-site – View job details
+As an Information Security Engineer, you will administer and optimize CrowdStrike Falcon Exposure Management, ensuring asset coverage, risk-based prioritization, and reliable platform integrations. You will conduct vulnerability reviews, coordinate remediation efforts, validate fixes, and monitor emerging and actively exploited vulnerabilities. You will also track SLA compliance, manage risk exceptions, and deliver actionable vulnerability metrics and reports to technical teams and leadership.
+Network Security Engineer
+Lightning AI | USA | Hybrid – View job details
+As a Network Security Engineer, you will design and implement secure network infrastructures using firewalls, VPNs, IDS/IPS, and network segmentation. You will conduct vulnerability assessments and penetration testing, monitor threats through SIEM tools, and collaborate with SOC teams on incident response. You will also ensure regulatory compliance, maintain security documentation, and automate threat detection and response processes.
+Platform Engineer, AI & Security
+TENEX.AI | USA | Hybrid – View job details
+As a Platform Engineer, AI & Security, you will deploy and maintain security products across cloud, AI, network, endpoint, and identity environments. You will develop API integrations, reusable automation tools, and enterprise-representative configurations to support engineering and AI-driven capabilities.
+Security Engineer
+Lemon.io | Canada | Remote – View job details
+As a Security Engineer, you will assess and harden Linux systems, cloud environments, networks, and AI infrastructure. You will conduct security testing, manage production access, develop threat detections and response runbooks, and drive vulnerability remediation. You will also build security tools and automation, advise engineering teams on secure architecture, and document security improvements.
+Senior Security Engineer
+Gelato | Sweden | Hybrid – View job details
+As a Senior Security Engineer, you will develop and operate AI-driven security automation, secure the SDLC, and strengthen cloud, container, and identity security. You will lead threat detection, proactive threat hunting, incident response, and attack surface management while developing automated security workflows with appropriate human oversight.
+Staff Threat Researcher
+Zscaler | India | Hybrid – View job details
+As a Staff Threat Researcher, you will everse engineer Windows malware, investigate evasion techniques, and leverage Windows internals expertise to uncover emerging threats. You will apply AI/ML and LLMs to malware analysis, develop Python-based automation, and collaborate across teams to translate research findings into actionable detections and security improvements.
+Senior Security Engineer, AI Architecture Patterns
+NVIDIA | USA | Remote – View job details
+As a Senior Security Engineer, AI Architecture Patterns, you will embed security standards and machine-enforceable guardrails into AI-generated code, develop automated verification workflows, and maintain evaluation frameworks. You will translate approved architecture patterns into secure reference implementations, establish enterprise-grade standards for AI tooling, and transform prototypes into scalable, reliable solutions.

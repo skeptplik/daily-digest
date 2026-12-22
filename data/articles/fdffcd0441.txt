@@ -1,5 +1,5 @@
-US lawmakers pass bill tightening AI chip exports to China
-The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.
+US lawmakers unanimously pass bill tightening AI chip exports to China
+The US House of Representatives on Monday unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.
 US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial intelligence (AI) technology, with Beijing vowing to take "resolute measures" if the legislation becomes law.
 The export controls come in the wake of a scandal at AI giant Nvidia after its CEO had an affair with a woman accused of being a Chinese spy who circumvented existing export bans.
 On the floor of the House of Representatives, lawmakers said passing the new measure -- a combination of three bills -- was crucial to maintaining Washington's lead in the tech race.
@@ -9,15 +9,15 @@ The scandal at Nvidia has put renewed focus on the issue of the possible diversi
 The bills now head to US President Donald Trump to sign into law. Trump, who has opposed such restrictions, could veto it.
 The US president has staunchly defended Nvidia and Huang, who has long advocated opening up chip exports to China.
 'Overstretching'
-Beijing opposes the United States "overstretching the concept of national security, its abuse of export controls and its arbitrary imposition of unlawful sanctions," foreign ministry spokesman Guo Jiakun said before the House voted on the legislation.
+Beijing opposes the United States "overstretching the concept of national security, its abuse of export controls and its arbitrary imposition of unlawful sanctions", foreign ministry spokesman Guo Jiakun said before the House voted on the legislation.
 "China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises," Guo told a regular briefing in Beijing.
-He urged Washington to "cease politicizing and weaponizing economic and trade issues, and to create a favorable environment for economic and trade cooperation between China and the US."
+He urged Washington to "cease politicizing and weaponizing economic and trade issues, and to create a favorable environment for economic and trade cooperation between China and the US".
 Implications for US allies
 One of the bills, the CHIP Security Act, would establish a mechanism to verify the location of chips intended for export. It would also require authorized chip exporters to report any suspected diversion.
 "Communist China's efforts to buy, smuggle, steal, and copy our cutting-edge technologies pose a direct threat to America's national security and long-term technological advantage," Republican Senator Tom Cotton, who sponsored the bill, said Sunday on X.
 A second bill, the AI Overwatch Act, would give Congress greater oversight of US Commerce Department decisions on chip exports.
 The third, the MATCH Act, seeks to impose similar export restrictions on US allies, particularly on shipments to China. If those allies fail to comply, they could themselves face difficulties importing US chips.
-The European Union, and the Netherlands in particular, strongly oppose the measure. Shortly after Monday's vote, EU chief Ursula von der Leyen criticized the legislation, saying the move "would introduce extraterritorial export control measures. Even on its (the United States') closest partners."
+The European Union, and the Netherlands in particular, strongly oppose the measure. Shortly after Monday's vote, EU chief Ursula von der Leyen criticized the legislation, saying the move "would introduce extraterritorial export control measures. Even on its (the United States') closest partners".
 "Before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground. We call on our US partners to seize this opportunity."
 Prime Minister Rob Jetten of the Netherlands called the MATCH Act "unnecessary" in a statement on X late Monday, warning it risks financial harm to consumers and the industry by "disrupting global value chains, leading to unnecessary price increases."
 Dutch technology giant ASML is a key player in global chip production and would be significantly affected by the legislation.

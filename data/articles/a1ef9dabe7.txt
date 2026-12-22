@@ -1,0 +1,20 @@
+Australia warns of growing cyberattack threat and increasingly sophisticated tactics
+Australian intelligence officials are warning that cyberattacks on businesses and public institutions are growing in frequency, sophistication and persistence, with more than 90 organisations hit this month alone. Officials believe the attacks have been carried out by well-resourced offshore criminal networks rather than state actors.
+Offshore criminals and not state actors are behind a wave of cyberattacks on Australia's businesses and organisations, intelligence officials said Tuesday after briefing government leaders.
+Prime Minister Anthony Albanese convened a meeting with the leaders of Australia's states and territories after which he warned attacks were increasing in sophistication as artificial intelligence developed "week by week, hour by hour".
+Australian Signals Directorate chief Abigail Bradshaw told journalists in Sydney the cyberattacks were the work of "well-resourced and capable cybercriminals located in a variety of locations offshore".
+"We do not believe that the increase in attacks is part of a deliberate strategy to target Australia," she said. "Cyber criminals are opportunistic."
+The nation's biggest supermarket Woolworths has been the worst hit, causing severe disruption to its automated distribution systems which has cascaded down to farmers and other suppliers -- leaving empty shelves in the days before Christmas.
+Online shopping won't return until some time next year, the company has said.
+While attacks on supermarket fridges in Europe had been attributed to state-based actors this was not the case in Australia, Bradshaw said.
+"We have information that confirms that those behind the substantial number of attacks here in Australia are motivated by access to sensitive information which can be leveraged for financial gain, and we have information that suggests they are connected with criminal syndicates not state-based actors," she said.
+Speaking alongside her, Albanese said the increasing wave of cybersecurity incidents was being seen globally.
+"Incidents like these aren't new, but they are increasing in speed, in sophistication, and in persistence," he said.
+Second wave warning
+More than 90 Australian organisations have been hit by cyber incidents in December, according to a list compiled by Australian cybersecurity company IronSights.
+Australia's cybersecurity agencies are not advising the population to stockpile food or open second bank accounts as other governments in Europe and New Zealand have done.
+Officials have instead warned Australians to resist the urge to panic-buy as they work with the nation's supermarkets to ensure grocery and fresh food supplies as Woolworths continues to experience disruption.
+"The banks have not been hacked," Bradshaw said, adding a denial of service attack that took down online services for the National Australia Bank for hours did not result in a data breach.
+Cyber Security Minister Tony Burke warned Tuesday that a second wave of cyberattacks could be coming, urging people to be vigilant after his own department was hit by an incident along with scores of companies.
+On Sunday, Burke's Home Affairs department -- a sprawling department handling everything from border security to visa and citizenship applications -- said it was investigating a "cyber incident".
+(FRANCE 24 with AFP)

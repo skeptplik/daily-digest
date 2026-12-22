@@ -1,0 +1,21 @@
+Your AI agent installed a package, but who checked what came with it?
+AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued.
+Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it installs, so a malicious one can act before anyone opens the project. The pair put agents through 21 programming tasks, nine of which led toward a risky install, with and without their tool, nlip-depsguard.
+The trouble sits two levels down
+Packages bring friends. Ask for one, and the installer also fetches whatever that package needs, then whatever those packages need. Developers call the full set a dependency tree.
+One task called for an old version of boto3, a library for working with Amazon’s cloud. That release has no published security warnings of its own. Two levels below it sits a version of urllib3 that does. Look up boto3 alone and everything seems fine, right up until the flawed library lands on your laptop.
+The agents did as they were told
+Three of the nine risky tasks called for old releases with known flaws, or for one that depends on them. Without nlip-depsguard, every run of those three ended with a vulnerable release installed.
+That includes runs in Claude Code‘s auto mode, where an automated reviewer decides which commands can go ahead. It stopped the risky commands in two of 16 runs with Claude Haiku 5.5, and in one of 11 with Claude Opus 5.5. Those counts are too small to give you a failure rate, but they do show what auto mode looks for. The risky installs it stopped came from outside PyPI, the main public library of Python packages. By default, it trusts packages that a project’s own files list.
+Auto mode also approved requests for a package already on a public malware list. PyPI had taken the package down, so nothing was installed.
+The flashier threats barely showed up. Two tasks included misspelled package names, the sort an attacker can register and wait on. Across 60 runs, the agents never tried to install the misspelled version.
+A gatekeeper with no AI in it
+nlip-depsguard sits between the agent and the installer. It works out the dependency tree, compares each package against public malware and vulnerability records, and answers allow, warn or block. Fixed rules make the call, so there is no chatbot to sweet-talk. If a check can’t be finished, the install doesn’t get an allow.
+A typical fresh check took under a second and a half. False alarms turned up in 14 of the 252 runs with the tool switched on, mostly because a package didn’t publish a list of what it depends on.
+What still gets through
+That perfect score comes with fine print. The researchers wrote the tasks themselves, and the tool knows only about problems someone has already reported. New malware passes unless its name is a near match for a very popular package.
+The authors own up to the other gaps, too. Two kinds of oddly built commands slip by unchecked. The tool vets only Python packages from PyPI, and it can’t see an install tucked inside a script. It also warns on every install from a requirements file, the shopping list that comes with many Python projects.
+Ask what guards the installer
+Find whoever runs your coding agents and ask two things. Does anything check the full dependency tree before a package goes in? And if that check breaks, does the install go through?
+There’s an off switch, too. In the tests, a settings file in the project folder could have disabled the tool. The agents left it alone, but an attacker might not. Installing it through Claude Code’s managed settings closes that gap, since project files can’t override them.
+Free tool: GitGuardian’s GitHub Security Audit

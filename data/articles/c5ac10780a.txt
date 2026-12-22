@@ -1,19 +1,19 @@
-SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft
+SpaceX launches world's largest rocket, successfully catches booster
 SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.
 SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site, a feat it aims to repeat with the upper stage in just under a day.
-A livestream by Elon Musk's company showed the rocket, the world's biggest at 124 meters (407 feet) tall, roaring into a nearly cloudless sky from Starbase, along the South Texas coast, shortly after 3:00 pm (2100 GMT).
+A livestream by Elon Musk's company showed the rocket, the world's biggest at 124 metres (407 feet) tall, roaring into a nearly cloudless sky from Starbase, along the South Texas coast, shortly after 3pm (2100 GMT).
 Just minutes later, the Super Heavy booster separated from the upper stage and flew back to the launch pad, slowly coming to rest onto the tower's extended arms.
 The upper stage continued into space where it is set to orbit Earth several times and release 24 Starlink satellites before attempting its own return on Tuesday afternoon.
 SpaceX successfully caught the rocket upper stage for the first time during last month's Flight 15, but the booster catch was aborted due to a fuel issue. It splashed down in the Gulf of Mexico instead.
 Successfully returning both stages would represent a momentous step toward fully reusable orbital rockets, which is expected to significantly lower costs of each launch.
 SpaceX has been seeking to rapidly improve Starship since its maiden launch in 2023.
-The rocket, which is set to replace the company's groundbreaking Falcon 9 and Falcon Heavy, is vital to SpaceX's strategy to develop its money-making Starlink satellite constellation and plans to launch orbital data centers.
+The rocket, which is set to replace the company's groundbreaking Falcon 9 and Falcon Heavy, is vital to SpaceX's strategy to develop its money-making Starlink satellite constellation and plans to launch orbital data centres.
 A version of Starship is also set to be used by NASA for its much-delayed Artemis moon missions, while Musk ultimately intends for the rocket to be used to one day colonize Mars.
 There is still work to be done for the project, which is significantly delayed.
 SpaceX said it was incorporating lessons from past flights to improve the heat shield, such as a curved design for the tiles that reduces heating in the gaps between them.
 A highly robust heat shield is key to quickly turning around spaceships for reuse.
 One forthcoming challenge is the unresolved problem of transferring fuel to the spaceship in orbit, a requirement for journeys beyond low-Earth orbit to the Moon or Mars.
-The idea is to place one Starship in orbit, then have it refueled via multiple "tankers."
+The idea is to place one Starship in orbit, then have it refueled via multiple "tankers".
 But because the fuel is supercooled, heat from the Sun will cause some to evaporate, with the rate of that loss key to whether the platform is viable.
 SpaceX's next launch, Flight 17, will be the first from Florida as the company looks to scale its operations and increase launch frequency.
 (FRANCE 24 with AFP)

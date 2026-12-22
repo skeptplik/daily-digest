@@ -4,6 +4,8 @@ Online prediction markets are facing growing scrutiny after users appeared to ca
 The BBC has contacted the White House, CFTC and major platforms Kalshi and Polymarket for comment.
 The proposed law was passed unanimously in the Senate in November, receiving support from both Democrats and Republicans, before clearing the House on Monday.
 Platforms like Polymarket and Kalshi allow users to bet on the outcomes of real-world events and are among the most popular online prediction markets.
+Kalshi says on its website that violent markets - including those related to war, death and kidnapping - are banned on its platform and not allowed by the CFTC.
+The New York-based firm and its rival Polymarket both say on their sites that insider trading is prohibited.
 While the CFTC already has the authority to block bets it deems "contrary to the public interest", the new law would impose an outright ban on specific forms of betting.
 These include contracts related to "terrorism, assassination, war, a US Armed Forces military operation, or similar activity".
 It would also prohibit events that are "reasonably expected" to depend on the death of a person, according to the bill.

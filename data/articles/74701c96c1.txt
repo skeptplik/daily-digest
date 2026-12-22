@@ -1,0 +1,18 @@
+Product showcase: Certo AntiSpy checks for spyware and security slip-ups
+Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices.
+Device security scanning
+The Home screen provides access to two scanning options: Quick Scan and Deep Scan.
+My Quick Scan returned zero issues. Certo found no known malicious keyboards or signs of system tampering and confirmed that Face ID and passcode protection were enabled. Each result includes an explanation of the corresponding security check.
+Deep Scan requires connecting the iPhone via USB to a Windows PC or Mac running Certo’s companion software. This allows the software to examine areas that are otherwise inaccessible to iOS apps and search for indicators of spyware and surveillance tools.
+Checking for data breaches
+Breach Check searches for exposed records associated with an email address. The app identified four data breaches. The results are presented as expandable cards containing descriptions of individual incidents.
+Intruder detection
+Intruder Detection helps users identify potential unauthorized access when their phone is left unattended. During setup, the app offers two actions when someone unlocks the device: capturing a photo or sounding an alarm.
+Security and privacy advisor
+The advisor contains 24 recommendations organized into six categories covering access control, threat protection, account and cloud security, location and app permissions, communications, and data privacy.
+The Access Control section provides instructions for restricting USB accessories, reviewing Face ID settings, locking notes, and enabling Stolen Device Protection. Progress indicators track completed recommendations across each category.
+Secure VPN
+During testing, I connected to a VPN server in the United States. The interface displayed the assigned IP address, connection duration, and uploaded and downloaded data volumes. Users can select server locations and enable a tracker and ad blocker.
+Final thoughts
+Certo AntiSpy presents security information in a way that is easy to understand, even for users with limited technical knowledge. I liked that the scan results explain what is being checked rather than simply reporting whether an issue was found.
+The Security and Privacy Advisor is a useful starting point for anyone reviewing their iPhone’s configuration. Its checklist helps users work through security settings that might otherwise go unnoticed.
