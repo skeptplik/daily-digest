@@ -21,3 +21,7 @@ It comes as concerns over the potential dangers of AI have increased in recent m
 "We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions," OpenAI said.
 "Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing."
 The company said a full report is due within days and the preliminary findings "may contain inaccuracies".
+Buck Shlegeris - CEO of nonprofit Redwood Research which works to reduce risks from powerful AI - said it was "another example of AI developers being surprised by the behaviour of their models".
+Shlegeris said it was "definitely interesting" that the AI agents appeared to pursue more creative goals, as a lot of the observed AI misalignment - when a system's goals or behaviour diverge from what its creators or users intended - usually involves models being "obsessively focused on succeeding at their tasks".
+OpenAI also announced on Monday that it would give some companies and researchers access to its advanced, internal AI models under an initiative called Voyager.
+The company said GPT-Ada - the first model that will be available for use under the initiative - has "already been transformative with OpenAI", and is being used internally for chip development and software engineering.

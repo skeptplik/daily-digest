@@ -1,0 +1,69 @@
+Have you ever checked out a piece of new tech and were like … “Whoa – this is rad. I can’t believe it can do all this!” a minute passes “But huh… I’m not sure when or what I’d use it for?”
+Now the product team will probably hate me forever for saying this, but that’s what I thought when I initially messed around with Azure Functions Hosted Skills. It is so, so cool. One of those “no way” moments when first trying it out. But then when I started to think about it, I couldn’t place where I’d use it over other things.
+I think I have the answer now – Azure Functions team, you don’t have to hate me!! – and I really like where it fits in. So this article explains one of the use cases I’m thinking about… and of course I’m keen to hear what you think too in the comments.
+What even is Functions Hosted Skills?
+Hosted Skills are pretty new yet so lets quickly go over these things and why they’re so cool. Azure Functions Hosted Skills is in preview. It uses Markdown-first instructions to define a hosted skill, while the Functions runtime and model handle event execution. Ok – we’re all good on what Azure Functions are, right? Pretty much pieces of code … functions … that react to events of some sort. Event-driven programming. Something happens in response to an HTTP request, a blob hitting Azure Storage or a message in Service Bus. Functions takes care of the plumbing so you get the parameters of the HTTP request or the blob that changed in Azure storage passed in to the Function, you don’t have to dig to find that. Not to mention Functions provides the infrastructure to scale – and scale down to zero on the Flex Consumption plan – too.
+And of course you’re on the hook for writing whatever code that runs in response to the event that kicked the Function off in the first place.
+That’s where Azure Functions Hosted Skills are different. You’re not so much writing the Function’s code any longer as opposed to giving it a very well-formed prompt / instructions that a LLM then takes and runs for you in response to an event. Functions still gives you the parameters of the event the Function is reacting to but you’re not writing “real code” to react to it.
+Or are you?
+Party tricks
+And it’s at this point that I got tripped up. I could do the party tricks:
+The hosted skill’s instructions: You’re going to get a city’s name in this HTTP request, respond with the current weather conditions of that city and give the user a good reason why they should take the day off from work.
+Matt’s HTTP request: Whoa, what’s the weather in seatle 2day?
+Response: Its 62 F and sunny in Seattle. If you don’t take today off from work you’ll never see the sun again.
+Alright, cool! This thing is firing off an HTTP trigger and pulling the city name from the HTTP request.
+So what’s happening here is the Functions runtime is using that instruction prompt and giving it to an LLM (you get to pick the model). The Functions runtime also provides that LLM access to a harness so the LLM can ask for tools to be invoked. So in the case above there’s a built-in web_request tool that grabbed the forecast for Seattle and then did its text manipulation thing to tell me I’ll never get vitamin D again if I don’t go outside now.
+I mean sure, I could have written (or had GitHub Copilot write) the code necessary to handle an HTTP request and do that snarky weather lookup. But it was kinda cool to easily have it written as an Azure Function by pretty much just writing a markdown file (here’s the sample repo).
+But yeah – when I started messing with this I couldn’t get past the fact that I could’ve done this myself. Doing something like this is amazing as a party trick, but where’s that big value add?
+The soft squishy underbelly
+Then slowly, because I’m dense and it takes me a while, it started to dawn on me where the big value comes in. And one area got me pretty excited.
+The spoiler is: get the LLM and harness to do some work that it’s not capable of out of the box, make it call your code based on what the input it receives means. And use Azure Functions to really make it scale.
+Right, I kind of hit on it above. The LLM already has access to a harness. But what made the light go on for me was when I realized we could give it access to MCP servers. Now when I say MCP servers, in this case I’m talking about custom ones that you or your company might write. Whether they’re for internal or external purposes, the point is you’re putting some code you already have behind an MCP server. (But you could totally use a 3rd party MCP server. And you could even define the deterministic code with plain-language descriptions inside the Function app too if you’re cool with Python.)
+And here’s an important part. Because you’re MCP-izing (that’s right, I just verbed MCP) your code, you’re providing real language descriptions of what the functions do and what their parameters are for. And then you’re telling the harness and LLM that those functions are available to it. And LLMs are really good at taking plain language descriptions and figuring out what to do with them.
+So here’s my point: imagine some input comes in. It’s soft & squishy and very difficult to determine what to do with it by writing “plain old code”. But once that decision is made, handling it is easy.
+And that my friends, is the use case I’m excited about. Azure Functions Hosted Skills takes the best of Azure Functions – reacting to events and having the plumbing hooked up to pass in all the info related to that event along with its super powerful infrastructure. The best of your existing code – doing stuff deterministically according to your business rules. Then combines the two when some squishy input comes in and the LLM figures out what that input means and calls the appropriate code with the appropriate parameters to do the work.
+Matt! You say rolling your eyes, you just discovered MCPs. No, I say, I just discovered how to agenticize your legacy code in reaction to events from Azure services with very little work on your part.
+A squishy example
+Everybody loves e-commerce and customer service examples.
+Imagine you work for a company that has unreliable shipping. WHAT?!? And you are in charge of making sure customers are happy. You already have the functionality built to process returns, process shipping refunds, exhange items, update tickets, and escalate tickets. All you have to do now is handle those incoming requests.
+The code for this is in this repo, but here’s the general flow.
+The overall instructions
+---
+name: The Squish
+description: Triage an unhappy customer's message from a support queue
+trigger:
+  type: queue_trigger
+  args:
+    queue_name: support-tickets
+    connection: AzureWebJobsStorage
+mcp: true
+---
+Each queue message contains a ticket_id and a customer_message.
+Read the whole message. Work out what the customer wants help with,
+not just what went wrong with the order.
+If the request is clear, use the tool that checks whether the store can
+do what the customer wants. Use the ticket_id from the queue message.
+Base your reply on the tool result, not on your own idea of store policy.
+If the message could reasonably mean two different things, just escalate. Don't guess.
+Save your reply as an update on the ticket. If a check fails or no tool
+covers the request, flag it for a human escalation.
+The MCP tool names that call your code then might be:
+- process_return
+- process_shipping_refund
+- exchange_items
+- escalate_ticket
+- update_ticket_info
+And we’ll just assume you implemented all the business logic correctly, like checking something isn’t final sale, stuff like that.
+Then take a look at the front-matter or metadata. It describes what type of Azure Function this is going to be. In plain text (if you consider YAML plain text.) So here we’re dealing with an Azure Storage Queue trigger that’ll fire when a message hits the support-tickets queue.
+The squish
+With those in place, it becomes rather trivial to handle incoming messages that otherwise could be difficult to triage:
+“Everything in the order is fine. But it wasn’t delivered until Monday and I paid extra to get it on Friday. Can I get that back?”
+The process_shipping_refund will get invoked, and then update_ticket_info.
+“Everything in the order is fine. But it wasn’t delivered until Monday and I paid extra to get it on Friday. Can I send them back?”
+The process_return will get invoked, and then update_ticket_info.
+Those messages are close, but the model can distinguish the customer’s intent. Azure Functions Hosted Skills provides the event infrastructure, while the MCP tools enforce the deterministic business rules.
+Of course, in production, you will want your code to validate policy and authorization. And anything that modifies the database should be safe to retry so you don’t get duplicate returns or refunds. In other words, the LLM will handle the intent; you’re still on the line for getting your business logic correct.
+And there it is. The powerful infrastructure that Azure Functions gives you. The squishy handling of LLMs. The business logic that only your code can do. Get that overall prompt (which is actually an .agent.md file) robust enough to handle the squishy-ness at scale and you got yourself something.
+Check it
+So check out the repo I have, it walks you through the code in more detail. You can run all this locally, you’re still gonna need access to an LLM of some sort though, and let me know what you think.
+The killer value-add here, in my opinion, is agenticizing your code using the powerful infrastructure that Azure Functions provides and you can do it in a very easy way.

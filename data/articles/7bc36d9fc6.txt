@@ -1,0 +1,16 @@
+Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.
+AU10TIX said on December 5 that attackers exploited a vulnerability in its platform to access customer organizations' information.
+In data breach notification letters sent to affected individuals on Friday, the company said the threat actors didn't breach any Coinbase system and warned that the stolen information could be used to impersonate the crypto exchange in phishing attacks.
+While Coinbase didn't share the total number of customers affected by this data breach and a Coinbase spokesperson was not immediately available for comment when BleepingComputer reached out, the company 17,382 Texans had their data accessed in the incident.
+"On November 25, 2026, Au10tix discovered that an unauthorized party exploited a vulnerability in one of Au10tix’s systems and used it to access certain identity verification records associated with several of Au10tix’s customers, including records for Coinbase customers," Coinbase said.
+"After identifying this incident, Au10tix evaluated its impact, later notifying Coinbase that its customers’ data was involved. The unauthorized access happened entirely on systems that Au10tix owns and runs, and this incident was not on or related to any Coinbase system."
+The exposed customer information includes affected individuals' names and details from government-issued IDs, such as ID numbers and dates of birth, as well as links to ID images and photos that customers submitted to verify their identity.
+However, Coinbase added that it found no evidence that the accessed information included Social Security numbers, credit card information, bank account numbers, usernames, passwords, or other data that "would directly allow someone to access your Coinbase accounts."
+"We are not aware of any misuse of your personal information as a result of this incident. However, the information accessed could be used to impersonate you, for example to open accounts or apply for services in your name, or to make fraudulent emails, calls, or messages more convincing," it added.
+This is the latest in a series of security incidents Coinbase disclosed in recent years, including one announced in May 2025 that affected 69,461 individuals after cybercriminals stole customer and corporate data.
+That same month, it revealed that cybercriminals working with rogue support agents also stole customer data and demanded a $20 million ransom to keep the stolen information from being published.
+Most recently, the crypto exchange said in February that a contractor accessed the data of approximately thirty customers without authorization in December 2025.
+Update December 21, 14:16 EST: Revised the title to clarify that the data breach was not due to a Coinbase incident.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

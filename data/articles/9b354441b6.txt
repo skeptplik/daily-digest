@@ -1,0 +1,13 @@
+Konami data breach may have exposed up to 2.24 million accounts dating back to 2003
+A cyberattack on Konami Style, the Japanese game publisher’s online store, may have exposed customer records going back to 2003.
+Konami Digital Entertainment, maker of the Metal Gear and Silent Hill video games and the Yu-Gi-Oh! trading card game, said the intrusion happened on December 16 and affects up to about 2.24 million customers who registered between July 24, 2003 and the day of the attack.
+The registration data includes each customer’s name, date of birth, phone number, address, email address and login ID, along with purchase history showing product IDs, amounts and dates. Login passwords were not part of it, and Konami says “No credit card information was leaked.”
+The attacker may also have obtained up to about 6 million delivery records containing names, phone numbers and addresses. Konami counts these by transaction, based on shipping slips and similar paperwork. “Please note that the number of registered users and the number of transactions may overlap,” the notice says.
+The company also lists “some of the digital codes for games that have already been sold,” for PC titles and downloadable content, among the data that may have leaked. It did not say how many codes are involved or whether buyers will receive replacements.
+Once Konami detected the intrusion, it cut off outside access to the store, took the service offline and carried out emergency maintenance. An investigation into the cause and the extent of the damage is under way, and the company has not said how the attacker got in.
+The incident was reported to the Personal Information Protection Commission, Japan’s data protection regulator, on December 17. Konami plans to email affected customers at their registered addresses once the scope of the breach is known, and has promised to share any new findings.
+Customers are warned to watch for phone calls, emails and SMS messages from anyone posing as the company or its store. Recipients should “be extremely careful not to access any URLs, reply to any messages, or provide any personal information,” the publisher advised.
+A run of breaches at Japanese game companies
+Konami is the third Japanese game company since October to report a data breach.
+On October 19, Capcom detected an intrusion affecting CAPCOM ID, the account players use to sign in to its web services and some online games. The attack exposed 11,774,247 records worldwide, mostly email addresses and account details such as the IP address of the most recent sign-in.
+In November, SEGA disclosed that 2,196,044 newsletter email addresses were stolen from ARARA, the email delivery firm it uses for some of its mailings.

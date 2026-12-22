@@ -1,0 +1,3 @@
+Millions of online shoppers have been caught in a data breach of Yotpo, a software platform many had “never heard of”.
+Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data.
+An alleged hacker accessed Yotpo’s records on many companies’ customers, including some shoppers who said they never explicitly opted in to its services.

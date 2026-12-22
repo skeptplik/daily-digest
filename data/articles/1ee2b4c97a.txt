@@ -1,0 +1,41 @@
+The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations.
+The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.
+Lawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology.
+President Donald Trump has not indicated whether he will sign the bill.
+The House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.
+The BBC has contacted the White House about Trump's plans.
+The export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling. It also requires US allies to restrict more sales of chipmaking equipment to China.
+The bill, which has been backed by both Republican and Democratic lawmakers, incorporates parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.
+The European Commission and European Council quickly criticised the adoption of the bill, saying they would continue to oppose any implementation that would harm the EU and its member states.
+Both took particular issue with the Match Act, which pushes allies to align chipmaking equipment restrictions with the US.
+The European Council said in a statement that the "extraterritorial export control measures" in it run counter to shared goals of "ensuring economic security and preventing technological leakage".
+The legislation will have a particular impact on Netherlands based ASML, Europe's most valuable company, which makes the most advanced chipmaking machines in the world.
+The most advanced of those machines have never been sold to China, but the Match Act will impose restrictions on older machines and their servicing.
+"Before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground," European Commission President Ursula von der Leyen said in a statement.
+These new restrictions are likely to reignite trade tensions with both the EU and China.
+Both are already irritated by the Trump administration's move to impose new tariffs on them last month over excess manufacturing capacity.
+In the process of approving last year's trade deal with the US, the EU built in tools to allow it to take retaliatory action against US trade restrictions.
+The influential chair of the European Parliament's international trade committee, Bernd Lange, has hinted this should be looked at in response to the new US laws.
+He wrote on social media that the EU should "try to find a solution with our US counterparts, but we should also be ready to defend our sovereignty".
+Meanwhile, US-China trade relations remain tense because an extension to their truce has yet to be agreed. The agreement is set to expire on 10 January.
+China has said it will take "resolute measures" against the bill and accused the US of "overstretching the concept of national security" and "abuse" of export controls.
+China has already shown a willingness to use its control over rare earths, which are crucial to the manufacturing process for computer chips, to its advantage.
+Any escalation of trade tensions between the world's two biggest economies is likely to be detrimental to the wider global economy too.
+US lawmakers praised the bill.
+"It took a Nvidia scandal to wake up the American people and that's why these export controls are important to ensure it never happens again," Congressman Michael McCaul, a Texas Republican, said on the floor of the House before the vote. "When the executive fails to do its job, Congress must step up to the plate."
+Illinois Democrat Bill Foster, on the House floor, added that being able to locate the chips is the first step in making sure that US chips cannot be diverted to China, North Korea, Russia, Iran or other "bad actors".
+The vote came just before the House adjourned for the year. The newly elected Congress, chosen in November's midterm elections, will be sworn in on 3 January.
+Erich Grunewald, a senior researcher at the Institute for AI Policy and Strategy, told the BBC's World Business Express that the act is the biggest move that the US Congress has made on export controls in almost a decade.
+The Nvidia scandal galvanised lawmakers, Grunewald said, and prompted Congress to address several problems surrounding the chips, including smuggling.
+The legislation also prompts the Trump administration to start negotiating with countries to replicate the export controls and puts "real pressure on a few key companies in these countries".
+If those negotiations do not work, there is a "fallback mechanism" where the US essentially forces these countries to control these exports to China, he said.
+"The justification it uses for that is that these machines are made with US components and technology," he said.
+Chris McGuire, a senior fellow for China and Emerging Technologies at the Council on Foreign Relations, celebrated the passage of the "extremely detailed, technical legislation".
+But he warned that Congress and the Trump administration should not ignore the problem going forward. "There is a ton of export control-related work that still needs to happen to close existing loopholes," he wrote on X.
+Momentum to pass export-control legislation has been building since Huang came to Capitol Hill earlier this month and testified that he believed that computers with Nvidia's chips were being smuggled into China.
+He was also questioned about his affair with Alice Huang, a former executive at Singapore-based firm Megaspeed, which bought billions of dollars' worth of equipment containing Nvidia's advanced AI chips.
+Huang said neither Nvidia nor its direct customers had transferred chips to China, but that did not seem to ease US lawmakers' concerns.
+In prepared remarks for his classified hearing in front of the House Intelligence Committee, Huang said Nvidia would now retain ownership of its AI systems for overseas operators and it would monitor where its chips are used.
+Last week, Commerce Secretary Howard Lutnick was grilled by lawmakers on Capitol Hill over the smuggling of advanced AI chips into China.
+While pushing back on allegations that he was slow to blacklist Megaspeed, Lutnick acknowledged that chip "smuggling happens", but insisted he had worked to close loopholes and deflected blame onto other officials.
+With reporting from Nardine Saad

@@ -1,0 +1,10 @@
+The leak included names or nicknames and email addresses of customers who had left online reviews in 2024 or earlier, IKEA said.
+IKEA has said that personal data belonging to people who reviewed its products was accessed in a hack targeting a third-party provider.
+The company said a "data breach" had impacted Yotpo, a firm the furniture giant uses to manage customer reviews.
+"We recently became aware of a data security incident involving a third-party service provider that manages customer ratings and reviews on behalf of IKEA," Ingka Group, IKEA's largest franchisee, said in a statement shared with Euronews on Monday.
+"We can now confirm that we have experienced a data breach originating from our third-party provider, Yotpo," it continued, adding that it was working to understand the scale of the breach.
+The company has notified authorities and is taking steps to inform affected customers, it said.
+The leak included names or nicknames and email addresses of customers who had left online reviews in 2024 or earlier, according to IKEA.
+Yotpo told Euronews it had become aware of "third-party claims that they had gained access to Yotpo data" on 10 December.
+"Based on our investigation to date, supported by external cybersecurity experts, we have determined that a third party obtained unauthorized access to certain internal data systems and downloaded data from them," it said, adding that specialists had advised that the unauthorized access had been "contained" as of 14 December.
+"Our security and client services teams, together with those experts, continue to monitor our environment and are supporting affected customers directly," its statement added.

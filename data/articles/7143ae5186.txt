@@ -1,0 +1,13 @@
+Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft
+Two Polish energy companies, Orlen and Tauron, experienced cyber incidents that disrupted operations and may have exposed customer data.
+Orlen fuel deliveries and card payments disrupted
+Orlen, an oil and fuel company with refineries in Poland, Lithuania and Czechia and some 3,500 fuel stations in seven countries, wrote on X that its infrastructure had been hit by “a serious cyberattack”. Its refineries and energy facilities kept running, but fuel deliveries from its depots were interrupted and card payments at its stations were affected.
+Orlen Baltics Retail suspended operations at its stations in Lithuania, and Czech subsidiary Orlen Unipetrol had trouble fulfilling wholesale orders.
+Although it is still unknown who is behind the attack, energy minister Miłosz Motyka passed on Orlen’s assessment to Polish media. “Orlen indicates it was most likely the Russian Federation,” he said, warning of an enemy that will keep changing its methods to cause as much damage as possible.
+The minister also noted that Poland has recorded several times more cyberattacks this year than in previous years. The government has responded with more funding and more cybersecurity specialists, he added, and state companies block access as soon as they detect a break-in attempt.
+The company restored operations at all affected depots by the next day, and in its latest update said both its infrastructure and card payments were working again after being disrupted by the attack.
+Tauron customer data may have been stolen
+Tauron, one of Poland’s largest energy groups, which generates, distributes and sells electricity, warned of possible unauthorized access to systems used by its subsidiaries Tauron Sprzedaż and Tauron Sprzedaż GZE.
+According to initial information, personal data from “a significant customer base” may have been obtained, and the company is still investigating the scope.
+Tauron said it had notified the national CSIRT and UODO, Poland’s data protection authority. The company is advising customers to block their PESEL (Poland’s national identification number), to be wary of unexpected texts, emails and calls, and never to give passwords, authorization codes or banking details to anyone claiming to represent Tauron.
+“If we confirm that a breach of personal data of specific individuals may have occurred, those whose data may have been affected will be notified in accordance with applicable law,” the company stated.

@@ -1,0 +1,15 @@
+American clinical laboratory Quest Diagnostics is notifying 2.45 million people that their information might have been compromised in a data breach.
+The incident was discovered on October 21 and involved Quanum Lab Services Manager (LSM), a system certain Quest clients use to order tests and receive results. Hackers had access to patient data between October 12 and October 21, it says.
+“The company has determined that the party responsible for the incident obtained access to certain patient information. The information involved varied by individual,” the healthcare giant said in a filing with the Securities and Exchange Commission.
+Quest says the compromised information may include names, contact details, dates of birth, gender, Social Security numbers, test information (such as diagnosis codes and lab results), and health insurance plan name or group/member identification numbers.
+The unauthorized access occurred exclusively within Quanum LSM, and no financial information or driver’s license numbers were accessed, Quest says.
+“We have no evidence or indication that personal information remains in the possession of any unauthorized individuals, or that personal information was actually misused, sold, offered for sale, or published, or that there was any attempt to do so,” the company notes in an incident notice.
+The company mailed notification letters to the potentially impacted individuals and is providing them with free credit monitoring, fraud consultation, identity theft restoration, and dark-web monitoring services through Kroll.
+Quest says the incident did not disrupt its operations and is not believed to have a material impact on its business, results of operations, or financial condition.
+In response to the incident, the company launched incident response protocols, terminated the attacker’s access, and reset user passwords.
+It remediated and restored the Quanum LSM system by October 23, notified regulators and law enforcement, and investigated the data breach with support from a third-party forensics firm.
+Quest has not named the threat actor responsible for the incident, and SecurityWeek has not seen any known ransomware or extortion group claiming responsibility for it.
+Related: British Tax Agency Data Breach Impacts 8.5 Million
+Related: Guitar Center Data Breach Hits Nearly 4.4 Million People
+Related: Konami Data Breach May Affect 2.2 Million Records
+Related: Redis Development Systems Hacked, Customer Data Exposed

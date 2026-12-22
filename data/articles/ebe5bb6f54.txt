@@ -1,0 +1,35 @@
+China-linked attackers used AI agents to target nearly 300 organizations
+A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says.
+A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media.
+One operator
+When we first covered ARTEX-powered, China-linked attacks in November, CrowdStrike had confirmed post-exploitation activity at nine organizations. Its latest update doesn’t say how many of the 290 targets were actually breached.
+The company now believes that a single person probably ran the campaign, with about 200 short prompts in Chinese. The agents turned those into more than 9,000 sessions and nearly 358,000 LLM calls.
+It was also cheap: according to CrowdStrike’s calculations, the DeepSeek bill for nine days of activity on one ARTEX host comes to between $1,400 to $2,800, though the real total was likely higher and “suggests modestly resourced adversaries can likely afford campaigns of this scale.”
+The targets include foreign ministries, about 100 US think tanks and policy organizations, telecoms, and critical minerals companies.
+The attackers mostly got in through internet-facing applications, then relied on stolen credentials and tunnels. Code execution on individual victims’ systems took roughly 6 to 16 hours. Interestingly, stealth was not always a priority: one 11-minute password spraying run locked 129 of 135 accounts at a single organization.
+CrowdStrike says that the operator tied to steer clear of CrowdStrike’s own Falcon sensor, telling the agents to avoid Windows hosts in the domain that are running it. (The company saw no attempts to disable it.)
+Aside from the previously noted use of the BloodAlchemy backdoor, CrowdStrike tied three more malicious tools to the group:
+- Pressgang, a Linux implant that supports remote shell, file transfer, and in-memory plugins
+- Graphode, a Windows backdoor that uses OneDrive for command and control
+- Cobalt Strike, which was staged, but not seen deployed
+At one telecom provider, the attackers went after the identity layer. They pulled signed SAML responses from debug logs on two identity provider servers, and used a stolen krbtgt account hash to forge a “golden ticket” that opens up the whole domain. They also prepared a forged ticket for the provider’s Entra ID environment, but CrowdStrike doesn’t know whether they used it.
+Phishing is also a new addition to their tradecraft: in late November, the group created two pages aimed at a North American government entity, one that asks for passwords, and another that abuses Microsoft 365’s device code flow.
+A related cluster?
+Okta’s recent report tracks the activity it associated with O-UNC-103 – a threat actor that may or may not be or be related to Vapor Panda – and says it was still active in December.
+Some of the techniques and infrastructure resemble those in CrowdStrike’s reporting on Vapor Panda, but Okta stopped short of attributing the attacks to a specific entity.
+The attackers probed identity systems by registering accounts with disposable email addresses, then logged in with service account passwords, API tokens, session tokens, and client secrets they already had. (Okta doesn’t know how those were stolen.)
+“In every intrusion event where an account password provided the agent with access, multifactor authentication was not required in policy,” the company added.
+Once in, the attackers created users, reset passwords and MFA factors on privileged accounts, and used stolen API tokens to give accounts access to the apps they were after. Those included Office 365, cloud consoles, developer tools, and VPNs.
+The company considers this cluster “likely aligned with the interests of the People’s Republic of China.” It’s more specific about its targets in the semiconductor industry: chip designers, foundries and their hardware suppliers, and companies that supply software to chipmakers and the wider datacenter industry.
+The attackers also targeted suppliers of rare earth minerals, telcos, US Federal regulators and US-based think-tanks, research institutions, and media organizations in the US and UK.
+Advice for defenders
+CrowdStrike says the campaign’s scale almost certainly comes from the agents’ speed and persistence, not the operator’s skill.
+“Over the next 12 months, other China-nexus adversaries will highly likely adopt agentic frameworks such as ARTEX, increasing the number of simultaneous intrusions and shortening the interval between initial access and domain compromise,” Crowstrike opined, and warned organizations against chasing individual tools or IP addresses, as the agents can rewrite their own code and reroute.
+“Patching, secrets management, and authentication hardening close the doors these agents walk through; revoking credentials, applying deny-all IAM policies, and blocking at the web application firewall are what actually ended ARTEX’s access,” the company added.
+It also advises disabling SAML debug logging, resetting the krbtgt password twice after a suspected domain compromise, and blocking device code flow where it isn’t needed.
+Okta recommends:
+- Detecting and blocking account registrations from disposable email domains
+- Implementing application security best practices
+- Mandating the use of multi-factor authentication and opting for phishing resistant authentication wherever possible
+- Constraining the use of tokens by client and IP
+- Monitoring, alerting and responding to anomalous access patterns and high failure rates.

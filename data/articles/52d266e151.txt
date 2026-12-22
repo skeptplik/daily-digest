@@ -1,0 +1,16 @@
+Hackers target Libyan state-owned telecom provider, disrupting government services
+Libyan authorities said on Sunday that a cyberattack targeting the country’s state-owned telecommunications provider had disrupted access to several government websites.
+In a joint statement, Libya’s telecommunications and cybersecurity authorities said they had detected an attack over the weekend targeting servers operated by Libya Telecom and Technology (LTT), one of the country’s leading internet and web hosting providers.
+Libya’s national computer emergency response team (LY-CERT) and the company’s technical staff are working to contain the attack, determine its origin and fully restore affected services, the authorities said.
+Officials did not identify which government websites were affected, disclose the full extent of the disruption or say whether any government data had been compromised. No threat actor has been publicly identified.
+The attack has raised concerns about the security of Libya’s digital infrastructure and government institutions.
+Earlier this month, Libyan prosecutors announced the detention of some civil registry employees as part of an ongoing investigation into unauthorized access to government databases and the manipulation of citizens’ identity records. The scheme reportedly allowed foreign nationals to fraudulently obtain Libyan identity documents.
+In a separate statement on Sunday, Libya’s parliamentary security committee warned that if the civil registry incident and the attack on LTT were found to be linked, they would pose a serious threat to national security and go beyond ordinary cybercrime.
+Such incidents, lawmakers said, could undermine the country’s sovereignty, compromise citizens’ legal rights and threaten the integrity of Libya’s demographic records.
+“Civil registry databases, telecommunications networks and government electronic systems are not merely administrative systems or technical services,” the committee said. “Rather, they constitute sovereign assets of the state.”
+There is no publicly confirmed link between the two incidents.
+The committee urged parliament to move forward with an earlier proposal to establish a national cybersecurity council to protect Libya’s telecommunications networks, government systems and databases.
+“Negligence in protecting telecommunications networks and government systems could result in damage extending beyond the targeted institutions, affecting citizens’ rights ... and national security as a whole,” the committee warned.
+Libya has been divided between rival administrations in the east and west for more than a decade, with its internationally recognized government based in the western city of Tripoli. LTT is also headquartered in Tripoli but provides internet and hosting services across the country.
+Daryna Antoniuk
+is a reporter for Recorded Future News based in Ukraine. She writes about cybersecurity startups, cyberattacks in Eastern Europe and the state of the cyberwar between Ukraine and Russia. She previously was a tech reporter for Forbes Ukraine. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.

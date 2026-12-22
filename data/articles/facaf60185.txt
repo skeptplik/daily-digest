@@ -1,0 +1,15 @@
+Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people
+Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results.
+The company filed notice with the Securities Exchange Commission (SEC) late on Friday explaining that hackers breached its Quanum Lab Services Manager system that customers use to place test orders and receive and look up results.
+The hackers obtained patient information that includes Social Security numbers, test information that ranged from the tests ordered to the diagnosis codes and results, as well as health insurance information and contact data.
+Quest Diagnostics said it plans to notify the 2.45 million people impacted by mail and post a notice on its website. The company said the incident did not disrupt its business operations or the ability to serve patients. Insurance will cover most of the liabilities and costs tied to the cyberattack, the company said.
+The filing comes after Quest took the platform offline for several days in October following the discovery of unauthorized access. Customers were forced to use paper requisitions in place of the online system and law enforcement was involved in the response.
+No hacking group ever took credit for the attack.
+Quest is one of the largest clinical laboratory companies in the U.S., reporting more than $11 billion in revenue last year.
+It is one of several testing firms to report cyber incidents in 2026, with Baylor Genetics recently admitting that a data breach impacted more than 2.8 million of its patients and exposed lab results, medical testing information, Social Security numbers and more.
+Healthcare companies have been repeatedly targeted by hackers over the last three months, with several attacks causing significant impact on patients across the U.S. Over the last week, the AdvancedMD platform used by thousands of doctors was down.
+Practices use AdvancedMD for billing, clinical documentation, scheduling, patient communication and more.
+A spokesperson said the company is “actively investigating a technical security concern, and we have temporarily taken our platform offline as a precaution.” Cyber experts have been hired to help with the issue.
+“We know you rely on AdvancedMD to focus on patient care and keep your practice running. We understand the disruption this outage is causing you, your staff, and the patients you serve,” the spokesperson said, adding the company expects the system to be back online by Monday afternoon.
+Jonathan Greig
+is a Breaking News Reporter at Recorded Future News. Jonathan has worked across the globe as a journalist since 2014. Before moving back to New York City, he worked for news outlets in South Africa, Jordan and Cambodia. He previously covered cybersecurity at ZDNet and TechRepublic.
