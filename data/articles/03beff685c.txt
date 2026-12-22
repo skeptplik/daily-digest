@@ -1,0 +1,19 @@
+Ivanti has suspended all IT Service Management (ITSM) cloud environments in response to an active AI-assisted campaign targeting its customers.
+The attack started on December 17 and was initially limited to the WAZ environment. As a proactive measure, the company previously stopped VPN, BIDS, and Anonymous User services.
+On December 20, Ivanti observed suspicious login activity in other environments and decided to pause the ITSM cloud environments to contain the activity.
+During the attack, the threat actor accessed a database containing credentials that customers had shared with Ivanti ITSM.
+Ivanti says it has received reports that the attack has been using the leaked credentials to access customer environments. At least one customer environment was compromised.
+“We are only aware of a handful of customers whose data may have been impacted, and we have been in contact with these customers. Currently, we are not aware of any other customer data being impacted,” Ivanti said on Monday.
+The company has observed suspected malicious traffic coming from two dozen IP addresses. Initially, the suspicious login activity originated from Hong Kong, China, and Singapore, but Ivanti expects the attacker to pivot to additional regions.
+According to Ivanti, the attack was automated, likely using Artex and other AI tools, and abused legitimate functionality. The company believes no zero-day vulnerability has been exploited as part of the campaign.
+“We are working to restore functionality as quickly as possible. We do not yet have an estimated time for restoration,” Ivanti said.
+Ivanti also told customers to review service principals and application integrations in their Entra ID tenants for suspicious activity connecting Ivanti to Microsoft 365. The activity may show in Entra ID and Microsoft Graph logs beginning December 20, or even earlier, Ivanti says.
+Cybersecurity firm Nomios says it has observed authentication activity involving Microsoft Entra applications associated with Ivanti ITSM integrations.
+“The activity included failed and successful authentication attempts using application credentials, followed by Microsoft Graph requests involving directory information and resources accessible through the affected integrations,” Nomios says.
+Microsoft has attributed the campaign to an emerging threat actor tracked as Storm-3429. Using Ivanti integrations, it accessed Microsoft Entra ID tenants and queried Microsoft Graph to perform reconnaissance, search victim mailboxes, and set up persistence.
+“We assess that the threat actor used an agentic offensive framework (AOF) to automate the activity. This highlights how attackers can combine compromised application credentials with AI-enabled tooling to accelerate reconnaissance and access to organizational resources without requiring interactive user sign-ins,” Microsoft notes.
+Both Ivanti and Nomios have published indicators of compromise (IoCs) associated with the campaign. Organizations are advised to review the IoCs, hunt for suspicious activity, and rotate potentially exposed credentials as soon as possible.
+Related: AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration
+Related: 2026: The Year Cybersecurity Changed Speed
+Related: Microsoft Security Scan Triggered Major Azure Outage
+Related: OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities

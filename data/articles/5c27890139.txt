@@ -17,8 +17,11 @@ If the trial is successful, a much larger study would still be needed to show wh
 He said the "striking achievement" was technical - an injection under the skin which can deliver a drug to the brain.
 "But families should know that we do not yet have evidence that ARO-MAPT [the drug] preserves memory or slows the disease."
 Current treatments available on the NHS help manage symptoms but do not slow the progress of the disease.
-Two recent drugs, donanemab and lecanemab, which are approved in many countries - but not in the UK - were found to slow cognitive decline by targeting a protein called amyloid in the brains of people with Alzheimer's disease.
-But the medicines also came with risks and required lots of infusions and scans, leading the NHS to refuse to pay for them.
+Two recent drugs, donanemab and lecanemab, were found to slow cognitive decline by targeting a protein called amyloid in the brains of people with Alzheimer's disease.
+The drugs have been licensed in the UK since 2024, but are only available privately at a cost of roughly Â£80,000 for an 18-month course.
+The health watchdog rejected both drugs for use on the NHS after judging that the health benefits were too modest to justify the cost.
+Each drug requires regular intravenous infusions and monitoring with scans to check for the risk of brain swelling.
+A final decision is due early in 2027 after discussions on cost between the manufacturers and the NHS.
 Targeting the tau protein may offer more hope, said Prof Tara Spires-Jones, from the University of Edinburgh.
 "Tau pathology in the brain is much more closely linked to brain cell death and cognitive decline, meaning tau lowering therapies are likely to have a more potent effect on slowing or stopping symptom progression."
 Another drug which lowers tau, Diranersen, is further along in testing and is now in the last stage before approval, with results showing slowing of cognitive decline.

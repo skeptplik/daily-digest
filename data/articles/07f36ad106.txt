@@ -1,5 +1,0 @@
-Data breach fines to depend on scale and precautions taken: privacy chief
-Commissioner Ada Chung says firms that took practicable steps to protect personal data may not be in breach, as the city proposes a 48-hour reporting rule
-Hong Kong’s privacy watchdog will consider the scale of a data breach and the precautions an organisation had in place before imposing administrative fines under a proposed framework to counter a recent surge in data leaks.
-Privacy Commissioner Ada Chung Lai-ling said on Tuesday that authorities would weigh several factors in setting the fine under the proposed amendments to the Personal Data (Privacy) Ordinance.
-“For instance, we will consider the scale of the data breach, the number of people affected, the amount and nature of leaked information, as well as the scale of the organisation,” Chung told a radio programme.

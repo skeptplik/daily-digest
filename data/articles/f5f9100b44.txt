@@ -1,0 +1,19 @@
+OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code
+OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers.
+Vulnerability discovery and patching
+According to OpenAI’s evaluations, GPT-6.2 Cyber and GPT-6.3 Astra outperformed previous models in cybersecurity tasks. In ExploitBench Plus, which tests whether models can exploit a known vulnerability to execute arbitrary code within the Chrome browser’s rendering process, GPT-6.2 Cyber succeeded in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2.
+ExploitBench Plus (Source: OpenAI)
+GPT-6.2 Cyber can analyze and patch software binaries, enabling developers to scan compiled software, third-party libraries, and proprietary firmware before release.
+“We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself,” the company said.
+This capability could help security teams protect legacy systems without ongoing security support or deploy temporary fixes while waiting for vendor patches.
+Discovering vulnerabilities with limited human guidance
+OpenAI says that the model can discover critical vulnerabilities and develop working patches using a description of the threat model and a research objective.
+During internal testing, Greg Brockman, OpenAI’s President and Chairman, used the model to uncover exploitable vulnerability chains in a popular operating system and a hardware security device. He also discovered remotely exploitable vulnerabilities in a router and a mobile phone running the latest software. The model patched the router’s firmware and verified on the device that the fix blocked the original exploit.
+OpenAI discovered vulnerabilities that allowed attackers connected to a guest Wi-Fi network to gain root access to enterprise wireless access points. Other flaws allowed remote attackers to execute commands with root privileges on enterprise firewalls without credentials.
+An earlier version of GPT-6.2 Cyber uncovered vulnerabilities in a major mobile operating system that allowed ordinary apps to execute code within a privileged system process. The company is working with maintainers to address the vulnerabilities.
+Availability and security safeguards
+GPT-6.2 Cyber is also available through Amazon Bedrock. OpenAI is giving all Daybreak Red customers access to GPT-6.3 Astra and inviting more individuals and organizations to test GPT-6 Astra and GPT-6.1 Sol through Daybreak Blue with fewer refusals when handling cybersecurity tasks.
+To expand access to its cybersecurity models through Daybreak, OpenAI tightened account security, improved misuse monitoring, and introduced controls to block high-risk activities, including for approved users.
+GPT-6.2 Cyber supports authorized offensive security testing. GPT-6.3 Astra retains restrictions on certain offensive cybersecurity tasks.
+“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT-6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate,” said Dan Guido, CEO of Trail of Bits.
+OpenAI is also introducing private preview programs that will allow organizations to work with its cybersecurity researchers. The company is inviting software developers, device manufacturers, and critical infrastructure operators to participate in developing a binary scanning service for vulnerability discovery, impact assessment, and remediation prioritization.

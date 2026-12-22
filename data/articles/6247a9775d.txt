@@ -1,0 +1,16 @@
+Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts
+Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky.
+The campaign was spotted in early December and involves two kits, Coruna and DarkSword. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18. If the phone is vulnerable, loading a malicious page is enough to infect it, and the owner doesn’t have to tap anything.
+Researchers saw the exploit code running from inside the Instagram app and suspect that victims land on those pages through ads or links shared on social media, although they have not confirmed it.
+The thieves are after users of Coinbase, MetaMask, imToken, TokenPocket, TronLink and Trust Wallet. Dormant code for a seventh wallet, Tonkeeper, was found too.
+“Both Coruna and DarkSword progress past initial browser exploitation to deploy a persistent task client that conducts ongoing data collection until the device is rebooted. Beyond wallet secrets, the implants collect audio, screenshots, photos, clipboard contents, files, protected keychain records, and device and application metadata,” researchers explained.
+From espionage to theft
+In March, Kaspersky tied Coruna to Operation Triangulation, a spying campaign that targeted the iPhones of dozens of its own employees and became public in June 2023. The kit is an updated version of the code used in those attacks to take over the core of the operating system.
+“A framework we first uncovered in Operation Triangulation is now paired with DarkSword to hit everyday iPhone users,” said Yaroslav Kikel, security expert at Kaspersky’s Global Research and Analysis Team (GReAT).
+“Once surveillance-grade exploit kits leak into the wild, today’s low-barrier tooling — including widely accessible AI coding assistants — makes it easier than ever for less skilled cybercriminals to dissect, stitch together and repurpose complex codebases they could never have engineered from scratch,” added Kikel.
+Some versions of the malware look unfinished. The malware wipes crash and diagnostic data to hide the break-in, then leaves wallet records in plaintext and debug logs on the phone. Kaspersky also found broken and incomplete code, which it takes as a sign that the attackers are altering leaked frameworks and using them before they are finished.
+Advice for iPhone owners
+Apple has patched the flaws, and phones on current iOS releases are protected against both kits.
+Everyone else should restart their iPhone and install the latest update, Kaspersky advised. The restart disrupts malware running in memory, and the update closes the holes it came through.
+“Avoid opening unfamiliar links or promotional pages inside social media apps. Users running older, unpatched iOS versions who suspect exposure should update their device immediately, transfer cryptocurrency assets to fresh wallets created on a clean device, and review and terminate active login sessions inside Telegram and Instagram security settings,” the company said.
+People at higher risk of being targeted can turn on Lockdown Mode, an Apple setting that restricts browser features these attacks depend on.

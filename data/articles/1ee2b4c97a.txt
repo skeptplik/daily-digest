@@ -28,7 +28,7 @@ US lawmakers praised the bill.
 "It took a Nvidia scandal to wake up the American people and that's why these export controls are important to ensure it never happens again," Congressman Michael McCaul, a Texas Republican, said on the floor of the House before the vote. "When the executive fails to do its job, Congress must step up to the plate."
 Illinois Democrat Bill Foster, on the House floor, added that being able to locate the chips is the first step in making sure that US chips cannot be diverted to China, North Korea, Russia, Iran or other "bad actors".
 The vote came just before the House adjourned for the year. The newly elected Congress, chosen in November's midterm elections, will be sworn in on 3 January.
-Erich Grunewald, a senior researcher at the Institute for AI Policy and Strategy, told the BBC's World Business Express that the act is the biggest move that the US Congress has made on export controls in almost a decade.
+Erich Grunewald, a senior researcher at the Institute for AI Policy and Strategy, told the BBC's World Business Report that the act is the biggest move that the US Congress has made on export controls in almost a decade.
 The Nvidia scandal galvanised lawmakers, Grunewald said, and prompted Congress to address several problems surrounding the chips, including smuggling.
 The legislation also prompts the Trump administration to start negotiating with countries to replicate the export controls and puts "real pressure on a few key companies in these countries".
 If those negotiations do not work, there is a "fallback mechanism" where the US essentially forces these countries to control these exports to China, he said.
