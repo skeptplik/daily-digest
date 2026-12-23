@@ -19,7 +19,7 @@ The US government expects Wednesday, 23 December, to be the busiest day for air 
 The Transportation Security Administration (TSA) is preparing to screen 18 million travellers during the holiday rush, he said.
 "With regards to air travel, we anticipate that this will be a season that is the highest that we've seen in 20 years," Duffy added.
 The US Federal Aviation Administration (FAA) warned that "strong winter storms impacting the west are sweeping eastward and will bring snow, rain and wind across the US through Thursday".
-More than 5,000 flights within, into or out of the US were cancelled or delayed on Tuesday, and more than 1,000 already delayed for Wednesday, according to flight-tracking website FlightAware.
+More than 8,000 flights within, into or out of the US were cancelled or delayed on Tuesday, and more than 2,800 already delayed for Wednesday, according to flight-tracking website FlightAware.
 Several airlines, including American Airlines, Southwest Airlines, Delta Air Lines and JetBlue, are allowing customers to rebook or cancel their flights.
 Weather especially around Atlanta, Nashville, Chicago, New York, Detroit and Washington, DC, could cause flight disruptions, according to aviation weather expert Scott Dennstaedt.
 "All those areas are going to be potentially problematic," he said.
@@ -29,5 +29,5 @@ West coast cities and states already affected
 Seattle, in the north-western state of Washington, was one of the first cities to be hit by the severe weather.
 Seattle-Tacoma International Airport recorded 5in (13cm) of snow on Sunday, almost as much as the city typically receives in an entire year.
 The storm grounded planes and forced people to abandon cars, and the number of homes and businesses without power in Seattle peaked at around 60,000. As of Tuesday morning, according to the city's website, more than 7,000 customers remained without power.
-Across Washington state, nearly 150,000 customers remained without power on Tuesday. In Oregon, to the south, nearly 20,000 customers were affected and in nearby California around 11,000 were without power.
-Across the US, more than 200,000 customers were experiencing power outages Tuesday morning as a result of storms, according to monitoring site Poweroutage.us.
+Across Washington state, nearly 80,000 customers remained without power on Tuesday. In Oregon, to the south, nearly 3,700 customers were affected and in nearby California around 6,000 were without power.
+Across the US, more than 125,000 customers were experiencing power outages Tuesday night as a result of storms, according to monitoring site Poweroutage.us.

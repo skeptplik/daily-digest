@@ -1,0 +1,43 @@
+Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December.
+It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at State Trustees Victoria.
+On Wednesday, Australia’s oldest medical research institute revealed a hack may have exposed volunteer blood donors’ medical conditions and medication records.
+Melbourne’s Walter and Eliza Hall Institute apologised to donors in an email after an unauthorised actor accessed and copied their records, which also included names, dates of birth and contact details.
+Pet supply retailer Petbarn also disclosed on Wednesday it had suffered a cyber-attack – on 18 December.
+Lucas Barry, the chief executive of Petbarn’s parent company, Greencross Pet Wellness Company, said in an email to customers there had been unauthorised access to a Petbarn customer database, with no impact to wider systems.
+The forensic investigation was ongoing, but Barry said information accessed could included email addresses, mobile numbers, dates of birth, shipping or billing addresses, gender, and incomplete payment card or PayPal details.
+The company said full payment card numbers were not stored and could not be accessed.
+The Australian Signals Directorate last week advised major companies to reduce unnecessary internet exposure and disconnect systems that were not essential.
+The Australian Taxation Office (ATO) said that, on advice from the Home Affairs department and the Australian Cyber Security Centre, it would take some of its services offline from 24 December 2026 until 4 January 2027.
+Affected systems include online services for foreign investors, and non-residents, the Australian Business Register, Australian Business Registry Services, SuperTICK, SuperMatch, ATO Law, the Tax Practitioner Board website, ATO Careers, and online tax file number applications.
+Other services for individuals, businesses, and agents will remain available, including lodging and paying online, the ATO said.
+“The steps reduce potential exposure to cyber threats while maintaining essential services that support taxpayers, businesses and tax professionals to meet their obligations and conduct their business,” the agency said.
+The Australian Securities and Investments Commission announced its online portals and register would close within hours and reopen on 4 January, in a statement on Wednesday.
+Asic said it would strengthen its defences over the break, during which Australians would not be able to register companies or business names, update company information, or lodge documents and regulatory reports online.
+“We understand this will cause inconvenience and may disrupt business activities, and we apologise for the impact,” the statement read.
+The federal Treasury said it would close its foreign investment portal to “reduce security risks and help protect our systems and your information”, while the finance department would close GrantConnect and AusTender.
+The federal Department of Employment and Workplace Relations said it would close online access for employment services and apprenticeship portals, among others. Home Affairs had already shut some of its online portals after a cyber-attack.
+ASD was approached for comment, and a full list of federal websites affected has been sought.
+Queensland government electricity providers Ergon Energy Network and Energex have also taken business and customer portals offline.
+More than 100 Australian organisations and businesses have reported a data breach in the last month, including numerous government bodies.
+Security agencies on Tuesday revealed Australia was facing 70% more cyber-attacks than it did in 2025.
+The highest profile has been at top supermarket chain Woolworths, which analysts have estimated will lose $1.1bn in sales due to its cyber breakdown.
+Coles, its biggest supermarket competitor, reported on Wednesday its sales had risen by an estimated $360m in the fortnight since its rival was hacked.
+State Trustees breach
+One of the most recent breaches occurred at State Trustees Victoria, a government-backed company providing legal services including wills, powers of attorney and deceased estate administration.
+Its clients are people in vulnerable positions, unable to manage their own affairs due to disability, illness or injury. In its 2025 annual report, it said it managed $2.9bn and had nearly 10,000 financial administration clients.
+The Victorian government had not reported any hack until its State Trustees emailed clients on Monday, notifying them of a breach.
+State Trustees did not publicly comment on the breach until it was contacted by Guardian Australia. Its chief executive, Melissa Reynolds, said affected clients had been notified.
+She said the breach did not access usernames, passwords, wills, power of attorney documents or superannuation details.
+“In a very small number of individual cases, limited bank details were impacted,” she said. “These clients have been called personally and formally notified, and we have extended, free of charge, credit monitoring services for those individual clients.”
+She did not specify how many people’s details were accessed.
+“We apologise to the affected clients that any of their information was accessed and thank all our clients for their confidence in us,” Reynolds said.
+Ben Rogers, chief executive of Seniors Rights Victoria, said the hack was especially concerning for clients in vulnerable positions.
+“For an older person experiencing or at risk of elder abuse, the exposure of personal information could create further opportunities for financial exploitation, coercion, or other forms of abuse,” Rogers said.
+“People accessing State Trustees’ services are often entrusting the organisation with some of the most sensitive aspects of their lives. They have the right to expect that info to be handled securely and confidentially.”
+Guardian Australia asked the Victorian premier, Jess Wilson, a series of questions on Tuesday, including whether any other state agencies had been impacted by cyber-attacks in the last month.
+Wilson’s office did not respond by Wednesday morning.
+Most of the breaches reported in December have involved unauthorised access to names and contact details, with only a handful reaching sensitive information such as bank data.
+Queensland Health, another recent reported breach, said on Tuesday that only names, dates of birth, addresses, phone numbers, emails and licence details were accessed. It said it notified 28,965 individuals and 6,841 businesses.
+Some banks, including NAB, have faced cyber incidents affecting services. However, the Australian Signals Directorate’s chief, Abigail Bradshaw, said at a press conference on Tuesday that no Australian banks had been hacked this month.
+The National Cyber Security Coordinator, Michelle McGuinness, at the same event, said there was no need for people to build stockpiles or open extra bank accounts, as has been advised in New Zealand.
+“Our banks are incredibly secure and working very hard to maintain that security,” McGuinness said.

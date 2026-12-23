@@ -1,8 +1,0 @@
-Splitgate developer 1047 Games is abandoning live-service multiplayer titles to focus on budget-priced indie games.
-In a follow-up to a post-mortem published last week, the developer clarified that it is working on "indie games that you buy once (most likely under $10) and own forever."
-"We've seen a lot of speculation about what we're building next," the post read. "We're not ready to share specifics yet, but we want to set expectations."
-"We've been prototyping multiple games across multiple genres, all of which are ideas that came from people on our team. These are much smaller than anything we've built before, and none are competitive live service shooters."
-"They're all peer to peer, with no live service roadmap, and none of them depend on a large player base to be fun. We're a small team now with no server costs, so we don't need these to sell millions. We can just focus on making and playtesting whatever our devs think is fun."
-In its recent post-mortem, 1047 Games co-founders Ian Proulx and Nicholas Bagamian reflected on the studio's rapid growth and mistakes during the development and launches of Splitgate, Splitgate 2: Arena Reloaded, and Empulse.
-"We didn't have the money to keep paying for a 90-person studio, so we had to lay off some incredibly talented people who worked very hard on these games. Letting them go was the hardest part of all this. Today, our studio is about 25 people."
-"We are really proud of the things our team built, but we also made a lot of mistakes over the years, and we are sorry for them."

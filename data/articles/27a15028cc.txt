@@ -1,0 +1,5 @@
+A 90-day plan for securing enterprise AI
+In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security.
+Pietrabella covers four parts of the attack surface: shadow AI, data leakage, prompt injection, and AI agents. He explains why blocking public tools moves usage to personal accounts, why a zero data retention promise does not follow data through every provider, and why a better prompt will not stop an injection.
+He then lays out a 90-day plan. The first 30 days are for taking inventory and setting rules. The next 30 are for building an approved path with a single control point. The last 30 are for monitoring, testing, and reporting to the board. His advice is to make the secure path the fastest one, so people choose it.
+Sweet Security: Proactive runtime security for cloud and AI
