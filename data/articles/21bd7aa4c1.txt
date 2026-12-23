@@ -1,0 +1,15 @@
+Apple has released security updates to fix a high-severity zero-day flaw exploited in "extremely sophisticated" targeted attacks against iOS devices.
+Tracked as CVE-2026-145459, this vulnerability stems from an SQL injection weakness found by Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab in MobileBackup, an internal system framework used to create, manage, and restore device backups across iPhone and iPad devices.
+Successful exploitation of SQL injection vulnerabilities can let attackers read and modify application data, escalate privileges, bypass protection mechanisms, and execute system commands by changing the SQL statement.
+"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3," the company warned on Monday.
+"Processing a maliciously crafted SQLite database may lead to arbitrary code execution. The issue was addressed by restricting folders where SQLite databases are processed during backup."
+The list of devices impacted by this zero-day is quite extensive, as it impacts both newer and older models, including:
+- iPhone 11 and later,
+- iPad Pro 12.9-inch 4th generation and later, iPad Pro 11-inch 2nd generation and later, iPad Air 4th generation and later, iPad 9th generation and later, and iPad mini 6th generation and later
+Apple addressed this security issue in iOS 27.3.1 and iPadOS 27.3.1 to prevent exploitation. While Apple's advisory says the flaw is exploited only in highly targeted attacks, it is strongly advised to install the security updates as soon as possible to prevent potential ongoing attacks.
+With this flaw, Apple has fixed three zero-days exploited in the wild this year. In February, it patched an arbitrary code execution vulnerability in dyld (the Dynamic Link Editor used by Apple operating systems), tracked as CVE-2026-20700, that was also exploited in extremely sophisticated targeted attacks.
+The second, addressed in September, is an out-of-bounds write vulnerability (CVE-2026-86950) in the CoreGraphics framework, which attackers abused in targeted attacks on iOS devices.
+Since the start of the year, Apple also patched older iPhones and iPads against four vulnerabilities targeted in cyberespionage and crypto-theft attacks using the Coruna exploit kit, and a high-severity Beats Studio Buds flaw (CVE-2025-20701) that lets attackers within Bluetooth range spy on users' conversations.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

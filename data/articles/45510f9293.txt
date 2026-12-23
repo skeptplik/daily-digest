@@ -7,6 +7,12 @@ In 2027, China’s memory industry will use AI-driven demand as an opportunity t
 The growth of China’s memory industry was no accident
 Memory is a brutal, boom-and-bust business that, over the decades, has shrunk from well over a dozen competitors to just a handful.
 Intel quit DRAM in 1985. Germany’s Qimonda went bankrupt in 2009. And nearly the entire Japanese DRAM industry, once a leader, was outcompeted. By 2013, when Idaho-based Micron Technology completed its purchase of Japanese memory maker Elpida, the DRAM market had consolidated to a trio of leaders: SK Hynix and Samsung in South Korea, and Micron in the United States. The NAND industry has been only slightly more forgiving: Japan’s Kioxia and U.S.-based Sandisk remain players, but the same trio of Micron, Samsung, and SK Hynix controls over 60 percent of NAND by revenue.
+DRAM Market Share
+CXMT’s share of the memory market (by billions of bits shipped) is still small but growing rapidly.
+SOURCE: COUNTERPOINT RESEARCH
+NAND Flash Market Share
+YMTC has leapfrogged competitors in the flash-memory market, as measured by billions of bits shipped.
+SOURCE: COUNTERPOINT RESEARCH
 China’s memory industry is, at least in part, built from the wreckage of prior busts. After Qimonda was liquidated, its DRAM patents were licensed and sold in part to CXMT. Choe credits CXMT’s rise to “early technology and talent acquisition, including capabilities originating from the Qimonda ecosystem.”
 But patents are only one part of the story. CXMT and YMTC also needed money to build expensive fabrication facilities. The municipal government of Hefei, in Anhui province, funded much of CXMT’s early expansion and helped to absorb early losses. YMTC, meanwhile, received the equivalent of billions of dollars from China’s government-owned Integrated Circuit Industry Investment Fund and the provincial government of Hubei.
 These investments allowed CXMT and YMTC to ride out the industry’s boom-bust cycles and avoid consolidation with foreign firms, says Jim Handy, memory analyst at Objective Analysis. “They could make an unprofitable product and use that to ramp their production, which is what they did.”
@@ -24,3 +30,4 @@ CXMT achieved roughly 350,000 DRAM wafer starts per month in 2026, close to Micr
 However, geopolitics could make this new memory supply unavailable in the United States.
 It’s still technically legal to sell Chinese memory in most consumer electronics products in the United States. But the political reality is less forgiving. Apple recently sought preapproval from the U.S. government to use CXMT memory in its products, but the suggestion drew swift criticism from politicians. PC makers such as Acer, Asus, and HP have reportedly purchased CXMT memory, but they don’t sell PCs containing it in the United States.
 Even if Chinese memory doesn’t arrive in the United States, it will still make its way to the rest of the world. “I don’t think it would be tenable to convince every country in the world that buys memory that they shouldn’t buy Chinese memory,” says Georgetown’s Feldgoise. Choe points out that China’s domestic demand is substantial. “The initial strategic value of CXMT’s HBM3E will likely be to relieve one of the most important memory-supply constraints facing China’s domestic AI ecosystem,” he says.
+This article was updated on 22 December 2026.

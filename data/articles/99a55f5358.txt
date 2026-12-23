@@ -1,0 +1,43 @@
+The technology responsible for moving the European Service Module’s solar arrays that power NASA’s Orion spacecraft was recently tested at ESTEC, ESA’s technical centre in the Netherlands.
+Media modal
+A view of Orion during Artemis I. The SADM can be seen at the bottom of the solar wing, perpendicular to it and attached to the body of the European Service Module.
+During Artemis missions, Orion and its crew rely on the European Service Module for propulsion, water, oxygen, thermal control and electricity. Four seven-metre-long solar wings, supplied by Airbus in the Netherlands, generate the spacecraft’s electrical power.
+Keeping these wings pointed towards the Sun is the job of the European-built Solar Array Drive Assembly (SADA), which rotates and tilts each wing to maximise power generation.
+Media modal
+The qualification model of the Solar Array Drive Mechanism up close. The cylinder in the forefront is the inner axis, with the grey cylinder and red top representing the outer axis.
+“The European Service Module’s solar arrays are Orion’s sole source of electricity in space, so the SADA that pivots them towards the Sun is critical for keeping the spacecraft powered throughout the mission,” shares Yohann Roux, European Service Module avionics lead engineer at ESA.
+The SADA also repositions the wings to protect them during engine firings and enables spacecraft inspections using cameras mounted at their tips.
+Media modal
+The qualification models of two SADMs and one SADE being tested in Maxwell - these would control two of the European Service Module's four solar wings.
+European engineering in motion
+Supplied by Beyond Gravity in Switzerland, the SADA comprises four Solar Array Drive Mechanisms (SADM) controlled in pairs by two Solar Array Drive Electronics (SADE) units.
+Each mechanism moves a solar wing around two axes: an inner axis tilts the wing forwards and backwards, while an outer axis allows continuous 360-degree rotation.
+Media modal
+Jean-Javid Nobari with the qualification model of the Solar Array Drive Mechanism.
+“The challenge is to transfer electricity from the rotating solar arrays to Orion without twisting cables. We achieve this using slip rings produced at our site in Nyon, which allow the wings to keep turning while maintaining the electrical connection,” explains Jean-Javid Nobari, SADM engineer at Beyond Gravity.
+Media modal
+Laura Croes with the qualification model of the Solar Array Drive Mechanism.
+Testing upgrades
+An upgraded version of the SADA, featuring improvements to the SADM provided by Beyond Gravity and a new SADE supplied by Kongsberg Defence & Aerospace in Norway, was recently tested at ESTEC.
+“The new SADA features more powerful motors and improved brakes to withstand greater acceleration loads,” explains Laura Croes, system engineer at Beyond Gravity.
+Media modal
+Beyond Gravity engineers Laura Croes and Jean-Javid Nobari with the SADA qualification models.
+At ESTEC, engineers tested two SADMs and one SADE for electromagnetic compatibility, to check the equipment operates without electromagnetic interference.
+The test is part of a qualification campaign in which models of the SADA hardware are subjected to more demanding conditions than expected in flight.
+“We deliberately push qualification models beyond flight conditions to demonstrate the design’s robustness, without subjecting the actual flight hardware to tests that could shorten its lifetime,” adds Jean-Javid.
+Media modal
+Engineers in the ESTEC Maxwell facility.
+Maxwell and the blue pyramids
+The test took place within ESTEC’s specialised Maxwell chamber. Its metal enclosure blocks external electromagnetic signals, while distinctive blue pyramidal absorbers and ferrite tiles on the floor minimise reflections that could distort measurements. Even the furniture is wooden to avoid interference.
+Media modal
+Pablo Andres Corrales in the Maxwell facility at ESTEC, studying one of the SADM models.
+“Electromagnetic compatibility testing requires a carefully controlled environment. Maxwell allows us to characterise the SADA’s electromagnetic behaviour to verify it meets requirements for spaceflight,” explains Pablo Andres Corrales, the electromagnetic compatibility engineer responsible for the Maxwell facility, who coordinated the testing with Beyond Gravity.
+Media modal
+Engineers from ESA, Beyond Gravity and Kongsberg Defence & Aerospace in Maxwell.
+Looking ahead
+The test at ESTEC is part of a one-off qualification campaign for the upgraded SADA. Following earlier functional and performance tests, mechanical tests, and thermal and vacuum testing, the campaign is almost complete and will conclude with the disassembly of the models for a final inspection.
+Meanwhile, the SADA flight hardware has already undergone separate acceptance testing at Beyond Gravity and Kongsberg Defence & Aerospace facilities.
+Media modal
+ESA's fourth European Service Module inside the Neil Armstrong Operations and Checkout Building at NASA's Kennedy Space Center in Florida, US.
+The upgraded SADA will first be used for ESA’s fourth European Service Module which will support the Artemis IV mission, the programme’s first lunar landing. The four SADMs have already been integrated onto the module, currently at NASA’s Kennedy Space Center in Florida, United States, with the installation of the two SADE units planned in the coming weeks.
+stay updated

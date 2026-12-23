@@ -1,0 +1,48 @@
+What's Yotpo, the company at the centre of a wide-reaching global data breach?
+Several major retailers say customer information affected by cybersecurity incident at e-commerce platform
+If you've received an email (or several) from companies in recent weeks warning that some of your personal information may have been exposed in a data breach, you're not alone.
+It feels as though cybersecurity incidents have become the "new normal," with retailers, telecom companies, airlines and even Canadian government websites all coming under cyberattack.
+But a widespread breach this month affecting some of the world's largest retailers, including many that operate in Canada, has drawn particular scrutiny.
+Centred on an e-commerce company called Yotpo, the case has raised questions about how businesses share their customers' data with third-party service providers and what recourse shoppers have when those providers are hacked.
+- Pet names and executors among information exposed in Willful data breach
+- Still not sure how to prepare for a cyberattack? Your questions, answered
+Yotpo said earlier this month that "a third party obtained unauthorized access" to its data, including the personal information of some of its clients' shoppers.
+The company says on its website that it works with more than 35,000 brands across 100 countries.
+In Canada, companies that use Yotpo, from bookseller Indigo to clothing brand Patagonia and mattress company Endy, have notified customers that some of their personal information was accessed in the breach.
+"It's very concerning," said Atefeh Mashatan, founding director of the Cybersecurity Research Lab at Toronto Metropolitan University.
+"I had never, ever heard of this company myself," she told CBC, referring to Yotpo. "Your sensitive information, personally identifiable information, is not just with the companies that you deal with; they have delegated that trust to another company."
+Here's what we know so far about what happened.
+First, what's Yotpo?
+Yotpo is a business-to-business e-commerce platform that helps brands manage product reviews and loyalty programs. Founded in Israel and headquartered in New York, it has six offices around the world, including one in Toronto.
+Brands can use Yotpo to send emails or texts requesting a review after a purchase or to set up customized rewards prompts.
+Some online stores share customer information at the point of purchase because Yotpo is integrated into their checkout systems, The Guardian reported, while others use it only for reviews and ratings.
+What happened?
+Yotpo said it learned on Dec. 10 that a third party claimed to have accessed company data.
+After an investigation, CEO Tomer Tagrin said the company confirmed that a third party had "obtained unauthorized access to Yotpo data," including data from some of its clients' stores.
+Depending on the merchant, that exposed data include "shopper names, email addresses, phone numbers, and order and product details," Tagrin said in a blog post.
+In an email to CBC News, Yotpo's vice-president of advocacy, Eli Weiss, said that, "as of December 14, our external cybersecurity experts have advised that the unauthorized access we identified has been contained."
+How many brands were affected?
+We don't know for sure. Yotpo didn't answer CBC's questions about how many brands were affected or how many of those operate in Canada.
+But more than a dozen retailers in Australia, as well as brands in the United Kingdom, have been affected, according to media reports.
+In Canada, Indigo told customers in a Dec. 15 email that "a limited amount" of personal information, including their names, email addresses and phone numbers, was affected. Payment information and purchase history were not accessed, the company said.
+On Dec. 17, Endy emailed customers saying personal information and some details about their past orders were affected.
+"The incident occurred within Yotpo's systems. Endy's systems were not compromised, and your Endy account is secure and safe to use," it said.
+Asked about the Yotpo incident, an IKEA Canada spokesperson told CBC on Monday that a breach occurred within the systems of "an external service provider that supports customer ratings and product reviews on IKEA.com."
+Don't retailers and third-party service providers have obligations to protect your data?
+Yes, they do. David Fewer, legal counsel at nNovation LLP, a law firm specializing in privacy data governance and cybersecurity, said the bedrock of Canadian privacy laws is what's known as the "accountability principle."
+Under that principle, businesses that collect customers' personal information "are accountable for what happens to it," even when they share it with third-party service providers.
+Contracts between businesses and service providers impose "the same level of responsibility that the company itself is obligated to provide a customer" on third parties, Fewer told CBC News.
+Such contracts also stipulate that third parties can use the information only to provide the agreed-upon service.
+A separate "safeguards principle" requires all parties to have safeguards in place "that are appropriate to the sensitivity of the information that they have," Fewer said.
+Were the safeguards inadequate?
+We don't know.
+"No security system is completely foolproof and you could be doing everything right and you could still be caught out, especially these days when we're seeing incredibly fast discovery and attack on security vulnerabilities," Fewer said.
+Mashatan at Toronto Metropolitan University noted that Yotpo said on Dec. 17 that it was making multi-factor authentication mandatory for clients, moving up a planned January rollout.
+It's unclear whether a lack of multi-factor authentication played a role in the breach or whether the additional security measure could have prevented it. But Mashatan said it generally makes cyberattacks more difficult.
+"Not having multi-factor authentication, you’re basically showing [the hackers through] the front door."
+What happens now?
+Mashatan urged customers to be cautious because the information could be used in phishing attempts, in which scammers use personal details to trick you into handing over more sensitive information, such as credit card numbers.
+In terms of recourse, Fewer said Canadians can file complaints with regulators and privacy commissioners.
+Another option is to file a class-action lawsuit alleging negligence. A proposed class action against Yotpo was filed last week in U.S. District Court for the Southern District of New York.
+Fewer said the breach raises broader questions about privacy, including why companies collect so much information.
+"They have been operating under this assumption that more data is better ... But if you can’t keep it safe any longer, then it's a liability," he said.

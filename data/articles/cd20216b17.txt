@@ -1,0 +1,14 @@
+The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency.
+In a statement to BleepingComputer, USPS said the incident had been contained, and its systems remain operational during the busy holiday delivery season.
+"The U.S. Postal Service is aware of this incident. Upon identifying the suspicious activity the Postal Service immediately initiated its established cybersecurity incident response procedures and took appropriate steps to investigate, contain, and remediate the activity," USPS told BleepingComputer.
+"The incident has been contained, and remediation measures have been implemented. Based on our investigation to date, we have no indication of a widespread attack against the Postal Service enterprise."
+On December 19, The Cabal listed USPS on its extortion website, claiming it had stolen databases containing customer records, addresses, employee directories, postage transactions, check payment records, and thousands of user credentials, including about 5,700 with plaintext passwords.
+The threat actors claim to possess the full databases and are demanding payment to release a 7.7 MB archive containing samples of the allegedly stolen data.
+BleepingComputer has not independently verified the hackers' claims, and USPS did not confirm whether any data was stolen.
+The Cabal is a relatively new extortion group that has also claimed responsibility for recent breaches at DoorDash and Swiss food and beverage giant Nestlé.
+According to the data breach notification service Have I Been Pwned, the data allegedly stolen in those attacks included about 274 million (DoorDash) and 1 million (Nestlé) unique email addresses.
+The USPS incident comes amid a wave of cyberattacks targeting U.S. government agencies, including the recent breach of the Department of Justice's emergency communications system in an AI-powered attack exploiting the critical NemesIIS vulnerability.
+However, it is unclear whether the USPS incident is related to these attacks or whether AI tools were used in the breach.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

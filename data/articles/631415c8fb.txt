@@ -1,0 +1,36 @@
+Trump is caught between China and Congress on chip control bill
+House, Senate pass rules forcing other countries to match U.S. restrictions. China threatens to retaliate
+U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.
+The U.S. House voted 331-0 on Monday to tighten restrictions on China's access to the semiconductor materials that American politicians in both parties worry could give their superpower rival the edge in artificial intelligence and military advancements.
+The Senate also unanimously approved the same package of bills earlier this week.
+It comes as lawmakers express growing scorn over the Nvidia scandal, in which the chip-maker's CEO Jensen Huang had in an affair with a woman allegedly involved in smuggling the company's advanced chips to China. There are also growing questions about why the Trump administration didn't do more to stop the transactions.
+Trump and his cabinet officials have defended Huang and shown willingness to export more chips to China, a message reportedly conveyed again at last week's meeting between Trump and Chinese President Xi Jinping at the G20 summit in Florida.
+- U.S. House approves legislation to tighten AI export controls
+- China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress
+The proposed export restrictions stand to slam the door on any such ambitions China or the White House may have.
+"Get China's hands off of American allied computing capacity," said Rep. Brian Mast, the Republican chair of the House Foreign Affairs Committee. "If China cannot buy our chips, rent our chips online, smuggle our chips or distill our models, or use our tool to make their own chips, then we can keep our SI [super intelligence] lead."
+(The president has insisted on rebranding artificial intelligence, or AI, as SI, not liking how the term "artificial" makes the technology sound fake.)
+U.S. Representative Brian Mast, chair of the House Foreign Affairs Committee, called the export controls "one of the most consequential national security actions" of the current Congress. (Kevin Lamarque/Reuters)
+The unanimously backed legislation gives Congress oversight of advanced chip export licences, mandates safeguards to detect illegal diversion of chips to restricted buyers and requires allied countries to adopt matching controls.
+If the U.S. goes ahead with this export security regime, a spokesperson for China's Ministry of Commerce said it "will resolutely take countermeasures to safeguard its sovereignty, security and development interests," according to Xinhua, the state's official news agency.
+China's rare-earth leverage
+While China did not specify what retaliations it may take, one widely suspected option is to squeeze exports of rare-earth elements used in manufacturing electric vehicle motors, smartphones and a range of other popular goods.
+China restricted their shipment to the U.S. last year during tariff-war escalations with Trump, before reaching a truce that's set to expire on Jan. 10, 2027.
+"The reality is that China has a lot of levers to pull, including the rare earths," said Alvin Wang Graylin, an AI policy professor at the University of Washington.
+"And if that happens, factories around America and maybe around other parts of the world could shut down."
+Probe needles test semiconductor devices on a silicon wafer in Taiwan. (Ann Wang/Reuters)
+The proposed rules to compel other countries to match U.S. export policies has also drawn outcry from officials in Europe and Japan who charge that it's overreach and could dampen their own trading plans.
+It stands to stoke animosity with trading partners, Graylin told CBC News in an interview.
+"There's a very strong sentiment right now about protectionism and an anti-China sentiment that's on the Hill, and which I think troubles me, because whenever anything is that extreme, it shows maybe a slight imbalance and slight irrationality."
+- Carney says he will be working on U.S. trade deal over the holidays
+- China, U.S. allies push back on latest round of White House tariffs
+Traditional U.S. trading allies have spent much of the past couple years in tension over Washington's economic policy and tariffs — although this new measure originates not from Trump, but Congress.
+"The United States needs to be very clear with our allies and partners about the national security threat that we perceive, and recognize that this is a difficult step for countries that have some significant economic downside," said lawyer Thea Kendler, who specializes in export controls at Maryland-based firm Mayer Brown.
+Congress could override presidential veto
+While Trump has recently declared plans to sign and authorize several bills passed in the waning days of the current congressional session — including a farm bill and collegiate sport regulations — the president has not yet signalled what he'll do with the new package on chip export restrictions that's landed on his desk.
+When reporters asked him Tuesday whether he'd sign those controls, Trump would only say: "We'll see. I'm looking at it now. I just got it."
+The unanimous support from Democrats and Republicans alike gives federal lawmakers more than enough power to override any presidential veto. That manoeuvre requires a two-thirds majority vote in both the House and Senate.
+Last week, both chambers rebuked Trump's veto of a bill that mandates more federal release of documents from the investigation into convicted sex offender Jeffrey Epstein.
+On Jan. 3, victors of the recent midterm elections will be sworn in, giving Democrats large majorities in the Senate and House. The next crop of politicians could be even more inclined to crack down on China's desires to obtain leading chips, said Kendler, a former assistant secretary of commerce for export administration.
+"If the president does not sign the legislation, I suspect we may see an even tougher version of the bill that is even more prescriptive."
+With files from Michelle Song and Jennifer Yoon

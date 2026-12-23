@@ -1,0 +1,8 @@
+openSUSE governance referendum 2026 results
+The openSUSE Project recently held a referendum on a governance proposal to adopt an elected Technical Steering Committee (TSC) and Marketing Committee (CMC) alongside the existing openSUSE Board. Voting ended on December 21, and the results have been announced by Lubos Kocman on behalf of the openSUSE election committee:
+The results are as follows:
+- Yes – Adopt the proposal: 161 votes (81.3%)
+- No – Do not adopt the proposal: 37 votes (18.7%)
+A total of 200 members participated, including 2 blank ballots.
+**The governance proposal has been approved.**
+Turnout was somewhat low compared to the recent board election that wrapped up in November, which drew 268 out of 548 project members eligible to vote. See the results blog post for next steps.

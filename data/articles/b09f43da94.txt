@@ -1,0 +1,17 @@
+Microsoft CEO warns AI could drive up the price of staying safe
+AI is giving attackers an edge over defenders, and companies that once had a week to test an important patch may have only minutes to install it, Microsoft’s CEO warned in a LinkedIn post.
+“As AI advances, are we breaking more things than we’re building?” Satya Nadella asked, calling it one of his biggest concerns.
+He compared the situation to fire. It took centuries to develop the fire codes, fire departments and insurance that keep people largely safe, he said, adding, “We don’t have that time with AI.”
+One flaw can be enough for an attacker
+“Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state,” Nadella wrote.
+An attacker may need to find only one vulnerability, while defenders “have to find and fix every one, along with all its variants.”
+“The key tension is between the time we have and the time it will take to rearchitect the systems the world relies on. And right now we are losing time in a multiplicative way,” he said.
+He wishes the labs building the most advanced AI models would put more of their effort into “defensive advances, such as verification by design, rather than into finding exploits in binaries.” Verification by design means building software so that its security can be verified. More defenders are being pulled “onto the front lines,” leaving fewer people to do that work.
+Defenders need a head start
+The balance between offense and defense has to “fundamentally change,” and Nadella said that means doing three things.
+The first is giving trusted defenders early access to the most advanced AI capabilities while restricting their use by malicious actors. Companies developing AI, his own among them, “have a responsibility to limit the proliferation of the capabilities that can do the greatest harm.”
+Governments have a part in this too, he argued. They should tell state actors through diplomatic and national security channels that attacks will have consequences, and take “strong enforcement action against cyber criminals.”
+His second request is to bring down the cost of defense. Businesses should be wary of having to pay more every time a lab releases a stronger model “just to be as secure as it was the day before,” a cost he called “a permanent tax on the world.”
+He would like to see a security system that could use all the leading AI models and be “priced at the cost of compute” for defenders, meaning they would pay for the computing power and avoid the high margins charged on top of it. Getting there would take industry standards and market incentives, he said.
+The third is a change in the way organizations run their systems, so that attackers have a harder time seeing them and bugs are found and patched sooner. AI can shorten response times, he added, provided it doesn’t create “a new insider risk in the process.”
+Nadella’s post comes after several organizations blamed AI for attacks on their systems. The European Commission confirmed “an AI generated cyber campaign” last month that forced it to take several applications offline, and days later the Government of Canada said attackers using AI-enabled tools were behind unauthorized activity on its networks. Food delivery company DoorDash and US insurer Allstate have since made similar disclosures.

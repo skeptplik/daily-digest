@@ -1,0 +1,6 @@
+Zotero 11 released
+Version 11 of the Zotero open-source reference management tool has been released. Notable changes in this release include the ability to open multiple main windows and library tabs, ability to use advanced search syntax in the quick search bar, extended date support, and performance improvements.
+In our tests, a library of 20,000 items appears about 30% sooner after launch,
+and libraries with 50,000 items load twice as fast. Zotero also uses up to 30%
+less memory at startup.
+LWN last covered Zotero in February 2025. See the changelog for a more comprehensive list of what's new in this release.

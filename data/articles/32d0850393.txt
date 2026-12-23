@@ -1,0 +1,43 @@
+Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026 meant for AI’s impact on work – the benefits, the consequences and the uncertainty that remains. Keep an eye out for the links throughout this piece that will lead to Reworked stories we published throughout the year.
+While AI develops rapidly, work changes slowly
+Tech executives stirred panic when they predicted AI would wipe out half of white-collar jobs. More than a year has passed, though, and the “jobpocalypse” has yet to arrive.
+AI itself has changed immensely in the past year. The development of the technology has never been faster. Its impact on labor, however, is not as sweeping. Rather than eliminating millions of jobs, AI changed existing work in 2026: how software developers code, how companies including Meta are structured, and, with the debut of agentic AI tools that act on users’ behalf, how much work can get done without human intervention.
+“AI improved unbelievably fast, but its impact on the economy was much, much slower,” said Jason Furman, an economist at Harvard University. He suggested that organizations were still struggling with integration to gain full benefits: “It’s been a combination of an unbelievable force going up against incredibly strong friction.”
+Gene Marks, a Guardian columnist, summed up the contradiction in a piece published last weekend: “AI is supposed to replace millions of workers. I still can’t get my printer to work.”
+Big tech companies went full steam ahead, investing billions into AI while slashing tens of thousands of jobs as companies such as Block claimed new efficiencies. Some, including Amazon, thinned management and pushed employees to use AI as much as possible. But big results didn’t always follow big moves. So some employers have pulled back on their initial overzealous strategies. After it all, a growing group of employees feel like collateral damage of the AI boom.
+“Companies are getting more targeted” in how they use AI, said Julie Bedard, a managing director and partner at Boston Consulting Group. Rather than use AI for everything, companies are “doing this on three to five major workflows”, where they can measure its effectiveness.
+Beyond tech, a few other professions have begun to shed jobs: economic data is showing early signs that AI may also be reducing customer service and back office roles, said Molly Kinder, the CEO of Breakwater Initiative, a non-partisan policy group focused on workers facing AI disruption.
+One demographic noticeably felt the shift more than others. Young professionals, who have become increasingly vocal against AI, found it harder to break into the market as junior job openings diminished through 2026. That led them to take alternative paths like starting their own companies or learning a trade less exposed to AI.
+Companies are complicating how workers gain skills such as judgment while paying more for them, said Nela Richardson, chief economist at ADP, the payroll and human resources software company.
+“If it’s more challenging [for young people] to find an entry point for AI-exposed fields, how do they get that judgment?” she said. “That’s the question for many companies.”
+Those who have landed their first jobs face higher expectations: employers want entry-level employees to take on more advanced work equipped with AI.
+Educators are scrambling to teach young people a new set of skills, worried about the future of critical thinking and the development of the future generations. Some educators have sought training from the very companies making the technology while others have pushed for a more independent pathway to education.
+Protesting against AI development
+- A four-week hunger strike in San Francisco, over AI safety standards, comes to an end
+- Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown
+- I’m resigning from Google DeepMind. We must slow AI development – now
+The Nvidia scandal’s fallout continues
+- US commerce secretary faces furious bipartisan grilling over Nvidia chips in China
+- Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips
+- Over $200m worth of stolen Nvidia chips found in two trucks in California
+- Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’
+Fear, friction and few upsides
+The pace of anxiety about AI’s potential impact nearly kept pace with the development of the technology itself this year. While AI researchers prophesied the end of the world, workers quit their jobs as AI began to creep into their daily duties. College students reconsidered their majors in response to an imagined future full of AI, and workers across the country increasingly called for AI protections. The concerns have garnered the attention of state regulators, who are starting to pass laws as guidelines for AI usage in the workplace.
+Experts say the threat is no longer hypothetical – “there’s a real concern,” Kinder said.
+The concern extends beyond displacement. AI tools are not only helping workers, but controlling them. AI-powered bossware, or tools employers use to monitor workers, is tracking people’s performance and activities, and setting their schedules. Some workers’ bosses have effectively become bots.
+Employers’ use of AI to make decisions or to guide management of their workforces is sparking lawsuits from workers crying foul. A group of Meta employees is suing the tech company, for example, claiming that its AI targeted them for layoffs because they were on maternity leave or had a disability accommodation.
+More broadly, consumers and workers are increasingly averse to anything that seems AI-generated.
+Restaurants and cafes are using AI as a quick and cost-effective way to create images of their menu items, spoiling some diners’ appetites. For some workers, AI slop is costing them money, making it easy for scammers to impersonate musicians on Spotify or influencers on social media. Freelancers have taken low-paying gigs cleaning up AI’s mistakes instead of creating original work, and employees across industries said AI pushes drowned them in “workslop”.
+“People are tired of AI slop,” said Kory Kantenga, LinkedIn’s head of economics for the Americas.
+But the technology is aiding some parts of the workforce. It’s helping small businesses move faster and do more.
+“Everyone’s looking at the big companies, but there are going to be a lot of lessons learned from the small companies,” Kantenga said.
+Some healthcare professionals training AI on the side say it could improve patient care by reading scans or handling the minutiae, though some fear overreliance. Similar AI training gigs have helped out-of-work Hollywood creatives and older workers, though some worry what training means for future jobs.
+Though 2026 didn’t bring massive transformation, agentic AI is only in its first year, and organizations are still trying to figure out how to maximize benefits.
+“We’re sort of spoiled and think everything should’ve changed incredibly quickly,” Furman of Harvard said, suggesting the AI’s rapid advancement set expectations. “But we’re still really, really early.”
+The wider TechScape
+- OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
+- ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’
+The people v big tech
+- Why would I deceive you? How the techlash took over screens in 2026
+- The people v the tech bros: reporting on a year of shifting power
+- Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations

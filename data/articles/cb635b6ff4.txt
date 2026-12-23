@@ -1,5 +1,0 @@
-ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters
-Intel salespeople are in private meetings with Chinese clients pitching the chip as an alternative to Nvidia’s RTX Pro 5500, two sources said
-Intel has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created by rival Nvidia’s deepening troubles in the world’s second-largest economy.
-The previously unreported push could mark a breakthrough for the once-dominant US chipmaker after years of struggling to challenge Nvidia in AI, as a smuggling scandal engulfing its rival and US export controls reshape China’s lucrative computing market.
-ByteDance, Alibaba Group Holding and Tencent Holdings are among customers that have committed to ‌buy more than 2 million of Intel’s Crescent Island chips, potentially worth over US$20 billion, one person said, though no firm orders have been placed yet.

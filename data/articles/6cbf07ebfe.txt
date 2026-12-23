@@ -1,0 +1,19 @@
+Two French nationals have been indicted in the US for their alleged participation in the ShinyHunters hacking operations and for founding the BreachForums v2 hacking forum.
+The individuals, Adel Zohair El Mainy, 23, and Rafael Lenoir, 27, were arrested in France in 2025 and remain in custody there while they are facing prosecution in the country.
+According to an indictment returned in December 2025 and unsealed on December 21, 2026, El Mainy and Lenoir participated in ShinyHunters hacking operations targeting over 60 companies between 2020 and 2021.
+Established in 2020, ShinyHunters is a notorious extortion group known for hacking into private companies to steal confidential and proprietary information and for threatening to publish the stolen data unless a ransom is paid.
+The indictment also alleges that, no later than 2023, El Mainy began using the ShinyHunters name in his own activities, extorting at least 30 different victim entities between July 2023 and June 2025.
+El Mainy allegedly demanded ransom payments in excess of $30 million and received more than $6.9 million.
+In some instances, El Mainy participated in the hacking activities, while in others he handled the extortions. According to the indictment, while claiming to destroy victims’ data after a ransom payment was made, at times he did not destroy the data.
+El Mainy allegedly claimed in some instances that ShinyHunters stole the data although he was only providing extortion as a service, and at times lied to his co-conspirators about the received ransom amounts so he could keep a larger share.
+According to the indictment, El Mainy prepared for his potential arrest and shared access to ShinyHunters accounts with others so they could continue the operations. He also believed this would make investigators question whether they had the right ShinyHunters hacker in custody.
+The indictment also alleges that, in June 2023, El Mainy, Lenoir, and other co-conspirators established BreachForums v2, which became one of the largest English-language hacking forums. By March 2025, it had over 292,000 members.
+BreachForums v2 allowed hackers to purchase and sell data, and El Mainy sold stolen information himself. According to the indictment, in January 2024, he sold a database of 70 million customer records stolen from a telecommunications company, and attempted to resell it under a different account in March 2024.
+The indictment does not name the telecoms provider. In August 2021, ShinyHunters claimed the theft of personal information belonging to 70 million AT&T customers, attempting to sell a database containing it through underground forums.
+Law enforcement took down BreachForums v2 in May 2024, but its operators restored a successor within weeks. The initial BreachForums was established in March 2022 and shut down in March 2023 after its owner, Conor Brian Fitzpatrick, was arrested. Fitzpatrick was sent to prison in September 2025.
+El Mainy and Lenoir were charged in the US with conspiracy to commit computer fraud and conspiracy to commit wire fraud. El Mainy is also charged with aggravated identity theft and wire fraud. The charges carry maximum penalties of 10, 27, 2 (mandatory and consecutive to other sentences), and 20 years in prison, respectively.
+In January 2024, ShinyHunters group member Sebastien Raoult, of France, was sentenced to three years in prison in the US. In October 2026, Jordanian authorities arrested Saif ‌al-Din Khader, a suspected ShinyHunters leader.
+Related: Russian Jailed in US for Role in ICS Hacking Spree
+Related: Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested
+Related: Suspected Kazu Ransomware Operator Arrested in Morocco
+Related: Authorities Dismantle Chaos Ransomware Infrastructure
