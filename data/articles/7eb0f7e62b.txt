@@ -1,0 +1,4 @@
+MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools
+The Shanghai-based company said its flagship M4 model had helped design a specialised computing accelerator using home-grown EDA tools
+The Shanghai-based company said in a statement on Tuesday that its latest flagship M4 model had helped design a specialised computing accelerator using home-grown EDA tools, with the design subsequently validated on two types of programmable chip platforms.
+“Cutting-edge AI models have the potential to change the efficiency, methods and even design paradigms of chip development,” MiniMax said.

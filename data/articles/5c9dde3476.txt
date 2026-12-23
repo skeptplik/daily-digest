@@ -10,7 +10,8 @@ While Ivanti believes no zero-day exploit was involved in the incident, it patch
 Stolen secrets used in Entra ID attacks
 Ivanti customers have also reported that threat actors used stolen client secrets to authenticate to Microsoft Entra ID tenants, search victims' mailboxes, and establish persistence.
 Microsoft has linked this campaign to a threat group it tracks as Storm-3429, confirming the Ivanti customer reports and that the attackers used an agentic offensive framework (AOF) to automate the attack.
-"Since December 19, Microsoft has detected a campaign targeting Ivanti's service principals and application integrations normally created under Microsoft Entra ID tenants," Microsoft said. "Tracked as Storm-3429, the activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access."
+"Since December 19, Microsoft has detected a campaign targeting Ivanti's service principals and application integrations normally created under Microsoft Entra ID tenants," Microsoft said.
+"Tracked as Storm-3429, the activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access."
 This follows a warning from the US Cybersecurity and Infrastructure Security Agency (CISA) earlier this month about threat actors using AI tools to target federal agencies.
 In a November FLASH advisory, the FBI also warned that malicious actors are using the ARTEX AI-powered penetration testing framework to automate cyberattacks against organizations worldwide.
 Similar advisories and reports from the United Kingdom National Cyber Security Centre's (NCSC-UK), the Canadian Centre for Cyber Security (Cyber Centre), the Google Threat Intelligence Group, and Microsoft also warned of a surge of AI-enabled cyberattacks in recent months.

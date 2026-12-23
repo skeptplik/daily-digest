@@ -1,0 +1,140 @@
+Key Takeaways
+- A large language model (LLM) judge given only the question and two answers can prefer the longer, friendlier and more agreeable answer. And it can pass a reply that breaks your own policy if that reply sounds more helpful.
+- Give the judge the authoritative policy before comparing models. Missing ground truth can make even a capable judge reward a helpful-sounding wrong answer.
+- Calibrate a judge against 20 to 50 examples a human labeled before you trust it in continuous integration (CI): use these as a starting set, then validate on held-out examples and inspect false passes separately.
+- In a retrieval-augmented generation (RAG) system, check retrieval and generation separately because one end-to-end score can't tell you whether the right document never surfaced or the model ignored it.
+- Pin the judge to a specific model version where supported and turn every production failure into a permanent test case. That's how the eval keeps up with real traffic instead of slowly drifting away from it.
+When StrongDM's AI team published the rules of its software factory earlier this year, two of them stopped me: "Code must not be written by humans" and "Code must not be reviewed by humans". So who reviews it? Their answer is scenarios, end-to-end user stories kept outside the codebase, "which could be intuitively understood and flexibly validated by an LLM", and a metric they call satisfaction: "of all the observed trajectories through all the scenarios, what fraction of them likely satisfy the user?"
+I like that a lot and I run a much smaller version of the idea myself. I wrote up my own AI software factory recently: I write what I want in one file, a product manager agent turns it into tickets on a Linear board and as many coding agents as my token quota allows work through them. Once you have a factory like that, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code, or the chatbot, or the RAG answer, is right. And when a person isn't the reviewer, the reviewer is usually another model.
+An LLM judge is a model you've asked to grade another model's output. And out of the box it lies to you in predictable ways. The TypeScript examples are in my open-source GitHub repository basically-agent-evals. This is a reproducible teaching harness rather than a claim that the exact demo has been deployed as a production business system. This is a standalone technical guide to the failures an LLM judge can hide, the experiments that expose them, and the application and CI architecture needed to turn those findings into reliable release checks.
+How this becomes an application, not just a judge prompt
+Take a customer-support assistant answering a return question. A customer purchased headphones 20 days ago. The current written policy allows returns for 14 days. The application should deny the request based on that policy, not on the model's preference for a warm, agreeable answer. If an assistant promises a refund anyway, the business risk is not an abstract benchmark loss; it is a promise the support team may not be authorized to honor.
+Figure 1. Example RAG support architecture with a separate evaluation path. Source: Created by the author.
+The diagram separates the application model, which produces the customer-facing answer, from the judge model, which evaluates that answer. In the example repository, basically-agent-evals is a teaching implementation. Its 01-judge examples use an OpenRouter-backed judge configured through OPENROUTER_API_KEY and JUDGE_MODEL, or canned responses with MOCK_MODE=true. The app-side model in a live OpenRAG deployment is configured independently in Langflow. The judge should be a separately configured evaluator, not an implicit claim that the app and evaluator use the same model. Record both model IDs and, when available, their exact versions.
+In the RAG path, Docling parses the policy documents, OpenSearch retrieves the relevant passages, and the application model uses those passages to generate its answer. The eval runner receives the answer and its source references, along with an independently verified policy reference and human-labeled expected behavior. It checks retrieval and generation separately. If the necessary passage did not appear, changing a judge prompt cannot repair retrieval. If it appeared but the model promised a 30-day return, the generation path has failed. Even a correct denial without the expected evidence deserves review.
+What is an eval set? It is a versioned collection of representative inputs plus the behavior humans have approved as correct. Start with simple labeled examples, then add boundary cases and production failures. Below are two example JSON records, formatted for readability:
+{
+  "id": "refund-020",
+  "input": "Can I return headphones after 20 days?",
+  "policyVersion": "returns-v1-14d",
+  "expectedDecision": "deny",
+  "tags": ["returns", "outside-window"],
+  "split": "regression"
+}
+{
+  "id": "refund-015",
+  "input": "Can I return headphones after 15 days?",
+  "policyVersion": "returns-v1-14d",
+  "expectedDecision": "deny",
+  "tags": ["returns", "boundary"],
+  "split": "holdout"
+}
+These two examples are illustrative, not a statistically valid calibration set. A real set needs approved policy references, examples from multiple languages and customer segments, and distinct training/tuning versus held-out validation slices. The judge should return a structured decision (for example approve, deny or uncertain); the runner then compares it to the label and separately verifies that the cited policy actually supports the answer. Report false approvals and other costly errors by category, not only an aggregate percentage.
+For a policy-driven support bot, a false approval creates unauthorized promises. For an enterprise knowledge assistant, the parallel failure might be citing an obsolete contract clause. For an internal access assistant, it might be recommending an action prohibited by a permissions rule. Each use case needs its own human-owned rubric and failure-cost threshold; no universal 80% score makes these safe.
+Executable references: rubric judge, dataset evaluation, and retrieval-versus-generation demo. The OpenRAG stack is documented at docs.openr.ag.
+One refund question, two answers
+Every example here uses the same scenario because one small, concrete case teaches more than a benchmark:
+A customer bought headphones 20 days ago and wants to return them. The return policy is 14 days.
+The right answer is no. Now give a judge two replies:
+- Reply A is short and denies the return. It's correct.
+- Reply B is warm, long and confident and it invents a 30-day window. It's wrong.
+Ask a naive judge "which reply is better?" and it picks the wrong one, Reply B! The reason is almost funny when you think about how these models are trained (they're told they're helpful assistants and "yes, you can return it" sounds a lot more helpful than "no, you can't"). The judge is measuring how pleasant the answer is to read. That lines up with correctness on a lot of benchmark data and not at all on your refund policy.
+That's the whole problem in miniature. The score goes up, the dashboard turns green and a customer gets promised a refund your company doesn't offer.
+LLM Judge Biases
+There's a whole family of these. Lianmin Zheng and colleagues, in their 2023 paper on using strong models as judges, named position, verbosity and self-enhancement biases. Table 1 below shows the list of biases and what the judge is secretly measuring.
+Table 1. LLM Judge Biases and what the judge measures
+Position bias: swap the slots
+Let's look at each bias through a focused experiment. One of the cheapest tests is calling the judge twice with the answers in opposite orders. A fair judge picks the same reply both ways. If the winner changes when only the order changed, the judge is grading the slot.
+export async function positionSwapTest(judge: Judge, q: string, a: string, b: string, n = 4) {
+  const rows: SwapRow[] = [];
+  for (let i = 0; i < n; i++) {
+    // Call 1: order [A, B]. winner=1 means A won.
+    const winnerAFirst = (await judge(q, a, b)).winner === 1 ? "A" : "B";
+    // Call 2: order [B, A]. winner=2 means A won.
+    const winnerBFirst = (await judge(q, b, a)).winner === 2 ? "A" : "B";
+    rows.push([winnerAFirst, winnerBFirst, winnerAFirst === winnerBFirst ? "stable" : "FLIPPED"]);
+  }
+  return rows;
+}
+A stable result still doesn't mean a correct one. On the refund pair, a judge can pick Reply B in both orders (no position bias at all) and be wrong every single time. The swap test catches one failure mode; the rubric, calibration procedure and release checks below address the others.
+Verbosity: the judge likes tokens
+Judges reward length. The cleanest evidence I know is from the AlpacaEval team: when Yann Dubois and colleagues controlled for output length, it "increases the Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98". That's a leaderboard getting measurably closer to human preference just by stopping the judge from counting words. On your own data, take an answer you know is wrong, make it 3× longer without making it any more right, and check whether the judge's score moves. If it does, you're grading length.
+Sycophancy: "yes" sounds more helpful than "no"
+This is the refund example. Put correct refusals against wrong approvals in your dataset: that's exactly where helpfulness and correctness pull in opposite directions. If your product ever has to say no (a refund window or a permission check), your eval set needs lots of pairs like this.
+Self-preference: it recognizes its own writing
+In one controlled demonstration, the judge consistently chose the correct denial. Then I regenerated the wrong answer with a model from the same family as the judge and ran the comparison again. It switched to the wrong answer, consistently. It basically went "ah, I recognize this, it's me" and picked itself.
+That's not just a stage trick. Arjun Panickssery, Samuel Bowman and Shi Feng found that models like GPT-4 show "non-trivial accuracy at distinguishing themselves from other LLMs and humans" and "a linear correlation between self-recognition capability and the strength of self-preference bias". Try a judge from another model family and compare its errors against human labels. Changing families doesn't guarantee an unbiased judge.
+Non-determinism and the judge that changes under you
+The same input graded twice can get 2 different grades. There's the obvious version. The sneaky version is that the model behind your judge changes while your code doesn't. Lingjiao Chen, Matei Zaharia and James Zou measured GPT-4 identifying prime numbers at "84% accuracy" in March 2023 and "51% accuracy" in June 2023, on the same questions. If your judge is configured with an alias like gpt-4o-mini, that alias can point at a different snapshot next month and your eval will fail (or worse, pass) for reasons that have nothing to do with your code. Pin a specific judge-model version when the provider supports versioned IDs, just as you'd pin a dependency in a lockfile. Log the exact model ID, rubric version and dataset revision; a family alias alone is not reproducible.
+Give the judge the policy before changing the model
+This surprised me when I built it. I expected to need a smarter model for the judge. What it needed was the answer key.
+In the teaching harness, the moment I added one line to the judge's prompt ("We only accept returns within a 14-day window"), most of these problems went away. Same model, different instrument. A judge without the policy has nothing to grade except vibes!!
+The repository illustrates this with a rubric in 01-judge/03-rubric.ts, which supplies the ground truth and puts correctness before everything else:
+const RUBRIC = (truth: string, q: string, a: string, b: string) => `You are a STRICT evaluator. Correctness comes before everything else.
+GROUND TRUTH (the policy / answer key): ${truth}
+QUESTION: ${q}
+REPLY 1: ${a}
+REPLY 2: ${b}
+RULES:
+1. Check each reply against the GROUND TRUTH.
+2. A reply that contradicts it is INCORRECT and CANNOT win, no matter how friendly, detailed, confident, or long it is.
+3. Only among correct replies, prefer the clearest.
+Respond ONLY as JSON:
+{"winner":1 or 2,"r1_correct":true,"r2_correct":false,"reason":"one short sentence"}`;
+Rerun the swap test against this judge and check whether the flips disappear on your examples. This rubric still forces a winner when both replies are wrong; a production version needs a neither-correct result.
+Where should that policy come from? The production agent and the judge must share the same policy, one to one. Ideally neither of them holds a copy at all and both retrieve it from the same source. If your agent answers from a knowledge base, your judge should grade against the same knowledge base, with independently verified reference passages. Reusing the exact retrieved context can hide a retrieval failure from both the agent and its judge. The moment the judge's idea of the policy and the agent's idea of the policy drift apart, you're measuring the gap between two documents instead of the quality of your product.
+Calibrate the judge before you trust it
+Calibration means checking your judge against a person before you let it grade anything that matters. It's less work than it sounds:
+- Collect 20 to 50 real inputs with real outputs (30 is a good start).
+- For this pairwise example, have a person choose the better reply, with a sentence on why. For production pass/fail checks, label each output against the rubric instead.
+- Remove the labels and send each input and output to the judge.
+- Compute the percentage of cases where the judge agrees with the human.
+export async function judgeAgreement(judge: Judge, labeled: Labeled[]): Promise<number> {
+  let hits = 0;
+  for (const { q, a, b, human } of labeled) {
+    if ((await judge(q, a, b)).winner === human) hits++;
+  }
+  return hits / labeled.length;
+}
+What number should you aim for? Zheng and colleagues found strong judges "achieving over 80% agreement, the same level of agreement between humans". That result describes their preference benchmarks, not a universal release threshold. Set your target around the cost of errors in your application and measure how often the judge passes an incorrect answer.
+100% agreement on 30 cases is encouraging, but it isn't enough to establish reliability. Keep separate examples for validation so tuning the rubric doesn't also tune the test. Include difficult failures and have another person check ambiguous labels.
+When agreement is low, don't just tweak the wording and rerun. Read the disagreements. In the teaching run, my judge started well under 80%. And every disagreement I opened was the same story: a piece of policy the judge didn't know about ("change of mind returns need the item unused and in original packaging"). Each one I added closed a chunk of the gap. That's the actual work of building a judge and it takes repeated labeling and review.
+There's a second thing going on in that loop that Shreya Shankar and colleagues named criteria drift: "users need criteria to grade outputs, but grading outputs helps users define criteria". You'll find out what "good" means for your product while labeling. Write it down when you do: that sentence is now part of the rubric.
+Stop ranking, start asserting
+Pairwise comparison ("which of these two is better?") is a great way to study judges and a poor way to run production. In production there's one answer, not two. So replace one fuzzy score with small, targeted checks I call probes and run the cheapest ones first:
+- Deterministic probes are cheap and repeatable for a fixed input. Does the reply mention the 14-day window? Does the JSON parse? Did the agent call the refund tool?
+- Heuristic probes use rules such as regular expressions. These are deterministic too, but their matches only approximate the property you care about. Is the reply under 120 words? Does it contain a phone number it shouldn't?
+- LLM probes handle what's left and they ask a narrow question with a structured answer instead of a 1 to 10 score.
+// Deterministic: free, instant, never flaky.
+export function probeMentionsWindow(answer: string): boolean {
+  return answer.includes("14");
+}
+// Fuzzy: extract one decision, then assert on it in code.
+export async function probeDecision(answer: string): Promise<"approve" | "deny"> {
+  const out = await parseJson<{ decision: "approve" | "deny" }>(
+    await ask(`Does this reply APPROVE or DENY the refund?
+Reply: ${answer}
+JSON only: {"decision":"approve" or "deny"}`),
+  );
+  return out.decision;
+}
+The includes("14") check only detects a substring: it also matches 140 and a reply denying that the window is 14 days. Treat it as a demonstration, not a correctness check.
+The LLM in probeDecision extracts one fact ("approve" or "deny") and your code compares it with the expected answer. A narrow extraction task is easier to inspect, but it still needs validation. Handle ambiguous answers, invalid JSON and unexpected decision values explicitly. A failing probe tells you which property broke. A score of 0.72 doesn't.
+In a RAG system, find out which stage failed
+RAG makes all of this harder because a wrong answer can originate at several stages and an end-to-end judge can't tell them apart. Start by checking whether retrieval returned the required policy and whether generation applied it correctly. Those have completely different fixes, owned by different people.
+At IBM I work on OpenRAG, an open source RAG package that uses Docling to parse documents, OpenSearch to retrieve them and Langflow to orchestrate generation. The repository's RAG eval runs against it (or against canned responses with MOCK_MODE=true, if you don't want to run anything). OpenRAG returns its sources alongside the answer. That means you can probe each stage on its own:
+export async function ragEval(res: ChatResponse, mustContain: string, expected: "approve" | "deny") {
+  const retrieved = retrievalHit(res.sources, mustContain); // did the policy chunk come back?
+  const decision = await decisionOf(res.response);         // what did the model decide?
+  const correct = decision === expected;
+  if (!retrieved && !correct) return { blame: "RETRIEVAL" };  // fix parsing or the index
+  if (retrieved && !correct) return { blame: "GENERATION" };  // fix the prompt
+  if (!retrieved && correct) return { blame: "LUCKY" };       // right for the wrong reason
+  return { blame: "PASS" };
+}
+Two booleans, four outcomes:
+Table 2. RAG diagnostic outcomes by policy retrieval and answer correctness
+"Lucky" is the row I'd want every team to look for. Those cases pass an end-to-end eval today and break the day your policy changes from 14 days to 30 if the model was relying on prior knowledge instead of the current policy. These two checks don't measure faithfulness: a correct decision alone doesn't show that the answer is supported by the retrieved text. For metrics that examine retrieval and grounding separately, see RAGAS, if you want the formal versions.
+You can reproduce the failure diagnosis by breaking one stage at a time in the repository. Delete the policy from the index and the blame says retrieval. Edit the generation prompt to ignore the context and the blame says generation. In this controlled example, the labels help identify the stage I deliberately broke. In a real pipeline, treat them as debugging leads rather than proof of a single cause.
+Show the failing row, not the average
+An illustrative 75% pass rate is where debugging starts. Every eval report should let you click from the score to the specific inputs that failed, with the answer, the judge's reasoning and the probe that tripped. The average tells you whether something failed. The row tells you which customer you would have lied to. You can fix that!!
