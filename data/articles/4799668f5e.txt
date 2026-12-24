@@ -1,5 +1,0 @@
-Stenberg: curl 2026 unwrapped with graphs
-Daniel Stenberg, creator of curl, has published a blog post with reflections on the project's 30th year. He looks at the number of operating systems curl runs on, the number of releases by year, commit activity, and everyone's favorite metric of 2026: vulnerabilities.
-What we and everyone else is curious about, is for how long this new trend of intense and high volume vulnerability findings can keep up.
-My theory is that we should be able to detect once we get past the peak of this wave by seeing the average age of reported vulnerabilities to go down. Once most of all the old problems have been found, the idea is that there should only be newer issues to find and report. Therefore, I always keep an eye on our data for this.
-Stenberg's chart suggests that curl may be on the downward slope, but time will tell.

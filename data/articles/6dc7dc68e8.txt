@@ -1,7 +1,0 @@
-You’re reading the web edition of STAT’s Health Tech newsletter, our guide to how technology is transforming the life sciences. Sign up to get it delivered in your inbox every Tuesday and Thursday.
-Good morning!
-The final edition of 2026! We made it! Thanks for reading along and sending your tips all year. I appreciate you. STAT Health Tech will return January 5th
-But before we go… read on for some juiciness.
-Reach me: [email protected]
-Epic under investigation by HHS watchdog
-The federal government is stepping up its probe into Epic Systems, Casey Ross reports. Now, the Office of Inspector General for the Department of Health and Human Services is looking into whether Epic engaged in information blocking, the practice of preventing other parties, such as patients and technology vendors, from accessing patients’ electronic health information. A caveat worth remembering: An inquiry may not result in findings of a violation. Read more here

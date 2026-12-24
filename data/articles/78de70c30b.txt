@@ -1,0 +1,18 @@
+SpaceX said it imposed speed limits on Ukraine’s access to Starlink satellite internet in October over suspected unauthorised drone use.
+The restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown.
+At the heart of the confusion is the distinction between Starlink, SpaceX’s commercial internet service – which Musk says cannot be used for offensive military attacks – and Starshield, which develops military and intelligence satellite systems for the Pentagon.
+SpaceX said Starlink satellite connections supplied under a US air force contract for Ukraine were being used for drone warfare, an activity it said was not authorised under the agreement.
+While a separate US government-owned satellite network called the Space Data Network, built around Starshield satellites, is being finished, SpaceX said it had allowed the US government to use Starlink for military purposes “in discrete, limited cases” through a service called Starshield Roaming.
+The US ‌air force contracted for about 3,500 Starshield Roaming connections for Ukraine under the Ukraine Group Service Plan, which restricts their use to land and sea operations and explicitly excludes aircraft, SpaceX said.
+“To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80mph (128 kilometres per hour), Ukraine’s highest road speed limit,” the company said, adding that it made minor adjustments to civilian services already limited to 35mph.
+SpaceX said the US air force had confirmed the restrictions were consistent with its contract and they did not affect the separate government-controlled SDN.
+“Following these changes, SpaceX discovered that unauthorised drone use on the lines had been extensive,” the company said.
+Much of the activity involved commercial Starlink “mini” terminals bought at retail stores rather than military terminals authorised under the air force contract, it added.
+Ukraine’s government insisted on Wednesday that its drones have been incorporated into SpaceX contracts.
+“Ukraine has had uninterrupted access to Starshield services since their initial deployment,” said Denys Sienik, the chargé d’affaires at the Ukrainian embassy in Washington.
+Sienik added: “Prior to SpaceX introducing speed-related restrictions, the Ukrainian side had never received any communication indicating that Starlink-based communications were being misused in Ukraine.”
+SpaceX said it subsequently lifted the 80mph restriction on the contracted connections in Ukrainian-controlled territory to protect civilians, despite having no contractual obligation to support drone ‌operations.
+The restriction remains in Russian-controlled Ukraine to prevent offensive drone operations, it continued.
+The Texas-based company did not specify when it lifted the restrictions or whether they had subsequently been reinstated in Ukrainian-controlled territory.
+Starlink has transformed modern warfare since its deployment in Ukraine following Russia’s full-scale invasion in February 2022, providing communications that are resistant to Kremlin jamming and allowing Ukrainian forces to remotely guide drones against enemy targets.
+*With Associated Press

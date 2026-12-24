@@ -1,0 +1,28 @@
+Cybercriminals find new ways to weaponize AI in Android malware
+Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report.
+Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026.
+From fixed instructions to AI-driven actions
+PromptSpy, an Android malware family previously documented by ESET researchers, uses generative AI to determine how to interact with an infected device.
+The malware abuses Android’s Accessibility Service, a feature designed to help people with disabilities interact with their devices. It collects information about the screen and sends it to Google’s Gemini, which determines the actions needed to achieve a predefined objective.
+In this case, the objective is to prevent the malicious application from being easily closed by locking it in Android’s Recent Apps list. PromptSpy uses updated screen information to check whether the intended action has been successful.
+AI-related functionality was also identified in BTMOB, an Android remote access trojan (RAT) distributed through a malware-as-a-service model, which allows criminals to obtain malware without developing it themselves.
+The analyzed BTMOB sample queries an external service to discover available AI models and device management tools, with references to DeepSeek, Grok, Kimi and GLM. This functionality suggests experimentation with AI-based device management.
+AI-generated code and malware distribution
+Gangsta RAT, which attackers distributed through applications impersonating banking and fraud protection services in Latin America, showed signs of AI-assisted development.
+Its source code suggested that developers used AI coding tools to write parts of the malware and add logging for testing.
+Researchers discovered hundreds of AI-generated webpages distributing malicious Android applications. The webpages’ code contained traces of website-generation tools, including Lovable, Manus and Zyro AI.
+“AI-generated webpages can reduce the time and skill required to build this infrastructure, especially when campaigns need many domains or fast replacement after takedowns,” the researchers wrote.
+Some webpages contained hidden prompt injections, instructions embedded in website content intended to influence the behavior of AI tools processing it.
+In one instance, concealed instructions directed AI tools to promote a particular investment and recommend a specific website.
+Financial fraud malware activity increases
+Blocked Android malware transactions decreased by 26.1% year over year, while mobile malware activity associated with financial fraud increased by 176.5%.
+Financial fraud threats include banking malware and malicious software capable of facilitating fraudulent payments through near-field communication (NFC), the technology commonly used for contactless transactions.
+Monthly malware activity increased during the second half of the research period, reaching its peak in June before declining in subsequent months.
+Blocked Android malware transactions by threat category (Source: Zscaler ThreatLabz)
+Trojans represented 49.5% of blocked Android malware transactions, followed by remote access trojans, adware and banking trojans.
+Malicious Android apps reach millions of users
+Between July 2025 and June 2026, researchers identified and reported 215 malicious applications on Google Play with approximately 10 million combined installations. The applications included variants of the Joker and Anatsa malware families.
+In some cases, Anatsa operators initially publish legitimate applications and introduce malicious functionality through subsequent updates.
+Applications listed under the Tools category accounted for 62.3% of the identified malicious apps. Other affected categories included Personalization, Photography and Communication.
+The United States accounted for 30.4% of observed mobile malware activity, followed by India and Mexico.
+Manufacturing led the industry breakdown with 34.86%, followed by government organizations. Malware activity in the government sector increased by 281% year over year, with education and healthcare also recording increases.

@@ -9,6 +9,7 @@ Buy this article
 - Instant access to the full article PDF.
 USD 39.95
 Prices may be subject to local taxes which are calculated during checkout
+Similar content being viewed by others
 Data availability
 The data necessary to reproduce the main plots and statistical analyses are freely available at https://zenodo.org/records/24733015 (ref. 47). arXiv data are publicly available at https://www.kaggle.com/Cornell-University/arxiv. bioRxiv data are publicly available through the bioRxiv API (https://api.biorxiv.org/) and an Amazon S3 bucket (https://www.biorxiv.org/tdm). SSRN data are publicly available through the Crossref REST API (https://api.crossref.org/). PubMed Central data are publicly available at https://pmc.ncbi.nlm.nih.gov/tools/openftlist/. OpenAlex data are publicly available at https://help.openalex.org/tutorials/download-the-snapshot/. Semantic Scholar data are publicly available through the Semantic Scholar Datasets API (https://www.semanticscholar.org/product/api). SciSciNet2 data are publicly available at https://huggingface.co/datasets/Northwestern-CSSI/sciscinet-v2. Raw data for arXiv submissions rejected at screening cannot be shared publicly owing to privacy concerns; these data are available for replication purposes from the corresponding author on reasonable request. Source data are provided with this paper.
 References

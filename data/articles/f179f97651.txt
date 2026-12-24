@@ -1,0 +1,106 @@
+Abstract
+Polar molecules are a promising platform for quantum-enhanced sensing and precision tests of fundamental physics1, owing to their long-range dipolar interactions2,3,4, broad sensitivity to electromagnetic fields5,6,7 and sensitivity to physics beyond the Standard Model8,9,10,11. However, creating metrologically useful entangled states of molecules has remained elusive. Here we report the observation of a class of these states—spin-squeezed states12,13—in polar CaF molecules trapped in an optical tweezer array14,15. The spin degree of freedom is encoded in rotational levels that are directly coupled by dipolar exchange interactions. With direct exchange interactions combined with dynamical decoupling3, we observe up to 2.2(3) dB of metrological gain (3.0(3) dB with measurement correction). Using Floquet engineering16,17, we further realize richer Hamiltonians that generate spin squeezing while enabling the development of longer-range quantum correlations18,19. Using site- and spin-resolved measurements, we show that these states can be used for quantum-enhanced sensing of both homogeneous and spatially varying fields20,21, and possess non-classical correlations including bipartite entanglement and Einstein–Podolsky–Rosen steering22,23,24,25. Finally, we transfer the spin-squeezed states into long-lived and non-interacting hyperfine states26, in which the metrological enhancement persists for up to 100 ms. Our results represent important steps in generating, characterizing and storing spin-squeezed states of molecules, opening new opportunities for quantum-enhanced sensing and precision tests of fundamental physics.
+Access options
+Access Nature and 54 other Nature Portfolio journals
+Get Nature+, our best-value online-access subscription
+Receive 51 print issues and online access
+Buy this article
+- Purchase on SpringerLink
+- Instant access to the full article PDF.
+USD 39.95
+Prices may be subject to local taxes which are calculated during checkout
+Similar content being viewed by others
+Data availability
+Source data are available on Dryad at 10.5061/dryad.ttdz08mdv. All other supporting data are available from the corresponding author upon request.
+Code availability
+The code used in this paper is available from the corresponding author upon request.
+References
+- DeMille, D., Hutzler, N. R., Rey, A. M. & Zelevinsky, T. Quantum sensing and metrology for fundamental physics with molecules. Nat. Phys. 20, 741–749 (2024).
+- Yan, B. et al. Observation of dipolar spin-exchange interactions with lattice-confined polar molecules. Nature 501, 521–525 https://doi.org/10.1038/nature12483 (2013).
+- Holland, C. M., Lu, Y. & Cheuk, L. W. On-demand entanglement of molecules in a reconfigurable optical tweezer array. Science 382, 1143–1147 https://doi.org/10.1126/science.adf4272 (2023).
+- Bao, Y. et al. Dipolar spin-exchange and entanglement between molecules in an optical tweezer array. Science 382, 1138–1143 https://doi.org/10.1126/science.adf8999 (2023).
+- Kondov, S. S. et al. Molecular lattice clock with long vibrational coherence. Nat. Phys. 15, 1118–1122 https://doi.org/10.1038/s41567-019-0632-3 (2019).
+- Barontini, G. et al. Measuring the stability of fundamental constants with a network of clocks. EPJ Quantum Technol. 9, 12 https://doi.org/10.1140/epjqt/s40507-022-00130-5 (2022).
+- Anderegg, L. et al. Quantum control of trapped polyatomic molecules for eEDM searches. Science 382, 665–668 https://doi.org/10.1126/science.adg8155 (2023).
+- Eckel, S., Hamilton, P., Kirilov, E., Smith, H. W. & DeMille, D. Search for the electron electric dipole moment using Ω-doublet levels in PbO. Phys. Rev. A 87, 052130 https://doi.org/10.1103/PhysRevA.87.052130 (2013).
+- Hudson, J. J. et al. Improved measurement of the shape of the electron. Nature 473, 493–496 (2011).
+- Cairncross, W. B. et al. Precision measurement of the electron’s electric dipole moment using trapped molecular ions. Phys. Rev. Lett. 119, 153001 https://doi.org/10.1103/PhysRevLett.119.153001 (2017).
+- ACME Collaboration. Improved limit on the electric dipole moment of the electron. Nature 562, 355–360 https://doi.org/10.1038/s41586-018-0599-8 (2018).
+- Kitagawa, M. & Ueda, M. Squeezed spin states. Phys. Rev. A 47, 5138–5143 https://doi.org/10.1103/PhysRevA.47.5138 (1993).
+- Pezzè, L., Smerzi, A., Oberthaler, M. K., Schmied, R. & Treutlein, P. Quantum metrology with nonclassical states of atomic ensembles. Rev. Mod. Phys. 90, 035005 https://doi.org/10.1103/RevModPhys.90.035005 (2018).
+- Anderegg, L. et al. An optical tweezer array of ultracold molecules. Science 365, 1156–1158 https://doi.org/10.1126/science.aax1265 (2019).
+- Holland, C. M., Lu, Y. & Cheuk, L. W. Bichromatic imaging of single molecules in an optical tweezer array. Phys. Rev. Lett. 131, 053202 https://doi.org/10.1103/PhysRevLett.131.053202 (2023).
+- Miller, C. et al. Two-axis twisting using floquet-engineered XYZ spin models with polar molecules. Nature 633, 332–337 (2024).
+- Lu, Y., Holland, C. M., Welsh, C. L., Chen, X.-Y. & Cheuk, L. W. Probing coherent many-body spin dynamics in a molecular tweezer array quantum simulator. Preprint at https://doi.org/10.48550/arXiv.2603.19090 (2026)
+- Rey, A. M., Jiang, L., Fleischhauer, M., Demler, E. & Lukin, M. D. Many-body protected entanglement generation in interacting spin systems. Phys. Rev. A 77, 052305 https://doi.org/10.1103/PhysRevA.77.052305 (2008).
+- Perlin, M. A., Qu, C. & Rey, A. M. Spin squeezing with short-range spin-exchange interactions. Phys. Rev. Lett. 125, 223401 https://doi.org/10.1103/PhysRevLett.125.223401 (2020).
+- Bilitewski, T. & Rey, A. M. Manipulating growth and propagation of correlations in dipolar multilayers: from pair production to bosonic Kitaev models. Phys. Rev. Lett. 131, 053001 https://doi.org/10.1103/PhysRevLett.131.053001 (2023).
+- Cooper, E. S., Kunkel, P., Periwal, A. & Schleier-Smith, M. Graph states of atomic ensembles engineered by photon-mediated entanglement. Nat. Phys. 20, 770–775 https://doi.org/10.1038/s41567-024-02407-1 (2024).
+- Reid, M. D. et al. Colloquium: the Einstein–Podolsky–Rosen paradox: from concepts to applications. Rev. Mod. Phys. 81, 1727–1751 https://doi.org/10.1103/RevModPhys.81.1727 (2009).
+- Uola, R., Costa, A. C. S., Nguyen, H. Q. & Gühne, O. Quantum steering. Rev. Mod. Phys. 92, 015001 https://doi.org/10.1103/RevModPhys.92.015001 (2020).
+- Fadel, M., Zibold, T., Décamps, B. & Treutlein, P. Spatial entanglement patterns and Einstein–Podolsky–Rosen steering in Bose–Einstein condensates. Science 360, 409–413 https://doi.org/10.1126/science.aao1850 (2018).
+- Kunkel, P. et al. Spatially distributed multipartite entanglement enables EPR steering of atomic clouds. Science 360, 413–416 https://doi.org/10.1126/science.aao2254 (2018).
+- Holland, C. M., Lu, Y., Li, S. J., Welsh, C. L. & Cheuk, L. W. Demonstration of measurement-enhanced state preparation and erasure conversion in a molecular tweezer array. Phys. Rev. X 15, 031018 https://doi.org/10.1103/8q8p-mx1l (2025).
+- Tse, M. et al. Quantum-enhanced advanced LIGO detectors in the era of gravitational-wave astronomy. Phys. Rev. Lett. 123, 231107 https://doi.org/10.1103/PhysRevLett.123.231107 (2019).
+- Estève, J., Gross, C., Weller, A., Giovanazzi, S. & Oberthaler, M. K. Squeezing and entanglement in a Bose–Einstein condensate. Nature 455, 1216–1219 https://doi.org/10.1038/nature07332 (2008).
+- Cassens, C., Meyer-Hoppe, B., Rasel, E. & Klempt, C. Entanglement-enhanced atomic gravimeter. Phys. Rev. X 15, 011029 https://doi.org/10.1103/PhysRevX.15.011029 (2025).
+- Leroux, I. D., Schleier-Smith, M. H. & Vuletić, V. Implementation of cavity squeezing of a collective atomic spin. Phys. Rev. Lett. 104, 073602 https://doi.org/10.1103/PhysRevLett.104.073602 (2010).
+- Hosten, O., Engelsen, N. J., Krishnakumar, R. & Kasevich, M. A. Measurement noise 100 times lower than the quantum-projection limit using entangled atoms. Nature 529, 505–508 (2016).
+- Cox, K. C., Greve, G. P., Weiner, J. M. & Thompson, J. K. Deterministic squeezed states with collective measurements and feedback. Phys. Rev. Lett. 116, 093602 https://doi.org/10.1103/PhysRevLett.116.093602 (2016).
+- Pedrozo-Peñafiel, E. et al. Entanglement on an optical atomic-clock transition. Nature 588, 414–418 (2020).
+- Yang, Y. et al. Clock precision beyond the standard quantum limit at 10−18 level. Phys. Rev. Lett. 135, 193202 https://doi.org/10.1103/6v93-whwq (2025).
+- Lee, Y. K. et al. Observation of spin squeezing with contact interactions in one-and three-dimensional easy-plane magnets. Phys. Rev. Lett. 135, 023402 https://doi.org/10.1103/jqvz-kpwg (2025).
+- Bornet, G. et al. Scalable spin squeezing in a dipolar Rydberg atom array. Nature 621, 728–733 (2023).
+- Hines, J. A. et al. Spin squeezing by Rydberg dressing in an array of atomic ensembles. Phys. Rev. Lett. 131, 063401 https://doi.org/10.1103/PhysRevLett.131.063401 (2023).
+- Eckner, W. J. et al. Realizing spin squeezing with Rydberg interactions in an optical clock. Nature 621, 734–739 (2023).
+- Douglas, A. et al. Spin squeezing with itinerant magnetic dipoles. Phys. Rev. X. 15, 041021 https://doi.org/10.1103/shj7-9kb3 (2025).
+- Block, M. et al. Scalable spin squeezing from finite-temperature easy-plane magnetism. Nat. Phys. 20, 1575–1581 https://doi.org/10.1038/s41567-024-02562-5 (2024).
+- Kwasigroch, M. P. & Cooper, N. R. Bose–Einstein condensation and many-body localization of rotational excitations of polar molecules following a microwave pulse. Phys. Rev. A 90, 021605 https://doi.org/10.1103/PhysRevA.90.021605 (2014).
+- Comparin, T., Mezzacapo, F. & Roscilde, T. Robust spin squeezing from the tower of states of U(1)-symmetric spin Hamiltonians. Phys. Rev. A 105, 012625 https://doi.org/10.1103/PhysRevA.105.012625 (2022).
+- Li, J.-R. et al. Tunable itinerant spin dynamics with polar molecules. Nature 614, 70–74 https://doi.org/10.1038/s41586-022-05479-2 (2023).
+- Cairncross, W. B. et al. Assembly of a rovibrational ground state molecule in an optical tweezer. Phys. Rev. Lett. 126, 123402 https://doi.org/10.1103/PhysRevLett.126.123402 (2021).
+- Picard, L. R. B. Entanglement and iSWAP gate between molecular qubits. Nature 637, 821–826 (2025).
+- Ruttley, D. K., Hepworth, T. R., Guttridge, A. & Cornish, S. L. Long-lived entanglement of molecules in magic-wavelength optical tweezers. Nature 637, 827–832 (2025).
+- Julsgaard, B., Kozhekin, A. & Polzik, E. S. Experimental long-lived entanglement of two macroscopic objects. Nature 413, 400–403 https://doi.org/10.1038/35096524 (2001).
+- Franke, J. et al. Quantum-enhanced sensing on optical transitions through finite-range interactions. Nature 621, 740–745 https://doi.org/10.1038/s41586-023-06472-z (2023).
+- Sørensen, A., Duan, L.-M., Cirac, J. I. & Zoller, P. Many-particle entanglement with Bose–Einstein condensates. Nature 409, 63–66 https://doi.org/10.1038/35051038 (2001).
+- Hyllus, P. et al. Fisher information and multiparticle entanglement. Phys. Rev. A 85, 022321 https://doi.org/10.1103/PhysRevA.85.022321 (2012).
+- Tóth, G. Multipartite entanglement and high-precision metrology. Phys. Rev. A 85, 022322 https://doi.org/10.1103/PhysRevA.85.022322 (2012).
+- Pezzé, L. & Smerzi, A. Entanglement, nonlinear dynamics, and the Heisenberg limit. Phys. Rev. Lett. 102, 100401 https://doi.org/10.1103/PhysRevLett.102.100401 (2009).
+- Duan, L.-M., Giedke, G., Cirac, J. I. & Zoller, P. Inseparability criterion for continuous variable systems. Phys. Rev. Lett. 84, 2722–2725 https://doi.org/10.1103/PhysRevLett.84.2722 (2000).
+- Cavalcanti, E. G., Jones, S. J., Wiseman, H. M. & Reid, M. D. Experimental criteria for steering and the Einstein–Podolsky–Rosen paradox. Phys. Rev. A 80, 032112 https://doi.org/10.1103/PhysRevA.80.032112 (2009).
+- Kaubruegger, R. et al. Lieb-Mattis states for robust entangled differential phase sensing. Phys. Rev. X 16, 021052 https://doi.org/10.1103/ksyh-mb4s (2026).
+- Steinlechner, S. et al. Quantum-dense metrology. Nat. Photon. 7, 626–629 https://doi.org/10.1038/nphoton.2013.150 (2013).
+- Sundar, B. et al. Bosonic pair production and squeezing for optical phase measurements in long-lived dipoles coupled to a cavity. Phys. Rev. Lett. 130, 113202 https://doi.org/10.1103/PhysRevLett.130.113202 (2023).
+- Koyluoglu, N. U., et al. Squeezing towards the heisenberg limit with locally interacting spins. Preprint at https://doi.org/10.48550/arXiv.2506.16973 (2025).
+- You, J., Doyle, J. M., Liu, Z., Yu, S. S. & Periwal, A. Control of dipolar dynamics by geometrical programming. Phys. Rev. Lett. 135, 253002 https://doi.org/10.1103/k22t-xgcy (2025).
+- Schulte, M., Lisdat, C., Schmidt, P. O., Sterr, U. & Hammerer, K. Prospects and challenges for squeezing-enhanced optical atomic clocks. Nat. Commun. 11, 5955 https://doi.org/10.1038/s41467-020-19403-7 (2020).
+- Lu, Y., Holland, C. M. & Cheuk, L. W. Molecular laser cooling in a dynamically tunable repulsive optical trap. Phys. Rev. Lett. 128, 213201 https://doi.org/10.1103/PhysRevLett.128.213201 (2022).
+- Li, S. J., Holland, C. M., Lu, Y. & Cheuk, L. W. Blue-detuned magneto-optical trap of CaF molecules. Phys. Rev. Lett. 132, 233402 https://doi.org/10.1103/PhysRevLett.132.233402 (2024).
+- Hutzler, N. R., Lu, H.-I. & Doyle, J. M. The buffer gas beam: an intense, cold, and slow source for atoms and molecules. Chem. Rev. 112, 4803–4827 https://doi.org/10.1021/cr200362u (2012).
+- Truppe, S. et al. An intense, cold, velocity-controlled molecular beam by frequency-chirped laser slowing. New J. Phys. 19, 022001 (2017).
+- Truppe, S. et al. Molecules cooled below the Doppler limit. Nat. Phys. 13, 1173–1176 https://doi.org/10.1038/nphys4241 (2017).
+- Cheuk, L. W. et al. Λ-enhanced imaging of molecules in an optical trap. Phys. Rev. Lett. 121, 083201 https://doi.org/10.1103/PhysRevLett.121.083201 (2018).
+- Caldwell, L. & Tarbutt, M. R. Sideband cooling of molecules in optical traps. Phys. Rev. Res. 2, 013251 (2020).
+- Lu, Y., Li, S. J., Holland, C. M. & Cheuk, L. W. Raman sideband cooling of molecules in an optical tweezer array. Nat. Phys. 20, 389–394 (2024).
+- Colbert, D. T. & Miller, W. H. A novel discrete variable representation for quantum mechanical reactive scattering via the S-matrix Kohn method. J. Chem. Phys. 96, 1982–1991 https://doi.org/10.1063/1.462100 (1992).
+Acknowledgements
+We thank W. Bakr, S. Gopalakrishnan and N. Yao for their discussions.
+Funding
+This work was supported by the National Science Foundation under grant nos. 2207518 and 2513401; the JILA Physics Frontier Center grant nos. PHY-2317149 and QLCI OMA-2016244; the Air Force Office of Scientific Research under grant nos. FA9550-24-1-0140, FA9550-25-1-0092 and MURI FA9550-21-1-0069; the Office of Naval Research under grant no. N000142512375, Army Research Office Grant W911NF-24-1-0128, and the US Department of Energy, Office of Science, Quantum System Accelerator, and the National Institute of Standards and Technology. D.W. acknowledges support by the German Federal Ministry of Research and Technology (BMFTR) project MUNIQC-ATOMS (grant no. 13N16070) and support from the German Research Foundation (DFG) under Excellence Strategy of Germany ‘Cluster of Excellence Matter and Light for Quantum Computing (ML4Q) EXC 2004/1’ 390534769. C.L.W. acknowledges support from a Princeton Quantum Initiative Graduate Student Fellowship. X.-Y.C. acknowledges support from a Dicke Postdoctoral Fellowship. L.W.C. acknowledges support from the Alfred P. Sloan Foundation under grant no. FG-2022-19104.
+Ethics declarations
+Competing interests
+The authors declare no competing interests.
+Additional information
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Supplementary information
+This document provides details on experimental methods, measurement correction and post-selection, entanglement and EPR steering analyses, noise modelling, and predictions for scalable squeezing in two dimensions. Supplementary Figs. 1–10 and Supplementary Tables 1–5 present experimental protocols and parameters, noise characterization, squeezing sensitivity to noise, hyperfine storage performance and squeezing predictions in two-dimensional arrays.
+Rights and permissions
+Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+About this article
+Cite this article
+Holland, C.M., Welsh, C.L., Lu, Y. et al. Creating spin-squeezed states of molecules trapped in optical tweezers. Nature (2026). https://doi.org/10.1038/s41586-026-11481-9
+- Received:
+- Accepted:
+- Version of record:
+- DOI: https://doi.org/10.1038/s41586-026-11481-9

@@ -1,0 +1,81 @@
+Abstract
+Adaptive edge intelligence requires agents that can learn and plan efficiently in dynamic environments, yet current artificial intelligence algorithms and hardware platforms still struggle to support local, continual adaptation under strict energy and memory constraints1. The human brain achieves efficient learning and planning through cognitive maps, in which relational structure is learned from experience and reused for flexible decision-making2,3. Here, inspired by this principle, we implemented a cognitive-map learning system on a memristive chip, demonstrating fully on-chip training and planning. The system learns a hippocampus-inspired cognitive map through a local predictive learning rule, allowing it to predict future states and perform goal-conditioned planning in dynamic environments. We validated the cognitive-map learning system across abstract graphs, the Tower of Hanoi puzzle and maze navigation, where it learned the underlying graph structure, discovered task-specific rules, and achieved near-optimal planning in both specified-goal and candidate-goal task settings. Our on-chip neural processing unit performs vector–matrix multiplication 25 times faster than the on-chip central processing unit and achieves 36.7 times peak energy efficiency of a state-of-the-art graphics processing unit. This integration of local cognitive-map learning and memristive in-memory computing provides a hardware-efficient framework for adaptive on-chip learning and planning in edge devices such as wearables, drones and robots.
+Access options
+Access Nature and 54 other Nature Portfolio journals
+Get Nature+, our best-value online-access subscription
+Receive 51 print issues and online access
+Buy this article
+- Purchase on SpringerLink
+- Instant access to the full article PDF.
+USD 39.95
+Prices may be subject to local taxes which are calculated during checkout
+Similar content being viewed by others
+Code availability
+The custom code used in this study is available from the corresponding authors upon reasonable request.
+References
+- Durante, Z. et al. Agent AI: surveying the horizons of multimodal interaction. Preprint at https://doi.org/10.48550/arXiv.2401.03568 (2024).
+- Mattar, M. G. & Lengyel, M. Planning in the brain. Neuron 110, 914–934 (2022).
+- Stöckl, C., Yang, Y. & Maass, W. Local prediction-learning in high-dimensional spaces enables neural networks to plan. Nat. Commun. 15, 2344 (2024).
+- Yang, Z. et al. A vision chip with complementary pathways for open-world sensing. Nature 629, 1027–1033 (2024).
+- Zhao, W. X. et al. A survey of large language models. Front. Comput. Sci. 20, 2012627 (2026).
+- Cui, J. & Trinkle, J. Toward next-generation learned robot manipulation. Sci. Robot. 6, eabd9461 (2021).
+- Yang, S. et al. Foundation models for decision making: problems, methods, and opportunities. Preprint at https://doi.org/10.48550/arXiv.2303.04129 (2023).
+- Medany, M., Piglia, L., Achenbach, L., Mukkavilli, S. K. & Ahmed, D. Model-based reinforcement learning for ultrasound-driven autonomous microrobots. Nat. Mach. Intell. 7, 1076–1090 (2025).
+- Ma, C., Li, A., Du, Y., Dong, H. & Yang, Y. Efficient and scalable reinforcement learning for large-scale network control. Nat. Mach. Intell. https://doi.org/10.1038/s42256-024-00879-7 (2024).
+- Sutton, R. S. & Barto, A. G. Reinforcement Learning: An Introduction 2nd edn (MIT Press, 2018).
+- Aimone, J. B. & Agarwal, S. Overcoming the noise in neural computing. Science 383, 832–833 (2024).
+- Hafner, D., Pasukonis, J., Ba, J. & Lillicrap, T. Mastering diverse control tasks through world models. Nature 640, 647–653 (2025).
+- Mehonic, A. & Kenyon, A. J. Brain-inspired computing needs a master plan. Nature 604, 255–260 (2022).
+- Behrens, T. E. J. et al. What is a cognitive map? Organizing knowledge for flexible behavior. Neuron 100, 490–509 (2018).
+- Garvert, M. M., Saanum, T., Schulz, E., Schuck, N. W. & Doeller, C. F. Hippocampal spatio-predictive cognitive maps adaptively guide reward generalization. Nat. Neurosci. 26, 615–626 (2023).
+- Whittington, J. C. R., McCaffary, D., Bakermans, J. J. W. & Behrens, T. E. J. How to build a cognitive map. Nat. Neurosci. 25, 1257–1272 (2022).
+- Wang, Z. et al. Fully memristive neural networks for pattern classification with unsupervised learning. Nat. Electron. 1, 137–145 (2018).
+- Wang, Z. et al. Memristors with diffusive dynamics as synaptic emulators for neuromorphic computing. Nat. Mater. 16, 101–108 (2017).
+- Aguirre, F. et al. Hardware implementation of memristor-based artificial neural networks. Nat. Commun. 15, 1974 (2024).
+- Yeon, H. et al. Alloying conducting channels for reliable neuromorphic computing. Nat. Nanotechnol. 15, 574–579 (2020).
+- Wang, T. et al. A bio-inspired neuromorphic sensory system. Adv. Intell. Syst. 4, 2200047 (2022).
+- Kumar, S., Wang, X., Strachan, J. P., Yang, Y. & Lu, W. D. Dynamical memristors for higher-complexity neuromorphic computing. Nat. Rev. Mater. 7, 575–591 (2022).
+- Wang, T., Huang, H., Wang, X. & Guo, X. An artificial olfactory inference system based on memristive devices. InfoMat 3, 804–813 (2021).
+- Huang, H.-M., Wang, Z., Wang, T., Xiao, Y. & Guo, X. Artificial neural networks based on memristive devices: from device to system. Adv. Intell. Syst. 2, 2000149 (2020).
+- Rao, M. et al. Thousands of conductance levels in memristors integrated on CMOS. Nature 615, 823–829 (2023).
+- Song, W. et al. Programming memristor arrays with arbitrarily high precision for analog computing. Science 383, 903–910 (2024).
+- Song, M.-K. et al. Recent advances and future prospects for memristive materials, devices, and systems. ACS Nano 17, 11994–12039 (2023).
+- Huang, Y. et al. Radiofrequency signal processing with a memristive system-on-a-chip. Nat. Electron. https://doi.org/10.1038/s41928-025-01409-y (2025).
+- Wang, Z. et al. Real-time signal processing enabled by fused networks on a memristor-based system on a chip. Sci. Adv. 11, eadv3436 (2025).
+- Islam, Md. S., Ranganatha, K. L., Dorrance, R. & Joshi, S. CAMEL: capacitive analog in-memory equalization for RF signal processing. In 2025 IEEE International Symposium on Circuits and Systems (ISCAS) 1–5 https://doi.org/10.1109/ISCAS56072.2025.11044196 (IEEE, 2025).
+- Liu, Z. et al. A memristor-based adaptive neuromorphic decoder for brain–computer interfaces. Nat. Electron. 8, 362–372 (2025).
+- Wen, T.-H. et al. Fusion of memristor and digital compute-in-memory processing for energy-efficient edge computing. Science 384, 325–332 (2024).
+- Dang, B. et al. Reconfigurable in-sensor processing based on a multi-phototransistor–one-memristor array. Nat. Electron. 7, 991–1003 (2024).
+- Zhu, K. et al. Hybrid 2D–CMOS microchips for memristive applications. Nature 618, 57–62 (2023).
+- Wang, S. et al. Echo state graph neural networks with analogue random resistive memory arrays. Nat. Mach. Intell. 5, 104–113 (2023).
+- Zhang, W. et al. Edge learning using a fully integrated neuro-inspired memristor chip. Science 381, 1205–1211 (2023).
+- Jeong, H. et al. Self-supervised video processing with self-calibration on an analogue computing platform based on a selector-less memristor array. Nat. Electron. https://doi.org/10.1038/s41928-024-01318-6 (2025).
+- Yu, L. et al. A fast and reconfigurable sort-in-memory system based on memristors. Nat. Electron. 8, 597–609 (2025).
+- Wan, W. et al. A compute-in-memory chip based on resistive random-access memory. Nature 608, 504–512 (2022).
+- Schaefer, C. J., Horeni, M., Taheri, P. & Joshi, S. LSTMs for keyword spotting with ReRAM-based compute-in-memory architectures. In 2021 IEEE International Symposium on Circuits and Systems (ISCAS) 1–5 https://doi.org/10.1109/ISCAS51556.2021.9401295 (IEEE, 2021).
+- Wang, Z. et al. A dual-domain compute-in-memory system for general neural network inference. Nat. Electron. https://doi.org/10.1038/s41928-024-01315-9 (2025).
+- Joksas, D. et al. Nonideality-aware training for accurate and robust low-power memristive neural networks. Adv. Sci. 9, 2105784 (2022).
+- Kim, J.-H. et al. Bio-plausible learning-on-chip with selector-less memristive crossbars. In 2024 IEEE International Symposium on Circuits and Systems (ISCAS) 1–5 https://doi.org/10.1109/ISCAS58744.2024.10558091 (IEEE, 2024).
+- Khwa, W.-S. et al. A mixed-precision memristor and SRAM compute-in-memory AI processor. Nature 639, 617–623 (2025).
+- Büchel, J. et al. Kernel approximation using analogue in-memory computing. Nat. Mach. Intell. 6, 1605–1615 (2024).
+- Le Gallo, M. et al. A 64-core mixed-signal in-memory compute chip based on phase-change memory for deep neural network inference. Nat. Electron. 6, 680–693 (2023).
+- Martemucci, M. et al. A ferroelectric–memristor memory for both training and inference. Nat. Electron. https://doi.org/10.1038/s41928-025-01454-7 (2025).
+- Morris, R. G. M., Garrud, P., Rawlins, J. N. P. & O’Keefe, J. Place navigation impaired in rats with hippocampal lesions. Nature 297, 681–683 (1982).
+- Ginting, M. et al. SEEK: semantic reasoning for object goal navigation in real world inspection tasks. In Robotics: Science and Systems XX https://doi.org/10.15607/RSS.2024.XX.024 (Robotics: Science and Systems Foundation, 2024).
+- McDonald, N. & Dematteo, A. Assembling modular, hierarchical cognitive map learners with hyperdimensional computing. In 2024 International Joint Conference on Neural Networks (IJCNN) 1–9 https://doi.org/10.1109/IJCNN60899.2024.10650471 (IEEE, 2024).
+Funding
+T.W., W.S., Y.X., Zihan Wang, Zixu Wang and J.J.Y. disclose support for the research of this work from Air Force Office of Scientific Research through Center of Excellence (grant number FA9550-24-1-0322), Army Research Office (grant number W911NF-26-2-A161) and TetraMem Inc. (grant number 015542-00001). Q.X. discloses support for the research of this work from Army Research Office (grant number W911NF-26-2-A161) and TetraMem Inc. (grant number 013497). Y.Y. and W.M. disclose support for the research of this work from the National Science Foundation of the USA (EFRI BRAID project grant number 2318152) and the Austrian Science Fund (FWF) (grant number 10.55776/COE12). N.N., Q.W., J.C., C.-Y.T., K.-C.H., W.-T.C., H.H.-L.C., N.G. and M.H. declare no relevant funding.
+Ethics declarations
+Competing interests
+J.J.Y. and Q.X. are co-founders and paid consultants of TetraMem Inc., who have been trying to commercialize memristor-based machine learning/artificial intelligence accelerators. The other authors declare no competing interests.
+Additional information
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Rights and permissions
+Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+About this article
+Cite this article
+Wang, T., Song, W., Yang, Y. et al. On-chip training and planning with cognitive maps on a memristive chip. Nature (2026). https://doi.org/10.1038/s41586-026-11456-w
+- Received:
+- Accepted:
+- Version of record:
+- DOI: https://doi.org/10.1038/s41586-026-11456-w
