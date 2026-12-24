@@ -1,0 +1,18 @@
+American financial services firm Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.
+Originally the American subsidiary of the Dutch ING Group, Voya is now an independent Fortune 500 company with 11,000 employees that manages $1.19 trillion in assets and provides retirement, employee benefits, and investment management services to more than 18 million customers.
+In a Monday filing with the US Securities and Exchange Commission (SEC), Voya said the attackers gained access to two of its online portals in late October and that the incident didn't affect customer funds.
+"On October 29, 2026, Voya Financial, Inc. [..] identified a cybersecurity incident involving unauthorized access to two online portals. The incident was promptly contained, with no evidence of further unauthorized activity," the financial services giant said.
+"The security of customer funds was maintained at all times. The incident did not disrupt the Company's operations or customer account access during regular business hours. Since the time of the incident, all of the Company's systems have remained online and fully operational."
+Voya added that a subsequent incident investigation found that the attackers stole the data of what it described as a "significant number" of financial advisors.
+The company has also reported the incident to regulatory authorities and is notifying affected individuals but has not yet shared what information was exposed.
+"While the investigation is not yet complete, the Company has identified a significant number of financial advisors whose personal information was obtained," Voya noted. "The Company is notifying affected individuals directly, while also making required regulatory notifications to relevant state authorities."
+Although Voya has not yet revealed the total number of advisors whose data was stolen, it disclosed in filings with the offices of the Attorneys General in Texas and Massachusetts that the breach exposed the names and Social Security numbers of more than 8,400 advisors.
+Voya has also not attributed the attack, and no ransomware group or extortion gang claimed responsibility before publication.
+A Voya spokesperson said the company had "nothing further to add beyond the 8k filing" when BleepingComputer reached out for more details on the attack, including whether customer data was also stolen and whether the attackers made a ransom demand.
+While there is no evidence that they are connected, this follows a series of other cyberattacks that have targeted US financial services companies in recent months.
+Earlier this month, Principal Financial Group took all systems offline following a breach, while Liberty Mutual is investigating a data breach after the Redwire extortion gang emailed customers, claiming it had leaked their stolen personal information online.
+Last week, MetLife also confirmed that it was forced to take some systems offline after a breach of its US group benefits portals, and Allstate blamed service disruptions that began in mid-November on "artificial intelligence-driven cyberattacks."
+Update December 23, 07:55 EST: Added Voya statement.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

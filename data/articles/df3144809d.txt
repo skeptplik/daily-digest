@@ -1,0 +1,24 @@
+Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.
+The December report tracks 141 new security advisories published by 18 infrastructure vendors between November 20 and December 15, covering 4,499 distinct vulnerabilities.
+Of these advisories, 49 were rated critical, and 92 addressed vulnerabilities that attackers could exploit remotely without authentication.
+This month's report also highlights the growing use of AI agents to discover and exploit vulnerabilities with little or no human intervention.
+Of the 22 vulnerabilities added to CISA's Known Exploited Vulnerabilities (KEV) catalog on December 16, 15 were previously identified by Italy's national computer security incident response team (CSIRT Italia) as being targeted in attack campaigns using AI agents.
+Amazon Web Services also recently reported that threat actors used AI agents to independently discover and exploit a zero-day vulnerability in MONAI Label, an open-source medical imaging tool.
+As highlighted in last month's InfraTrust report, many exploited vulnerabilities continue to affect third-party software bundled into infrastructure products.
+This month, 16 security advisories addressed exploited flaws in bundled software components, most commonly the Linux kernel and VMware vCenter in Dell products.
+This forces enterprises to wait for hardware vendors to include third-party security fixes in their firmware.
+InfraTrust recommends that administrators prioritize the following vulnerabilities for patching this month:
+- Fortinet FortiManager and FortiAnalyzer: CVE-2026-147577, a critical authentication bypass vulnerability affecting administrative interfaces and exploited in attacks.
+- F5 BIG-IP APM: CVE-2026-145717 is a critical, exploited code injection vulnerability affecting devices configured with a virtual desktop infrastructure (VDI) profile.
+- Cisco Secure Email Gateway: CVE-2026-131530 is another actively exploited vulnerability that uses specially crafted emails to gain root access.
+- Fortinet FortiWeb: CVE-2026-142383 is a critical path traversal vulnerability that Fortinet discovered using Anthropic's Claude Mythos AI model. A week after the vulnerability was disclosed, hackers were exploiting the flaw to create rogue admin accounts on exposed devices.
+- Cisco ASA and FTD: CVE-2026-131524, an exploited maximum-severity vulnerability affecting devices configured for remote-access VPNs. The flaw is exploited in attacks to take over devices.
+- Citrix NetScaler: CVE-2026-141110, a critical vulnerability affecting the management virtual machine, with exploitation reported against a decoy system.
+- Palo Alto Networks PAN-OS: CVE-2026-0342, a vulnerability affecting devices configured with SAML authentication that has been targeted in attacks.
+InfraTrust also mentioned how vendor hardening updates can address vulnerabilities months before they are publicly disclosed.
+For example, Cisco's December 16 disclosure of CVE-2026-131524 revealed that the vulnerability had already been addressed in hardening updates released in September.
+With AI making it easier to discover and exploit vulnerabilities, InfraTrust recommends that organizations remove administrative panels from the Internet and install vendor hardening releases as soon as they are released.
+Administrators should also analyze previously exposed devices for backdoors or unauthorized accounts that may remain after patches are installed and rotate credentials and private keys stored on potentially compromised devices.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

@@ -19,4 +19,4 @@ Mistletoe is a parasitic plant: it attaches to a host tree. But to get started, 
 The species was sequenced as part of the Darwin Tree of Life project, external, which aims to read the genomes of all life in Britain and Ireland.
 But European mistletoe is unlikely to hold the record for long.
 Some species are known to have even bigger genomes, but they are yet to have their genetic material sequenced and assembled into full-length order.
-One is a tiny fern called Tmesipteris oblanceolata, which has 160.45 billion base pairs of DNA.
+One is a tiny fern called Tmesipteris oblanceolata, which has 160.45 billion base pairs in its DNA.

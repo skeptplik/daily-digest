@@ -1,0 +1,20 @@
+Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.
+Yotpo is an e-commerce marketing platform that provides online retailers with tools to collect product reviews, manage customer loyalty programs, and drive customer engagement.
+On December 10, Yotpo announced that shopper information from retailers using its platform was exposed after hackers accessed some of its systems.
+The incident impacted multiple companies worldwide, including Kmart, hardware cryptocurrency wallet maker Ledger, clothing brand Bonds, and US retail bookstore chain giant Barnes & Noble.
+The Japanese watchmaker and electronics manufacturer is the most recent company to confirm impact from the Yotpo breach, highlighting that its own systems were not compromised.
+The potentially exposed data belongs to customers who provided their information through Casio's online stores in Japan, the United States, and the United Kingdom. It includes the following:
+- Full names
+- Email addresses
+- Phone numbers
+According to Casio's notification, a total of 1,350,867 records were potentially affected.
+The company says that credit card information was not affected by the incident, as it did not store this data or share it with Yotpo.
+Casio continues to assess the incident's potential impact and advises customers to remain vigilant against suspicious emails and text messages.
+It is unclear how many customers have been affected, but the company said that it will contact them individually over email.
+Customers who made purchases through Casio's official online stores and have accounts on the platforms should be cautious of unsolicited communications, avoid clicking suspicious links or downloading attachments, and never share their passwords or payment details with unknown senders.
+In 2025, Casio’s UK online store was infected with a credit card skimmer that stole payment details entered on the checkout page for about ten days.
+In October 2024, the Underground ransomware group launched an attack against Casio that caused an IT systems failure. The company later confirmed that the data of 8,500 people, mostly employees and partners, had been exposed as a result of the attack.
+A year before, in October, Casio suffered a breach on its ClassPad education platform, impacting customers across 149 countries.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

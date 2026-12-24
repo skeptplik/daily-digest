@@ -36,7 +36,7 @@ How can journals protect against AI slop?
 LLMs accelerate analysis and writing.
 They also open the floodgates to shoddy papers.
 Beyond questions about plagiarism and the ethics of putting a price on authorship, Metysis typifies a burgeoning concern among publishers: It’s increasingly easy to churn out papers.
-The corpus of academic papers constitutes the sum of scientific knowledge, and an increasingly overstretched group of unpaid peer reviewers holds the line against “AI slop,” says Matthew Spick, a biochemist at the University of Surrey and a leading voice in the fight against AI paper mills.
+The corpus of academic papers constitutes the sum of scientific knowledge, and an increasingly overstretched group of unpaid peer reviewers holds the line against “AI slop,” says Matt Spick, a biochemist at the University of Surrey and a leading voice in the fight against AI paper mills.
 Spick believes that some researchers are feeding open datasets to LLMs and pumping out papers that rest on weak correlations. He noticed a string of nearly identical submissions at Scientific Reports, where he serves as an editor. Each connected cardiovascular disease to a marker of insulin resistance using data from the National Health and Nutrition Examination Survey. In all, he identified 341 papers that drew correlations between a single disease and a single health factor. Before 2022, journals published an average of four such studies each year; by 2024, that number had leaped to 190.
 While Spick did not review every paper for quality—and there is no foolproof way to determine if a paper is AI generated—his team did review 28 of them and found that fewer than half actually produced results that were statistically significant.
 To ward off the slop, journals including PLOS and Frontiers changed their submission policies in 2025. They now require researchers to include original data in their submissions. Within a month of implementing this policy, PLOS rejected 94% of submissions derived from public health data, up from 40%.
@@ -51,6 +51,7 @@ Conversely, if Krenn’s experience with LIGO becomes a norm and one day AI perf
 Florian Boge, a physicist and philosopher of science at TU Dortmund University in Germany, believes that AI has led us to terra incognita: “It’s clear that AI will play an important role in science. But to most of us, it’s not really clear what that role will be.”
 To describe the ambivalence, Krenn and a number of scientists point to a short story by Ted Chiang that was published in Nature in 2000. In the story, called “Catching Crumbs from the Table,” metahumans—which could be seen as stand-ins for AI—have created a science too complex for human understanding. Humans can, at best, try to reverse engineer or, at worst, simply marvel at inventions they took no part in.
 AI has yet to transport us to Chiang’s future. But perhaps embedded in the speculation is a stranger existential question: Who says science has to be a purely human endeavor? Because it no longer is—and probably never will be again.
+Correction (Dec. 23): An earlier version of this article incorrectly identified Matt Spick as Matthew Spick.
 Daniel Grushkin is a veteran science journalist and founder of Genspace and Biodesign Challenge, two science education nonprofits that have been running for over a decade.
 Deep Dive
 Artificial intelligence
@@ -58,8 +59,6 @@ The agentic web is here
 With the rise of personal AI assistants, the internet isn't just for humans anymore.
 I watched a humanoid robot clean my apartment. It felt like a taste of the future.
 The startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.
-AI is straining America’s open records systems
-Startups are mining public data for AI products, while citizens use chatbots to file more requests.
 A landmark report forecast AI doom by 2030. We checked if it’s on track
 The technical forecasts in “AI 2027” are mostly accurate. But we’ll see if its wilder predictions are prescient or science fiction.
 Stay connected

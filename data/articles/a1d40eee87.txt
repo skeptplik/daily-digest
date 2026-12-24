@@ -1,3 +1,0 @@
-Git 2.98.0 released
-Git maintainer Junio Hamano has announced Git 2.98.0, which includes contributions from 161 people—83 of whom are first-time contributors. A few of the notable changes include the addition of a squash subcommand for git history, a new Git tutorial written by Julia Evans, more consistent command-line interfaces, and more. See the announcement for full details.
-Astute readers may have noticed the version bump from Git 2.56.x to 2.98.0; the project is preparing for the long-awaited 3.0 release in 2027.

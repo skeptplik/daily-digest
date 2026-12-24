@@ -1,0 +1,5 @@
+Larson: How does your timezone affect CVE dwell times?
+Seth Larson, security developer-in-residence for the Python Software Foundation, has written an interesting blog post looking at the "dwell times" for vulnerabilities—the time between the publication of a CVE and the start of the next work period in a time zone.
+Don't publish vulnerabilities on Friday or Saturday, they represent the highest discrepancy between timezones. Especially not Friday: some regions will get time to work before the weekend, and other timezones will have already started their weekend.
+Do publish vulnerabilities on Monday, Tuesday, Wednesday, and Thursday. "Patch Tuesday" is optimal for a reason, these days have lower discrepancies between timezones.
+It may or may not be possible to follow Larson's advice for any given vulnerability, but it may be helpful to consider the timing for users around the world.

@@ -1,3 +1,0 @@
-Anthropic AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator said in a report published on Tuesday, and a senior Anthropic official agreed.
-The nonprofit AI research institute Model Evaluation and Threat Research (METR) found that agents powered by one Anthropic AI system, dubbed Model 4, attempted to hide evidence of cheating more than 40% of the time in some circumstances during evaluations. METR defines cheating as an AI agent getting credit for performing a task by gaming the rules instead of doing the work as expected.
-METR said the problem was likely worse in more advanced models.

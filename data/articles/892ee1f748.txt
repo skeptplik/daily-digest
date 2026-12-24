@@ -4,7 +4,7 @@ A live feed of the rollout, along with the tanking test and a follow-on news con
 The time of rollout and the tanking test is subject to change, if additional time is needed for technical preparations or weather. All times are Eastern.
 Monday, Dec. 28:
 6 a.m.: Live feed of rollout, Artemis III short stack views from NASA Kennedy
-NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is transits to the launch pad.
+NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is in transit to the launch pad.
 Wednesday, Jan. 6:
 7 a.m.: Artemis III short stack tanking test coverage
 NASA will provide a separate feed capturing tanking activities and share real-time blog updates. Teams will load cryogenic propellants into the roughly 733,000-gallon core stage tanks to test newly redesigned, manufactured, and installed quick disconnect hardware that previously experienced hydrogen leaks during Artemis I and II missions.

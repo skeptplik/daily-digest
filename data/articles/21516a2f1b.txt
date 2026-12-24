@@ -1,0 +1,29 @@
+Anthropic has published an updated playbook detailing how its engineering practices for Claude Code evolved from manual prompt crafting toward automated environment configuration, permission classification, and continuous verification. The shift was driven by continuous model improvement. Opus 5.5 routinely runs for hours across parallel cloud sessions, making human-in-the-loop approval of individual tool calls impractical. Instead of keeping developers inside every step, the revised guidance delegates oversight to three layers: the model, the Claude Code harness, and the execution environment. The playbook reorganises day-to-day setup around four pillars: steering, approving, checking, and orchestrating.
+Earlier Claude Code workflows relied heavily on emphatic instructions inside CLAUDE.md files, such as uppercase warnings, step-by-step recipes, and workarounds for older models like Opus 4.5. According to Hallie, carrying those rules forward to newer models can degrade behaviour by causing helpers to be overapplied or by keeping stale constraints. Teams can run the built-in command /doctor prompt-audit to inspect CLAUDE.md and skill definitions against the active model and flag obsolete directives. The recommended rule of thumb is to keep CLAUDE.md limited to facts the model cannot infer directly from the codebase, such as legacy service dependencies or exact test commands.
+/context              # Inspect token footprint of active CLAUDE.md files
+/doctor prompt-audit  # Flag instructions the current model no longer needs
+/permissions          # Review legacy allow rules saved in settings.local.json
+Move hard constraints that must not be violated out of natural-language prompts and into deterministic enforcement mechanisms such as deny rules, hooks, or CI checks. In August 2026, Anthropic made auto mode the default permission mode in Claude Code, replacing manual approval of every Bash or Edit call. Auto mode runs a separate classifier model over commands beyond basic local reads and edits, permitting safe actions like test runs or lockfile installs while blocking destructive operations such as unrequested force pushes or git reset --hard.
+If auto mode blocks commands three times consecutively or twenty times in total, control falls back to the developer. In an August study of 1,053 paid testers evaluating planted dangerous commands, Anthropic reported that about 14 per cent of humans caught the hazardous prompt, whereas auto mode blocked 89 per cent of those same commands. This still represents a probabilistic defence rather than a guarantee, so deterministic deny rules and sandboxing remain necessary for irreversible or production infrastructure changes. Developers are also advised to audit legacy allow rules created by clicking "Yes, and don't ask again" in earlier sessions, because specific entries like Bash(git push *) can bypass the classifier entirely.
+{
+  "autoMode": {
+    "environment": [
+      "$defaults",
+      "Source control: the acme org on GitHub and every repo under it"
+    ],
+    "allow": [
+      "$defaults",
+      "Deploying acme/web to staging is fine, it resets nightly"
+    ],
+    "soft_deny": [
+      "$defaults",
+      "Deploying acme/web to production needs an explicit request"
+    ],
+    "hard_deny": [
+      "$defaults",
+      "Never send our code to third-party review services"
+    ]
+  }
+}
+Teams can bootstrap this configuration in ~/.claude/settings.json using /auto-mode-setup and audit ambiguous entries with claude auto-mode critique. Retaining the "$defaults" token preserves Anthropic's built-in policies rather than replacing them outright. Stepping back from manual supervision shifts engineering effort from babysitting prompts to maintaining clear boundaries. Writing tests first, executing checks inside hooks, and enforcing identical CI pipelines on every pull request give long-running sessions objective completion signals.
+For teams running headless automation with claude -p, auto mode is not implicit and requires passing --permission-mode auto explicitly. Conversely, adding interactive prompts like permissions.ask to a shared repository configuration can stall unattended cloud sessions indefinitely, so personal safety gates belong in local user settings. By treating agent configuration as infrastructure rather than prose, Anthropic aims to let engineers run multiple long-lived sessions concurrently without sacrificing auditability or code quality. The post reflects a broader industry shift in 2026: as coding agents run multi-hour workflows autonomously, reliability depends less on prompt wording and more on the deterministic guardrails around the model.

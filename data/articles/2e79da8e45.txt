@@ -1,0 +1,17 @@
+Abstract
+Low-work-function zinc oxide or titanium oxide is widely used as electron transport layer in thin-film optoelectronic devices.1-3 However, surface oxygen adsorption elevates the work function and deteriorates electron transport properties.4-6 Reliance on ultraviolet (UV) or deep blue light activation to lower the work function restricts the practical applications of organic photovoltaics (OPVs). Here we report a molecule of cyano-substituted ethyl ferulate (denoted as cEF) is able to stabilize the work function of these metal oxides at low values (3.6 – 3.8 eV). Under alkaline environment, cEF produces phenoxides that assemble on the surface of metal oxides, which suppresses surface oxygen adsorption. In addition to stabilizing low work function, the cEF treatment enhanced electrical conductance of zinc oxide by over three orders of magnitude. The cEF treatment eliminates the need of UV or deep blue light activation for OPV devices. Under 1-sun illumination, flexible OPV cells and modules showed efficiencies of 19.25% (area: 0.039 cm2) and 16.03% (certified, area: 32.8 cm2). Under UV-free indoor illumination, flexible OPV devices showed efficiencies of 23.43% for cells and 20.77% for modules. This method will also be promising for other optoelectronic devices with n-type metal oxides electron transport layers.
+Access options
+Access Nature and 54 other Nature Portfolio journals
+Get Nature+, our best-value online-access subscription
+Receive 51 print issues and online access
+Rent or buy this article
+Prices vary by article type
+Prices may be subject to local taxes which are calculated during checkout
+Supplementary information
+Reversible colour change of cEF under alkaline and acidic conditions.
+About this article
+Cite this article
+Lu, X., Liu, Z., Deng, R. et al. Stabilizing low work function by basic phenoxides for organic photovoltaics. Nature (2026). https://doi.org/10.1038/s41586-026-11569-2
+- Received:
+- Accepted:
+- DOI: https://doi.org/10.1038/s41586-026-11569-2
