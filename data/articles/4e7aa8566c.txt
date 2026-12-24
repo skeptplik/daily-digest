@@ -1,5 +1,0 @@
-Chinese podcast platform accuses Anthropic of aggressive data scraping
-WavPub said ‘large-scale, intensive’ data collection went beyond fair use amid broader criticism of US AI giant’s restrictions on external research
-A Chinese audio platform has accused US artificial intelligence company Anthropic of aggressively scraping its podcast content and blocked its web crawlers, adding to a growing backlash against the Claude developer over its policies on AI research and data use.
-WavPub said in a statement on Tuesday that it had seen an increasing volume of “large-scale, intensive” scraping attempts from Anthropic crawlers targeting Chinese-language podcasts made by local content creators and hosted on its platform.
-The crawlers also accessed show summaries and episode timelines that WavPub had generated using its own engineering resources and computing power, the company said. WavPub is one of the largest third-party podcast hosting and discovery platforms for Chinese-language shows.
