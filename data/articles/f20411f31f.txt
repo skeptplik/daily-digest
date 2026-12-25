@@ -1,4 +1,0 @@
-Component shortages stall China’s top DUV toolmaker as it lags far behind ASML: report
-SemiAnalysis warned that US Congress was ‘sleepwalking into war’ as Beijing was likely to retaliate with restrictions on rare earths
-China’s domestic efforts to build deep ultraviolet (DUV) lithography machines – key systems used to manufacture semiconductor chips – still face serious production challenges, according to research firm SemiAnalysis, after the US Congress passed sweeping new restrictions targeting China’s access to cutting-edge equipment.
-“Industry chatter also suggests that the initial tools undergoing qualification are still well behind ASML Holding’s immersion DUV scanners in terms of wafer throughput and overlay,” it said, referring to the Dutch firm that leads the world in DUV tools.

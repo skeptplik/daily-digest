@@ -1,0 +1,14 @@
+A court in the Netherlands on Thursday ordered Meta to immediately stop selling its smart glasses in the country.
+The court said the AI-powered devices, which are equipped with built-in cameras, threaten people's privacy because they allow for covert filming.
+The court said the use of the glasses could lead to "large-scale and structural" breaches of privacy.
+The US tech giant said it fundametnally disagrees with the ruling and would appeal.
+The ruling is one of the broadest restrictions so far on smart glasses equipped with discreet cameras.
+What did the court say?
+The case was brought by Dutch privacy and consumer protection groups.
+In its summary, the court in Amsterdam said it is "sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses can thereby lead to large-scale and structural unlawful infringement of personal privacy."
+The court also said that people wearing Meta glasses force others to consider that "any normal-looking pair of glasses might be Meta glasses," which means "people can no longer be themselves without inhibition."
+"The spontaneity that is central to protecting personal privacy is thereby struck at its core," it said.
+The court also rejected Meta's argument that users of the smart glasses should be held responsible for misuse.
+"Although individual users are responsible and liable for unlawful conduct, Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others," the court said.
+Meta has been banned from selling smart glasses in the Netherlands. The company has also been barred from using recordings of people living in the country to train AI models.
+The tech company faces fines of €100,000 ($107,000) per day, starting January 18, up to a maximum of €10 million, if it fails to comply with the court order.

@@ -1,3 +1,0 @@
-Japan is set to roll out a new system on Friday that requires schools and childcare facilities to conduct background checks on employees who work with children, in a bid to curb child sexual abuse.
-The framework, dubbed the Japanese version of the Disclosure and Barring Service (DBS), is the bedrock of the Prevention of Sexual Violence Against Children Act, which was passed in June 2024.
-However, the act’s implementation has been heavily hindered, as Friday’s planned rollout comes without the dedicated digital system originally intended to facilitate criminal background checks. Numerous serious security vulnerabilities were uncovered during an artificial intelligence-based inspection in October, which resulted in the entire system being scrapped.

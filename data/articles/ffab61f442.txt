@@ -1,0 +1,28 @@
+Singapore’s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country’s health minister indicating that threat actors may have used AI tools in the attack.
+NHG Health is a public healthcare group serving central and northern Singapore, operating hospitals, clinics, and other healthcare facilities.
+In a joint statement issued Thursday, NHG Health and Synapxe, Singapore’s public healthcare IT provider, said the breach was discovered on December 22 during a check for cybersecurity threats.
+After detecting unusual access, the IT team analyzed historical logs and found that threat actors had breached NHG Health’s customer relationship management (CRM) system on three occasions in August and September 2026.
+The attackers gained access through a feedback survey application used to manage interactions with patients and residents.
+The investigation indicates that the attack involved an application weakness associated and the misuse of a session key, making it harder to distinguish the attackers’ activity from legitimate system access.
+Following the discovery of the breach, NHG Health and Synapxe disabled the affected account and took customer experience surveys offline.
+The personal information exposed in the breach includes:
+- Names
+- Contact information
+- National Registration Identity Card (NRIC) numbers
+- Ages
+- Administrative codes for chronic diseases
+The organizations stressed that the affected CRM system is hosted in an external cloud environment that is isolated from systems containing patient medical records and financial information, which were not exposed in the breach.
+In a Facebook post, Singapore Health Minister Ong Ye Kung said that investigators had found no evidence that data was modified or exfiltrated, and that no ransom demands had been received.
+“This suggests that it may have been yet another opportunistic attack using AI tools to exploit vulnerabilities,” said Ong.
+The minister said that vendors involved with the application include NTT, Avanade, Microsoft, Sitecore, and Vercel, but did not identify which vendor’s software contained the suspected vulnerability.
+No further breaches have been detected after a security update was installed in October.
+Ong warned that AI-powered cyberattacks are making healthcare and other public service systems increasingly vulnerable, prompting Singapore’s Ministry of Health to increase the frequency of security updates and begin using AI to conduct penetration tests.
+“A cyber wall that takes many parties to build over months can be breached by a lone attacker equipped with a widely accessible but powerful AI tool,” said Ong.
+The disclosure comes amid a growing wave of AI-powered cyberattacks targeting corporations and government agencies worldwide.
+Recent cyberattacks linked to offensive AI frameworks include the DEUTZ software supply-chain attack, a breach at the U.S. Department of Justice, and a campaign targeting semiconductor manufacturers, federal agencies, and media organizations.
+While many recent attacks have involved the ARTEX offensive AI framework, Singaporean authorities have not disclosed whether any specific AI tools were used in the NHG Health breach.
+The incident has been reported to Singapore’s Cyber Security Agency, Personal Data Protection Commission, and police.
+NHG Health is warning patients to be on the lookout for potential identity fraud and phishing attacks.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

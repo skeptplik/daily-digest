@@ -1,2 +1,0 @@
-Unpatched vulnerability affecting Forgejo instances
-The Forgejo code-collaboration project has reported that there is an unpatched vulnerability that can be exploited by logged-in users through its Forgejo Actions continuous-integration system. There are not many details as of yet, but the project recommends disabling Forgejo Actions until a fix is available—it is unclear, however, when that will be.

@@ -1,0 +1,40 @@
+Cybersecurity In-Depth: Feature articles on security strategy, latest trends, and people to know.
+As AI Finds More Flaws, Insurers Debate the Breach Risk
+The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.
+Artificial Intelligence (AI) is unquestionably making it easier for attackers and cybersecurity teams alike to find vulnerabilities, but insurers haven't yet reached a consensus on the most important question: Will these newly discovered vulnerabilities lead to an uptick in breaches?
+Some experts argue that exploit development, access, and monetization are still limiting how much attackers can take advantage of AI-driven discovery. Others say recent incident spikes may be an early warning that breach activity is about to catch up. That debate matters because it is currently shaping how insurers think about underwriting, pricing, and vulnerability discovery at a time when organizations are already overwhelmed by patching backlogs.
+Root Evidence CEO Jeremiah Grossman expects AI will continue to make it easier to find vulnerabilities in 2027, but that does not mean breaches will increase at the same rate, he says.
+Finding the bug is only one step in a successful attack. Threat actors still have to build a reliable exploit, gain access, work around defenses, and turn that access into something valuable, he says. As a result, the industry should spend less time predicting what AI makes possible and more time figuring out which constraints actually limit attackers, he adds.
+"The industry tends to jump from a new technical capability to predictions about widespread exploitation without accounting for everything that has to happen in between," Grossman tells Dark Reading. "Making vulnerability discovery faster won't necessarily make attackers more successful if the real constraint is exploit development, access, monetization, or the ability to operate at scale."
+A Breach Takes More Than a Vulnerability
+The prevailing narrative is that time to exploitation has shrunk from weeks or days to hours or minutes due to threat actors increasingly using AI-assisted tools to do their dirty work.
+However, Grossman saw a disconnect between that account and what he was hearing from insurance carriers. Many insurers were not seeing claims rise at the same pace as vulnerability discovery.
+Grossman examined publicly available exploit data for himself, and the research led to the release of Root Evidence's "The Vulnpocalypse Report" earlier this year. After modeling exploit data against patch availability, he found no evidence that AI was driving a spike in newly exploited vulnerabilities or shortening the time to exploit.
+"It's just not in the data," he says. "I couldn't find the signal that everybody said was there."
+Grossman's research may reflect the fact that many insurers were not seeing claims rise at the same pace as vulnerability discovery.
+Jim Aldridge, cybersecurity advisor for US and Canada cyber practice at Marsh Risk, agrees that finding a vulnerability is only part of the attacker's equation. That gap between attacker effort and bug discovery is why published vulnerability statistics, such as those from the Zero Day Clock, a public scoreboard for vulnerability management and exploitation, have grown much faster than the pace of real-world claims, he adds.
+"From Marsh's vantage point, cyber claims are rising — our US claim counts through Q3 are up 57% year over year — but nowhere near the pace of new vulnerabilities," Aldridge tells Dark Reading.
+Lauren Winchester, vice president of cyber-risk services at Travelers, has the same take: Easier identification of vulnerabilities doesn't immediately translate to increased attacks.
+Like Grossman and Aldridge, she emphasizes how many other factors must be in play for a breach to actually occur. How easily can the vulnerabilities be exploited? Are attackers using AI to accelerate initial phishing and social engineering attacks?
+"The type of attack and attacker motivations influence how useful and impactful all the new vulnerabilities are for attacks," Winchester tells Dark Reading.
+Lessons From 'Black October'
+On the other side of the debate sits Kara Higginbotham, head of professional liability and cyber for Zurich U.S. She says Grossman may have a more optimistic view of the landscape than she does.
+The rise in vulnerabilities alongside increased AI use is hard to ignore, but Higginbotham is not convinced that breaches won't follow that same precarious path. She has observed an uptick in breaches over the past few months, particularly during Q3.
+Ransomware, data breach, and exploitation activity ballooned during what the infosec community has affectionately nicknamed "Black October." Higginbotham saw a particular spike that month and it is "something we're paying attention to."
+Law firms that Zurich partners with confirmed they also saw a record number of incidents come onto their desks in that period. Same goes for incident response providers who are "running out of capacity to help" because the spike is beyond what they expected.
+"Sometimes in these incidents, at least where we sit on the carrier side, we know there's an attack that has happened, but it takes a bit of time for responders and recovery experts to figure out what happened," Higginbotham tells Dark Reading.
+Now Zurich is trying to determine what this heightened activity signals for the future. Higginbotham offers three potential scenarios; the third is particularly daunting.
+"Is this a temporary spike that's arisen because of the increasing use of AI to discover vulnerabilities and the race to patch or exploit these vulnerabilities?" she wonders. "Is it an indication of what the new normal looks like, or is it about to get much worse and this is just the beginning?"
+Depending on the scenario, Zurich will have to start thinking about how they can help their customers from an underwriting and pricing standpoint. The insurance industry is trying not to overreact but must also think logically, she adds.
+Fast and Furious Attacks
+The surge in vulnerability discovery driven by AI hits defenders the most during triage, Aldridge says. To that end, he poses one important question organizations should ask themselves: Which exposures are deemed a high-priority and which can wait?
+"As AI multiplies the volume of issues, answering that question continuously, driving the fixes, and measuring the results has shifted from a nice-to-have to a baseline requirement," Aldridge says.
+Attacks are coming so "fast and furiously" that something is likely to get through, but fixing the issue may cause a different problem, Higginbotham warns.
+Testing patches before deployment is standard protocol. So is waiting for a slow period to patch to minimize operational disruptions. Both approaches are falling short in this new AI-driven landscape.
+Higginbotham has seen companies' urgency to patch before threat actors can exploit flaws outweigh effective risk management practices. That can lead to bleak outcomes.
+"It does feel like a lot of the tech outages that we've seen might have something to do with the speed with which companies are trying to release and then deploy patches," she explains.
+AI has enabled threat actors across technical levels to uncover flaws that manual reviews may have missed or taken infinitely longer to find. They're using AI and agents to identify root causes, map environments, and chain vulnerabilities at rocket speed.
+Still, Higginbotham stresses the importance of implementing basic cybersecurity hygiene controls, which is "maybe more important now."
+Organizations should identify what is Internet-facing in their networks and conduct penetration tests — any effort to view themselves as an attacker would, she recommends.
+Preparation is also essential to stay on track when an incident does inevitably hit. Otherwise, organizations often jump into panic mode.
+"It does feel like we're sort of on the attacker's clock now," Higginbotham says.

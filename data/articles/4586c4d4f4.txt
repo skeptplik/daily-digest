@@ -1,0 +1,18 @@
+A threat actor breached ScyllaDB’s Scylla Cloud platform, accessing credentials and private source code, and reading data from multiple customer clusters.
+The incident unfolded between December 16 and December 19. It started with a zero-day vulnerability and continued with exposed credentials, resulting in unauthorized access to ScyllaDB’s development, CI/CD, and production environments.
+Initially, the hacker attempted to sign in to ScyllaDB third-party services, such as CRM, the customer support platform, and the SSO provider, but failed.
+Then, they exploited a server-side request forgery (SSRF) bug in an internet-accessible endpoint of an internal build-monitoring service to compromise a Jenkins administrator token and extract all credentials stored in Jenkins, cybersecurity firm NebuSec explains.
+From there, the hacker moved laterally, cloned private GitHub repositories, and reached the production control plane within 17 hours, gaining access to stored database passwords for customer clusters.
+For some clusters, the attacker opened network access from their own IP and read customer data. Eleven customers were affected, and data exfiltration was observed on a small set of clusters, ScyllaDB noted in an incident update. The company said it had no evidence of customer data tampering.
+“Because clusters accept connections only from approved network addresses, the attacker then had to open a path to each targeted cluster separately, adding firewall rules that admitted only its own servers,” NebuSec says.
+ScyllaDB discovered the incident on December 18, after noticing the firewall rules in a customer’s cloud account. It immediately disabled the production key used by the attacker, blocked its IP addresses, and removed cloud access, network rules, and the credentials stolen from Jenkins.
+On December 19, the attacker returned, using credentials removed from Jenkins but unrevoked. ScyllaDB deployed a second round of containment measures, removing all access the attacker opened to its accounts and blocking their access to GitHub repositories and the customers’ AWS accounts.
+ScyllaDB also rotated control plane secrets, service secrets, SSH passwords, Scylla Cloud user credentials, ScyllaDB database credentials, CRM and support-platform credentials, and VMs running database nodes.
+On December 20, it redeployed a fixed version of its build-monitor host, no longer internet-exposed. According to the company, only Scylla Cloud was affected, and no release files were tampered with.
+“NebuSec found no attacker persistence on the Jenkins host or in the build monitor’s disk snapshot. The backdoor IAM user the attacker created has been neutralized: on December 21, NebuSec confirmed that its only access key is inactive and that deny-all policies are attached,” NebuSec says.
+NebuSec’s review showed that the attackers accessed information such as credentials, source code, customer passwords and secrets, production keys, Terraform state files, customer business data, and CI pipeline tokens. The company correlated cloud, GitHub, and Kubernetes audit logs with ScyllaDB’s findings.
+ScyllaDB customers are advised to rotate credentials for all databases, review how the credentials were used starting December 16, remove unknown IP addresses from allowlists, and remove all permissions, roles, or users they did not create.
+Related: Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk
+Related: Voya Financial Discloses Data Breach Impacting Thousands
+Related: Hackers Accessed Data of 26.5 Million Yazio Users
+Related: 1 Million Email Addresses Exposed in Nestle Data Breach
