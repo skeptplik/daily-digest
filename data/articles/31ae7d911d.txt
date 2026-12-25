@@ -6,3 +6,5 @@ In addition to the native NVMe driver, Microsoft says it's also working on makin
 One way Microsoft is trying to do that is using Dataset Management (DSM) hints, which are metadata tags defined in the NVMe spec. Assuming SSD controller firmware can leverage these hints, that could improve both performance and endurance by grouping data, as well as reducing write amplification during garbage collection.
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+- 
+I'm glad they've at least acknowledged that devices with client operating systems use PCIe storage as well. It'll be interesting to see how the performance compares to the custom drivers which a few manufacturers have made over the years.Reply

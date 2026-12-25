@@ -1,0 +1,5 @@
+South Korea flags suspected AI hack that exposed data of 860,000 travellers
+Online declaration system breached, potentially leaking names, birth dates and partial passport numbers
+South Korea’s customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated ‌860,000 people.
+The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry.
+The Korea Customs Service said it detected abnormal access on Tuesday and immediately took ‌emergency security measures to block it. It is still investigating the exact scale of ‌the breach and how it occurred.

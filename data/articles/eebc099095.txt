@@ -11,3 +11,10 @@ Mark Tyson is a news editor at Tom's Hardware. He enjoys covering the full bread
 Just goes to show good design and architecture can be severly hampered by poor coding in compilers and drivers due to human error. I wonder how this would've change the game in the early 2010s if the bulldozer FX series CPUs had better written compilers.Reply
 - 
 daworstplaya said:Just goes to show good design and architecture can be severly hampered by poor coding in compilers and drivers due to human error. I wonder how this would've change the game in the early 2010s if the bulldozer FX series CPUs had better written compilers.Not really. One test isn’t the same as running multiple different softwares. The issue was they were terrible at single core throughout and had half the resources they should have had per core meaning they were effective half the advertised core count Reply
+- 
+daworstplaya said:Just goes to show good design and architecture can be severly hampered by poor coding in compilersLOL, what? The patch is disabling AVX usage, because Bulldozer's implementation was so bad that it hurt performance more than using non-AVX instructions!
+daworstplaya said:I wonder how this would've change the game in the early 2010s if the bulldozer FX series CPUs had better written compilers.It'd have mostly been a non-issue, because there was very little AVX code in use, at that time. Reply
+- 
+FunSurfer said:Now what about some 6.5X boost for Zen 1,2,3 CPUs before GTA VI released for PC?It'd be lucky to see someone scrounge up even 6.5% boost on those, since they're competently-designed CPUs. Reply
+- 
+LordVile said:The issue was they were terrible at single core throughout and had half the resources they should have had per coreThe "half the resources" thing applied to the vector/fp units. For multi-threaded integer workloads, they were actually pretty competitive. Reply

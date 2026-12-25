@@ -1,7 +1,7 @@
 Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.
 The tech giant was "responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others," Amsterdam District Court said.
 The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.
-Meta said it would appeal the interim decision, which it said was "based on an incorrect assessment of how our products and privacy protections work".
+Meta said it would appeal against the interim decision, which it said was "based on an incorrect assessment of how our products and privacy protections work".
 The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.
 In a statement, Meta added: "Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR."
 GDPR is the privacy law which governs how companies can use people's data in the EU.
