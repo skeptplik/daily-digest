@@ -1,0 +1,43 @@
+The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year.
+1) Will there be an AI market crash?
+The AI bubble has already begun to deflate: the value of the Nasdaq peaked in October, with a general jagged slide lower over the period since.
+That said, the major investment banks are broadly optimistic and are predicting a rise in the US S&P500 list of leading shares in 2027, from a level of about 7,300 in late December.
+But some analysts believe the sell-off has further to run next year. The consultancy Capital Economics believes the S&P could dip as low as 6,000 – before bouncing back to about 6,500 by the end of the year.
+Neil Shearing, Capital’s chief economist, says current valuations are very hard to justify, even if the technology ultimately proves to be good for productivity and the wider economy.
+“It’s increasingly difficult to sustain this pace of investment growth over long periods of time, given the returns that you’d need to justify it,” he says.
+For the time being, the rapid pace of investment is likely to persist, he adds – but it will slow through late 2027 and beyond, as share prices in the sector slide.
+That will have a knock-on effect on global trade, which has been growing at a rapid pace over the past year – with economies that have benefited most from tech exports, including South Korea and Taiwan, hardest hit.
+A crash would have a dampening effect on US consumer spending, too, via the “wealth effect” of investors watching the value of their portfolios dwindling.
+There are also concerns about the financial tremors that could be unleashed, with intricate connections between many of the companies involved.
+2) Will oil and gas prices subside?
+Donald Trump’s war on Iran was the most significant negative factor for the global economy in 2026, driving up the cost of energy worldwide, as the closure of the strait of Hormuz choked off oil exports.
+Ursula von der Leyen, the president of the European Commission, said in October that EU countries had already spent an additional €100bn (£84bn) on energy imports as a result.
+Higher costs for oil and gas – and refined products such as diesel – have driven up inflation significantly. Leading central banks have responded by raising interest rates, jeopardising economic growth.
+While many consumers, including in the UK, face hefty energy bills this winter, some analysts now expect prices to ease, even if Trump is unable to extricate the US from the standoff with Iran.
+New pipelines have been brought onstream and more tankers put into service. A recent report from Goldman Sachs’ head of oil research, Daan Struyven, predicted that exports of oil from the Gulf will actually be 1.4m barrels a day higher next year than in 2025, before the conflict.
+Goldman expects an average oil price of $88 a barrel next year, down from the $100-plus seen for much of 2026.
+The International Energy Agency, whose executive director, Fatih Birol, has repeatedly underscored the scale of the crisis, is less optimistic, warning of fresh upward pressure on prices, if the conflict cannot be resolved.
+But an easing of inflationary pressures could be a useful headwind for the global economy in the coming months.
+3) Could the French presidential elections trigger a new eurozone crisis?
+David Lisnard, the centrist mayor of Cannes, has electrified the race for French president in recent weeks, but the far-right candidate Marine Le Pen is still regarded as the frontrunner in next April’s poll.
+With Paris already struggling to pass a budget, a debt-to-GDP ratio of 120%, and the premium France pays to borrow over Germany having all but doubled over the past year, markets are watching the contest closely.
+Ben Blanchard of the consultancy Absolute Strategy Research says that if Le Pen did win, these bond market pressures would probably force her to stick to a cost-cutting budget.
+“Domestically she has an incentive to be quite pragmatic. Market discipline is a powerful force – and especially after what we saw in this country five years ago [during Liz Truss’s premiership] I just think she will be forced to toe the line, at least for the first year.”
+However, he suspects there might be more dramatic ructions with Brussels to come. Le Pen is a committed Eurosceptic, who is likely to seek to cut France’s contribution to EU projects, and put a spanner in the works of any potential further integration.
+“Conflict with Brussels doesn’t cost as much as if she blows up the French fiscal system. That could cause all kinds of carnage – rejection of the EU budget, cutting France’s contribution, ending aid to Ukraine.”
+If French policy did plunge the EU into financial turmoil, the European Central Bank has more tools at its disposal than during the eurozone crisis of 2009 and the early 2010s. But it may be reluctant to use them immediately.
+John Springford of the Centre for European Reform says: “If she is going to go for a fight then the ECB stepping in is not very likely. They would want politically, I suspect, to allow the crisis to play out to try to force her to moderate.”
+4) Will extreme weather drive food inflation even higher?
+The unusually powerful El Niño weather system currently gripping much of the world is expected to reach its peak between now and early 2027.
+Causing droughts and heatwaves in some areas, and excessive rainfall in others, El Niño is expected to depress agricultural yields in big food-producing countries, including Brazil, India and South Africa.
+That comes on top of the disruption to fertiliser supplies triggered by the war in Iran and follows a string of other extreme weather events in 2026, from wildfires to floods.
+Analysts at Schroders predicted earlier this year that El Niño could unleash “waves of commodity-driven inflation into 2027”, which could push global food inflation to an eye-watering 50% by the end of next year.
+That would cause hardship for low-income consumers and could add more than a percentage point to economy-wide inflation across the G7, Schroders warned – exacerbating the challenge for central bankers already wrestling with an energy crisis.
+The Bank of England policymaker Swati Dhingra warned in a speech earlier this year that raising interest rates in response to the higher food and energy prices caused by the climate emergency, risks making investment in the green transition less viable.
+5) Could cyber-attacks jeopardise financial stability?
+The Bank of England governor, Andrew Bailey, has repeatedly sounded the alarm about the growing risks of financial cybercrime.
+So far, the growing frequency of cyber-attacks has been costly for individual companies and frustrating for consumers but has fallen short of rocking the wider financial system.
+However, as increasingly sophisticated AI tools become available to criminals, the risks are growing. The Bank for International Settlements, the club of central banks, has called frontier AI models “a gamechanger in the cyber threat landscape”.
+In its look ahead to 2027, the Organisation for Economic Co-operation and Development warned of the growing risk that “disruptions of a major financial institution or critical third-party provider impair the provision of essential financial services, potentially reducing market liquidity and confidence and triggering forced asset sales”.
+In other words, a cybersecurity incident that led to the temporary shutdown of one big bank could ripple out through wider global markets.
+The OECD also tried to assess the costs of “high-consequence AI disruptions”, such as attacks on critical non-financial infrastructure or software failures, and put these at $11bn-$85bn per event – a hefty price tag if such incidents come thick and fast in 2027.
