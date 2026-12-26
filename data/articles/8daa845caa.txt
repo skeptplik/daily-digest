@@ -1,0 +1,38 @@
+European citizens have proved that even a single petition can derail a billion-euro AI data centre project.
+2026 will go down as the year that Europeans said no to data centres.
+Widespread concerns over the industry’s enormous appetite for energy, water and land have fuelled protests from Finland to Italy. In some cases, they led to change.
+According to the European Data Centre Monitor, more than 70 projects were rejected or restricted between January and April 2026 – more than in all of 2025.
+While many of the battles are far from over, some grassroots campaigns have already secured some major victories. This year, a citizens’ petition, a court challenge and even a single planning appeal have proven enough to halt major developments.
+French citizens get an AI data centre put on pause
+“We learned about this project through the national press,” says Gaby, a member of Assez DC Rovaltain – pronounced like ‘AC/DC’ – who asked to be identified by a pseudonym amid ongoing legal proceedings.
+Her citizens’ collective is opposing the construction of an AI supercomputer in Alixan, near Valence. The lack of information, warning and even time to respond left the group scrambling to organise its opposition.
+Members of the public had just two months to gather documents, find a lawyer and file their legal challenge, Gaby says.
+Working with French associations such as Friends of the Earth, they managed to get developer Sesterce’s construction permit suspended on 10 July, after a court in Grenoble ruled that the project failed to undergo an environmental impact assessment.
+The suspension is a temporary victory, though. Gaby estimates that a final judgment could come in late 2027 or early 2028, but the battle looks far from over no matter the result.
+“We’re not only taking legal action,” she tells Euronews Earth. “We also organise public events to raise awareness about what data centres are, what this industry is made of and what its impacts are. We should all ask whether we want this – and on what terms.”
+Environmentalists halt work at two Google sites in Finland
+In September, Google announced a €13 billion investment in Finland – its biggest in Europe to date – to expand its AI infrastructure.
+Less than a month later, Finnish regulators ordered the company to stop work at two planned data centres in Muhos and Kajaani.
+The Finnish Association for Nature Conservation alerted local authorities that the company had sidestepped the law by quietly clearing more than 300 hectares of forest in Muhos the previous winter.
+Under Finnish law, developers have to complete an environmental impact assessment before clearing more than 200 hectares of forest for development.
+“Such flagrant disregard for the law is extremely rare,” the association said in a statement back in X.
+The Finnish police are currently investigating whether the company violated environmental laws, and the suspension will stay in place until Google completes the necessary environmental impact assessments.
+The police expect to conclude their investigation in 2027. So far, Google hasn’t provided an expected date to resume construction.
+An Italian town forces a developer to scrap plans for a 120 MW data centre
+In July, about 300 people protested outside a council meeting in Travagliato – near the Lombardy city of Brescia – over plans to build one of Italy’s largest data centres.
+The facility would have occupied 14 hectares of farmland and could have used as much electricity as 300,000 homes every year, according to Corriere della Sera.
+Two local citizens’ groups called on the authorities to reject the project over concerns about water consumption, the loss of farmland and rising local temperatures. It worked.
+In August, the mayor came out against the development after the company failed to provide sufficient information about its environmental impact. By September, developer East Gate had withdrawn its planning application.
+Just one person overturns plans for a €1.5 billion data centre in Ireland
+In Ireland, a single citizen’s appeal was enough to stop a multimillion-euro data centre.
+Mayo County Council had approved plans for a 29,000-square-metre facility in Killala in 2025. The data centre would have needed 50 megawatts of electricity – enough to power more than 100,000 Irish homes every year.
+At the time, there were five public objections – one of them from bestselling novelist Sally Rooney, who described the project as a “wasteful consumption of electricity”.
+All it took was one to stop it.
+Colin Doyle, a resident of County Clare, appealed the decision. In September, Ireland’s national planning authority sided with him.
+They said the developer – US firm Avaio Digital – had failed to prove that the local grid could support the data centre or that the project aligned with Ireland’s climate commitments.
+In December, Avaio Digital announced it was closing its sole Irish subsidiary.
+A German town chooses farmland over data centre expansion
+In May, a citizens’ initiative led by Steffi Wiegand submitted a petition opposing a data centre near Stockhausen, on the outskirts of Eisenach, in the German state of Thuringia.
+The group wanted to protect 80 hectares of farmland, wildlife habitats and a corridor that channels cool air into the city.
+The petition gathered 432 valid signatures. Under regional law, the city council had two months to respond – in a reversal of trends, it agreed with the petitioners.
+In July, the council voted 19-16 in favour of preserving the farmland, prompting the mayor to withdraw his planning proposal. In November, the city confirmed it would respect the decision, although it has not ruled out building data centres elsewhere.

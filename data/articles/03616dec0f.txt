@@ -1,0 +1,54 @@
+The EU wants to become a global leader in quantum technology by 2030. But with investment lagging behind the US and China, and its ambitions still unfulfilled, can Europe turn its scientific strengths into a technological powerhouse this time?
+Quantum technologies are being billed as the next ‘big thing’. That’s the view from tech leaders including Google CEO Sundar Pichai and Nvidia’s Jensen Huang. And European leaders are now betting on quantum as the opportunity to catch up with the US and China in the global tech race.
+Europe has a strong position. One in three quantum companies is based there, accounting for 44% of all quantum computing patents, according to the EU Joint Research Centre (JRC). Cumulative public investment in the EU reached €8.6 billion in 2025, compared to €13.6 billion in China and €5.3 billion in the US.
+But there is a warning in Europe’s recent history.
+Go back ten years, before artificial intelligence (AI) took off, and a similarly promising picture emerges. In 2016, 23-28% of AI papers came out of Europe, while world-class startups like DeepMind were emerging on the continent. Europe appeared to be on the cusp of an AI revolution.
+Fast-forward to 2026, and Europe is far behind the US and China in the global AI race. It attracts just 7-8% of global AI investment, hosts less than 8% of the world’s AI compute capacity and has produced only two frontier AI models, compared with 59 in the US and 35 in China, according to the European Commission.
+Europe missed the opportunity to become a global AI powerhouse. Has it learned the lessons of that experience as it tries to build a competitive quantum industry, or is it at risk of repeating the same mistakes?
+Where did Europe go wrong with AI?
+One criticism often levelled at Europe by technology leaders is that the continent prioritises regulation over innovation. "The US innovates, China replicates, and Europe regulates," is a phrase frequently heard in Brussels.
+Some European leaders have pushed back against this characterisation. Italian MEP Brando Benifei, who led the European Parliament’s work on the AI Act, has argued the rules are needed to stop "the interests and profits of a few from prevailing over the public interest".
+Whether the EU was right to make regulating AI an early priority is one debate. But the stark reality is that Europe remains a consumer of AI and cloud computing technologies rather than a leading creator of them.
+The continent accounts for just under 5% of global compute, compared to 72-78% in the US and 15-20% in China, according to CUDO’s Compute Sovereign AI Observatory.
+Investment has also lagged behind. Europe attracted just $65 billion (€60.75 billion) of investment compared to $1.1 trillion (€1.02 trillion) in the US and between $80 and $120 billion (€74.75–€112.12 billion) in China in 2026, according to Dealroom AI Hub.
+"We have to be honest about the starting point: so far, Europe is far behind in the development of AI," said Jim Hagemann Snabe, the Commission’s Special Envoy for Industrial Artificial Intelligence.
+In November, Snabe submitted a ‘blueprint’ for the EU’s industrial AI strategy, giving the bloc 12-18 months to catch up with the US and China on AI by focusing on adoption across industry rather than trying to develop new models.
+The challenge for Europe is therefore not simply to produce more research or write better rules. It is to turn its scientific and technological strengths into companies, infrastructure and products that can compete globally.
+Europe’s quantum ambitions
+Europe wants to catch up with the US and China in quantum technology too, both to secure the economic benefits of a potentially transformative industry and to reduce its reliance on foreign suppliers.
+Without its own capabilities, the EU risks becoming dependent on third countries for strategically important technologies, leaving it vulnerable to supply disruptions and geopolitical pressure.
+This is already happening in many cases, from Donald Trump’s suspension of access to US AI firm Anthropic’s Fable 5 and Mythos 5 models to foreign nationals in July, to Elon Musk’s suspension of Ukrainian access to Starlink and its military platform Starshield in October.
+The EU has set itself ambitious targets. It wants to become a global leader in quantum technologies by 2030. By 2040, the European Commission expects the quantum sector to create thousands of highly skilled jobs across the bloc and exceed a global value of €155 billion.
+Quantum computing is the technology attracting much of the attention. It could allow computers to tackle certain complex problems that would be beyond the reach of conventional machines, with potential applications in areas such as materials science, medicine and AI.
+Quantum computing alone could generate $1.3-2.7 trillion (€1.18-2.46 trillion) in economic value for companies globally by 2035, according to consulting firm McKinsey.
+But quantum technologies extend beyond computing. Quantum communication could help secure sensitive data and critical infrastructure, particularly as advances in AI have raised concerns in recent weeks.
+World leaders called for the roll-out of post-quantum encryption to protect critical infrastructure and systems from cyber attacks in light of new advances in AI models unveiled by US firms Anthropic and OpenAI.
+Quantum sensing, meanwhile, can measure tiny changes in gravity, magnetic fields, and time with extreme precision. Potential applications include GPS-free navigation, underground mapping and earlier medical imaging.
+Europe has significant scientific strengths across these fields. The question is whether it can turn that expertise into a commercially competitive quantum industry.
+The EU’s planned response
+With AI, Europe regulated first and tried to fund industrial scale-up later. With quantum, Brussels is flipping the script — designing an industrial and investment framework before imposing heavy product rules.
+In November, the Commission tabled the Quantum Act, aimed at turning Europe’s world-class quantum research into industrial leadership, market uptake and more resilient supply chains.
+The proposed legislation seeks to bring together existing efforts across the EU and create a more coordinated strategy to help companies scale, backed by public and private investment.
+A key part of that plan is the Sovereign Tech Equity Fund – or STEF for short. The fund is intended to provide capital to help European tech companies grow, with the Commission aiming to attract €6 in private funding for every €1 of public money invested.
+The Commission wants STEF to be operational as soon as possible, by 2028 at the latest, when the next EU long-term budget takes effect. However, the fund will also invest in other technologies beyond quantum, with the wider aim of helping European companies become globally competitive.
+It is also designed to work hand in hand with the European Competitiveness Fund, which is due to become operational in January 2028. The fund aims to streamline EU industrial and research support by bringing existing programmes under a single framework, with a total budget of €234.3 billion.
+But announcing funding is not the same as getting money into the hands of companies.
+The investment gap
+Private investment remains one of Europe’s biggest weaknesses in quantum. The EU attracted just €1.1 billion in private investment in 2025, compared with €7 billion in the US, according to the European Commission.
+Despite its strong research output, Europe accounts for only 5% of global private quantum investment, compared with more than 50% going to the United States.
+For James Wong, from law firm Clifford Chance, Europe needs to address more than just the amount of money available.
+"Europe has significant scientific strength. It is home to leading research institutions and many promising companies. To lead in quantum, progress is needed on three fronts: bigger pools of capital, a stronger culture of 'playing to win', and reducing compliance costs in certain areas," he said.
+"The proposed Quantum Act touches on some of these but can only go so far to secure Europe’s long-term competitiveness."
+Alexander Kennedy, another associate from Clifford Chance, also sees access to private capital as central to the EU’s ambitions.
+"Access to capital – and in particular private capital – remains an important consideration for Europe across the technology stack and it will be central to achieving its quantum and broader technology ambitions," he said.
+The proposed Sovereign Tech Equity Fund could help, Kennedy added, particularly if it reaches its target budget. But he warned that the money is not yet committed and the details of the fund remain largely unknown. "Also critical to success is how quickly capital can be made available," he said.
+That leaves a question over whether the EU’s plans will move quickly enough to give European companies the support they need to compete.
+From research to a real market
+Funding is only one part of the challenge. Europe also needs to connect its research institutions, companies and public authorities more effectively, while creating customers for technologies that are still at an early stage.
+Wong said the Quantum Act recognises the role governments can play as both coordinators and customers.
+The proposed Quantum Europe Framework Initiative could help the EU and Member States align existing research and innovation activities with Europe’s commercial ambitions, he said, creating a more joined-up pipeline from research to industry.
+But he cautioned that legislation and institutional coordination alone would not be enough. "Commercial dynamism is not the product of organisational structures alone; the challenge will be translating coordination into tangible outcomes," Wong said.
+Kennedy pointed to public procurement as one way of helping create demand for quantum technologies while private markets remain uncertain. "Public procurement can help create that demand while private demand is uncertain, as is often the case for nascent technologies," he said.
+The EU is increasingly using procurement as an economic tool, Kennedy added, pointing to similar approaches in initiatives such as the Cloud and AI Development Act.
+Ultimately, Europe has a strong research base and has recognised the need to invest in quantum before the industry fully takes off. But the proposed funds are not yet operational, private investment remains far below US levels, and the success of the Quantum Act will depend on whether it can turn coordination and ambition into commercial results.
+Europe has another chance to establish itself in a major technology sector. Whether it can seize it will depend less on the promises it makes today than on how quickly it can deliver.
