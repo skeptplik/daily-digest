@@ -6,3 +6,24 @@ While this move does not automatically ban Chinese 3D printer brands from the U.
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also follow Tom's Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
+- 
+Wouldn't it be cool if they could just you know, hack these devices and eliminate any telemetry to one of these countries? Oh wait, the corporations use the government to make us all criminals if we want to hack the firmware of devices we legally own. Whoops, I guess we need to protect those big corporations. With the power and violence of the government. Sometimes it backfires.Reply
+- 
+Scott_Tx said:Yeah, because its impossible to not plug a 3d printer into a network.But it is illegal to change the code on that bad boy. You know, the dmca thing. We don't want our government to act like criminals. Lol Reply
+- 
+posternutbag said:But it is illegal to change the code on that bad boy. You know, the dmca thing. We don't want our government to act like criminals. LolHe never mentioned hacking or cracking anything, he just said don't connect it to the internet. It can't phone home if it's not on a network, just like my LG TV Reply
+- 
+Pegaroo said:He never mentioned hacking or cracking anything, he just said don't connect it to the internet. It can't phone home if it's not on a network, just like my LG TVIndeed.
+I have a Bambu X1C, and there are 3 ways to print.
+1. Default method where it goes through the Bambu cloud.
+2. Local network in LAN only mode.
+3. No network at all, with a microSD card.
+Trivially easy. Reply
+- 
+posternutbag said:Wouldn't it be cool if they could just you know, hack these devices and eliminate any telemetry to one of these countries? Oh wait, the corporations use the government to make us all criminals if we want to hack the firmware of devices we legally own. Whoops, I guess we need to protect those big corporations. With the power and violence of the government. Sometimes it backfires.There is no hacking needed.
+It is trivially easy to just....not connect it to the Bambu cloud. Reply
+- 
+Scott_Tx said:Yeah, because its impossible to not plug a 3d printer into a network.You can't assume everyone that comes across the printer will just know not to do something like that. In the military, we don't rely on "well, it should be fine"...controls are in place to ensure things that we don't want to happen CAN'T happen. Reply
+- 
+rmp5s1 said:You can't assume everyone that comes across the printer will just know not to do something like that. In the military, we don't rely on "well, it should be fine"...controls are in place to ensure things that we don't want to happen CAN'T happen.And that is why you purchase a test device, and test test test.
+Never assume. Reply

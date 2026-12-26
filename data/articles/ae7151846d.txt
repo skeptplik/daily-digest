@@ -1,0 +1,13 @@
+New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027.
+In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory benefits for host communities of any developments after the ban is lifted.
+“The Responsible Data Center Development Act as signed represents the strongest regulations on datacenters in the country,” said state senator Kristen Gonzalez, a Democrat and Working Families party member, who sponsored the bill.
+Gonzalez called the bill “a massive win for New Yorkers and said it would “meaningfully protect New Yorkers from the impacts of datacenters”.
+The existing datacenter pause is subject to a review by the state’s utility regulator to determine the impact of computing factories on the environment and electric grid.
+Hochul called the bill “the nation’s strongest safeguards against unchecked development of hyperscale datacenters” in a post on the social media platform X.
+“If big tech wants to do business in New York, these companies will have to pay their own electric bills, invest in our communities and give New Yorkers a say in what gets built in their own backyards,” she added.
+But environmental activists said the bill doesn’t go far enough, and doesn’t allow New York to ban datacenters outright. A provision in an earlier version gave the department of environmental conservation an 18-month window to study the impact of datacenters.
+“In altering key provisions six months after the bill’s passage, Hochul has sided with the richest people on the planet over New Yorkers,” said Laura Shindell, state director for Food and Water Watch, an environmental group.
+Hochul said earlier this year that she would not consider an absolute moratorium on new projects and noted that some local governments receive considerable revenue from datacenters.
+The moratorium is in place for facilities using over 50MW – the electricity demand of several thousand homes – but the new bill would lower that to 36MW.
+Gonzalez, the state senator, wanted the power usage capped at 20MW. She told the Guardian in June that “big tech has been used to writing their own rules, or not having rules that they have to play by, when it comes to new technology” and her bill “is one of the first times that we’re really drawing a line in the sand”.
+She added: “We should not have to sacrifice our water, our energy, our green space and local communities for big tech and specifically for generative AI, which is oftentimes used for things like AI slop.”

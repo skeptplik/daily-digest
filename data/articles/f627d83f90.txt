@@ -1,0 +1,2 @@
+Ruby 4.1 released
+As is customary, the Ruby project has made its annual Christmas release. Version 4.1.0 of Ruby is now available. Notable changes in this release include reduced memory usage, post-quantum cryptography (PQC) support, better parallel execution, and performance improvements for ZJIT, the just-in-time compiler that was introduced in Ruby 4.0 as the next generation of YJIT. See the NEWS file for full details.

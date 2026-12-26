@@ -1,0 +1,24 @@
+Razer Blade 16 (2026)
+The Razer Blade 16's 2026 edition brings a new CPU platform to the fore, switching back to Intel after a brief dalliance with AMD's mobile Ryzen chips. But it's still a stunning-looking laptop, with great performance, and an absolutely stellar screen. The slight chassis might restrict the full RTX 5090 gaming chops, but stick it in Balanced mode and there is no machine that can compete in quiet-running gaming performance.
+Key specs: Intel Core Ultra 9 386H | RTX 5090 | 32 GB LPDDR5x-9600 | 2 TB SSD | 16-inch OLED
+After an excellent 2025 for new gaming laptops, 2026 has been… Yeah, look we don't have to keep interrogating the moribund wasteland of PC gaming hardware that was the past year. But while the Razer Blade 16 has suffered along with everything else when it comes to memory-related price hikes, its 2026 edition still marks it out as the best gaming laptop of the year.
+When Razer redesigned its Blade 16 chassis back in 2025 it became the object of all our gaming laptop desires. It's robust, slimline, relatively quiet (in gaming laptop terms…), and, oh my word, that screen. Seriously, the 16-inch OLED panel slotted into the Blade's svelte frame is utterly glorious. It is fundamentally the same panel Asus uses in the competing Zephyrus G16, but is tuned just that little bit better out of the box.
+Little has changed with the 2026 version, however, except for the main reason for its refresh: the CPU. The 2026 Blade 16 features a switch from AMD to Intel for its Panther Lake, Core Ultra Series 3, platform. That does give it a little edge in terms of the gaming performance with the RTX 5090 in situ, though the productivity metrics do take a bit of a hit compared to the 8-core, 16-thread Ryzen AI 9 HX 370. So do the battery life numbers, to be fair, which is a shame.
+But as a device, there is no other gaming laptop that I would want if—and this is where some crucial phraseology comes into play—money were no object. It's a seriously expensive machine; the 2026 Blade 16 is actually $400 more than the equivalent 2025 version. Though it is tough to say that any laptop is worth the near $5,000 outlay Razer is asking for it, I've not used any other machine that I think comes close to it in terms of feeling like a premium device.
+And I've used a whole lot of gaming laptops over the years.
+In fact there is only one other device that I still get a real kick out of flipping the lid on, and no, it's not the RTX Spark, though the Asus ProArt P16 is delightful. No, it's the Framework 13 Pro. It's another Panther Lake laptop, but with a redesigned keyboard, touchpad, and unibody aluminium chassis, and I love it. That gets an honourable mention right here, as another genuinely premium-feeling device, but another which has been brutalised by its price tag. I'd also prefer a prettier screen.
+But despite the excellent B390 iGPU, it's also not a gaming laptop. The Blade 16 is and, for the second year running the outstanding Razer Blade 16 gets our vote as the best gaming laptop of the year. You just might need to sell a couple kidneys/remortgage the family home to be able to afford one.
+Close
+1. Best overall: 
+Razer Blade 16
+2. Best budget: 
+Lenovo LOQ 15 Gen 10
+3. Best 14-inch: 
+Asus Zephyrus G14
+4. Best mid-range: 
+MSI Vector 16 HX AI
+5. Best high-performance: 
+Lenovo Legion Pro 7i Gen 10
+6. Best 18-inch: 
+Alienware 18 Area-51
+Dave has been gaming since the days of Zaxxon and Lady Bug on the Colecovision, and code books for the Commodore Vic 20 (Death Race 2000!). He built his first gaming PC at the tender age of 16, and finally finished bug-fixing the Cyrix-based system around a year later. When he dropped it out of the window. He first started writing for Official PlayStation Magazine and Xbox World many decades ago, then moved onto PC Format full-time, then PC Gamer, TechRadar, and T3 among others. Now he's back, writing about the nightmarish graphics card market, CPUs with more cores than sense, gaming laptops hotter than the sun, and SSDs more capacious than a Cybertruck.
