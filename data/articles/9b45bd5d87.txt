@@ -28,3 +28,10 @@ The W6400 is a cool GPU (as in I like the Radeon Pros, in general). I have exper
 - 
 COLGeek said:The W6400 is a cool GPU (as in I like the Radeon Pros, in general). I have experienced some mediocre cooling though with several of their single-slot, half-height devices.What I'm using right now is a Radeon Pro WX 3100, which is equivalent to a RX 550, but with lower memory clocks. It's completely stable, but it runs a little hotter than a RX 550 (full-height, dual-slot, half-length), even at the same 35W power limit.
 The WX 3100 runs a bit cooler than the W6400, at least. Reply
+- 
+I am very suspect of this, might be more reddit misinformation. The thermal pads used in a factory do not need a warning to remove plastic films. This is more something sold to a general end consumer. I suspect there is no film to begin with and if it is being done by a human they know to remove any film without it being printed on the parts. Most this is done by machine anyway.Reply
+- 
+Good reminder for anyone buying a used GPU: before even opening it, check the gap between edge temp and hotspot (junction) temp in HWiNFO under load. On most cards a gap much over 20-25°C points to bad contact somewhere, pads, paste or mounting pressure. That's an easy test to do in the seller's first week of return window.
+The Radeon VII was extra sensitive to this because of the graphite pad on the die and the tight mounting, so it's not surprising a card like that ran hot and flaky for its first owner. Wild that it survived seven years with plastic on the VRM pads though. Reply
+- 
+bill001g said:The thermal pads used in a factory do not need a warning to remove plastic films.The factory gets their thermal pads from a supplier. The supplier will ship them in a sheet, with protective film on both sides. Probably a worker on the graphics card assembly line neglected or wasn't properly instructed that they needed to remove the film before attaching the heatsink. If the card is machine-assembled, then maybe the machine was mis-calibrated. Reply

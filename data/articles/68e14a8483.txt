@@ -15,3 +15,12 @@ But this is definitely a recommended watching. Reply
 - 
 Admin said:Tech Ingredients democratizes drone defense with a homemade drone killer that costs around $270 in total to put together.
 Homemade 1,640ft range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters : Read moreLet's not forget the FAA penalties for screwing around with registered aircraft. Reply
+- 
+I did not dig to find any information but it is highly likely he is just using the magnetron out of a microwave oven. It is the only source of high power microwave energy that a general consumer can afford to buy. The main problem is it is frequency it runs on works best to heat water. This means a large amount of the energy will be absorbed by the water vapor in the air. The range has to be very short.
+At 10ft like they demonstrated a garden hose likely would be just as effective on those small drones.
+If this was as easy as they pretend it is you would see all kinds of bragging out of ukraine about all the drones they were shooting down with it. Reply
+- 
+1640 ft range?? Awesome!!
+That's like 4 seconds (or much less for the latest jet-powered ones) before impact..... right??
+Does the creator know the lethal radius of a, say, 100 lb, high-explosive / fragmentation bomb ??
+But I bet it looks very cool to the survivors. Reply

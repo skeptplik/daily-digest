@@ -1,0 +1,14 @@
+Five Australian retail websites of appliance giant Electrolux are back online and “operating normally” after the company discovered malicious code may have infected its systems for months.
+The company had been made aware on Christmas Day that a “potential breach was located” on five of its online portals, including the main e-commerce portals of its most high-profile brands.
+It later confirmed that the “malicious script” had been embedded in its websites since 1 September.
+The Swedish manufacturer markets home, kitchen, laundry and outdoor appliances in Australia under the brands Electrolux, Westinghouse, AEG, Vintec, BeefEater and Chef.
+Upon discovering the suspicious activity on its Australian websites, the company had taken the “precautionary measure” of stopping access to the payment gateways on all its sites until it had investigated further.
+In an update late Saturday, a company spokesperson said in a statement the issues had been fixed and checkout and payment processes had been restored.
+“Electrolux has now remediated all websites, and all are now operating normally, including checkout and payment services,” the spokesperson said.
+“Our investigation has found no evidence that our core systems or databases were compromised.”
+The spokesperson said the company was still investigating the incident, and had implemented additional security measures and monitoring procedures on its websites.
+The company would not confirm how many of its customers may have been affected.
+“We encourage any consumers who identify transactions on their accounts that they feel may be suspicious to contact their card issuer,” the spokesperson said.
+Electrolux is the latest retailer caught up in the wave of cyber-attacks in Australia. More than 60 businesses and government agencies have reported being targeted or affected by attacks on third-party systems since a wave of hacks began in late November.
+Amid the surge, a number of government online services – including the Australian Taxation Office and the corporate regulator, the Australian Securities and Investments Commission – have been taken offline over the Christmas period due to heightened risk.
+On Saturday, fashion retailer Supré apologised to more than 30,000 customers whose credit card information had been exposed to hackers in a sophisticated scam that went undetected for more than six weeks.

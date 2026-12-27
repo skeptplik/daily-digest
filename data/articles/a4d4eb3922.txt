@@ -1,0 +1,50 @@
+Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.
+Kali Linux is a distribution designed for cybersecurity professionals and ethical hackers to perform red-teaming, penetration testing, security assessments, and network research.
+The distribution is available as an installable operating system or a live environment and supports a wide range of hardware, including Raspberry Pi and certain Android phones through Kali NetHunter.
+New tools added to Kali Linux 2026.4
+It's never a new Kali Linux release without new toys to play with, and this release adds five new tools to utilize in engagements:
+- cryptolyzer - Analyzes cryptographic protocols and their configurations.
+- koi - A reverse shell handler supporting multiple sessions.
+- rekono - Automates the discovery of attack surfaces.
+- scrappy - Creates targeted wordlists using PDF documents.
+- zeditor - A high-performance code editor supporting collaboration.
+This release also includes 148 package updates and upgrades the Linux kernel from version 7.1.5 to 7.2.15.
+GNOME 51 desktop updates
+Kali Linux 2026.4 also upgrades its GNOME desktop environment to version 51, introducing performance improvements, smoother animations under heavy system load, and more efficient screen recording.
+The screenshot tool now supports keyboard controls for more precise area selection, and the Kali team says the file manager is now more responsive when browsing large directories.
+GNOME 51 also introduces several networking and remote access improvements, including support for configuring DNS search domains, socket-activated SSH servers, and Kerberos authentication in GNOME Remote Desktop.
+However, GNOME has removed support for the legacy WEP wireless security protocol from its network settings.
+The image viewer now displays additional metadata, such as the camera and software used to create an image, as well as author and copyright information.
+Kali NetHunter updates
+Kali NetHunter, the distribution's mobile penetration testing platform, now supports round smartwatch displays across all NetHunter apps.
+TicWatch Pro 3 users can also install and update apps directly through the NetHunter Store.
+This release adds new methods to support wireless packet injection using the internal Wi-Fi chipsets on the Nothing Phone 3 and Samsung Galaxy A13.
+NetHunter also received fixes and improvements to its Wardriving and EvilTwin features, as well as ten new kernels supporting devices from Google, Motorola, Nothing, OnePlus, Poco, Realme, and Samsung.
+Security updates and other changes
+As Kali Linux is a rolling-release distribution based on Debian Testing, it continuously receives security updates for its packages.
+The latest release includes security updates for Ruby, Node.js, PHP 8.4, OpenJDK, NGINX, Rails, and numerous other software packages.
+In the Kali Linux 2026.4 announcement, the developers explained that these security updates must first become available in Debian Testing before undergoing Kali's quality assurance testing and being distributed to users.
+After the release, Kali Linux also released an updated Anacron package to remove a year-old backdoor discovered by Google that could allow attackers to escalate privileges to root.
+Existing Kali Linux users can install the new Anacron package by updating their systems using the instructions below, without downloading a new ISO image.
+sudo apt update
+sudo apt install --only-upgrade anacron
+Kali Linux 2026.4 also upgrades the Raspberry Pi kernel from version 6.12.34 to 6.12.119.
+How to get Kali Linux 2026.4
+To start using Kali Linux 2026.4, you can upgrade your existing installation or download new installation and live images from Kali's website.
+For those updating from a previous version, Kali recommends using the following commands to upgrade to the latest version.
+sudo tee /etc/apt/sources.list.d/kali.sources << 'EOF'
+Types: deb
+URIs: http://http.kali.org/kali/
+Suites: kali-rolling
+Components: main contrib non-free non-free-firmware
+Signed-By: /usr/share/keyrings/kali-archive-keyring.gpg
+EOF
+sudo apt update && sudo apt -y full-upgrade
+cp -vrbi /etc/skel/. ~/
+[ -f /var/run/reboot-required ] && sudo reboot -f
+Once done upgrading, you can check if the upgrade was successful by using the following command:
+grep VERSION /etc/os-release
+You can view the complete changelog for Kali Linux 2026.4 on Kali's website.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

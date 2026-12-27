@@ -1,0 +1,39 @@
+Intel Core Ultra 7 270K Plus
+In a world where AMD has been utterly dominant in the CPU market for the past few generations it's a surprise to see new Intel chips actually shaking things up. The Core Ultra 7 270K Plus has killed its Arrow Lake forebears, undercutting massively on price, while also beating AMD's best gaming CPU on that front, too. The 270K Plus does get beaten when games really dig AMD's 3D V-Cache tech, but it's still got impressive gaming chops otherwise, and some serious productivity performance to boot.
+Key specs: 8+16 cores | 24 threads | 5.5 GHz boost clock | 36 MB L3 cache | 250 W | $299
+Yes, that's right. An Intel CPU is a winner. That's probably not what any of us had on our bingo cards when 2026 kicked off with AMD cementing its place atop the gaming CPU pyramid with its marginally improved—but kinda not—Ryzen 7 9850X3D release. Yet Intel popped up in March with two new processors as a refresh to its Arrow Lake line of CPUs, and they deliver both in terms of improved gaming and productivity performance.
+Well, I say a refresh, but in reality it was an almost complete wiping of the slate. The Core Ultra 5 250K Plus and the Core Ultra 7 270K Plus were specced and priced at a level which made the chips in the original Arrow Lake tranche irrelevant. Most especially the series' most expensive wastrel, the top-end Core Ultra 9 285K.
+The Core Ultra 7 270K Plus launched with a $300 price tag that undercut both the ~$600 285K, but also the ~$400 Core Ultra 7 265K and a specs list which matched the former and topped the latter. In one fell swoop it rendered both older chips utterly impossible to recommend.
+Now, it is worth noting that if all you want to do with your PC is play games, then the AMD X3D chips, in particular the Ryzen 7 9800X3D is still the best gaming CPU. In games where that extra cache comes into play it really makes a big difference in gaming frame rates. But that's not all games, and the 24 cores of the Core Ultra 7 270K Plus makes it a productivity workhorse in a way that AMD's gaming-focused chips can't compete with.
+Content creation performance
+Cinebench 2024 (PC Gamer): Intel Core Ultra 9 285K leads at 145 Single-core index score, followed by Intel Core Ultra 7 270K Plus at 143 Single-core index score.
+Blender 4.2.0 (PC Gamer): AMD Ryzen 9 9950X3D leads at 201, followed by Intel Core Ultra 7 270K Plus at 179.
+7zip (PC Gamer): AMD Ryzen 9 9950X3D leads at 212 Compressing (GIPS), followed by Intel Core Ultra 7 270K Plus at 179 Compressing (GIPS).
+Handbrake 1.8.1 (PC Gamer): AMD Ryzen 9 9950X3D leads at 134, followed by Intel Core Ultra 7 270K Plus at 123.
+Not to mention the fact that the Intel chip is also significantly cheaper than the 9800X3D. That was true at launch, and even more so today. Looking at Amazon right now, the 270K Plus is $290, while the 9800X3D is $410.
+But the 270K Plus isn't just a significantly cheaper 285K. The compute tile may be effectively the same, but it uses a fresh wafer design and the chip incorporates higher internal clock speeds, with a 900 MHz bump to its die-to-die (D2D) frequency and a 400 MHz increase to its Next Generation Uncore (NGU) clock speed. It also comes with higher clock speed for its integrated memory controller, too.
+Gaming performance
+Cyberpunk 2077 (1080p RT Ultra + DLSS Balanced) (PC Gamer): Intel Core Ultra 7 270K Plus leads at 119 Avg FPS, followed by Intel Core Ultra 9 285K at 118 Avg FPS.
+Baldur's Gate 3 (1080p Ultra) (PC Gamer): AMD Ryzen 9 9950X3D leads at 147 Avg FPS, followed by AMD Ryzen 7 9800X3D at 146 Avg FPS.
+Homeworld 3 (1080p Epic) (PC Gamer): AMD Ryzen 7 9800X3D leads at 117 Avg FPS, followed by Intel Core Ultra 7 270K Plus at 101 Avg FPS.
+Metro Exodus Enhanced Ed. (1080p High) (PC Gamer): Intel Core Ultra 9 285K leads at 149 Avg FPS, followed by AMD Ryzen 9 9950X3D at 148 Avg FPS.
+Total War: Warhammer 3 (1080p High) (PC Gamer): Intel Core Ultra 7 265K leads at 174 Avg FPS, followed by Intel Core Ultra 7 270K Plus at 173 Avg FPS.
+3DMark Time Spy (PC Gamer): Intel Core Ultra 7 270K Plus leads at 20252 CPU index score, followed by Intel Core Ultra 9 285K at 19293 CPU index score.
+All that makes the 270K Plus a genuinely impressive chip from an overall performance standpoint alongside that stellar price/performance metric. And there are even times where it actually does beat the 9800X3D in gaming performance. It's easily the best that Intel has offered in recent times, and the best that 2026 has delivered.
+Though it does say something about the relative state of Intel versus AMD in the processing races that, to refresh its Arrow Lake processors in a way that gives us something to really shout about, it's had to basically kill off all the chips that came before.
+The one fly floating in the flux, however, is also a perennial failure point for Intel chips: the longevity of a given Intel processor platform. The LGA 1851 socket is already doomed because these two Arrow Lake refresh chips mark the final releases on that motherboard socket; the new Nova Lake chips expected next year will need new motherboards. That makes this a dead-end platform while AMD's AM5 is expected to support the new Zen 6 chips and beyond.
+Now, how much that matters depends on whether you are the sort of person who has ever actually upgraded your CPU in isolation. And only you can answer that.
+Close
+1. Best overall: 
+AMD Ryzen 7 9800X3D
+2. Best budget: 
+AMD Ryzen 5 5500
+3. Best mid-range: 
+Intel Core Ultra 5 250K Plus
+4. Best high-end: 
+AMD Ryzen 9 9950X3D
+5. Best AM4 upgrade: 
+AMD Ryzen 7 5700X3D
+6. Best CPU graphics: 
+AMD Ryzen 7 8700G
+Dave has been gaming since the days of Zaxxon and Lady Bug on the Colecovision, and code books for the Commodore Vic 20 (Death Race 2000!). He built his first gaming PC at the tender age of 16, and finally finished bug-fixing the Cyrix-based system around a year later. When he dropped it out of the window. He first started writing for Official PlayStation Magazine and Xbox World many decades ago, then moved onto PC Format full-time, then PC Gamer, TechRadar, and T3 among others. Now he's back, writing about the nightmarish graphics card market, CPUs with more cores than sense, gaming laptops hotter than the sun, and SSDs more capacious than a Cybertruck.
