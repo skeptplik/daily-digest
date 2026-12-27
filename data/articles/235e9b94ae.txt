@@ -1,0 +1,13 @@
+Major Japanese automakers will launch a series of new vehicle models equipped with advanced driver-assistance systems using artificial intelligence starting in fiscal 2027.
+Although drivers will remain responsible for operating the vehicle, the systems will allow hands-free driving even on regular roads, helping reduce the burden on drivers. The development is also expected to give a boost to the spread of autonomous driving in Japan.
+In a business district in central Tokyo in mid-November, a vehicle equipped with AI Driver autonomous driving system developed by British information technology company Wayve Technologies, underwent a test run of “Level 2++” driving.
+The Level 2++ system allows hands-free driving on highways and urban streets as long as the driver is ready to take control at any time.
+During the test, the vehicle changed lanes smoothly and slowed down to avoid parked vehicles and pedestrians. At a roadwork site, it adjusted its stopping position by 1 to 2 meters in response to hand signals from a traffic controller.
+The driver did not need to intervene at any point during the approximately 30-minute test drive.
+The system uses an “end-to-end” (E2E) approach, in which six cameras collect data on the vehicle’s surroundings and AI analyzes and predicts the movements of other vehicles and pedestrians to control the vehicle.
+Nissan Motor plans to launch an Elgrand luxury minivan model adopting the E2E approach as early as fiscal 2027, which starts in April.
+Meanwhile, Toyota Motor will equip mass-production vehicles with its own AI from 2028.
+Honda Motor plans to introduce a system developed by another company in a new model of its Vezel SUV, bringing Level 2++ driving into practical use.
+In the United States and China, where robotaxis are becoming widespread, Level 4 autonomous driving, which generally does not require human intervention, is already in operation.
+Yuta Ishiko of PwC Consulting in Tokyo said that overseas, IT companies are promoting the deployment and commercialization of autonomous driving by handling everything from technology development to vehicle operations and ride-hailing services.
+“In Japan, there are few companies taking the lead in the entire business,” he added.

@@ -20,4 +20,6 @@ Sure, they didn’t use the language’s built-in type checker or run into those
 Meanwhile, Artem Blazhievskii, a Rails developer and creator of TheRubyistWay educational channel, reported on Ruby Overdrive that the Fizzy study results altered his focus:
 Writing this in late December 2026, I now think static types matter much less for Ruby coding agents than people commonly assume. Evil Martians’ recent study found no pass-rate gain, […] and zero bugs caught that tests had missed.
 The study is a reminder that many so-called best practices may simply be opinions that sound plausible but would benefit from controlled experiments to be solidified. As a quote attributed to W. Edwards Deming has it, “In God we trust; all others must bring data.”
-Developers are invited to read the full article in order to review the extensive details, illustrations, and accompanying technical explanations.
+Furthermore, coding agents evolve at a pace that may invalidate current best practices. The Claude team recently published their updated guidance for Claude latest models, saying:
+Claude has gotten better at checking its work and longer-horizon tasks, which has turned yesterday’s best practices into today’s anti-patterns. The patches below [see linked article] now often add cost without adding any performance gains.
+Developers are invited to read the full study in order to review the extensive details, illustrations, and accompanying technical explanations.

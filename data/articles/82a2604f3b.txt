@@ -1,0 +1,20 @@
+Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together.
+Weetap is Filament's response to reports suggesting that tax increases on UK pensioners' estates are prompting many elderly people to pass money down to their children and grandchildren while they're still alive.
+Rather than simply handing over lump sums, research shows that people prefer to spend their money on meaningful gifts or shared experiences that help bring families closer together.
+Filament, which regularly works on projects that bridge the gap between physical hardware and digital experiences, set out to create a product that facilitates this sort of family connection through a simple interaction.
+"Gifting was never meant to be a cold, invisible transaction, it's an inherently physical, emotional experience," said the studio's founder Craig Lynn.
+"In our rush to digitise everything, we've accidentally stripped away the tangible rituals that make passing money down through generations feel special."
+To create a payment method that only functions when the two parts come together, Filament took a standard contactless bank card and simply separated the chip and pin element from the embedded antenna.
+The child's half is designed as a tactile, playful object that can be carried around like a keyring or toy. The durable rubber-coated component could take on various form factors to suit different children's preferences.
+To make a payment, the child's key is clipped onto the adult's card at the checkout, completing the internal circuit and enabling NFC contactless tap-to-pay functionality.
+Lynn told Dezeen that the concept allows the child to participate in the purchasing process, while giving them a feeling of autonomy and making financial transactions more tangible.
+"We designed this concept to bring that human touch back to fintech," he explained.
+"By physically splitting the hardware into two complementary halves, we're forcing a moment of pause and connection. It means spending money isn't just a tap on a screen; it becomes a shared memory between a child and their grandparent."
+Lynn added that Weetap could help turn routine events like picking up an ice cream into shared events that make both participants feel special.
+While the project's focus is on creating a new payment experience, Filament designed Weetap to operate within the parameters of the existing banking infrastructure.
+The adult's card is a standard size and can function independently using chip and pin, therefore retaining the practicality, convenience and security required for daily use, even if the child misplaces their key.
+"We tried to reduce the barriers to adoption by making sure the card itself still works in the way people are used to," Lynn pointed out. "It can be manufactured and distributed in the same way as existing cards so there's no need for additional security or regulation."
+Filament hopes to partner with payment processing networks like Visa or Mastercard to evolve the project.
+The Glasgow-based studio recently expanded by merging with electronics specialist Orvio in hopes of developing more complex products ranging from EV charging points to contactless cardiovascular health monitors.
+Filament also recently developed a concept for a financial learning toy shaped like an egg, while other attempts to disrupt the familiar bank card typology include Starling's vertically oriented debit card and Apple's laser-etched titanium credit card.
+The post Weetap bank card clips together to make spending a shared experience appeared first on Dezeen.

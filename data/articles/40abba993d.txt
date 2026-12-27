@@ -1,0 +1,34 @@
+From next-generation AI chips and advances in robotics to growing competition and regulatory scrutiny, here are the challenges facing Nvidia in 2027.
+Nvidia is ending 2026 under growing regulatory scrutiny, despite reporting record quarterly revenues and introducing its next-generation AI computing platform.
+The chipmaker faced a leadership crisis in November when CEO Jensen Huang resigned and was subsequently reinstated amid a suspected espionage scandal that raised concerns over the diversion of advanced AI chips to China.
+The controversy has renewed efforts in Washington to tighten chip export controls, while Nvidia is facing growing competition from some of its biggest customers, which are developing their own processors.
+Meanwhile, Nvidia is expanding its presence in robotics and autonomous vehicles while developing new computing infrastructure to support agentic AI.
+From Blackwell to Rubin: Nvidia's next-generation AI chips
+Nvidia kicked off 2026 at the Consumer Electronics Show (CES) in Las Vegas, where Huang unveiled Rubin, the successor to its Blackwell computing architecture.
+The platform combines processors, networking and storage technologies designed to improve the efficiency of training and running AI models.
+In November, the company confirmed it had begun shipping its Vera Rubin systems, with major cloud providers including Google Cloud, Microsoft Azure and Oracle among those expected to adopt the technology.
+The chipmaker also reported quarterly revenues of $115.8 billion (€98.4 billion), up 103% year-on-year, with its data centre business generating $107.6 billion (€91.5 billion).
+The scandal surrounding Jensen Huang
+Huang resigned on November 12 following revelations of extramarital affairs, including a relationship with a woman US officials suspected of working for Chinese intelligence. Beijing has denied the espionage allegations.
+He was reinstated on November 23 with the backing of US President Donald Trump after Nvidia's board received assurances from senior US government officials that his return posed no risk to national security.
+During a US Senate hearing on 3 December, Huang acknowledged that computers containing Nvidia's advanced chips were being smuggled overseas and pledged to strengthen the company's security measures.
+The scandal has also put pressure on Nvidia's board, with shareholders calling for greater accountability and more transparency over the company's lobbying activities.
+Nvidia's shares have fallen by around 25% since the beginning of the year, according to Reuters.
+The battle over AI chip exports
+The scandal has put Washington's semiconductor export policies under renewed scrutiny.
+On December 20, the US Senate approved three bills aimed at giving Congress greater oversight of chip exports, introducing technology to track advanced chips and prevent smuggling, and strengthening cooperation with US allies on export restrictions.
+The legislation could also affect European companies, including Dutch semiconductor equipment manufacturer ASML.
+On December 21, Beijing vowed to take "resolute measures to firmly safeguard its sovereignty, security and development interests" and protect Chinese companies.
+The bills were approved by the House of Representatives on December 21, ahead of the Christmas recess.
+Beyond chatbots: The rise of physical AI
+In 2026, Nvidia expanded its efforts in what it calls "physical AI", bringing artificial intelligence into robots, self-driving cars and industrial machinery.
+In January, the company unveiled Alpamayo, a family of open AI models and simulation tools designed to help self-driving cars handle complex road situations.
+The technology allows vehicles to assess unfamiliar situations and work out how to respond rather than relying solely on predefined rules.
+Nvidia is also developing Cosmos, a platform that recreates real-world environments digitally, allowing developers to train and test robots and autonomous vehicles before putting them into use.
+Growing competition: What's next for Nvidia in 2027?
+One of Nvidia's biggest challenges in 2027 could come from its own customers. Microsoft, Meta and OpenAI are developing their own chips as they look to reduce their reliance on Nvidia.
+In June, OpenAI unveiled its first custom chip, developed with Broadcom, with plans to start using it by the end of 2026.
+In October, Oracle announced it would start offering Google's chips alongside those from Nvidia and other manufacturers in 2027, giving customers more choice over the hardware they use.
+Meanwhile, Nvidia is investing in agentic AI – systems capable of carrying out complex tasks with limited human intervention – with its Vera Rubin platform designed to support these applications.
+The company plans to launch Vera Rubin Ultra in 2027, followed by its next-generation computing architecture, Feynman, in 2028.
+With major customers developing their own chips and US lawmakers introducing tighter export controls, Nvidia's challenge in 2027 will be to maintain its lead in an increasingly competitive market.
