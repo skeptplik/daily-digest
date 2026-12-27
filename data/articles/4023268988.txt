@@ -12,3 +12,6 @@ Updating and maintenance are on Rasmusson’s shoulders as, with the project out
 Follow Tom’s Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
 - 
 The Open-IOV developer's assertion that the Nvidia devs have a conflict of interest is objectively correct. Between that conflict of interest and their laughable assertion of harassment they should be immediately removed as co-maintainers of the driver. Their behavior is wholly unacceptable and is, in fact, itself obvious harassment.Reply
+- 
+Anthonysc said:The Open-IOV developer's assertion that the Nvidia devs have a conflict of interest is objectively correct. Between that conflict of interest and their laughable assertion of harassment they should be immediately removed as co-maintainers of the driver. Their behavior is wholly unacceptable and is, in fact, itself obvious harassment.
+Li Ken-un said:I heard Linus is not a fan of malarkey. Perhaps he should step in.If you guys love dictatorship so much there are many such countries making their own oses, or their own spin of the linux kernel. Go and migrate there please. Reply

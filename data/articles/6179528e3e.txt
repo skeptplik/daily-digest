@@ -1,0 +1,8 @@
+Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models
+The MIT + No Claude licence denies Anthropic permission to use the licensed materials for purposes including model training and evaluation
+2-MIN READ2-MIN
+1
+ Listen
+Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global backlash against the US company’s decision to restrict AI research using Claude.
+On Tuesday, Ant Group’s AI research team, InclusionAI, applied a new software license to its RefineICL-2 foundation model for tabular data, excluding Anthropic and its affiliates from using the project’s original source code, model weights and research materials.
+Ant Group is the fintech affiliate of Alibaba Group Holding, owner of the South China Morning Post.
