@@ -22,3 +22,8 @@ USAFRet said:How is MS extorting consumers?
 AFAIK, they do not sell CPUs, or whole PC/laptop beyond the Surface laptop line.
 Old CPU not compatible with new OS has been an ongoing thing for years, across all OS types. Windows, Apple, Linux.Define old. That's where the extortion is.
 Ancient CPUs such as the Ryzen series from AMD have been whacked off of Microsoft's officially official supported list. Maybe Microsoft eventually fixed that mistake, maybe not. But it was worth clarifying. There is a "there" there. Reply
+- 
+ezst036 said:Define old. That's where the extortion is.
+Ancient CPUs such as the Ryzen series from AMD have been whacked off of Microsoft's officially official supported list. Maybe Microsoft eventually fixed that mistake, maybe not. But it was worth clarifying. There is a "there" there.Athlons are 20+ yrs old.
+Again...since MS does not sell CPUs or full systems, how are they profiting?
+You'd think it would be the other way around. Include as much old hardware as is possible, to get more people using their software. Reply
