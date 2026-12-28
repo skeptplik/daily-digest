@@ -1,0 +1,32 @@
+United States President Donald Trump has refused to sign a bill that Congress passed to restrict China’s access to semiconductor chips and other advanced technology parts used in artificial intelligence (AI).
+But, as the Republican leader explained on Sunday, he has decided not to block the Export Controls Modernization Act of 2026 from becoming law.
+“I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,” Trump wrote in a social media post that stretched to 495 words.
+It is unclear whether Trump would have had the power to stop the bill in the first place.
+The Export Controls Modernization Act was the subject of a rare show of bipartisan force in the final days of the 119th Congress.
+On December 20, the Senate passed the bill through a fast-track process called “unanimous consent”, wherein any senator could raise concerns to stop the measure – but none did. The very next day, the House of Representatives took up the legislation and passed it by a vote of 331 to zero.
+What’s inside the Export Controls Modernization Act?
+The bill proposes several steps to tighten how certain US technology can be exported and distributed abroad.
+One of its central requirements is that certain products should be outfitted with a “chip security mechanism” that would allow the US government to verify whether they have been “illegally diverted to destinations of concern”.
+It also seeks to strengthen the government’s enforcement efforts by increasing the penalties for export violations, with certain fines leaping from $300,000 to $1.2m, or roughly four times the previous amounts.
+In addition to heightening restrictions, the Export Controls Modernization Act would also compel the Trump administration to produce reports and audits about export licensing decisions.
+Those requirements come after Congress has clashed with certain high-profile members of the Trump administration over how they handled chip exports.
+Since late October, much of the scrutiny has fallen on the US-based semiconductor firm Nvidia, whose CEO Jensen Huang was accused of having an affair with Alice Huang, an alleged Chinese intelligence asset.
+Under Alice Huang’s leadership, the Singaporean company Megaspeed reportedly diverted Nvidia’s chips to China without US authorisation, according to media reports.
+In a hearing earlier this month, US senators pressed Commerce Secretary Howard Lutnick about why the Trump administration failed to place Megaspeed on a government blacklist before the scandal burst into the open.
+Lutnick, meanwhile, maintained that the Commerce Department was not to blame for any chip diversions, and he denied any delay in carrying out export investigations.
+“The Commerce investigation was not being slow-walked,” he told Senator Catherine Cortez Masto.
+China, meanwhile, has denied using Alice Huang to seek US technology. In a statement this month from Foreign Ministry spokesperson Guo Jiakun, it called on the US “to stop politicising and weaponising economic, trade and technological issues”.
+It also asked Washington “to refrain from pushing forward the implementation of this legislation”, warning it would seek to retaliate with measures of its own.
+A sudden reversal
+In the days leading up to Sunday’s post, Trump appeared poised to sign the Export Controls Modernization Act. In a December 24 conversation with reporters, however, he indicated he had not yet read the bill.
+“I’ll be reading it tonight. I’ll be reading it shortly before Christmas,” he said, emphasising that the US should guard its “elite chips”.
+“I’ll sign it,” he continued as he discussed the legislation, before adding, “But a lot of the details are up to the president. You know that.”
+In Sunday’s post, Trump justified his decision not to sign the bill by arguing it would cause “serious damage to our relationship with China”. He gestured to a recent meeting he held with Chinese President Xi Jinping at his golf resort in south Florida, on the sidelines of the Group of 20 (G20) summit.
+“One week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away,” Trump said.
+The Republican leader also claimed the legislation may cause China to withdraw its commitments to increasing purchases of US agricultural products like soya beans.
+“China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History,” Trump wrote. “Now, all of that is DEAD.”
+Trump has publicly endorsed the idea of selling certain, lower-grade chips to China, and in August 2025, his administration struck a deal that would allow Nvidia to sell H20 microchips to the Asian superpower in return for receiving 15 percent of the revenue.
+Critics have warned that allowing China to have access to top US chips could put the US technology sector and military at a disadvantage.
+But proponents of relaxing US technology restrictions argue that allowing more Chinese purchases could bolster sales and make Beijing more reliant on the US.
+Trump adopted that argument in Sunday’s post. “At a minimum, China will end up making their own Chips, and not at all be reliant, as it is now, on the U.S.A,” he wrote.
+Without Trump’s signature or a presidential veto, the Export Controls Modernization Act of 2026 is expected to automatically become law in early January.

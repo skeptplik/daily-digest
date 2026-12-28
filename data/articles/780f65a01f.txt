@@ -1,0 +1,16 @@
+Your report (Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown, 18 December) focuses on the AI laboratories. But if such a disaster comes, it will most likely happen in our water, power and transport systems, many of which are needlessly reachable from the internet.
+Operators connect control systems to the internet because it’s cheaper to run unstaffed pumping stations and substations remotely, and suppliers want to fix faults from a distance. That convenience leaves doors open. AI agents don’t create these weaknesses. They make existing ones far quicker and cheaper to find and exploit.
+Our current safeguards are thin. The Network and Information Systems Regulations 2018 ask operators to take “appropriate and proportionate” measures, but prescribe none. Smaller operators fall below the threshold altogether, and they are often the ones whose control panels can be found online, sometimes still on default passwords.
+The cybersecurity and resilience bill is a chance to fix this, but its practical detail has been left to secondary legislation. That detail should set clear minimums for every operator of essential services, whatever its size: no direct internet access to control systems; one-way data links where data can only flow out; safety systems kept physically independent and manual fallbacks that staff actually practise.
+Slowing AI development may be wise. Closing the doors it would walk through is essential, and that is within our own power now.
+Patrick Cosgrove
+Chapel Lawn, Shropshire
+MPs ‘deeply disturbed’ UK has no plan for food supply disruptions, 16 December). It transfers the burden of national preparedness from the state to individual households, penalising those with limited money, storage space or mobility. It also risks provoking the very panic-buying that creates shortages. It is nothing short of an extraordinary admission of the government’s failure to fulfil one of its most basic responsibilities – ensuring the country can function during a crisis.
+The Covid pandemic demonstrated just how quickly supermarket shelves can be emptied. Six years on, we should be seeing evidence that lessons have been learned, not being told to prepare for a repeat. No government can prevent every emergency, but protecting essential services and making proper contingency arrangements are precisely what governments are there to do.
+A government should be judged not by how loudly it warns the public about the next crisis, but by how effectively it prepares the country to withstand it.
+Stuart Harrington
+Burnham on Sea, Somerset
+Britain hit by more than 100 cyber-attacks a week, watchdog says, 18 December), it did not take one easy step that could have protected consumers’ personal information – to mandate that the default position on the period of retention of personal information should be a maximum of one year, with data controllers having to demonstrate why a longer period is required.
+I recently received notifications of data breaches by organisations with which I have not dealt for years. My data would not have been accessed if they had simply deleted it from their systems after a year.
+Raj Parkash
+London

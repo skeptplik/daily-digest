@@ -12,3 +12,7 @@ It's a bigger issue for OEMs, who don't want their customers opening up or havin
 Back in the old days of the AT form-factor, card cages had slots to hold the opposite end of full-length cards. You'd sometimes see cards that weren't quite full-length, but they'd have an extra plastic extension on them to engage the slot. Reply
 - 
 bit_user said:Everyone knows anti-sag accessories aren't needed, right? The only time you really have to worry about something like that is when shipping a PC with a big graphics card in it. When doing that, I'd just remove the card before shipping.You're looking at it wrong! It's all about adding more screens because there are clearly never enough. Imagine my surprise when checking for new cooling releases from Thermalright and seeing this: https://www.thermalright.com/product/mc-3-vision-black/ Reply
+- 
+Over hyped trash, if you need a GPU sag preventer, try the one I posted on Tinkercad a long time ago. Design is open, free, uses off-the-shelf bolt and if you don't have a printer your local library might be able to print one for you in just a few minutes.
+https://www.tinkercad.com/things/ir3LzO7bqTb-gpu-sag-preventer
+https://www.tinkercad.com/things/dkhboslSvE5-gpu-sag-preventer-v2 (with cable catch) Reply
