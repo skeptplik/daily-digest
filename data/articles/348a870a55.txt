@@ -15,3 +15,10 @@ Old CPU not compatible with new OS has been an ongoing thing for years, across a
 - 
 At work we use Quest K2000 for imaging computers.
 I've created and captured Windows 11 Images from 20H2 to 26H2 and pushed out to most any computer including 15 year old laptops with core 2 duo and other computers with secure boot turned off and the motherboard having no idea what TPM even is ... although if possible we do turn secure boot and TPM on if available in the bios. Reply
+- 
+I dont really understand since I installed windows 11 with that CPU and only 1.5G of ram back in 2024. Here' s a picture i took back then. https://drive.google.com/file/d/1O__tuaguOHxfkRdT-2Xvm3DpOaZYjnw3/view?usp=drivesdkReply
+- 
+USAFRet said:How is MS extorting consumers?
+AFAIK, they do not sell CPUs, or whole PC/laptop beyond the Surface laptop line.
+Old CPU not compatible with new OS has been an ongoing thing for years, across all OS types. Windows, Apple, Linux.Define old. That's where the extortion is.
+Ancient CPUs such as the Ryzen series from AMD have been whacked off of Microsoft's officially official supported list. Maybe Microsoft eventually fixed that mistake, maybe not. But it was worth clarifying. There is a "there" there. Reply

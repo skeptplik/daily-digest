@@ -1,0 +1,49 @@
+Could a mirror tell you how healthy you are? Could a robot help perform your next operation? Here are some of the most intriguing health tech innovations of 2026.
+Mirrors that scan your face. Devices that monitor your urine. Surgical robots in hospitals. Could this be the future of healthcare?
+2026 saw technology continue to push the boundaries of healthcare, with significant developments in AI, robotics and wearable devices.
+Some of the most promising advances have the potential to one day help people with paralysis communicate again, make prosthetic limbs easier to use and give surgeons greater precision during operations.
+While many of these technologies are still being tested or await wider availability, they offer a fascinating look at how healthcare could change in the years ahead.
+Here are seven health tech innovations that caught our attention in 2026.
+1. An LED mask designed to bring light therapy into everyday skincare
+L'Oréal unveiled a prototype LED face mask at the CES tech show in January. It is made of ultra-thin, flexible silicone, a significant upgrade from the bulky hardware of traditional devices.
+The technology inside the mask uses red and near-infrared light to help combat fine lines, uneven skin tone, and sagging. The company recommends it should be used for 10 minutes per day.
+At CES 2026, L’Oréal’s global vice president of tech and open innovation, Guive Balooch, said the company wanted to make the technology more practical for everyday use.
+"We created with i-Smart, our partner, the world's thinnest LED mask for skin. It's a millimetre thick, it's inside silicon, it can bend, it can flex."
+Asked whether LED masks can really deliver, Balooch told Euronews Next that they can if they have at least 630nm of red light and 830nm of near-infrared light, which is what dermatologists recommend. L’Oréal’s LED mask does reach this threshold, he said.
+The mask is now expected to launch worldwide in 2027. No price has yet been set. But with LED masks starting from €100 and going up to over €2,000, there's a wide margin for where its price could fall.
+2. "Mirror mirror on the wall, who's the healthiest of them all?"
+Another one of the more intriguing tech health gadgets that launched at CES was a smart mirror promising to tell users more about their future health from just their reflection.
+The NuraLogix Longevity Mirror uses transdermal optical imaging technology, which analyses subtle blood-flow patterns in the face captured through a standard 30-second selfie video.
+The company said the scan can generate more than 30 wellness insights, including cardiovascular risk, heart health, metabolic balance, stress levels and physiological age, alongside a broader longevity score.
+NuraLogix CEO and co-founder Mario Pozzuoli said the technology is powered by machine learning models trained using extensive patient data.
+"We have over, in some cases, 100,000 patients, in other cases 60,000 where we connected them up to EKG equipment, blood pressure equipment, medical grade equipment, gotten what we call the ground truth readings at the same time as scanning their face," said Pozzuoli.
+Since its CES unveiling, the Longevity Mirror has moved into pre-ordering, although it is still awaiting wider availability. Its current listed price is $1,699 (€1,444), plus a $199 (€169) annual subscription.
+3. A robotic prosthetic arm inspired by Star Wars
+One of the more inspiring health tech stories of 2026 came from researchers in Mexico, who developed a robotic prosthetic arm designed to make life easier for people missing a limb.
+The E-Redi arm, developed at Guadalajara Autonomous University, aims to address some of the difficulties associated with conventional prosthetics, which can be complicated to operate and are sometimes abandoned by users.
+“Our E-Redi device is so simple that with a single muscle sensor you can control different prosthetic levels,” said project director Erick Guzmán.
+The project also has a lovely personal story behind it. Its first user, Alberto Orozco, was born with a congenital limb condition, and the arm was designed by his longtime best friend Jorge Velazco, who promised to build him a bionic limb when they were children, inspired by watching films like Star Wars and Robocop.
+The prototype is now being tested, with researchers working towards integrating voice commands to enable more complex movements. Velazco said the aim is simply to give his friend Orozco greater independence.
+4. Brain implants that could help people with paralysis communicate again
+Neurotechnology company ABILITY Neurotech is developing a brain implant that could help people with paralysis and neurological conditions communicate again.
+Its interface records neural signals that remain intact in patients with conditions such as amyotrophic lateral sclerosis (ALS), stroke and spinal cord injuries, even when they have lost the ability to speak or move. The signals are transmitted through the skin to an external processor, where AI attempts to reconstruct the person's intended words or movements.
+“We give back people capacities and functionality that they've lost. So for patients like ALS, stroke, spinal cord injuries, they lose the capacity to communicate, to speak, or to move," said Rotem Kopel, the company's CEO.
+ABILITY said its system could eventually restore communication at speeds approaching natural speech.
+“So we speak at 140 words per minute, more or less. And what we do, we reconstruct the capacity of 70 or 80 words per minute, in real time, for patients that cannot do that today.”
+While the technology is still investigational and not available commercially, ABILITY reached a major milestone in 2026, receiving approval for a clinical study involving ALS patients before carrying out its first human testing in Munich in July. The next stages will target decoding speech and motor tasks in conscious patients.
+5. Surgical robots enter European operating theatres
+Chinese surgical robots made their way into European operating theatres this year, with Milan's Policlinico becoming the first public hospital in Italy to put the technology into clinical use.
+Two Chinese-made robotic systems are now being used in operations, including cancer surgery. Equipped with high-definition and fluorescence imaging, they are designed to give surgeons greater precision and control during complex procedures.
+Luigi Boni, head of the hospital's general and minimally invasive surgery unit, said the tech can help improve both the surgical experience and patient outcomes. "The advantages are essentially linked to greater precision and increased comfort for the surgeon, which naturally translates into better surgical outcomes."
+The hospital has since announced plans to expand its robotic surgery facilities, with a new surgical hub featuring 26 operating theatres, integrating robotics and advanced imaging.
+6. A smart scale that measures dozens of health markers
+French health technology company Withings introduced a smart scale designed to turn the morning weigh-in into a cardiometabolic check-up.
+The device is able to measure up to 60 biomarkers in around 90 seconds. Withings recommends using the scale several times a week, or even daily, so that users can track changes over time and receive progress reports and advice on improving their health.
+The company is positioning the device as a tool for people interested in monitoring their long-term health and longevity.
+It went on sale in the United States in July for $599.95 (€510). Withings also stresses that the scale is not intended to be used as a medical diagnostic device but just as a way for people to keep tabs on their health.
+7. The device that wants to know what's in your urine
+Your trips to the toilet could be more useful than you think.
+At-home wellness testing company Vivoo has developed urine-analysis technology that gives users insights into different aspects of their health.
+The device simply clips onto the bowl of a toilet and uses optical sensors to measure urine samples. It then provides insights about hydration levels, ketones, vitamin C and other wellness markers.
+The company said the system can deliver results in around 45 seconds. The sensor is also designed to be used more than 1,000 times before needing to be recharged.
+Vivoo's Smart Toilet is available to order in limited quantities, with a launch price of $99 (€84) and standard pricing listed at $129 (€110). However, it's important to note that urine-based wellness readings are not a replacement for laboratory testing or medical assessment.

@@ -1,0 +1,18 @@
+PaperCut warns of AI-assisted attacks exploiting zero-day vulnerabilities in PaperCut NG/MF as part of complex multi-step exploits identified by Anthropic.
+The printing software company has not shared technical details on the exploited flaws, but gave customers advance notice that fixes will be rolled out on December 28 at 23:00 UTC.
+“We are aware of targeted exploitation of servers that can be reached from the internet,” PaperCut warns.
+Administrators are advised to disconnect their servers from the internet until patches become available for PaperCut NG/MF versions 26.0.8 and 25.0.15 through the in-product check for upgrades feature.
+“We have developed fixes for the complex exploit chains found by both Anthropic’s security research lab and external security experts. We continue to harden our systems by looking at attack paths, adjacencies and perimeters, working in conjunction with external security experts using AI-assisted exploration,” PaperCut says.
+According to the company, Anthropic’s security researchers investigated the malicious activity, used Claude to identify and reproduce potential exploits, and reported the findings to PaperCut.
+The sophisticated attack chain involves multiple CVEs, PaperCut says, noting that it has no information on the identity of the attackers.
+“We will also be disclosing additional CVEs that have been identified during the internal security uplift and perimeter and adjacency review,” the company says.
+Pointing to the increased use of AI to reverse engineer and weaponize fixes, PaperCut urges customers to be prepared to update their instances as soon as the fixes are released. The company will not provide early access to the patches.
+PaperCut recommends that administrators temporarily block all inbound connections to web-accessible servers and ensure their security products are up-to-date and actively monitored. The company has released indicators of compromise (IoCs), urging administrators to look for potential intrusions.
+“If you suspect your server has been compromised, we recommend securing current server backups, completely wiping and rebuilding the Application Server, and restoring a clean backup taken before any suspicious behavior was detected. Additionally, you should activate your organization’s security response procedures and follow standard incident protocols,” PaperCut says.
+The company also notes that the patches will not be backported to PaperCut NG/MF version 24 or earlier. Customers on those versions should upgrade to version 26 to receive the fixes.
+This is the second AI-assisted attack targeting PaperCut over the past four months.
+“The briefings we have had focus more on the types of organizations using PaperCut and the large install base. Products that border internal and external networks, such as border gateways, network security products and self-hosted products like PaperCut NG/MF, are actively being targeted,” PaperCut notes.
+Related: CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
+Related: Three Movable Type Vulnerabilities Exploited in Attacks
+Related: Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner
+Related: CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day

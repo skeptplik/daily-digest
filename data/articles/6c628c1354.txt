@@ -1,0 +1,17 @@
+The old data you delete today could be what AI needs tomorrow
+Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill far bigger than they’d want to explain.
+It’s easy to see how this happens. Storage costs money, systems fill up, and somebody has to make room. But a file that looks useless today can turn out to matter next year, especially now that AI tools can pull something useful out of old video, audio, images and text. The leaders Seagate surveyed ranked future AI projects as their top reason for keeping data long term.
+Seagate heard from about 2,500 of them, across seven countries. More than eight in 10 said cost or capacity had pushed them to cut back on the data they keep, and about seven in 10 of that group later realized they needed it.
+Cutting back can mean a few things
+Those companies didn’t all hit the delete key. Seagate’s broadest count includes companies that archived data, restricted access to it or shortened the time they hold it.
+An archived file can often be brought back, even if it takes some digging. A deleted one may be gone for good. The researchers don’t break out how many companies did which, so it’s safest to read this as a story about companies losing easy access to their data, with outright deletion as the worst case.
+Getting it wrong is expensive
+When a deletion did come back to hurt a company, it usually hurt a lot. Roughly three-quarters of the affected companies put the cost above half a million dollars. Among those holding the largest amounts of data, some said their worst incident cost more than $5 million.
+The team that deletes isn’t always the team that needs it
+Part of the problem is who makes the call. Deletion decisions tend to sit with IT operations and storage administrators, who are often under pressure to keep costs down and free up space. Responsibility for getting value out of the same data is spread across technology chiefs, data officers, AI teams and finance.
+So the person clearing space may be doing the job well and still erase something a colleague was counting on. About half of the leaders said their companies formally assess what data might be worth in the future before deciding what to remove.
+Investing in data seems to pay off, with a caveat
+Seagate also worked with economists from the University of Oxford and the Centre for Research in International Economics to look at two decades of company records. Businesses that kept investing in data tended to get better at predicting their own results. They also tended to be more productive and worth more.
+That doesn’t prove the data spending caused the success. The findings come from a model that looks for patterns across thousands of companies.
+Some data should still go
+Researchers don’t suggest holding on to everything forever. Their advice is to bring technology, AI, finance and business leaders into the decision while there’s still a decision to make. A storage administrator knows what a file costs to keep. The AI team may be the one that knows what it’s worth.

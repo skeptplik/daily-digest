@@ -18,3 +18,6 @@ You need an executable since a video is mainly soundtracks and images packed.
 So basically, infected video files are usually in two separate files with one containing an executable. If you have a single MP4 or MKV file, then you are safe.
 It is sad that a site like Tomshardware is not able to have basic tech knowledge to inform people properly about the reality of the situation. Anyway, now you know.
 LvnjQQKj11MView: https://youtu.be/LvnjQQKj11M?si=0U-mn_xgNncuIyu0What you say may be true, but they're all stored in .zip files, which changes things considerably, wouldn't you say? =) Reply
+- 
+How so? If you download a video torrent and get a zip file, then you know to be cautious. If you get a folder and there's an exe file, delete it and don't run it. If you get a straight up video file, then his point is dead on.
+And anyone who runs an EXE from an unknown or worse unexpected source is basically just being incredibly stupid. Reply

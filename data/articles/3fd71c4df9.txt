@@ -1,0 +1,17 @@
+Free open-source scanner finds AWS roles that can make themselves admin
+Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege change that would remove it.
+A role or user allowed to edit IAM policies can often grant itself administrator access. The tool flags single permissions that are dangerous alone and pairs that are dangerous only together, which Pathbreak calls toxic combinations.
+Ian Austin, Pathbreak’s co-founder, explained the ranking. “A permission that lets a principal grant itself administrator, such as iam:AttachRolePolicy or iam:CreatePolicyVersion, ranks above a single lateral-movement step like sts:AssumeRole, and a toxic combination such as iam:PassRole with lambda:CreateFunction gets its own line because neither permission stands out in a quick policy review. Data read and exfiltration checks are off by default so they do not bury the escalation findings.”
+On its bundled demo account, the tool scanned seven principals and flagged four, with six direct findings and three toxic combinations.
+What the scan cannot see
+Two AWS controls sit above a role’s own policies. Service control policies set limits on accounts across an AWS organization, and a permission boundary caps what one role or user can be granted. Austin talked about the limits: “the CLI reads the grants on each principal. It does not resolve service control policies, permission boundaries, policy conditions or resource scoping, so a finding means the permission is present and abusable in isolation, not that it is guaranteed to reach admin in your account.”
+If you run it, treat each line as a lead. “The right way to read the output is as a prioritized list of candidates, worst first, to check against your own SCPs and boundaries,” Austin told Help Net Security.
+The scan covers one account at a time, with no drift monitoring and no tracing of trust into other accounts.
+Ten known paths still slip through
+Pathbreak generates the checks from the catalogue behind its public AWS Privilege Escalation Map, which the company maintains from research by Rhino Security Labs and Bishop Fox, the AWS IAM documentation, MITRE ATT&CK and its own lab work. New checks ship inside the pip package, so users get them by running pip install -U pathbreak-audit.
+“To keep ourselves honest about coverage we benchmark against Datadog’s pathfinding.cloud catalogue: a default run flags 81 of the 91 AWS paths, and we publish the misses rather than hide them,” Austin said. The 10 unflagged paths are about 11 percent of that benchmark. “The current gaps are the newest techniques, for example some Amazon Bedrock AgentCore paths and a trust-policy rewrite our check only confirms when a second permission is present, and those are next on the list.”
+A clean report from a default run is silent on those 10 paths.
+pathbreak-audit is available for free on GitHub.
+Must read:
+- 20 open-source cybersecurity tools to keep your team ready for anything
+- GitHub Agentic Autofix and the question of who owns a bad AI patch

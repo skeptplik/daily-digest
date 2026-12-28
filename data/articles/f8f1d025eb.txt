@@ -13,7 +13,7 @@ The tool is also working to create a paperless filing system so that petitions c
 Early signs of impact are encouraging.
 Courts in which Adalat AI is used are seeing four to six witness statements being written in a day, compared with an average of two prreviously, because writing by hand took just so long, claims Saxena.
 Courts using the tool have also seen a 33% increase in the number of cases heard -and 90% of the judges Adalat AI surveyed said that their time was being better used as a result of the interventions, he added.
-Nyaay AI (Nyaay means justice in Hindi) is another platform used by the Indian Supreme Court and 16 of the country's 25 High Courts to improve their admin challenges.
+Nyaay AI (Nyaay means justice in Hindi) is another platform reported to be, external engaging with the Indian courts to improve their admin challenges.
 Co-created by a firm called PanScience Innovations with the Indian judiciary, it does a range of things - from detecting filing defects to generating headnotes to multilingual translation and judgment analysis.
 India's apex court is also working with other academic institutions like the Indian Institute of Technology - Madras, external to pilot projects in areas ranging from legal research to summarisation.
 But AI is only as effective as the data it trains on. And the lack of robust underlying digital infrastructure in courts makes greater adoption of this technology a challenge, says Nikhil Narendren, a lawyer with Mumbai-based law firm Trilegal which specialises in data and AI law.

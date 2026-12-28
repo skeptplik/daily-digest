@@ -1,0 +1,19 @@
+US President Donald Trump said on Sunday he would not sign a bill passed overwhelmingly by the US Congress to curb China's access to advanced Artificial Intelligence (AI) chips.
+Despite his rejection of the bill, Trump did not veto it, allowing it to become law. Legislation passed by Congress can become law within 10 days, barring a presidential veto, and even without a presidential ratification.
+What did Trump say about the chip export bill?
+Trump called the export-control legislation "misguided," warning that it would harm ties with China.
+"I will allow this misguided legislation to move forward, but will not sign it, because it is so bad and dangerous for our country, and its national security," Trump wrote on his social media platform Truth Social.
+Trump said the bill "hurts the farmers of the United States more than any other legislation ever put forth," arguing that China was going to double its purchases of US agricultural products and that the bill has allegedly killed those efforts.
+What does the new bill do?
+The legislation is aimed at restricting China's access to semiconductors made by AI chip giant Nvidia, a crucial technology for AI development
+It all comes after the Nvidia CEO Jensen Huang admitted to an affair with a woman alleged to have ties to Chinese intelligence, an accusation which Beijing denies.
+The list of measures includes mechanisms to ensure any exported chip can be located and that chip makers report any irregularities.
+The law would also give Congress greater oversight over the decisions made by the US Commerce Department on the export of chips.
+Lawmakers in the House of Representatives approved the measures with 331 votes in favor and 0 against, while the US Senate also passed it unanimously.
+China and the EU oppose law
+The bill has drawn the ire of both China and the European Union.
+Chinese officials have warned of countermeasures, saying the move "severely undermines bilateral relations."
+"China once again calls on the US to stop politicizing and weaponizing trade and tech issues and halt the legislation process," the Chinese embassy in Washington said after the bill's passing.
+The European Commission also signaled its disapproval of the bill, as it would require the Netherlands (along with Japan) to adopt tougher export controls or face unilateral US restrictions on their equipment.
+The Netherlands is the home of ASML, whose machines are key for the production of semiconductor chips.
+"We regret the adoption by the US Congress of the MATCH Act, which would introduce extraterritorial export control measures. Even on its closest partners," European Commission President Ursula von der Leyen wrote to X when the bill was passed.
