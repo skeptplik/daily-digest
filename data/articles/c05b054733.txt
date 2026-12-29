@@ -1,0 +1,18 @@
+Automation overtakes humans in responding to high-impact security incidents
+The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows.
+Over the same period, humans went from holding primary decision authority at nearly three quarters of organizations to 47%, respondents said. Another 10% let systems act with limited oversight, which puts automated response at half of organizations.
+The survey looked at AI decision authority in security operations, examining how leaders split decision making between people and automated systems and which conditions they set before handing AI more of it. It ran between the first and third quarters of 2026 and covered eight sectors, among them banking, healthcare, government and energy.
+Of those surveyed, 96% have high or very high trust in the outputs of advanced security systems when a human is involved in high-impact or time-sensitive decisions, but without that person the figure drops to 5%.
+In a separate question, 94% said they are comfortable delegating irreversible security actions to predefined systems or automated workflows, though most of them described themselves as only somewhat comfortable.
+“The gap between those numbers is not philosophical. It is architectural,” the report’s authors argue.
+Who answers when it goes wrong
+The shift is happening while the people in charge carry more weight for each call. Nearly nine in ten participants said the business consequences of the security decisions they personally make grew compared with last year.
+“The consequences have meaningfully intensified. A cyber decision today can influence insurance premiums, regulatory reporting requirements, and public trust,” a CSO in the banking sector told the researchers.
+A director of cybersecurity at a fintech company described the personal side of it. “Individual executives get held responsible more often by authorities. Our decisions can now expose us to personal legal danger in addition to company liabilities.”
+Fear of decisions nobody can explain
+The largest group (26%) named decisions that cannot be explained or audited as the failure that worries them most. Human error under pressure, which the report calls the failure mode that dominated security thinking for decades, came last.
+Government agencies were the most likely of any sector to rank automated actions behaving unexpectedly as their top concern, and healthcare had the highest share of leaders putting unexplainable decisions first.
+Guardrails before more autonomy
+Human approval for irreversible actions and explainability with audit trails tied for first place among the guardrails respondents consider most important for greater automation, each chosen by 60%. Strict least privilege barely registered.
+About two in five described the tools behind their day-to-day security decisions as primarily manual or reliant on analysts to interpret the data, and the authors warn that an AI agent working from raw, fragmented telemetry inherits every flaw in it. “It makes wrong decisions faster than the analyst it was meant to help, and with confidence it has not earned,” they wrote.
+Looking 12 months ahead, a chief strategy officer at an aviation company said the change that will matter most is “greater accountability and clear ownership of security decisions, so that it is obvious who is making the decisions, who is carrying them out, and who is responsible when things go wrong.”

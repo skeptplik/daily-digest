@@ -1,0 +1,18 @@
+Product showcase: Straja checks suspicious messages and links for signs of fraud
+Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app.
+Getting started
+The Home screen presents a checklist for running a first security check, enabling notifications, and checking an email address for data exposure.
+My security health score increased from 30 to 70 out of 100 after I enabled alerts and handled breaches. The scoring system accounts for active protections, breach monitoring, resolved incidents, and recent activity. Users can access a breakdown of the points awarded for each category.
+Checking suspicious messages
+I submitted a Croatian-language message impersonating the Ministry of the Interior and referring to an alleged traffic violation.
+Straja classified the message as dangerous, identified the domain it contained, and advised against opening the link, replying, or calling any number listed in the text.
+The results include a sharing option and an AI assistant for follow-up questions. Users can submit URLs and scan QR codes from the same tab, and access previous assessments through the check history.
+On iOS, message analysis requires pasting or sharing content with the app.
+Checking for data breaches
+The app identified four data breaches associated with the email address I checked. Selecting the Verifications.io entry revealed the date of the incident, the number of compromised accounts, and recommended actions.
+These included changing reused passwords and watching for phishing emails referencing the breach. Users can mark individual incidents as handled and retain them in their account history.
+Scam alerts and subscription options
+The Scams tab provides information about fraud campaigns in the user’s country, including descriptions of the scams and advice on responding to them.
+Message, link, and QR code checks are free and require no account. A free account includes a one-time email breach check and regional scam notifications. Straja Pro provides details about exposed data, continuous breach monitoring, and unlimited AI conversations.
+Final thoughts
+Straja is useful for examining unexpected messages before interacting with their contents. The explanations accompanying its verdicts help users understand potential threats, and the breach remediation checklist provides guidance on securing affected accounts.

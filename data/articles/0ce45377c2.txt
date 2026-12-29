@@ -1,0 +1,15 @@
+Most public safety workers worry about colleagues snooping in sensitive records
+Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware.
+The records at stake cover victims, witnesses and suspects. An outside attacker has to break in to reach them. An employee with a valid login can just type in a name, and nearly three in four respondents are concerned about colleagues opening sensitive records without a work reason.
+Staff are bringing their own AI to work
+Writing up a case takes time, and plenty of people have found a shortcut. More than a third of respondents summarize cases with AI tools their agency didn’t give them, and about as many use outside tools to turn recordings into transcripts.
+Mark43 doesn’t say what they typed or uploaded. But a chatbot can’t sum up a case it knows nothing about, so some of the details have to go in. Once they land in a public tool, the agency can’t control what happens to them.
+Sabih Khan, who runs justice and public safety at Box, doesn’t blame the staff. He thinks people need the help and the approved tools haven’t caught up. His fix is to put AI where the case files already live, with the same rules on who gets to see them.
+If you run security for one of these agencies, start with two questions your staff should be able to answer. Which AI tools are approved, and what has to stay out of them?
+A log won’t tell you the reason
+An access log records who opened a file. It cannot tell a detective working a case from an officer checking up on a neighbor, because both show up as a valid user opening a record. Someone has to compare the search with the person’s job, then ask questions when the two don’t match.
+Permissions need the same attention. People change roles, and old access can follow them to the new desk. Three fixes drew similar support, with about a third of respondents citing each: stronger access policies, tighter identity controls and continuous monitoring.
+Some agencies have no plan for an outage
+Ransomware still does plenty of damage. The Lafayette Parish Sheriff’s Office in Louisiana lost data in an attack years ago. A separate cyberattack on the Thomasville Police Department in North Carolina sent officers back to pen and paper. Even so, one in five respondents said their agency has no plan to keep working if a cyberattack takes down its dispatch or records system.
+Denton County, Texas, found out what preparation is worth when a flood forced its dispatchers to move. They had already rehearsed, and 911 service for dozens of agencies kept running.
+“Having a backup plan that ‘should work’ is too risky,” said Tommy Hutson, the county’s public safety and courts manager.
