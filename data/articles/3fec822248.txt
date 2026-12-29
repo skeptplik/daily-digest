@@ -1,0 +1,13 @@
+The Foreign Ministry has launched efforts to strengthen safeguards for classified diplomatic information.
+The move is intended to raise the nation’s intelligence management standards to levels on par with those of the United States and Britain, and facilitate information-sharing with allied and like-minded countries.
+Specifically, the ministry plans to allow highly confidential information to be accessed only by qualified staff members using designated computers in particular rooms.
+According to informed sources, the U.S. and British governments have pointed out that the ministry’s diplomatic information security is lax as confidential intelligence can be accessed from ordinary office rooms at present.
+With the government of Prime Minister Sanae Takaichi redoubling efforts to ramp up Japan’s intelligence capabilities, the ministry decided to switch to a new information access system modeled after those of the Defense Ministry and foreign governments.
+Under the new system, the Foreign Ministry will reorganize its two local area networks within the ministry into three networks that handle information of varying levels of confidentiality.
+The network for information of highest-level confidentiality can be accessed only by authorized ministry staff on dedicated computers in designated rooms. The middle-tier network will be accessible from outside the ministry, such as during business trips, but only on dedicated computers.
+The network for the lowest level of confidentiality can be accessed through smartphones and tablet devices as well as ordinary computers.
+The ministry plans to bolster measures against unauthorized access across all three networks by adopting the “zero trust” security model, under which no access is trusted by default, in the wake of an incident in July in which personal data on employees of the ministry were compromised.
+The network for the highest level of confidentiality will handle secrets categorized as classified Foreign Ministry information and specially designated secrets under the law on the protection of such intelligence.
+The ministry has already started work on switching to the three-network system at home, and plans to complete system upgrades at its diplomatic missions abroad using some ¥16.8 billion in related funds sought under the government’s draft budget for fiscal 2027, which starts next April.
+Meanwhile, there are concerns that communication delays may occur because ministry officials would have to visit designated rooms to view highly confidential information, even in urgent situations, under the tighter information management system.
+“There may be things we won’t know until we start operating (the new system),” a ministry official said. “We’ll make improvements as we use it.”

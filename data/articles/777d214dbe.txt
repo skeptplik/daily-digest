@@ -1,0 +1,17 @@
+French law firm whose clients include Telegram’s Durov confirms cyberattack
+A prominent French law firm that has represented Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.
+In a cybersecurity notice published Saturday on its website, Paris-based Darrois Villey Maillot Brochier (DVMB) said it was working to resolve the incident.
+“Protecting client data and upholding professional confidentiality are the firm's top priorities,” DVMB said.
+The company also warned that individuals had been impersonating its partners in an attempt to obtain information or trick recipients into signing documents.
+In a statement to French media, the firm said it had filed a criminal complaint and was contacting its clients directly but declined to provide further details.
+The ransomware group Anubis claimed responsibility for the attack on Thursday, alleging that it had stolen nearly one terabyte of data, including documents related to criminal proceedings, confidential commercial contracts, financial transactions and mergers and acquisitions. The hackers threatened to release the files on December 29.
+The law firm has not publicly confirmed that client data was stolen or attributed the attack to any particular hacking group. Neither the authenticity of the documents nor the volume of allegedly stolen data has been independently verified.
+The Paris prosecutor’s office confirmed to local media that a criminal investigation is underway.
+DVMB is one of France’s leading independent business law firms, specializing in mergers and acquisitions, corporate litigation, financial transactions and high-profile criminal cases.
+Its publicly reported clients include major corporations such as Kering, the French luxury goods conglomerate behind Gucci and Saint Laurent.
+Its client Durov was arrested in France in August 2024 and placed under formal investigation over allegations that his messaging platform facilitated criminal activity and that he failed to cooperate with French authorities.
+It is unclear what role DVMB played in Durov’s legal proceedings or whether any documents related to his case were compromised in the attack.
+Anubis is a financially motivated ransomware and data extortion operation that emerged in early 2025. Security researchers have linked the group to an earlier ransomware operation known as Sphinx and suggested it may have ties to the Russian-speaking cybercriminal ecosystem, although the identities and locations of its operators remain unknown.
+In a report published in November, cybersecurity firm Symantec said Anubis had claimed about 96 victims over the preceding year, roughly half of them based in the United States. The group’s previous alleged targets include Disneyland Paris, healthcare providers and law firms.
+Daryna Antoniuk
+is a reporter for Recorded Future News based in Ukraine. She writes about cybersecurity startups, cyberattacks in Eastern Europe and the state of the cyberwar between Ukraine and Russia. She previously was a tech reporter for Forbes Ukraine. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.

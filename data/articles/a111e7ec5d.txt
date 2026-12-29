@@ -1,0 +1,18 @@
+Grab has redesigned its shared Merchant Data Service (MDS) to prevent cache failures from overwhelming its database and disrupting dependent applications. The redesign introduces workload-aware admission control, isolated connection pools, circuit breakers, runtime traffic controls, and client-side caching to preserve critical reads while shedding lower-priority traffic during dependency failures.
+MDS provides merchant information to multiple applications, including outlet operating status, order acceptance settings, and merchant configurations. Its cache-aside architecture relies on a database as the source of truth, with Redis serving most read requests. When Redis became unreliable, cache reads began timing out and falling back to the database. The additional database traffic increased connection pressure and errors, while retries added further load to the degraded system.
+Cache timeouts, database fallback, and retries create a cascading failure loop. (Source: Grab Blog Post)
+The failure exposed three weaknesses: cache errors followed the same path as cache misses, database fallback traffic lacked admission limits, and workloads competed for shared resources regardless of priority.
+Grab introduced three request classes: P0 for interactive reads, P1 for routine production reads, and P2 for deferrable background workloads. Unclassified clients default to P2.
+An admission controller uses a shared token budget to regulate database fallback requests, assigning costs based on query type and priority. Separate budgets protect database workloads, while P2 requests are rejected during cache dependency failures.
+The service also isolates Redis connection pools and circuit breakers by request class. This prevents slower background workloads from exhausting connections or propagating their failures to interactive traffic.
+Bulkhead architecture of a shared read service (Source: Grab Blog Post)
+The Grab engineering team summarized the principle behind the redesign:
+A fallback is not a safety net unless its work is bounded.
+Kang Huang, Senior Software Engineer at Grab, and Zhuochun Wang, Senior Engineering Manager at Grab, further highlighted the importance of workload-aware isolation:
+Isolation must follow impact, not topology.
+The redesign also adds centrally managed runtime traffic controls, allowing operators to throttle specific clients, endpoints, or entire priority classes without deploying new code. On the client side, the MDS software development kit (SDK) introduces an opt-in cache for approved read paths. Applications can serve previously observed values within explicitly configured freshness windows when fresh data is temporarily unavailable.
+Zhuochun Wang highlighted the broader reliability lesson in a LinkedIn post:
+A resilient system controls how it fails.
+In controlled load tests, admission control rejected excess fallback requests before they reached the database, keeping database work within its configured budget as offered traffic increased. Grab reported lower average database CPU utilization under heavy load with the limiter enabled compared with running without it.
+Database load under increasing offered traffic in a controlled test comparison(Source: Grab Blog Post)
+According to the Grab Engineering team, future work includes coordinating admission decisions across service layers, introducing end-to-end retry budgets, and propagating server-validated request priorities to downstream dependencies.

@@ -1,0 +1,16 @@
+Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees
+One of Europe’s largest hacker gatherings became the target of a cyberattack after an unidentified attacker hijacked the Chaos Computer Club’s communications system, sending thousands of fake security warnings urging participants to stay away from its annual conference in Hamburg.
+The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees, according to screenshots shared online by recipients.
+Some were instructed not to travel to Hamburg, while those already in the city were urged to leave immediately. The messages also claimed that recipients would be denied entry to the conference and included a slogan calling for Palestinian freedom.
+The German hacker association said the warnings were fabricated and that it had found no evidence of data theft. The four-day conference, which began on Sunday at the Hamburg Messe exhibition center, was expected to draw more than 14,000 participants.
+“These emails were not written by us. The claims they contain are false, and the warnings are entirely unfounded,” the Chaos Computer Club (CCC) said in a statement on Saturday.
+The attacker exploited an unsecured access point in a system known as Request Tracker, which the organization uses to coordinate events, communicate with speakers and handle support requests.
+In the less than 20 minutes it took organizers to block unauthorized access, automated messages were sent to 5,144 email addresses, with some recipients receiving multiple copies. The organization prevented another 82,849 emails from being delivered.
+The CCC said some recipients questioned the authenticity of the warnings and alerted organizers, helping to contain the incident.
+The investigation revealed that some old correspondence thought to have been deleted remained in the system, allowing the attacker to send emails to people who had previously contacted the organization, potentially including those with no involvement in this year’s conference.
+The CCC said the attacker could send emails but could not read previous correspondence or access email addresses or other sensitive data.
+The investigation is ongoing, and the attacker’s identity and motive remain unclear.
+Founded in 1981, the CCC is considered one of Europe’s largest hacker associations. Its members are known for exposing security flaws in government systems, commercial software and biometric identification technologies.
+The CCC had not responded to a request for additional comment at the time of publication.
+Daryna Antoniuk
+is a reporter for Recorded Future News based in Ukraine. She writes about cybersecurity startups, cyberattacks in Eastern Europe and the state of the cyberwar between Ukraine and Russia. She previously was a tech reporter for Forbes Ukraine. Her work has also been published at Sifted, The Kyiv Independent and The Kyiv Post.
