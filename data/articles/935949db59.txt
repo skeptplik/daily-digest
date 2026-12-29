@@ -1,0 +1,20 @@
+Threat actors have started exploiting a vulnerability in HaloPSA one day after a researcher dropped a zero-day exploit targeting it.
+HaloPSA is a professional services automation platform used by managed service providers and IT teams to manage service desks, billing, and customer communications.
+The zero-day has been dubbed Halo2Shell by Sean Bales, the independent researcher who dropped it on GitHub. VulnCheck assigned it CVE-2026-160777.
+Halo2Shell is described as an unauthenticated remote code execution (RCE) chain. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, and reset the linked Administrator password.
+The public PoC allows a threat actor to create an administrator API key, reset an admin password, and execute programs on the server.
+Bales, who previously released dozens of N-able bugs, including Able2Shell and 4EverAble2Shell, published a working proof-of-concept (PoC) exploit targeting Halo2Shell on December 27.
+Halo reacted immediately, applying Web Application Firewall (WAF) rules across hosted instances and then taking them offline while working on a patch and investigating additional findings published by the researcher.
+On December 28, the company announced it had developed and validated a fix for the zero-day vulnerability, and began rolling it out to all hosted instances.
+Halo also validated some of the additional vulnerabilities disclosed by the researcher and built and deployed patches for them, noting that no public exploits exist.
+“We have now patched all hosted instances, including trials and non-production ones, and brought them back online. We have also uploaded files for self-hosted customers, with the new version containing the fixes,” Halo said on Monday.
+In a subsequent update, the company confirmed that threat actors started exploiting the initial zero-day flaw in the wild.
+“Hosted instances are all patched and show no evidence of compromise. We strongly recommend all self-hosted customers to take their instance offline and apply the patch that has been published through our standard channels,” it said.
+Halo also published indicators of compromise (IoCs) associated with the observed Halo2Shell attacks, urging customers to check their internet-accessible self-hosted instances even if they applied the patch, noting that updating does not protect against previous intrusions.
+“Should customers identify any evidence of potential compromise, we ask that they immediately isolate the affected server from both the internet and their internal network, preserve all relevant logs and contact Halo Support before taking any further remedial action,” Halo said.
+Cybersecurity firm Huntress observed Halo2Shell exploitation against one organization. The activity involved 223 exploit requests coming from three IP addresses.
+Huntress says the hackers requested an administrator settings page nine times, but the server denied the requests. The company found no evidence that the attackers launched programs, staged payload files, or established remote connections.
+HaloPSA versions 2.250.115 (Stable) and 2.264.9 (Beta) contain the necessary fixes. Self-hosted customers should update as soon as possible and check for potential intrusion signs, per Halo’s recommendations.
+Related: PaperCut Rolls Out Patches for Exploited Zero-Days
+Related: Game Over: Continue?
+Related: CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days

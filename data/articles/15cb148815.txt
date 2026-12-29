@@ -1,0 +1,5 @@
+CUHK launches AI platform to boost gut health research and find better probiotics
+The platform will simulate how bacterial strains interact, with a view to developing probiotic products for Hong Kong’s ageing population
+A Hong Kong university has launched an artificial intelligence (AI) database that simulates combinations of bacterial strains in a bid to find more effective probiotic products for patients and boost gut health research.
+The Chinese University of Hong Kong (CUHK) announced on Monday the launch of Young At Gut Infinity (Yagi), an AI-powered platform that draws on the university’s library of millions of gene sequences, more than 150,000 clinical samples and 25,000 human gut genome data sets to study how bacterial strains work in the intestinal system.
+Professor Francis Chan Ka-leung, director of CUHK’s Centre for Gut Microbiota Research, said having a large amount of “good bacteria” in the gut did not necessarily mean good gut health. More important were the bacteria’s functions and how they interacted with one another.
