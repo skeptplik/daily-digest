@@ -1,0 +1,182 @@
+Key Takeaways
+- Keep three things separate: who can access the state, who owns the task, and whether the result can still update the screen.
+- Actor state must be revalidated after suspension; session and flight identities prevent obsolete work from completing a replacement request.
+- A caller can stop waiting without cancelling work shared by other callers. That policy requires an explicit owner and a cancellation state machine.
+- Swift 6.2 execution behavior depends on language features and module settings. Use an explicit concurrent boundary for substantial CPU work when using approachable concurrency.
+- Bound active work and test controlled interleavings. Compiler acceptance and successful happy-path requests do not establish application-level correctness.
+The bug an actor cannot prevent
+Consider the following scenario. A customer opens their account’s dashboard. Let’s assume that the account summary and recent-activity panel both need the same account snapshot. The app starts one request and waits for the server response to share it with both views. Say that before the server responds, the customer signs out and starts a new session and then a late response from the earlier session arrives.
+Every action or entity in this sequence can be actor-isolated, and every value crossing an isolation boundary can conform to Sendable, but the application can still display the wrong session's data if it accepts that late response. The missing decision is whether the late operation still has authority to update the current state.
+Throughout this article, I will use this scenario to examine three contracts helpful to address this decision. Isolation determines who may access mutable state. Lifetime determines who owns an operation and who may stop it. Commit authority determines whether its result still belongs to the current request and session. A design needs all three before a successful network response becomes a valid UI update. The companion project contains the standalone Swift source and a synthetic transport used in the examples below.
+Know which executor runs your code
+A Swift version number alone does not tell you where an async function will run. Swift 6 language mode enables data-race safety checking, while Swift 6.2 introduced approachable concurrency, with additional controls for default isolation and the behavior of nonisolated asynchronous functions. Readers should enable these settings to run the sample with the same setup and experiment with it to see whether it applies to their project.
+The companion project uses a Swift 6.2-or-newer compiler and Swift 6 language mode. It enables nonisolated default isolation and Swift’s NonisolatedNonsendingByDefault feature flag. Validation used Apple Swift 6.3.3. UI state is explicitly @MainActor. Here, the repository is the actor that shares account requests and keeps track of which screens are waiting for each result; it does not store account data. If your app target instead defaults unannotated declarations to MainActor, review its isolation settings before reusing this code.
+With the upcoming feature enabled, a nonisolated async function generally stays on its caller's actor. Moving, e.g., an expensive parsing task into a plain async helper therefore does not establish an execution boundary. You can use the @concurrent attribute to force a switch away from the caller's actor. However, it does not grant a dedicated thread, create a task, or make synchronous work preemptible.
+Code example 1 performs decoding outside the caller's actor and checks cancellation around the synchronous operation.
+Code example 1 – Explicit decoding boundary
+@concurrent
+func decodeSnapshot(_ data: Data) async throws -> AccountSnapshot {
+    try Task.checkCancellation()
+    let snapshot = try JSONDecoder().decode(
+        AccountSnapshot.self, from: data
+    )
+    try Task.checkCancellation()
+    return snapshot
+}
+AccountSnapshot is a Codable, Sendable value containing an account identifier, revision, and synthetic items. Each invocation creates its own decoder. Cancellation can be observed before and after decoding. It cannot interrupt the decoder halfway through, so large payloads may require incremental processing with additional cancellation checkpoints.
+Swift runs concurrent tasks on a shared pool of threads. Tasks should pause while waiting so those threads can run other work. A legacy call that blocks a thread needs an async adapter or a separately managed way to run blocking work. Putting it behind @concurrent does not change that behavior. Swift’s cooperative executor relies on tasks making forward progress. If a task blocks a thread while waiting for work that needs the same pool, the system can stall.
+Give each piece of state an owner
+For the dashboard, I would decide which component is responsible for each piece of shared state. In this example, the main actor manages the screen’s state, and the repository actor manages shared in-flight requests. Keep those roles clear in the module structure, as making every service class an actor would add complexity without helping.
+The session identity contains a user or account ID and a fresh epoch, represented by a UUID. A new authentication session gets a new epoch even when the same person signs in again. The epoch is a local freshness marker, not a credential or an authorization mechanism.
+In the sample code, the repository uses a request key to decide whether two callers can share the same in-flight task. Here, the key is just the account ID because every request uses the same endpoint and options. In a real app, include any input that could change the response or who can access it, such as the tenant, search query, currency, or locale. Requests with different keys shouldn’t share a task, even if they return the same kind of value. In the sample, the account ID and the returned AccountSnapshot are passed between the repository actor and the main actor, so they need to conform to Sendable. However, you do not make a reference graph immutable by merely naming the protocol. Swift's sending parameters address a different situation: transferring a disconnected value to another isolation region without retaining conflicting access. That is useful for selected adapters, but it is not a replacement for deliberately shareable domain values.
+Why actor reentrancy needs version checks
+An actor serializes access to its isolated state, but an asynchronous method can asynchronously suspend and allow another operation to run. If a method assumes its state hasn’t changed while it was suspended, it should check that state again when it resumes. The actor model does not make an entire async method a transaction, nor should code depend on FIFO execution of actor messages.
+Consider a repository that stores an in-flight task under account A and removes it when the task completes. When the app handles the session change, the repository can clear the old entry so a new request for account A can start. If the old task later executes unconditional cleanup, it can remove the replacement task. If the repository is implemented as a dictionary protected by an actor, it is still vulnerable to this logical error.
+Using two identifiers solves different parts of the problem. The session epoch determines whether a result belongs to the current authentication session. A flight UUID identifies the exact producer registered in the request table. Comparing both prevents an old producer from completing or clearing a later one, including a replacement created within the same session.
+The distinction resembles version validation in optimistic concurrency control: compute outside the protected turn, then accept the result only while the version it depends on remains valid. This is an analogy for local state management, not a distributed transaction guarantee.
+Cancel a caller without cancelling everyone
+Request coalescing means several callers await one producer. That immediately raises a cancellation question. If screen A disappears while screen B still needs the same response, cancelling A should not cancel B's work.
+In our example scenario, the session repository keeps each shared request running, even if one screen stops waiting for it. A screen owns only its subscription to the result. If the last screen cancels, the producer continues until completion or session invalidation, allowing a later screen to join it. This choice spends some resources on potentially unused work. An app can choose to cancel the request when the last screen stops waiting, but then it must handle races with a replacement request and with the original request finishing.
+Simply awaiting a shared task's value is insufficient when the caller must stop waiting promptly on cancellation. In the sample app, the repository stores a checked continuation for each caller waiting on the shared request. Cancellation removes and resumes that waiter's continuation, but it does not cancel the producer.
+Code example 2 is the repository's public entry point. The register function validates cancellation and session identity, joins an existing flight or creates one, and stores the waiter before yielding control. Its full implementation is in the companion app’s source.
+Code example 2 Independently cancellable waiters
+func snapshot(
+    for accountID: String, in expectedSession: SessionIdentity
+) async throws -> AccountSnapshot {
+    let waiterID = UUID()
+    return try await withTaskCancellationHandler {
+        let value = try await withCheckedThrowingContinuation {
+            (continuation: Waiter) in
+            register(continuation, waiterID: waiterID,
+                     accountID: accountID,
+                     expectedSession: expectedSession)
+        }
+        try Task.checkCancellation()
+        guard session == expectedSession else {
+            throw ArchitectureError.sessionChanged
+        }
+        return value
+    } onCancel: {
+        Task {
+            await self.cancelWaiter(
+                waiterID, accountID: accountID
+            )
+        }
+    }
+}
+The cancellation handler is synchronous and can run concurrently with the operation. Its short task transfers cleanup to the repository actor; cleanup latency therefore includes actor scheduling. Registration checks Task.isCancelled inside the actor turn. If cancellation occurred before registration, the waiter is rejected immediately; if it arrives during registration, the queued cleanup removes the newly stored waiter.
+The checks after resumption matter too. A continuation can be resumed successfully just before the session changes or cancellation is requested. Resumption makes the caller runnable; it does not mean the caller has already executed its next instruction. The method validates again before returning a successful value.
+Make completion and cancellation mutually exclusive
+Checked continuations detect misuse, but they do not supply a correct cancellation protocol. The repository must ensure completion, cancellation, and session replacement cannot each resume the same waiter.
+The state machine implemented by the repository has a small set of transitions. Registration adds a waiter to one flight. Caller cancellation removes that waiter. Producer completion removes the entire flight before resuming the remaining waiters. Session replacement removes all flights before releasing their waiters. These transitions run in actor-isolated synchronous methods with no suspension between checking ownership and removing it.
+Code example 3 makes removal the decision point. If cancellation or completion has already removed a waiter’s continuation, a later cleanup finds nothing to remove and returns without resuming it again.
+Code example 3 Completion and cancellation transitions
+private func finish(
+    _ result: Result<AccountSnapshot, any Error>,
+    accountID: String, expectedSession: SessionIdentity,
+    flightID: UUID
+) {
+    guard session == expectedSession,
+          let flight = flights[accountID],
+          flight.id == flightID else {
+        discardedCompletions += 1
+        return
+    }
+    flights.removeValue(forKey: accountID)
+    for waiter in flight.waiters.values {
+        waiter.resume(with: result)
+    }
+}
+private func cancelWaiter(_ id: UUID, accountID: String) {
+    guard let waiter = flights[accountID]?.waiters
+        .removeValue(forKey: id) else { return }
+    waiter.resume(throwing: CancellationError())
+}
+In the code above, completion and cancellation cannot both resume the same waiter. The repository removes a waiter’s continuation before resuming it, and actor isolation makes those removal steps run one at a time. If registration fails, the continuation is resumed without being stored. This prevents a waiter from being resumed twice through these paths. It does not guarantee when a waiter will resume, as that depends on the request completing, the caller cancelling, or the session shutting down.
+Code example 4 invalidates the old session's work synchronously within the repository.
+Code example 4 Session replacement
+func replaceSession(with replacement: SessionIdentity) {
+    session = replacement
+    let retired = flights
+    flights.removeAll()
+    for flight in retired.values {
+        flight.task.cancel()
+        for waiter in flight.waiters.values {
+            waiter.resume(throwing: ArchitectureError.sessionChanged)
+        }
+    }
+}
+This method requests producer cancellation and immediately releases callers. It does not wait for noncooperative transport work to stop. A late result is rejected by finish, so logical invalidation does not depend on physical termination.
+The repository must have an explicit application owner that calls this method at sign-out or when the current session is replaced. Dropping a reference is not a shutdown protocol. The sample app limits how many shared requests can run at once. This prevents a surge of different requests from creating too many producer tasks; when the limit is reached, the app returns a typed overload error. Retired producers can remain alive after invalidation if their loader ignores cancellation; transport-level limits and shutdown behavior are still necessary.
+The UI is another freshness boundary
+Repository validation alone cannot establish UI freshness. A valid snapshot can return while the user begins a different request on the main actor. The dashboard screen needs its own request identity.
+To handle this, the dashboard model creates a new UUID for each refresh. Success and failure both check the request’s identity before modifying the visible state. A typed state enum keeps loading, loaded, and failed states mutually exclusive. All of this is reflected in code example 5, which belongs to the @MainActor dashboard class.
+Code example 5 UI publication guarded by request identity
+func refresh(accountID: String, session: SessionIdentity) async {
+    let request = UUID()
+    currentRequest = request
+    state = .loading(accountID)
+    do {
+        let value = try await repository.snapshot(
+            for: accountID, in: session
+        )
+        guard request == currentRequest else { return }
+        try Task.checkCancellation()
+        state = .loaded(value)
+    } catch {
+        guard request == currentRequest else { return }
+        if Task.isCancelled || error is CancellationError
+            || error as? ArchitectureError == .sessionChanged {
+            state = .idle
+        } else {
+            state = .failed("Account data is unavailable.")
+        }
+    }
+}
+An unconditional defer { isLoading = false } could cause a UI bug. An old request could finish while a newer request is loading and clear the newer request’s loading indicator. Before clearing the loading indicator, check that the request is still current, using the same check performed before displaying the result.
+Task ownership and actor isolation are separate: the dashboard is @MainActor, but refresh doesn’t create a separate task, so its caller controls the task’s lifetime. As calling an async method does not itself create an unstructured task, SwiftUI view can call it from a task tied to the view and request identity; likewise, a UIKit coordinator can store and cancel the task it creates.
+A session transition requires coordination across the two actors. When the user signs out or switches accounts, the app should clear the dashboard’s displayed data and mark its current request as stale. It should then wait for the repository to switch to the new session before starting the next load. Otherwise there is an interval in which an old result could publish into a UI that still considers it current. Transitions themselves need serialization or a transition identity so overlapping sign-in flows cannot admit the wrong session.
+Request UUIDs express which local intent wins. They do not establish server freshness. When a backend returns versioned snapshots, the application must also define its server-revision policy, because a more recent request can still receive an older server replica's response.
+Bound work at the right scope
+A dashboard may fan out across accounts or independent sections. Task groups provide lifetime structure, but adding every item to a group immediately can create more active work than the system or backend should accept.
+Code example 6 seeds at most limit children and add one replacement when a result arrives. Each child returns its input index so completion order does not change presentation order.
+Code example 6 Bounded fan out with stable result ordering
+@concurrent
+func boundedMap<Input: Sendable, Output: Sendable>(
+    _ input: [Input], limit: Int,
+    operation: @escaping @Sendable (Input) async throws -> Output
+) async throws -> [Output] {
+    guard limit > 0 else { throw ArchitectureError.invalidLimit }
+    try Task.checkCancellation()
+    return try await withThrowingTaskGroup(of: (Int, Output).self) { group in
+        var next = 0
+        var values = [Output?](repeating: nil, count: input.count)
+        for _ in 0..<min(limit, input.count) {
+            let index = next
+            let item = input[index]
+            next += 1
+            group.addTask {
+                try Task.checkCancellation()
+                return (index, try await operation(item))
+            }
+        }
+        while let (index, value) = try await group.next() {
+            values[index] = value
+            try Task.checkCancellation()
+            if next < input.count {
+                let index = next
+                let item = input[index]
+                next += 1
+                group.addTask {
+                    try Task.checkCancellation()
+                    return (index, try await operation(item))
+                }
+            }
+        }
+        try Task.checkCancellation()
+        return values.map { $0! }
+    }
+}
+The bound applies to active operation calls within this invocation. The implementation retains the input and result arrays, so total storage remains proportional to input size. Successful completion fills every result slot exactly once, which justifies the final unwrap.
+A child error observed by group.next() exits the throwing group, cancels remaining children, and waits for their completion. Cancellation is cooperative. The explicit checks prevent continued replenishment after the parent observes cancellation, but cannot preempt synchronous work or undo completed side effects. Structured task-group lifetime and cancellation semantics are documented in Swift's structured concurrency proposal.
+Per-call limits also multiply: ten screens each using a limit of four can admit forty operations. The repository's active-flight cap supplies a second boundary for shared account loads. A process-wide resource limit needs a shared admission policy whose permit covers the actual operation lifetime, including cleanup. That policy should define fairness, cancellation of queued callers, and whether interactive requests take precedence over prefetching.

@@ -29,3 +29,8 @@ I think it's an exact match for LPDDR5X-9600 memory on a 768-bit bus. I worked b
 usertests said:I think it's an exact match for LPDDR5X-9600 memory on a 768-bit bus. I worked backwards from Gorgon Halo (256-bit LPDDR5X-8533 = 273 GB/s).You're absolutely right, but here's a way to get to it from a general standpoint:
 MT/s * number of channels * channel width in bytes = memory bandwidth in MB/s
 I'm usually lazy about anything divisible by 64 and do 64-bit channels since the number of channels and width don't matter when you know the overall bus width. Using the above equation comes to 9583~ which means they likely just rounded down from 921.6GB/s to get the 920. Reply
+- 
+Whoa! I just checked and the exact same company made similar claims for a totally different GPU last year in December.
+I was going to add it to the list I made of companies that make 'claims' but the mods closed that thread. I don't think they like it when you show exact examples with proof. Reply
+- 
+Shame if vaporware, imaging the 3 video stooges having a competitor than can deliver at lower prices and comparable speeds, without price gouging the customer. The days of us having a cheap Ai card.Reply

@@ -1,13 +1,41 @@
-Introduction: UK house price growth ground to a halt in 2026
-Good morning, and welcome to our rolling coverage of business, the financial markets and the world economy.
-House price growth across the UK has stalled this year, new data shows, after rising interest rates pushed up borrowing costs and spooked households.
-Building society Nationwide’s latest house price data, just released, shows that the price of an average home fell by 0.1% year-on-year in December. That’s the weakest performance since January 2024.
-On a monthly basis, prices fell by 0.4% in December – the fourth monthly fall in a row.
-This pulled the average house price down to £270,693.
-The housing market was hurt by the Iran war, as the jump in the oil price pushed up inflation, prompting the Bank of England to raise interest rates – and encouraging City traders to predict further hikes.
-Robert Gardner, Nationwide’s chief economist, explains:
-“The housing market had entered 2026 with a reasonable degree of momentum. Mortgage approvals for house purchase were running close to pre-pandemic norms in the early part of the year, supported by a gradual improvement in affordability as earnings continued to outpace house price growth and borrowing costs steadily moderated.
-“But momentum faded as the year progressed as the conflict in the Middle East drove up energy prices, reigniting inflation concerns and expectations of Bank Rate hikes. This pushed up the market interest rates that underpin fixed-rate mortgage pricing and weighed on household confidence.
+The Kospi was lifted by major chipmakers – SK Hynix rose by 73% this year, while Samsung gained 47%, as both firms reported surging demand as AI companies competed for chips to power their datacentres. But as doubts over the AI boom increased in recent months, stocks dropped back.
+Maki Sawada, an equities strategist at Nomura Securities, explains:
+“There is a sense of caution among investors about whether AI development and infrastructure expansion will continue at the same pace as before.”
+The Japanese and South Korean markets will be closed on Thursday and Friday for holidays.
+UK-listed distribution company RS Group are facing a sales hit of up to £100m from a cyber attack.
+RS Group, who supplies almost 900,000 different industrial products to customers, told the City this morning that a cyber security incident had affected its operations in the EMEA (Europe, the Middle East and Africa) and Asia Pacific regions.
+It says it has taken immediate action to contain and manage the attack, including directing customers to “alternative ordering channels”.
+RS warns that adjusted profit before tax this financial year is now expected to come in towards the lower end of the current range of analysts’ forecasts, as the “one-off revenue impact is unlikely to be greater than £100m”.
+Shares in RS Group have fallen 8% this morning, the biggest faller on the FTSE 250 index of medium-sized companies.
+Reckitt to pay up to $425m to settle major US baby formula claims
+Consumer goods maker Reckitt Benckiser are the top riser on London’s FTSE 100 this morning, up 1.5%, after settling legal claims over its baby formula.
+Reckitt told the City this moring that it has reached an agreement to resolve more than 15,000 claims against its subsidiary Mead Johnson in the necrotizing enterocolitis (NEC) litigation in the United States.
+Under the agreement, Mead Johnson will pay up to $425m (£335m) to settle claims that its formula had caused NEC, a serious, life-threatening gut condition, in babies.
+Mead Johnson expressly denies any liability or wrongdoing, though.
+Reckitt says:
+While Reckitt strongly rejects any assertion that Mead Johnson’s products cause NEC, the Agreement is in the long-term best interest of the company and its shareholders.
+It also represents a constructive step towards ultimately resolving the financial uncertainty and distraction of protracted litigation. In the NEC cases that remain, however, Mead Johnson will continue to defend itself vigorously.
+This deal means there are still roughly 600 remaining cases pending in federal and state courts involving approximately 2,600 separate claims.
+In London, the stock market is ending the year on the front foot.
+The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning.
+That takes the Footsie towards the all-time high of 11,025 points set in early December.
+It has gained more than 10% so far this year, helped by demand for its ‘old-economy’ stocks (such as banks and miners) as some investors have pivoted away from tech companies.
+Axel Rudolph, chief technical analyst at investing and trading platform IG, explains:
+A big part of the story is what the index doesn’t have - namely any meaningful exposure to the technology giants that have dominated global markets.
+While investors continue to fret about stretched AI valuations and the sustainability of the tech rally, the FTSE’s more traditional mix of banks, energy companies, miners and consumer stocks has proved something of a safe haven. It is a reminder that you don’t need to own the latest AI darling to enjoy a decent run in equities.
+The Kospi was lifted by major chipmakers – SK Hynix rose by 73% this year, while Samsung gained 47%, as both firms reported surging demand as AI companies competed for chips to power their datacentres. But as doubts over the AI boom increased in recent months, stocks dropped back.
+Maki Sawada, an equities strategist at Nomura Securities, explains:
+“There is a sense of caution among investors about whether AI development and infrastructure expansion will continue at the same pace as before.”
+The Japanese and South Korean markets will be closed on Thursday and Friday for holidays.
+Meta AI chief apologises for 'totally dumb and wrong' language about 'stupid' humans
+Overnight, Meta’s chief AI officer has apologised after a leaked recording revealed he used offensive language at an event this summer.
+The New York Times reported that Alexandr Wang had described humans as “stupid” and “retards”, as he explained how AI will be better at making money and building businesses than people.
+According to the NYT:
+“We will all recognise that obviously the A.I. is going to be better at making money than us,” he told the gathered entrepreneurs. “We’re such retards. Humans are so stupid.
+Wang has now apologized for his “totally dumb and wrong” language, adding:
+As Meta’s Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we’re doing every day in our lab.
+During the discussion, Wang also argued it will become apparent that “capitalism is a false aim”, and a different economic system will be needed in the AI age.
+The NYT reports that Wang said he had developed a “sinking feeling” that these tech giants would become a “siphon” that “slowly hollowed out the entirety of human society and economy, kind of like slurping a bone marrow.”
 Karen Noye, mortgage expert at wealth manager Quilter:
 “The housing market will be hoping for a fresh start in 2027 after a year in which affordability pressures and stubbornly high borrowing costs have kept buyers largely on the sidelines. Nationwide’s latest figures show house prices fell by 0.4% in December and by 0.1% annually, bringing the average UK property price to £270,693.
 “2026 has been a difficult year for the housing market, with the conflict in the Middle East, rising energy prices and persistent inflation repeatedly shifting expectations for interest rates. The resulting uncertainty has weighed on buyer confidence, while the cost of both buying a home and borrowing the money to pay for it has continued to stretch household finances. With little prospect of significant relief in the near term, many prospective buyers have understandably been reluctant to commit.

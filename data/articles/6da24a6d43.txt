@@ -1,0 +1,13 @@
+France's National Assembly website down after cyberattack
+The website of France's National Assembly was hit by an overnight cyberattack from Tuesday to Wednesday, leaving it inaccessible, with a notice on the homepage stating that it is "under maintenance". For several hours, the site displayed a black page featuring the message "Defaced by 0xRuby", alongside an illustration of a character with pink hair and several links.
+The website of the lower house of the French parliament, the National Assembly, was hit by a cyberattack overnight from Tuesday to Wednesday, leaving it inaccessible on Wednesday morning, according to the AFP.
+For several hours, the site displayed a black page featuring the message "Defaced by 0xRuby," alongside an illustration of a character with pink hair and several links.
+The site is currently inaccessible, with a notice on the homepage stating that it is "under maintenance".
+This hack comes amid a recent surge in cyberattacks targeting businesses and institutions – a trend partly fueled by the growing capabilities of artificial intelligence (AI) models.
+Known as "defacement," this type of cyberattack typically involves exploiting a vulnerability on a webpage to alter its appearance without authorization, often as a way to make a statement or gain notoriety.
+It is frequently likened to digital graffiti.
+According to FrenchBreaches, a website specializing in data leaks that identified the attack, the perpetrator appears to be the same individual who targeted the Directorate General of Public Finance (DGFiP) in a separate hack on the night of December 23–24.
+On Monday, the French Ministry of Finance (Bercy) confirmed that the tax authority’s land registry portal had been subjected to an "intrusion" and "data theft". According to FrenchBreaches, the credentials of more than 35 million individual property owners may have been stolen.
+No data leaks from the National Assembly’s website were confirmed at this stage, FrenchBreaches reports.
+The website elections-legislatives.fr, which is linked to the National Assembly’s site,was also attacked before being taken offline on Wednesday morning.
+(FRANCE 24 with AFP)

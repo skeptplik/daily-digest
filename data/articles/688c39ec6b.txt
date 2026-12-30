@@ -27,3 +27,18 @@ Ideally 336GB of VRAM would be great for gaming, and if the industry stops price
 - 
 razor512 said:Is there any chance that they will implement this on consumer gaming video cards in order to fit more VRAM while keeping the PCB at a reasonable size?
 Ideally 336GB of VRAM would be great for gaming, and if the industry stops price gouging and being stingy with VRAM, it could change how games are made and bring about innovations in how games are textured, as well as allowing for some GPU accelerated AI in games, e.g., more intelligent NPCs that can react realistically and dynamically to player actions, and even changes such as character model mods.Skip the AI and just put the entire game in the vram lol. Reply
+- 
+jkhoward said:I’m kind of surprised this hasn’t been a thing yet for the industry.There wasn't a need and this relies on advanced packaging technology which I think only entered common use about 5 years ago.
+jkhoward said:I’d imagine you can fit more dies vertically than horizontally.You can also just mount chips on PCBs and stack multiple PCBs. Think about how DIMMs get packed together, when all of the memory slots on a motherboard are fully-populated. Reply
+- 
+Bone61 said:So how efficiently can this be cooled with that much sandwiched together?Well, the article says:
+The article said:Thermal simulations of a GPU equipped with four 48-die memory assemblies revealed a peak temperature of 85°C, compared to 87.4°C for a configuration with conventional 16-Hi HBM4E stacks.
+I'm mildly curious about the specifics, but not enough that I tried to find a copy of the paper.
+Bone61 said:I see that being a major factor.Eh, they could just stack graphene sheets in between each layer of the DRAM/interposer sandwich. Graphene is tremendously efficient at transferring heat in the planar direction. Reply
+- 
+Alpha_Lyrae said:Pretty interesting. I'd like to see it with actual LP/DDR5 (or LP/DDR6 once available), GDDR7, and HBM4e-like memory diesNo-can-do with the HBM. Not enough edge bumps for that, I think. Heat could also be a problem, if using HBM.
+As for GDDR7, the article said they believe the technology could support 16 Gbps per pin, which is below even GDDR6. I think the JEDEC LPDDR6 spec currently goes up to 14.4 Gbps per pin, so that'd be the way to go. LPDDR6 is denser and more efficient than GDDR7.
+Alpha_Lyrae said:as validation gets started at some point (sadly, this will take a long time without major funding).Well, they got funding to take the idea this far! Given these results, I think it'll be easy for them (or someone else) to get funding for the next steps, as long as the AI bubble doesn't completely burst.
+Alpha_Lyrae said:GDDR7 has great bandwidth per pin, but terrible access latencyWorse than LPDDR5X or LPDDR6? How/why?
+Alpha_Lyrae said:(not an issue for GPUs that hide latency with deep instruction queues).They use SMT to hide long read latencies.
+Alpha_Lyrae said:HBM actually does provide both high bandwidth and low latency,Best-case latency on HBM is worse than DDR, but it has so much bandwidth that loaded latency can still be competitive. However, the last such data I saw was comparing HBM2 or HBM2e and probably DDR4. I doubt the situation got any better with later HBM standards, since the main push has been for greater density and bandwidth. Reply

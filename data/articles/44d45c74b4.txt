@@ -1,0 +1,8 @@
+US tech giant Google confirmed late on Tuesday that two of its AI models had been accessed and copied by an unknown hacker.
+"There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data," Google said in a statement, adding: "We have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies."
+The models in question were Gemini 4 Hydrogen and Carbon. Google has not clarified if the model weights were also stolen. Model weights are knowledge that AI gains during training, so it knows what inputs to prioritize.
+According to experts, if the model weights were also copied, a hacker could potentially remove an AI's safety guardrails.
+Potential for large-scale cyberattack
+"This is a serious incident, and we don't yet know exactly what its implications are, mainly because we don't know whether the weights were stolen, and we don't know who is behind the hack," Sella Nevo, a former Google employee and the founding director of the RAND Center on AI, Security, and Technology, told French news agency AFP.
+"It could bring China closer to the US in the race to lead in AI, or allow a criminal actor to perform cyberattacks with capabilities and a scale they've not had before," Nevo added.
+According to US newspaper The Wall Street Journal, Google was working with the FBI to uncover who was behind the attack.
