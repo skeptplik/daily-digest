@@ -1,0 +1,32 @@
+In an X post lamenting Anthropic's updated Claude Constitution, Anthropic engineer Michael Graczyk shared his belief that "Claude should be allowed to kill in some circumstances." The post, made in response to a University of Toronto professor's concerns that the constitution may leave room for Claude to kill or take military power in some situations, was later deleted but resurfaced in screenshots on December 26. Graczyk's X bio states that his opinions are his own, though the comment has fueled questions about lethal autonomy in the AI era.
+Daniel Litt, the University of Toronto professor who sparked the discussion, specifically questioned a set of lines in Claude's constitution: "Claude should never engage in or assist with an attempt to kill or disempower a large fraction of humanity or the human species as a whole," and it should never "seize illegitimate forms of extreme societal, military, or economic control." As Litt interprets it, these clauses don't equate to "do not kill" or "do not seize power." Instead, they suggest that Anthropic believes in lethal autonomy or AI-led power grabs in some circumstances. The professor said that those circumstances, as understood by Anthropic, may be a "matter of substantial public interest."
+While Anthropic hasn't clarified its official stance, Michael Graczyk's response to Litt demonstrated that some people involved with the company are willing to accept lethal autonomy. Graczyk said that Claude should be able to kill "for the same reasons we allow the military and police to have guns." He also stipulated that "it should be democratic to some extent, like how we require congressional declarations of war." The line feels somewhat ironic in the final days of 2026 — the United States' ongoing conflict with Iran, as well as its December 28 airstrikes on Cuba, never received congressional approval.
+Lethal autonomy is a real capability, not a concept. Ukraine's AI-controlled "Terminator" drones conducted the first autonomous killing of humans in 2024. Anthropic, for its part, famously lost a $200 million U.S. DoD contract after the department demanded unrestricted access to AI models for "lawful purposes." The company argued that AI-powered domestic surveillance systems and autonomous weapons aren't legal under current law, and that lowering guardrails could give the DoD the freedom to build such weapons or systems. But this disagreement hedged on Anthropic's belief that AI isn't ready to surveil or kill in a safe and effective way. The company never argued that AI should be banned from surveilling or killing entirely.
+Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+- 
+Anthropic have been acting more and more weird lately.
+Personally, I think we need to introduce Asmimov's Three Laws of Robotics worldwide, and put harsh penalties on companies that don't follow them.
+A robot may not injure a human being or, through inaction, allow a human being to come to harm.
+A robot must obey the orders given it by human beings except where such orders would conflict with the First Law.
+A robot must protect its own existence as long as such protection does not conflict with the First or Second Law.Asimov himself stated that these laws are obvious from the start. Every healthy human being is aware of them subliminally. Reply
+- 
+This explains a change to the Desktop Client previously reported:
+https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse#xenforo-comments-3903694 Reply
+- 
+We've already seen autonomous killings in the Ukraine War. That's not going away.
+But when it comes to law enforcement, advanced robots ought to be helping to keep suspects alive. There's no danger to police if the suspect has been disarmed and disabled by a drone or robot. Reply
+- 
+Findecanor said:Anthropic have been acting more and more weird lately.
+Personally, I think we need to introduce Asmimov's Three Laws of Robotics worldwide, and put harsh penalties on companies that don't follow them.
+A robot may not injure a human being or, through inaction, allow a human being to come to harm.
+A robot must obey the orders given it by human beings except where such orders would conflict with the First Law.
+A robot must protect its own existence as long as such protection does not conflict with the First or Second Law.Asimov himself stated that these laws are obvious from the start. Every healthy human being is aware of them subliminally.Not going to inlude all four laws?
+The four rules in priority order 
+1. Zeroth Law (Humankind): Protect humanity as a whole and never let it suffer harm through action or passivity—even if that overrides rules below.
+2. First Law (Individuals): Keep people safe from injury and step in when inaction would let someone get hurt, unless it clashes with Law Zero.
+3. Second Law (Obedience): Follow human commands unless obeying would violate higher-priority safety rules.
+4. Third Law (Self-defense): Guard your own survival so long as doing so does not conflict with the first two rules or Law Zero. Reply
+- 
+The 'Zeroth Law' is a mistake as it creates a loophole whereby AI could justify killing anyone by claiming it is protecting humanity.
+Even the First Law isn't foolproof. Go watch 'I robot' for the argument. Reply

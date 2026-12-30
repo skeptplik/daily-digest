@@ -25,3 +25,7 @@ Stop spreading speculation news! 5080 class permanece?! You guys know better! We
 Faiakes said:Shouldn't a 768-bit bus offer a lot more than 920 GB/s of bandwidth?
 How slow is the vram they're using?I think the slowest GDDR6 ever used was 12 Gbps (5600 XT) which would yield more bandwidth than that.
 I think it's an exact match for LPDDR5X-9600 memory on a 768-bit bus. I worked backwards from Gorgon Halo (256-bit LPDDR5X-8533 = 273 GB/s). Reply
+- 
+usertests said:I think it's an exact match for LPDDR5X-9600 memory on a 768-bit bus. I worked backwards from Gorgon Halo (256-bit LPDDR5X-8533 = 273 GB/s).You're absolutely right, but here's a way to get to it from a general standpoint:
+MT/s * number of channels * channel width in bytes = memory bandwidth in MB/s
+I'm usually lazy about anything divisible by 64 and do 64-bit channels since the number of channels and width don't matter when you know the overall bus width. Using the above equation comes to 9583~ which means they likely just rounded down from 921.6GB/s to get the 920. Reply

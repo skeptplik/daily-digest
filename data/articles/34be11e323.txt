@@ -1,0 +1,12 @@
+Security teams rate human threat hunters above LLMs for catching new attacks
+Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same group called the models effective.
+Put those numbers together and roughly a quarter of these users, at minimum, must believe both things. Both can be true, since a tool can catch plenty and still let some through. But 28% said the misses happen frequently, and an attack that slips by can carry on until something else turns it up.
+Attackers are using AI too. Across the survey, a separate 73% said their organizations had at least one AI attack in the past 12 months, up from 51% in 2025.
+A clean record is hard to prove
+A new attack has no signature, the digital fingerprint security tools use to recognize a known threat. So some teams hand an LLM their raw telemetry, the unsorted records coming off networks and devices, and ask it to find what looks wrong. Among companies that have added LLMs to their security work or plan to, 54% do this.
+Of those users, 23% said their LLM had never missed a novel attack. Here’s the snag: you have to find a miss some other way before you can count it. Some of those companies may have a clean record, and others a blind spot they haven’t noticed yet.
+People get the best grades
+Human threat hunters, analysts who search systems by hand for intruders, came out on top. Of the companies using them against novel attacks, 64% rated them effective. Four other types of security tools landed between 53% and 58%. LLMs reading raw telemetry got 51%, and LLMs reviewing alerts from other tools got 50%.
+Security data is going to consumer chatbots
+It’s worth checking which chatbot your team uses, too. In the group using or planning to use LLMs, 41% said security data goes to consumer services, such as the free and Plus versions of ChatGPT. Incident reports and case notes are the most common material sent to LLMs of any kind, at 42%, and 27% send customer or business data that turns up during an investigation. Ponemon didn’t break down which data goes to which service.
+Sweet Security: Proactive runtime security for cloud and AI

@@ -33,7 +33,7 @@ In earlier comments to the Courier-Mail, he said: “My writing, like my visual 
 Pangram claims its algorithm falsely identifies text as AI output only about one in every 10,000 times, and will flag the use of tools such as Grammarly in cases where they have substantially altered the text or provided “a sufficient amount of generative AI assistance in writing”.
 Pangram yielded the same result of “100% AI generated” for many of Graves’s readily accessible literary works, including a short story, The Woman Who Borrowed Other People’s Endings, which won the Jane Austen Literacy Foundation writing competition in June, a competition run by a charity started by Austen’s fifth great niece Caroline Jane Knight.
 Among other available works flagged by Pangram as 100% AI is the short story The Bureau of Lost Distances, which won the $1,000 Write Around the Murray short story award.
-The administrators of these prizes for have been approached for comment.
+The administrators of these prizes have been approached for comment.
 The possibility that Graves was being widely acclaimed for a body of work she suspected was largely AI-generated was “so demoralising for other writers”, Douglas-Kinghorn said. “And makes it harder for emerging writers to access those opportunities.”
 Literary publishing is rarely lucrative. A 2025 survey of Australian writers by the Australian Society of Authors showed that 76% of respondents earned less than $15,000 from their writing in the previous financial year.
 Many publishers and prizes prohibit the use of generative AI. Many writers and editors also consider the use of generative AI to be unethical given the widely documented use of plagiarised works in developing these tools.

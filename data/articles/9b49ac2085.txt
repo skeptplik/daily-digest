@@ -1,0 +1,20 @@
+Hottest cybersecurity open-source tools of the month: December 2026
+Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings.
+Issuerd: An open-source, OpenID-certified alternative to Keycloak
+Issuerd, an open-source identity and login server written in Rust and built to replace Keycloak, has passed the OpenID Foundation’s certification tests. It ships as a single program with no Java underneath, follows the same realm model and admin API your team already knows, and costs nothing under the Apache-2.0 license.
+Zizmor: Open-source static analysis tool for CI/CD systems
+Zizmor is an open-source static analysis tool that checks GitHub Actions workflows, along with Dependabot and pre-commit configurations, for security problems. It works from the configuration files alone, so no pipeline has to run.
+A GitHub Actions workflow runs with the repository’s tokens and secrets, so a mistake in one gives an attacker a way in. Zizmor looks for the mistakes that open that door.
+AiSOC: Open-source AI security operations center
+AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. It takes in data from the security products an organization already runs and checks it against detection rules.
+0security: Open-source AI security agents
+0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them.
+Before you read a scan report, learn two of its labels. “Confirmed” sounds final, but it only means the agent, which is a large language model, looked at the bug and decided it was real. “Verified” means 0security tested it. The tool ran a check, in a container cut off from the network, and the check passed.
+RedAmon: Open-source AI penetration testing
+Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it.
+RedAmon is a free penetration testing framework driven by an AI agent. It’s released under the MIT license and runs in Docker on your infrastructure. You pick the AI model behind it, including a local one if your data has to stay in-house.
+Free open-source scanner finds AWS roles that can make themselves admin
+Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege change that would remove it.
+Must read:
+- 25 open-source cybersecurity tools that don’t care about your budget
+- GitHub CISO on security strategy and collaborating with the open-source community

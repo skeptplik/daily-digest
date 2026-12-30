@@ -1,0 +1,8 @@
+Both official websites were hit by a cyberattack between Tuesday night and Wednesday. A message from the hacker now appears instead of the home pages.
+The information was revealed by FrenchBreaches (source in French), a website specialising in monitoring cyberattacks.
+During the night from Tuesday to Wednesday, a cyberattack targeted the web pages of the National Assembly (source in French) and the legislative elections (source in French).
+FrenchBreaches writes: "The simultaneous compromise of these two portals raises the question of how far the intrusion has gone into the institution's digital infrastructure".
+According to the cyberattack-monitoring site, the alleged hacker, 0xRuby, is believed to be the same person responsible for stealing personal data from the French land registry website a few days earlier.
+By early morning, the National Assembly and legislative elections websites were displaying a message saying they were "under maintenance".
+Before dawn, according to France Info and FrenchBreaches, the hacker had managed to leave their signature there: "Defaced by 0xRuby" ("hacked by 0xRuby").
+No claim of data theft has been made.
