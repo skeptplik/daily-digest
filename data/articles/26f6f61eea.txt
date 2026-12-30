@@ -1,0 +1,23 @@
+A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.
+The flaw received the maximum severity score and was reported to the vendor in June by researchers at Pluto Security, who say it was fixed in the source code but not in the npm package.
+"ByteDance fixed the code on GitHub, never published that fix to npm, and then archived the project [on November 9]," the researchers warn.
+UI-TARS is ByteDance's open-source AI agent project designed to autonomously operate computers through graphical user interfaces (GUIs). It is a popular tool with 40,000 stars and over 4,000 forks on GitHub.
+CVE-2026-81735 affects MCP servers that inadvertently listen on all network interfaces when launched in HTTP mode.
+This happens despite documentation stating that the servers bind to localhost by default, researchers at Pluto Security say.
+Because the servers lack authentication, anyone who can reach them can execute arbitrary shell commands with the privileges of the user running the server.
+The filesystem server also permits unauthorized reading and writing of files within configured directories.
+ByteDance fixed the issue on July 1, and threat intelligence platform VulnCheck added CVE-2026-81735 to its Known Exploited Vulnerabilities (KEV) catalog on December 26, after detecting exploitation attempts targeting its canary network.
+The npm packages did not receive an update, and the current latest version, 1.2.4, is vulnerable to CVE-2026-81735.
+"On December 28, 2026, installing @latest still gave us the vulnerable code," Pluto Security says.
+On GitHub, the patched source code carries the same release number, 1.2.4, bound to create confusion about the version that includes the fix.
+The researchers also reported to ByteDance a second security problem, a DNS rebinding issue identified as GHSA-h392-jwjc-v348, that allows malicious webpages to execute commands on MCP servers listening on localhost due to missing Host header validation.
+Pluto says that the latest versions of Chrome and Firefox can block such attacks originating from public websites.
+However, an attack path remains through websites hosted on the same private network or malicious browser extensions with sufficient permissions.
+Pluto Security reported the vulnerabilities to the Chinese software vendor on June 8 and June 22, but states that ByteDance never responded.
+The researchers demonstrated an exploitation chain that used both flaws to move laterally from a compromised server to a developer’s laptop.
+As of December 28, this second flaw had not been addressed in either the GitHub source code or the npm packages.
+Since one critical UI-TARS flaw is actively exploited, with its fix never released to npm, and a second remains unpatched, developers are advised to switch the affected MCP servers to stdio mode, or remove or isolate them.
+Organizations should investigate potentially exposed systems for unauthorized activity and rotate accessible SSH keys, cloud credentials, and authentication tokens.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

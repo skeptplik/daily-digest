@@ -8,7 +8,7 @@ The service also isolates Redis connection pools and circuit breakers by request
 Bulkhead architecture of a shared read service (Source: Grab Blog Post)
 The Grab engineering team summarized the principle behind the redesign:
 A fallback is not a safety net unless its work is bounded.
-Kang Huang, Senior Software Engineer at Grab, and Zhuochun Wang, Senior Engineering Manager at Grab, further highlighted the importance of workload-aware isolation:
+Kang Huang, senior software engineer at Grab, and Zhuochun Wang, senior engineering manager at Grab, further highlighted the importance of workload-aware isolation:
 Isolation must follow impact, not topology.
 The redesign also adds centrally managed runtime traffic controls, allowing operators to throttle specific clients, endpoints, or entire priority classes without deploying new code. On the client side, the MDS software development kit (SDK) introduces an opt-in cache for approved read paths. Applications can serve previously observed values within explicitly configured freshness windows when fresh data is temporarily unavailable.
 Zhuochun Wang highlighted the broader reliability lesson in a LinkedIn post:

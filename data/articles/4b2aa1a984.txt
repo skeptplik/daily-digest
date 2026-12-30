@@ -1,0 +1,8 @@
+Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts.
+Anthropic also disclosed that it was deleting the data accumulated as a result of the test and that the tool ran on fewer than 10% of Free, Pro, Max and Ultra accounts. The company stated it did not run the test on team or enterprise accounts, which are more commonly associated with businesses and sensitive data.
+“The test did not read your chats, documents or anything you typed. Additionally, we are deleting the information collected as part of this test,” Anthropic stated in a press release.
+Anthropic and other AI companies have come under scrutiny for a lack of transparency in their products and operations. There have also been longstanding privacy concerns around AI models over what personal data they are able to access.
+Anthropic’s test resulted in criticism from industry leaders in recent days, including George Kurtz, the CEO of the cybersecurity company CrowdStrike, who posted about the scandal on X on Monday.
+“Trust. Earned in drips. Lost in buckets. That’s one big bucket,” Kurtz wrote.
+Anthropic defended its rationale for creating the tool, while admitting that the test was flawed.
+“While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect,” the company’s press release said. “We will find ways to be more transparent with users when conducting similar tests in the future.”

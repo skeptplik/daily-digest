@@ -14,7 +14,7 @@ Some polls show that Americans are uncomfortable with the prospect of China's po
 Some U.S. officials see it differently. Congress last week approved the Export Control Modernization Act of 2026, which limits the sale of semiconductors and chipmaking equipment to China.
 The act will become law on Jan. 1 unless President Trump signs or vetoes it. He has said he will not sign it because it harms relations with China.
 Beijing has not said how it might retaliate, but has insisted that the U.S. will be responsible for any damage to international supply chains. Beijing demonstrated its leverage against the U.S. in 2025 by restricting the supply of rare earth minerals, of which it controls more than 90%.
-But the U.S. government has leeway in how it applies the law. Export controls, for example, can be waived on national security or humanitarian grounds.
+But the U.S. government has leeway in how it applies the law.
 And China has incentives to moderate its retaliation, such as avoiding economic turmoil, which could distract from a communist party national congress next fall, when Xi Jinping is expected to get an unprecedented fourth term as the party's general secretary.
 For now, though, Beijing's tone is defiant. The Foreign Ministry says U.S. containment can't stop China's development, and will only make it technologically more self-sufficient.
 That process appears to already be in motion. As their supply of Nvidia AI chips dries up, Chinese AI firms have begun shifting to domestically made semiconductors, and Chinese chipmakers are relying on innovation and workarounds, in an attempt to beat the export controls.

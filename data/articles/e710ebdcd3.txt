@@ -1,0 +1,18 @@
+Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection.
+IT administrators use Endpoint Web Protection to protect corporate devices from web-based attacks by restricting access to malicious or unwanted websites.
+However, as Microsoft warned customers in a Microsoft 365 Message Center alert issued on Christmas Eve, these blocks are bypassed by Apple's Connectivity Assist, a feature introduced in iOS 27 that automatically switches to cellular data on weak or unusable Wi-Fi connections.
+"On iOS 27, websites blocked by Microsoft Defender for Endpoint Web Protection may still open in the browser. This behavior is associated with Apple's new Connectivity Assist feature, which can switch website requests from Wi-Fi to cellular data, and open a website blocked by Web Protection," Microsoft said.
+"Under these conditions, phishing, malicious, or organization-blocked websites may remain accessible despite Defender reporting them as blocked."
+While Microsoft has yet to share a fix timeline, it provided a temporary workaround that requires users to disable the Connectivity Assist on affected devices.
+Since this is a device-level configuration change, IT admins have to ask users to manually turn off this iOS 27 feature by going through the following steps:
+- Open Settings on their devices.
+- Tap Wi-Fi.
+- Turn off Connectivity Assist for the device-level setting on this page.
+- Then tap the ⓘ next to each connected Wi-Fi network.
+- Turn off Connectivity Assist for each Wi-Fi network.
+"This is a security behavior advisory about an Apple iOS 27 platform feature (Connectivity Assist) that can bypass Microsoft Defender for Endpoint Web Protection blocks," the company added.
+"No new customer data is stored or processed by Microsoft as part of this change; the recommended mitigation (disabling Connectivity Assist) is a device-level configuration performed by end users/admins outside Microsoft 365 services."
+Earlier this year, Microsoft also confirmed that Outlook mobile was crashing or freezing when launched on iPad devices due to a coding error and asked iPhone users to sign in again to regain access to their Outlook and Hotmail accounts via the default Mail app after a widespread outage that affected Outlook.com users worldwide in April.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

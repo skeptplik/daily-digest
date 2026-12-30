@@ -1,0 +1,25 @@
+PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.
+The company alerted users to the patches earlier this month in a pre-release notification, warning that some of the flaws were being exploited in zero-day, AI-assisted attacks.
+At the time, the vendor did not share details about the incidents or the vulnerabilities. In a new security bulletin, PaperCut explains that an attacker chained up to four flaws in multiple steps to achieve remote code execution on target systems.
+“This release addresses security issues that were identified through analysis of a small number of public-facing PaperCut server attacks, vulnerabilities found through the Anthropic Threats team’s assistance and Attack Delta’s analysis,” the company says.
+“Attacks chained up to 4 vulnerabilities and multiple steps to obtain remote code execution.”
+The following flaws have been addressed in the latest security releases, versions 26.0.8 and 25.0.15:
+- CVE-2026-160619: Remote code execution via Java deserialization of untrusted data (9.2, critical severity)
+- CVE-2026-160620: Privilege escalation via improper Unicode handling (9.2, critical severity)
+- CVE-2026-160621: Arbitrary code execution via insufficient restrictions on card number conversion scripts (7.5, high severity)
+- CVE-2026-160616: Unauthorized modification of restricted configuration settings by non-privileged users (7.1, high severity)
+- CVE-2026-160617: Exposure of sensitive configuration settings through an external API (7.1, high severity)
+- CVE-2026-150054: Authorization bypass and unauthorized account creation via insecure authentication token generation (6.3, medium severity)
+- CVE-2026-160618: Arbitrary file writes via insufficient scan destination validation (5.9, medium severity)
+PaperCut did not specify which four of the above seven flaws were leveraged in the observed attacks.
+The vendor said all previously released versions of PaperCut NG and MF across Windows, Linux, and macOS are affected, and urged customers to prioritize patching.
+Clients running versions 24.x and earlier of the products should move to a supported release of the 25.x or 26.x branches, as older versions did not receive any fixes.
+The software vendor acknowledged that releasing an urgent upgrade at this time of year is disruptive for IT staff, but noted that, given the circumstances, it couldn’t wait until the new year.
+PaperCut recommends that administrators block inbound internet access until the updates have been installed and verified, prioritize internet-facing installations, and check all servers for signs of compromise after patching.
+PaperCut provided several indicators of compromise (IoCs) to help identify intrusion events, including rogue account names, unauthorized scan actions, configuration changes, unexpected JAR files, outbound connections to specific IP addresses, and server log modifications.
+Where compromise is suspected, administrators are advised to completely wipe and rebuild the Application Server and restore a clean backup.
+PaperCut Hive, PaperCut Pocket, Mobility Print, and Print Deploy are unaffected by the above flaws.
+PaperCut has not disclosed any details about the attackers or the exact number of targeted organizations.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

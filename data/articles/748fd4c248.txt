@@ -1,0 +1,15 @@
+Sony notifies players their data may be used for AI training, months after changing privacy policy
+Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence, but consumers were not made aware of the change until after Christmas when the electronics and gaming giant sent an email notice about the update.
+The privacy policy was revised to allow the use of data for AI development on September 29, the company said. The revision does not give consumers the ability to opt out of having their data used for model training.
+The gaming news site Inven Global reported the policy change on December 24. Sony sent customers’ emails about the update in the days after Christmas.
+Sony made the changes to make its privacy policy “more consistent and easier to understand and navigate” and to simplify region-by-region differences into a single uniform document, according to a December 27 version of the email obtained by Recorded Future News.
+The new policy has been “expanded and clarified,” the email said, to more clearly explain how Sony “may use your personal information to operate our services, including to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities.”
+“No action is needed from you for these changes to take effect,” the company added.
+Personal information may be used to “develop and optimize user interfaces, game performance, or new technologies, including developing and training artificial intelligence and machine learning models,” according to the new policy.
+The previous privacy policy, dating to March, reportedly did not feature any language about AI.
+The new policy does not include key details, including what data Sony can use for model training and whether it is actually deploying the data for training at this point.
+A spokesperson for Sony did not immediately respond to a request for comment.
+While players do not have the option to block Sony from using their data for model training, they can limit their exposure by allowing the gaming company to only collect the data it needs to operate its services, disable targeted ads and disallow collection of voice transcripts.
+In September, Sony reported that about 127 million people use PlayStation monthly.
+Suzanne Smalley
+is a reporter covering digital privacy, surveillance technologies and cybersecurity policy for The Record. She was previously a cybersecurity reporter at CyberScoop. Earlier in her career Suzanne covered the Boston Police Department for the Boston Globe and two presidential campaign cycles for Newsweek. She lives in Washington with her husband and three children.

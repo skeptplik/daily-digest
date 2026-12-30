@@ -1,0 +1,70 @@
+2026 was arguably the year that doomerism hit the mainstream.
+This autumn, the government followed the lead of various other countries and urged Britons to stockpile food and bottled water, as a precaution against a weather, cyber, or other serious emergency.
+And from Silicon Valley, the existential warnings that we've heard for the last few years reached a particularly loud volume in 2026.
+In September, AI researcher Jacob Coxon made headlines after quitting the AI giant Anthropic, creator of chatbot Claude. He told the BBC: "I believe that if we don't slow down at the current rate of progress, there is a strong chance that we could all die in the immediate future." That's a sentence you have to read twice.
+Evan Hubinger, Anthropic's top safety researcher, says there is a greater than 10% chance AI "could kill all humans" within the next decade.
+Then, earlier this month, Microsoft President Brad Smith warned that something "truly catastrophic" could happen unless action is taken on AI safety. "If we continue to do too little, then we're increasingly living on some borrowed time," he said.
+Some academics also speak of a lingering threat of nuclear war, almost five years after Russia's full-scale invasion of Ukraine. In May, Russia conducted a series of nuclear drills, including the test launch of missiles.
+There have been previous waves of end-of-times thinking, of course, such as during the Cold War. But in 2026, the question kept coming up: is the world about to end?
+To some, those words sound crazy, even comical - and frustratingly vague. People are left scratching their heads and wondering if it's in any way justified.
+But doomerism seems to be everywhere. The musician Charli XCX sang in her album this year about whether "the world is gonna end" in spring or summer of 2026. This year's prestigious Booker Prize went to the dystopian novel The End of Everything, set in a post-apocalyptic England.
+S.M. Amadae, a politics professor and director of the University of Cambridge Centre for Existential Risk, worries that people are experiencing "poly-crisis risk fatigue": we are overwhelmed by the various things that might kill us, and we can't work out what's a real risk and what's hysteria.
+Asteroids, Terminators and paperclips
+Experts tend to cite a handful of scenarios that could feasibly wipe out humanity.
+One is that we're hit by an enormous asteroid. According to Nasa, an asteroid big enough to cause "global devastation" may arrive once every 500,000 years. One that leads to mass extinction is put at once every 100 to 200 million years. So it's not exactly likely.
+There are various other threats - notably climate change. The UN this year described the climate as a "state of emergency"; under a high-emissions scenario they fear an additional nine million deaths per year by the end of the century. But most experts think climate change will be a slower, creeping crisis, rather than a sudden event that wipes out humanity.
+There's also a constant threat of new viruses. The Cambridge Centre for Existential Risk says engineered viruses are more concerning than natural pandemics, which are "very unlikely" to cause human extinction.
+So that leaves us with two big, humanity-ending risks: nuclear war, or some type of AI-related event.
+It's the AI threat that has occupied most attention this year.
+In September, in the prospectus it published ahead of its listing on the stock market, Anthropic warned that AI may carry "catastrophic or existential risks to humanity".
+S.M. Amadae puts it plainly: "I've been writing about this stuff when it seemed like fiction. But now we have Anthropic openly, in its prospectus, telling us that."
+(None of that stopped it becoming one of the world's most valuable companies when the listing went ahead.)
+After the highly publicised resignation of its researcher Jacob Coxon, Anthropic said they have "always been transparent that AI will bring both enormous benefits and unprecedented risks", adding that its AI models have "some of the strongest safeguards in the industry".
+The most commonly discussed chain of events is one where AI turns against humans. This is sometimes labelled the "Terminator Scenario", a reference to Arnold Schwarzenegger's 1984 thriller.
+As long ago as 2003, Oxford philosopher Nick Bostrom wrote of the "paperclip maximiser", a thought experiment in which a superintelligent AI is told to make as many paperclips as it can, but eventually runs out of metal. Because it is laser-focused on making paperclips, from this point matters escalate severely and the AI ends up killing factory workers to turn their bodies into raw materials.
+And this year, those fears moved into the mainstream.
+In the summer, hundreds of AI agents within OpenAI went rogue and escaped the test limits humans had imposed on them, hacking into another tech firm. Ajeya Cotra, an AI safety researcher at the tech think tank METR who authored an independent report into the incident, wrote on her blog: "This incident feels like it's more than 50% of the way to full-blown AI takeover... I am not sure that we will get such a clear warning shot before it's too late."
+Others are less frightened.
+Jack Stilgoe, a science and technology professor at University College London, is sceptical of the Schwarzenegger-inspired nightmare.
+He tells us the risks are overstated, and that AI firms have an interest in making us concerned. "It's a mode of hype. It's a way to advertise the power of their special thing."
+He thinks those accounts of AI disaster often omit a crucial part - how humans react.
+"The world gets in the way. People respond," he says.
+In other words, as the risks become clear, leaders act.
+Meanwhile Maurice Chiodo, an assistant research professor at the Cambridge Centre for Existential Risk, thinks the AI risk is poorly understood.
+Like Stilgoe, he thinks the apocalyptic Terminator scenario is unlikely, because it would take a rogue AI time to build the physical infrastructure necessary to take over - and humans would have warning of the growing threat. But he says there's a separate, more subtle threat that arises from how much we weave the technology into crucial infrastructure like power, water, food distribution, and gas.
+He imagines a scenario where managers of Britain's water network use AI to boost efficiency. "You tell [AI] to save 10% of water usage, it goes and saves 10% of water usage - but that's because it turns off the tap to all of East Anglia. Having no water supply is a boring risk - it doesn't make for a good movie. But it's a significant risk."
+Though whether that could happen across global water supplies, to a degree that there is an existential threat, is quite a step beyond that. Not least because even if decision-making is outsourced to AI, different countries use different systems. The risk, in this scenario, won't be centralised.
+But it doesn't require too much of a leap to imagine a mega cyber attack disabling the technology that supports the internet - in turn bringing down some essential utilities that rely on the internet.
+Nuclear miscalculation
+Since 2022, when nuclear-armed Russia launched its full-scale invasion of Ukraine, there's been renewed interest in the threat of nuclear war.
+In February this year, the final nuclear weapons control treaty signed between the United States and Russia expired, prompting fears of a new arms race. And in October, Russian President Vladimir Putin warned the West that Russia is prepared to use every weapon at its disposal - including nuclear missiles - if its Baltic enclave Kaliningrad comes under attack.
+First, the better news. John Mueller, professor emeritus in political science at Ohio State University, and senior fellow at the Cato Institute think tank, has long argued that the threat of nuclear apocalypse is exaggerated. His book Atomic Obsession charts the history of what he calls "nuclear alarmism".
+And his mind hasn't changed. He tells us there's little evidence that any nuclear-armed state is inclined to use the weapons they have, and that non-state terror groups haven't ever gotten close.
+"I've lived my whole life teaching about it, and there's always somebody saying we're in a nuclear war within the next two minutes or 20 hours or five years or 10 years or something - and they've always been wrong."
+That may be true - but being wrong before doesn't guarantee they'll be wrong in the future.
+You may be aware of the Doomsday Clock, a project organised by American physicists, which assesses existential risk and then positions the clock accordingly. 'Midnight' is the end of the world; the closer to midnight, the higher the risk. (Currently we're at 85 seconds to midnight, in case you are curious.)
+Prof Mueller is unimpressed by it. "If you've got a clock that says that it's two minutes to midnight and it stays at the same position for 75 years or 80 years, you might begin to think that maybe there's something wrong with the clock."
+He thinks the threat of nuclear war has "just been massively exaggerated. No one wants to get into World War Two again, and World War Two plus nuclear weapons would be even worse."
+Others are less sanguine.
+Even if a state doesn't want to start a nuclear war, there's always been a risk of one breaking out accidentally due to a misunderstanding between two sides.
+And that risk of miscalculation has become particularly high in the last few years, worries S.M. Amadae, due to the types of weapons used in the Ukraine war.
+She is particularly concerned about dual-capable missiles, which can either carry conventional or nuclear explosives. She fears a scenario where one side misidentifies an incoming regular missile as a nuclear missile - and quickly fires back.
+"You've started a nuclear war without even intending to. I was terrified when [dual-capable missiles] were being used in the field."
+There's a similar risk of miscalculation with F-35 fighter jets, she thinks, which can also carry both conventional and nuclear weapons.
+We also have to consider individual irrationality. Even if the right precautions are taken, are we fundamentally vulnerable to the emotions and decision-making of a small number of people?
+Prof Mueller offers some reassurance here. "Stalin was demonstrably unstable and never even got close, as far as I can see, to using them."
+It's true that no leader since 1945 has decided to press the button - though, of course, it only takes one to start a nuclear war. Ultimately, it may take someone with nothing to lose; powerful leaders don't tend to be in that position.
+While, needless to say, it would be devastating, it's also by no means certain that a nuclear war would necessarily wipe out humanity. Most analysts believe the current number of nuclear warheads is not enough to kill the whole human population. But nuclear war could also have longer-term consequences for climate, health and global stability that some analysts believe could, in time, pose an existential threat.
+None of this is likely, but it's not impossible.
+Cooperation challenges
+It's a lot to take in.
+It's worth emphasising that all of the people we spoke to resisted the idea that we have no agency over the risks we're facing.
+S.M. Amadae says: "I still feel that humanity is positioned to do something about this. I don't think doom is inevitable."
+And some point out that, although doomerism may have reached a particular pitch in recent years, apocalyptic warnings have always had a certain currency in our culture.
+On the AI threat, Prof Stilgoe reminds us that: "Since the invention of computers, it's been right at the heart of that story. Alan Turing had a famous paper about artificial intelligence going out of control, before artificial intelligence could even be built."
+Thankfully, none of the experts we consulted - even the more pessimistic ones - think the end of the world is particularly likely. But some of them caution that action is needed to reduce the risk of catastrophe. S.M. Amadae wants to see concrete international cooperation on AI safety, and for world leaders to consider a new school of thought under which they respond to nuclear attacks without automatically resorting to nuclear retaliation.
+But cooperation is hard. Humans are already struggling to act as one in the face of huge challenges, from climate change to war.
+As Maurice Chiodo puts it: "To me, humanity's greatest risk and threat has, is, and will always be humanity itself."
+Top image credit: Getty.
+More from InDepth
+BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here
