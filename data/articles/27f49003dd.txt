@@ -1,0 +1,15 @@
+The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.
+Founded in 1999 as a US-based 501(c)(3) non-profit organization to support the Apache HTTP Server, the ASF is now an influential organization that provides financial and legal backing for hundreds of open-source software projects.
+While it didn't say when the attackers gained access to its systems, the ASF said they exploited a high-severity flaw (tracked as CVE-2026-149407) affecting an online demo of Apache Syncope, an open-source Identity and Access Management (IAM) system maintained by the ASF.
+The breach was discovered on December 8 and allowed threat actors to access credentials and backups stored on ASF's internal systems.
+"On 8 December 2026, the Apache Software Foundation identified unauthorized access to parts of its internal infrastructure. Our investigation traced the access to a publicly accessible Apache Syncope demo instance, which gave administrator credentials for testing," it noted in a security notice published last week.
+"The access included some internal systems and backups and credentials stored there. We have replaced credentials that may have been exposed. The demo instance has been taken offline, and the access paths used have been closed."
+The ASF has notified the projects and individuals directly affected by the breach, but has yet to find evidence that the source code or releases of any ASF project were exposed in the incident.
+BleepingComputer asked an ASF spokesperson for more details about the incident, but a response was not immediately available.
+The Apache Syncope security team released security updates on December 21 to address CVE-2026-149407, the ConnId CMD connector bundle flaw that was exploited to breach ASF's systems.
+The maintainers said admins with entitlements to create or update connectors can exploit the vulnerability to execute arbitrary commands with the privileges of the Syncope Core process and advised users to upgrade to versions 4.1.5 / 4.2.0, which no longer include the vulnerable bundle.
+"On all versions, including after an upgrade, check that the CMD connector bundle JAR file is not present in the configured bundles directory, remove it if it is, and restart all Core instances," the Apache Syncope team added.
+Last year, in November, the ASF also disputed claims that the Akira ransomware gang breached the Apache OpenOffice project and stole 23 GB of data, including employee and financial information.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

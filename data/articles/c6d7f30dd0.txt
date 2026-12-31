@@ -1,0 +1,22 @@
+France is facing an "unprecedented wave of cyberattacks," Prime Minister Sebastien Lecornu said Wednesday.
+Lecornu's warning on X came after the website of France's parliament and a website focusing on parliamentary elections were hacked this week.
+"Artificial intelligence now enables the industrialization of attacks which puts our cyberdefense capabilities, as well as those of our international partners, under severe strain," the prime minister said.
+What else did PM Lecornu say about the hacking attack?
+According to Lecornu, French authorities "significantly accelerated efforts to secure the government’s IT systems" in recent months. The prime minister also said that he had asked the National Cybersecurity Agency (ANSSI) to strengthen its response capabilities for government ministries.
+Lecornu added that France should be prepared for further "temporary disruptions" which "help prevent much more serious damage."
+The hacks targeting French public and electoral institutions come as the country prepares for presidential and parliamentary elections in April next year.
+What do we know about the hacking incident?
+It was not immediately clear if any data was stolen during the hacking attacks.
+The National Assembly's website was unavailable on Wednesday after it was attacked overnight.
+The site initially displayed a black page with the message "Defaced by 0xRuby" and a character with pink hair. Shortly after midnight on Thursday morning, the website said it was under maintenance.
+Another website with information about parliamentary elections was also targeted and was not accessible on Wednesday.
+The ANSSI detected website tampering shortly before midnight on Tuesday and alerted the relevant parliamentary departments.
+Cybercrime prosecutors in Paris have opened an investigation into the cyberattacks.
+What other targets have been attacked?
+Several major companies and institutions in France, including the labor, interior and health ministries, have also been affected recently.
+Supermarket chain Monoprix said Tuesday that it had been hit in a cyberattack. It said customers' data on loyalty cards may have leaked.
+In October, fridges and freezers in supermarkets across the country were hacked, with their thermostats changed remotely. The incident, which France blamed on Iran, forced shopkeepers to throw away tons of food.
+Then in November, supermarkets in at least seven countries across Europe were hit.
+Italy also facing wave of hacks
+Neighboring Italy has also reported a surge in cyberattacks in recent days. Prime Minister Giorgia Meloni's office said authorities had recorded over 100 incidents since December 24.
+Since October 1, more than 1,400 cyberattacks have been registered in Italy. The attacks have targeted banks, insurance companies, IT service providers in the financial sector, and telecommunications and energy infrastructure.

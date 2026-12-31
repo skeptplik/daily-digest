@@ -1,0 +1,19 @@
+Corsair Air 5400
+What a case. This unapologetically wide beast is a classic reimagined for the modern era. And I'm old enough to have owned the last one (it didn't come out that long ago... 2014 was like... three years ago). It's not just a big wide box, this case is split into three chambers for easy access and excellent thermals.
+Key specs: Mini-ITX, Micro-ATX, ATX, E-ATX | Three chambers | Up to 360 mm radiator support | Black or white | 16.7 kg
+I never thought I'd get a new version of the Corsair Carbide Air 540. It was a thick, dual-chambered beast with space for a disc drive and a lot of unnecessary room. But I loved it. I thought Corsair had all but moved on entirely from the concept, until news broke of the successor I'd been waiting for all this time: the Corsair Air 5400.
+The Air 5400 is a much better case than the Carbide Air 540 ever was. Corsair has done something special with all the space offered by its overwhelmingly large cuboid frame, directing the airflow from the bottom of the case, over the components, and out of the top using specially designed guides.
+The Air 5400 is a triple-chamber case; that's one better than the Air 540 and more than most cases I've reviewed this year. It's not just a numbers game, the rear chamber is mostly just for cables and the power supply, but in doing so, keeps that stuff well and truly away from prying eyes. This rear chamber is accessible via a small hinged door, which as a serial fiddler—nope, that sounds weird—as a constant tinkerer, I'm often very thankful for its inclusion.
+Ahead of that, the smallest chamber. This is dedicated to housing the liquid cooler's radiator and fans, thus isolating the hot air expelled out the side of the radiator from ever reaching your other components. It's a little bit fiddly to install a radiator here, and it is a little restrictive in that you really can only fit a 360 mm radiator in this case, but it works wonders for keeping temperatures in a happy place.
+Lastly, the main chamber. This has those guides at the top and bottom, and for the lack of liquid cooler up top, can operate like a chimney, completely unimpeded by thick radiators that restrict airflow. The approach also frees up a lot of room up front, allowing for panoramic glass windows on the front and side of the case, both of which open up on similar hinges to the rear. So you can really open this case up to work on it, which I'm a huge fan of.
+You are a bit restricted with this case, with the aforementioned 360 mm cooler and the fact you're stuck with 120 mm fans in the main chamber. Though three of those are provided, you'll want at least six to keep the air flowing from the bottom to the top. Yet the final result is something special. At the very least, I'm very happy I have a cuboid case back in my life again. You can bet I've rebuilt my own gaming PC into this thing—it's sat next to me as I type this.
+Close
+1. Best overall: Corsair Air 5400
+2. Best budget: Corsair 3200D
+3. Best midrange: Thermaltake View 380
+4. Best budget compact: Thermaltake S100 TG Snow Edition
+5. Best Mini-ITX: Fractal Design Terra
+6. Best Micro-ATX: NZXT H3 Flow
+7. Best full-tower: NZXT H7 Flow
+8. Best for airflow: Havn BF 360
+Jacob has been writing about PC hardware and technology for over eight years. He earned his first byline at PCGamesN before joining PC Gamer. He spends most of his time building PCs, running benchmarks, and trying his best to learn Linux.

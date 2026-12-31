@@ -1,0 +1,14 @@
+Rhode Island cancels New Year court dates after cyberattack
+The government of Rhode Island has been forced to cancel court dates next week after a cyberattack took down the state judiciary’s website, email platforms and e-filing systems.
+The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6. The suspension extends to the state’s Supreme Court, Superior Court, Family Court, District Court and Workers' Compensation Court but not the Rhode Island Traffic Tribunal.
+In addition to the court date suspensions, the public portal showing court documents is also inaccessible and the juror communication platform is down.
+“Courts have been and will continue to be open and able to address emergency matters, as well as matters impacting liberty interests and public safety,” a court spokesperson said.
+State officials did not respond to requests for comment about whether they are dealing with a ransomware attack. The statement said federal agencies and private sector experts are involved in the recovery effort.
+One lawyer in Rhode Island said an alternate recording system was being used to track people who were detained across the state.
+No hacking group has said they were responsible for the attack as of Wednesday. The state’s government dealt with a wide ranging ransomware attack last year that had a devastating impact on crucial state services offered to Rhode Island residents.
+Multiple state court systems have faced ransomware attacks in recent months that forced court date cancellations and leaked troves of sensitive information.
+A September cyberattack on Arizona’s court system gave hackers access to the sensitive information of more than 1.3 million people — including thousands of children in foster care.
+Illinois’ Cook County, the second-most-populous county in the country, said systems used by its Circuit Court system were disrupted after a cyberattack on Thanksgiving. The court system spent weeks recovering from the ransomware attack, which left thousands of people scrambling to work around technology outages and court cancellations.
+Multiple federal court systems have also been attacked as municipalities across the U.S. deal with a new wave of cybersecurity incidents.
+Jonathan Greig
+is a Breaking News Reporter at Recorded Future News. Jonathan has worked across the globe as a journalist since 2014. Before moving back to New York City, he worked for news outlets in South Africa, Jordan and Cambodia. He previously covered cybersecurity at ZDNet and TechRepublic.

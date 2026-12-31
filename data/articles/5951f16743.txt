@@ -1,0 +1,33 @@
+Time, it is theorised, began with the big bang, 13.8bn years ago, as space and time expanded out from an infinitely dense singularity.
+Human measurement of time, in relative terms, is quite new. We watched the stars, then sundials and shadow sticks. We tracked it with the burning of a candle or the movement of water or sand.
+Within a decade the world will operate with a new, more accurate definition of a second – likely using optical atomic clocks.
+Experts say those clocks could help us develop a deeper understanding of the universe, and more immediately stabilise vital but vulnerable systems that rely on precise synchronisation.
+What is an optical atomic clock?
+Optical atomic clocks are made from laster-cooled trapped ions and atoms. The oscillator – the electronic timing circuit or “tick” that keeps time – is a laser, with a much narrower reference point than those used in microwave atomic clocks.
+“Their performance is thousands of times better than the standards that currently define time for the world,” Adelaide University’s chair of experimental physics, Prof Andre Luiten, says.
+In 2030, global authorities will decide on the new definition of a second, and they are likely to use optical atomic clocks to do so. The National Institute of Standards and Technology (Nist), which keeps the official time for the US, says atomic clocks have a timing error of approximately one second in about 150m years.
+Optical frequencies can bring that down to one second in 15bn years – meaning a single second lost since the big bang.
+That is not a change that we are likely to notice, but the continued improvement “will allow us to develop a finer and deeper understanding of nature and the universe” through astronomy and space exploration, the Nist says.
+Luiten, who is also the chief executive officer of QuantX, a spin-out from the university, says the optical atomic clocks are not just about the precision. They are developing clocks that work outside the laboratory.
+With the new optical atomic clocks they can “put time in places where it’s never been before”. They have run trials on navy ships, and on satellites, in “aggressive” environments where other time-keepers might be vulnerable.
+In the real world, Luiten says, this precise, cheap, robust way to precisely measure time might help prevent things such as the 2026 Telstra outage in Australia.
+You could load these clocks on to existing satellites, and even ultimately have a sovereign national network, he says.
+It will make all those systems – which are now reliant on satellite communications and vulnerable to accidents and attacks – able to stay synchronised, no matter what happens.
+Let’s go back a bit – what is time?
+Prof Dean Rickles, the co-director of the University of Sydney’s Centre for Time and a professor of history and the philosophy of modern physics, says time is “a way of dividing events in the universe”.
+“The major philosophical issue is: is it real, is there a thing out there we’re dividing up and measuring, or are our clocks and instruments dividing time?”
+Our experience of time is of something steadily moving forward, no matter how much we sometimes wish it would slow down or speed up. According to Einstein’s theory of relativity, time and space are linked, and the faster you travel, the slower time goes. Some have argued that time is only an illusion, while cosmology shows time exists by measuring the expansion of the universe.
+Whatever its philosophical grounding, Luiten says, we have to measure time in order for society to function.
+He points to the “time balls” that were used at Greenwich in the UK and elsewhere in the world, such as the Sydney Observatory. These metal balls were hoisted up a tower, to be dropped at a certain time.
+“What used to happen is they would drop it to make a huge bang and all the ships could synchronise their clocks,” Luiten says.
+“They could set time on all those ships then hold that time on the ships with clocks. That’s the foundation of the British empire.”
+Now, many of the world’s most critical functions rely on microwave atomic clocks, which operate at a frequency of 9,192,631,770 cycles per second.
+That helps fix the drift of mechanical clocks, which eventually fall out of time.
+Global agreement on what defines a second is crucial for far more than just time-keeping. It underlies telecommunications, GPS, financial markets, power grids, and the internet. Without it, we would be lost – in some cases literally.
+The adoption of a new, even more accurate definition of a second, could revolutionise time again.
+Rickles says, however, that these new scientific understandings and ways of measurement tell us nothing about the deep nature of time, and particularly whether it’s an independent reality or our minds’ construction.
+“It’s all about physical systems and physical overlays, a mesh we put over time,” he says.
+Like all measurements, he says, time is based on conventions, on agreements, so we choose a standard second, or kilogram or metre length, governed through global committees that agree on the International System of Units.
+The 2030 overhaul will base those standards on the laws of physics themselves rather than physical quantities.
+The debate about the nature of time is tangled up in physics and philosophy and human experiences. But both Luiten and Rickles, when asked for their simplest definition, reach for a quote that has been attributed to Einstein and several others:
+“Time is what keeps everything from happening all at once.”

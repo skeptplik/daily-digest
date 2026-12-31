@@ -1,6 +1,6 @@
 Five of the world’s most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence.
 The incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of companies at the forefront of AI development.
-The witnesses are Altman, head of ChatGPT-maker OpenAI; Zuckerberg of Meta; Sundar Pichai of Google and parent company Alphabet; Dario Amodei of Anthropic; and Musk, head of SpaceX and owner of AI developer xAI.
+The witnesses are Altman, head of ChatGPT-maker OpenAI; Zuckerberg of Meta; Sundar Pichai of Google and parent company Alphabet; Dario Amodei of Anthropic; and Musk, head of SpaceX and owner of the AI developer xAI.
 “The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,” Pallone said.
 “Congress has a responsibility to establish governing rules for AI, and I’m hopeful these companies will be a productive part of that process.”
 The hearing will be among the first major tests of the new Democratic-controlled Congress, amid growing alarm about the risks posed by increasingly powerful AI systems and the companies developing them.

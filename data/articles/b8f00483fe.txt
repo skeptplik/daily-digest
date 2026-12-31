@@ -11,3 +11,15 @@ Jowi Morales is a tech enthusiast with years of experience working in the indust
 - 
 Admin said:SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.
 Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't ad... : Read moreElon probably pays a premium so that he can be at the front of the line and get the product he needs , when he needs it. What a concept!! Reply
+- 
+blppt said:TBH, I'd be shocked if they weren't getting special deals.We know that Jensen let Elon jump the queue, due to their special relationship. It would be truly scandalous if it turned out that Nvidia also gave him price breaks. That would be enough to trigger a lawsuit of Nvidia by its shareholders, if it was found to be true. Reply
+- 
+USAFRet said:Meta/SpacexAI is paying retail?
+Yeah, pull the other one.Is there even a retail in server products??
+I doubt there is any company buying just one or two items...
+It's always bulk and bulk always gets bartered out.
+Although this is nvidia and the last few years were crazy so maybe they did get sticker price for everything, who knows. Reply
+- 
+TerryLaze said:Is there even a retail in server products??Usually.
+TerryLaze said:I doubt there is any company buying just one or two items...
+It's always bulk and bulk always gets bartered out.You can (or could) absolutely buy their DGX servers in single quantities. People do it for on-prem hosting. Also for training, but special-purpose models and not frontier LLMs, obviously. Reply

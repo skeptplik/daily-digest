@@ -1,0 +1,24 @@
+An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.
+The threat actor targeted employees through external chats and voice calls, and tricked them into running remote support tools, various malicious payloads, and shell commands.
+Researchers at Unit 42, Palo Alto Networks' threat intelligence and incident response division, observed the activity between November 20 and December 10.
+At one organization, they confirmed three intrusions, while systems at two others connected to or looked up the attacker’s staging hosts and command-and-control (C2) infrastructure.
+It is unclear how many organizations have been impacted by the social engineering campaign.
+Backdoor delivery methods
+In one intrusion on November 20, a shell command downloaded from Azure storage a script called DefenderUpdate.bat, which unpacked a portable copy of Python into a randomly named, nine-character folder under %LOCALAPPDATA%.
+After installing multiple packages, the script silently launched the SynkLoader backdoor under the name nn.py using the official Windows executable pythonw.exe.
+The attacker then added scheduled tasks with random names and used hidden shells to list directories.
+In another intrusion on December 10, the Unit 42 researchers found that the attacker used msiexec.exe after the remote-support session to run a malicious installer that calls itself FactAuth (wmbupd.msi), which launched the SynkLoader.
+Unit 42 notes that this version also queried a public Ethereum test network, Sepolia, through a legitimate service.
+The FactAuth name has been documented in a malicious campaign before. In October, managed service provider (MSP) Tuxxin said that it was associated with another malicious installer called netpatch.msi.
+Tuxxin’s report describes a similar installation chain, which involves a random nine-letter folder, the same five Python packages, and a file with the address of its command server pulled from a smart contract on Sepolia.
+Data exfil via Microsoft tool
+According to Unit 42 researchers, in two intrusions on November 27 and December 10, the attacker ran an identical command using AzCopy, Microsoft's utility for moving data to and from Azure storage.
+Although Unit 42 does not mention it, ransomware and data extortion gangs have used the AzCopy tool for exfiltration purposes.
+The data collection process targeted 28 files modified since January 1, 2019, across a pool of 28 file extensions associated with Outlook mailboxes, Office documents, database backups, QuickBooks files, and AutoCAD drawings.
+In about 80 minutes, the attacker uploaded about 43.8 GB of data to Azure cloud storage.
+SynkLoader was documented in August by cybersecurity company Expel, after an attacker used Microsoft Teams to pass off an installer as a "PowerShell Cleaner".
+That version of the malware included a fake Windows lock screen that collected passwords. The researchers attributed the toolkit with low-to-medium confidence to a ransomware group or a broker selling network access.
+Unit 42’s brief report on the SynkLoader incidents include a set of indicators of compromise (IoCs) for the malware droppers, cloud storage endpoints used staging and exfiltration, details about C2 servers, and file names used.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question
