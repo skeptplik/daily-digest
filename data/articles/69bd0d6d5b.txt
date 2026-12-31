@@ -1,3 +1,0 @@
-Recent warnings about threats to some widely used digital security systems have thrust a once-niche corner of math and technology into the spotlight.
-Startups, cybersecurity firms and consultants that help organizations upgrade cryptography have been swamped with calls for help, according to interviews with providers.
-“What usually we get in a quarter, we got in a week,” Ben Volkow, chief executive officer of QIZ Security, which focuses on cryptography, recalled of the sudden surge of clients looking to set up new encryption systems. He described it as “really chaotic.”

@@ -7,3 +7,7 @@ According to the company's disclosure, the attackers outsmarted automated detect
 Google says it's working with law enforcement to investigate the incident and identify the perpetrators of the attack. But this incident is unlikely to be the last of its kind, as Google says it's just one of many attempts it's seen to "access, distill, or exfiltrate code of AI models" from both its own servers and those of other companies.
 Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
 Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.
+- 
+I'm pretty sure the hackers were either a hostile nation state or an elite cybercrime gang. Not a competitor, though.
+If it was a competitor, Google will be able to tell whether they used or distilled the model and it has somewhat limited value for informing the design of new models, since just having the weights doesn't tell you anything about how it was trained.
+It's obvious why cyber criminals would want it. Either to sell it to a hostile nation or to use it to further their own exploits (maybe both). A nation state would use it for offensive operations and to harden their own defenses. Reply

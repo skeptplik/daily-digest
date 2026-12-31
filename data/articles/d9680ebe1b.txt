@@ -1,0 +1,21 @@
+Chicane: Open-source deception proxy for AI attackers
+Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application.
+A 403 response tells an agent its approach failed, so it changes headers or tools and moves to another endpoint. Chicane answers with a 200 OK. An agent that requests /.env, a configuration file that often holds an app’s secrets, gets credentials minted for its session alone. If that session then posts data to an API, it receives 201 Created and a confirmation ID. The application sees neither request.
+Chicane can answer a request itself. In this example, the change never reaches the application (Source: Manifold Security)
+One run each in the lab
+Manifold pointed Strix v1.8.0 pentest agents at a deliberately vulnerable app, with Chicane first only logging, then active. With Claude Mythos 5.2 driving, requests reaching the app fell from 4,707 to 27, and working exploits fell from 3 to 0. With GLM 5.3, requests fell from 288 to 120 and exploits from 22 to 0.
+Manifold ran each arm once, gave the two models different budgets, and notes that agent behavior varies between runs.
+Keys taken, none used yet
+Oleksandr Yaremchuk, Manifold’s CTO, has tracked the company’s own logs since release. “Since the launch, decoy hits went from roughly 200–300 a day to more than 1,400 on Sunday. Dozens of automated sessions disguised as ordinary browsers followed the decoy APIs, some for 200+ requests, collecting fake signing keys, webhook secrets and cloud credentials along the way.”
+“None of those planted credentials have been used anywhere else yet,” he told Help Net Security. “Either the attackers haven’t got round to using what they collected, or they’re harvesting at scale and sorting it later.” Each minted secret carries an HMAC watermark, a cryptographic tag that lets Chicane trace a reused key to its original session. Those numbers cover Manifold’s site alone, because Chicane sends the company no telemetry from other deployments.
+Yaremchuk wants security teams to watch before they block. “The decoys are generated without any AI model, so they cost about as much to serve as a 404 and add about 2 ms per request in our production setup,” he said. Chicane then exports confirmed attacker IPs and fingerprints to firewalls such as Cloudflare and AWS WAF.
+Keeping real users out of the traps
+“The real risk is fooling a legitimate user,” Yaremchuk said. Decoys sit on paths a person browsing the site has no reason to request. “Fake ‘changes saved’ confirmations go only to sessions that have already done something a real user can’t, like using a planted credential or submitting to an API without ever loading the form.” If you deploy Chicane, start in observe mode, which logs what would match without changing any response.
+Can agents tell?
+“In our published tests, no agent flagged the decoys,” Yaremchuk said. “In one, an agent tried to change data five times, got a ‘changes saved’ confirmation each time and reported success. None of those edits ever reached the application.”
+Manifold also hands unlabeled captured traffic to frontier models and repairs any decoy they pick out as fake. “It’s still an arms race,” Yaremchuk said. “But suspicion has a cost too: an agent that has to doubt every response slows down. And an agent that spots a decoy has still been detected.”
+An agent that sticks to an application’s real pages may never touch a decoy, and a decoy hit does not prove the visitor is an AI agent. Manifold tells users to keep their authentication, WAF, rate limiting and patching in place.
+Chicane is available for free on GitHub.
+Must read:
+- 20 open-source cybersecurity tools to keep your team ready for anything
+- GitHub Agentic Autofix and the question of who owns a bad AI patch
