@@ -1,5 +1,0 @@
-‘A new set of eyes’: crypto-asset reporting rules to take effect in Hong Kong
-The Crypto-Asset Reporting Framework allows 79 international jurisdictions to automatically exchange tax information on crypto transactions
-A new tax reporting framework taking effect in Hong Kong on Friday is set to give authorities greater visibility into cryptocurrency transactions, as global regulators move to strengthen transparency in digital assets.
-Under the Crypto-Asset Reporting Framework (CARF), a range of financial institutions and crypto trading platforms must collect and annually report customers’ crypto transaction information to tax authorities.
-First published by the Organisation for Economic Cooperation and Development (OECD) in 2023, CARF allows participating jurisdictions to automatically exchange tax information on crypto transactions.

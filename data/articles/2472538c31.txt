@@ -1,0 +1,16 @@
+Anthropic has urged AI companies to increase investment in cybersecurity, even if it means slowing down model development.
+US artificial intelligence company Anthropic has blocked an attempted cyberattack, chief executive Dario Amodei said on Wednesday, a day after Google disclosed a breach.
+"We have avoided being compromised by this week's attacks," Amodei wrote on X, adding that Anthropic plans to strengthen its internal security as detecting and preventing cyberattacks can still "involve a lot of luck."
+His statement comes as Google reveals that hackers stole code in late December from two AI models it was testing.
+"There are no signs of model tampering, insider involvement, or unauthorised access to customer, user, or training data," Google said in a blog post.
+It remains unclear whether the two incidents are linked.
+Similar attacks may have gone undetected at other companies, an AI security expert warned.
+“We do not always know when hacks occur. It could have happened to other labs, but they just didn't detect it,” said Sella Nevo, the founding director of the RAND Center on AI, Security, and Technology, who previously worked at Google.
+AI companies urged to step up security
+Amodei said Anthropic would continue to prioritise safety in 2027, calling for greater investment in cybersecurity across the industry.
+"I continue to believe that democracies must stay ahead of autocracies in AI development," he said.
+It is also imperative "to greatly ramp up our investment in security, even if it slows down model development. The entire industry needs to do this in tandem," he added.
+Cyberattacks involving the use of AI have become increasingly common around the world.
+In November, the European Commission and authorities in the United Kingdom and Canada reported attacks on their systems that they linked to AI tools.
+Cyberattacks have also hit supermarkets in France and Australia in recent months.
+Earlier this month, several US states also took their unemployment benefit websites offline following cyberattacks that targeted their systems.

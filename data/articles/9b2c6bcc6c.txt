@@ -1,3 +1,0 @@
-Walk into any major bookstore in Japan and there’s almost certain to be a section dedicated to artificial intelligence how-to guides prominently featuring Claude Code, Microsoft Copilot and ChatGPT.
-Among the hundreds of recently published Japanese books about AI, one title has been a consistent bestseller this year: “Official Textbook for Generative AI Passport,” an AI certification test.
-As using AI is increasingly seen as a necessary business skill, more people are interested in proving their AI literacy — be it through how-to books or certification tests.
