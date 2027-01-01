@@ -1,0 +1,59 @@
+For which platforms does the ban for under-15s apply – how will age verification be carried out and who is responsible for enforcing the law?
+A ban on access to social media for children under 15 in Greece has comes into force, making the country the first in the European Union to introduce a national age limit for social media.
+The measure covers both the creation of new accounts and access to existing ones. It does not allow exceptions, even with parental consent, and age is calculated on the basis of the year of birth rather than the exact date of birth.
+As the Minister of Digital Governance and Artificial Intelligence, Dimitris Papastergiou, points out, a key element of the new law is that responsibility for observing the age restriction lies with the social media companies. As with the ban on selling alcohol to minors, the responsibility for verifying age rests with whoever provides the service.
+Regarding existing accounts, Mr Papastergiou clarifies that the entry into force of the law does not mean the simultaneous deactivation of all underage accounts. The companies already have technological tools that allow them to estimate users' ages based on their activity in the apps, even when inaccurate details have been entered.
+For its part, the Greek state is ready to provide technical support to the platforms in implementing the measure.
+In contacts between the Greek government and Meta and TikTok, the two companies have committed to start deactivating accounts that do not meet the age limit from early January, aiming to complete the process by the end of February. According to the minister, the companies have been asked to provide data every fortnight on the number of accounts deactivated, with the first update expected on 15 January.
+On age verification, the minister stresses that Greece has developed the necessary technological infrastructure through Kids Wallet and Gov.gr Wallet, which allow the age criterion to be confirmed without requiring disclosure of all the user's personal details. He notes, however, that the choice of verification method lies with the platforms themselves.
+Which children the ban covers
+In practice, from New Year's Day 2027, only those born on or before 31 December 2012 will have the right to access social media, regardless of when they actually turn 15 during 2027.
+By contrast, those born on or after 1 January 2013 are subject to the ban.
+Specifically, under the current legal framework:
+Children born in 2012: Access from 1 January 2027.
+Children born in 2013: Access from 1 January 2028.
+Children born in 2014: Access from 1 January 2029.
+Children born in 2015: Access from 1 January 2030.
+Children born in 2016: Access from 1 January 2031.
+Which platforms are covered and which are excluded
+The law applies to social networking services such as Facebook, Instagram and TikTok.
+The law does not set out an exhaustive list of apps, as inclusion in the measure depends on the characteristics and operating model of each service. Among the factors are the ability to publish content, interaction between users, personalised content feeds driven by algorithms and continuous scrolling (infinite scrolling).
+In the case of YouTube and Snapchat, there are issues in defining the scope of the law, especially in relation to short video functions such as YouTube Shorts and Snapchat Spotlight.
+By contrast, private communication and messaging services such as Viber, WhatsApp and Messenger are not covered by the ban in respect of that function. Their use remains subject to each app's own age conditions.
+The measure does not prohibit owning a mobile phone, using search engines, accessing educational websites, using email or watching films and series through subscription services.
+What will happen to existing accounts
+The ban also covers accounts created before 1 January 2027. Platforms must identify users who do not meet the new age limit and restrict their access.
+The fact that a minor's account may remain temporarily active does not mean it is exempt from the ban or that the user has been granted an extension.
+Families can request a copy of the child's photos, videos, posts and other personal data before the account is deactivated. For Facebook and Instagram, this function is available through Meta's Accounts Centre, while TikTok offers a similar option in the account settings.
+Deactivation does not necessarily mean permanent deletion. However, the retention of data and the possibility of reactivating the account once the child gains the right of access will depend on each company's procedures.
+No exception with parental consent
+The consent of a parent or guardian does not allow a child below the age limit to keep or create an account. No specific exception is foreseen even for accounts operated under parental supervision.
+In addition, creating an account with the details of an adult family member for the child to use may expose the minor to content and functions intended for adults, without the special safeguards associated with teen accounts.
+How age will be verified
+Companies are required to implement reliable and proportionate methods of age verification, limiting the scope for bypassing the measure and complying with European data protection rules.
+During the presentation of the GEN-FREE Greece campaign on 29 December, a demonstration took place of age verification using Kids Wallet in a test environment. By scanning a QR code, the platform receives information on whether or not the age criterion is met, without the user's full identity needing to be revealed.
+This process requires the platform concerned to integrate the technological solution. There is no single mandatory verification method imposed on all companies.
+Installing Kids Wallet is not compulsory for families. The app also provides parental control tools, such as time limits on device use and control of access to apps.
+Adult users may also be asked to go through age verification if the platform does not hold enough information to confirm their age. In the event of an incorrect block, the user must contact the company and follow its procedure for reviewing the decision.
+Who is responsible and what fines are envisaged
+Greek legislation is based on the existing European framework, and in particular on Article 28 of the Digital Services Act (DSA), which concerns the protection of minors online.
+No fines are foreseen for parents or children. The obligation to comply rests with social media companies.
+In the event of a proven breach of obligations arising from the DSA, fines can reach up to 6% of the provider's total global annual turnover in the previous financial year.
+Supervision is carried out by the European Commission and the competent national authorities, in line with the allocation of responsibilities set out in the European framework. In Greece, the Digital Services Coordinator is the National Telecommunications and Post Commission (EETT).
+Where parents can lodge complaints
+Citizens who identify a possible breach of a platform's obligations can submit a complaint via EETT's special online form, which can also be accessed from the genfree.gov.gr website.
+Parents can name the provider, point to a possible breach of Article 28 of the DSA and describe the relevant incidents, attaching the necessary supporting evidence.
+EETT assesses the complaints and, where required, forwards them to the competent authority within the European supervision mechanism.
+What applies to teenagers aged 15 to 17
+Teenagers who meet the new age limit continue to be covered by the special provisions of European law on the protection of minors.
+Platforms are required to take appropriate measures to ensure a high level of privacy and security, and are banned from displaying adverts based on profiling using personal data when they know with reasonable certainty that the user is a minor.
+What parents can do
+Parents can draw up, together with their child, a list of the services on which the child has an account, arrange for their personal material to be stored and secure alternative ways of communicating with friends and classmates.
+At the same time, they can check parental supervision settings on the child's devices and discuss with them the reasons for introducing the measure.
+Particular care is needed with emails or SMS messages that appear to be age verification notifications. Such procedures should be carried out through the companies' official apps and websites, in order to reduce the risk of online fraud.
+Instructions on activating parental control functions are available on the parco.gov.gr website, while genfree.gov.gr provides information and educational material for families and the school community.
+The experience of Australia and developments in Europe
+Greece is implementing the measure drawing on Australia's experience, where a similar age restriction for children under 16 has been in force since 10 December 2025.
+A shared feature of the two initiatives is the transfer of responsibility for implementation to social media companies. The Australian experience has highlighted the challenges associated with verifying age, identifying existing underage accounts and the possible shift of children to other digital services.
+At European level, the proposed EU KIDS Act regulation is being advanced, with broader provisions for protecting minors in the digital environment. The Greek law provides for the national measure to cease to apply if a European regulation is adopted that governs the same issue.
+The GEN-FREE Greece information campaign was presented on 29 December at the Stavros Niarchos Foundation Cultural Centre, in the presence of Prime Minister Kyriakos Mitsotakis. The new framework and the actions accompanying its implementation were presented by the Minister of State, Akis Skertsos, the Minister of Digital Governance and Artificial Intelligence, Dimitris Papastergiou, and the Minister of Education, Religious Affairs and Sports, Sofia Zacharaki.

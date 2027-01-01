@@ -1,4 +1,0 @@
-China’s lifestyle app Rednote quietly makes AI push with Dots models
-Rednote’s biggest traction has come from optical character recognition models – text-reading tools favoured by developers and content creators
-Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race.
-Rather than chasing the frontier performance of domestic and foreign rivals, Rednote is pitching its models as practical tools for “everyday life”. Since August, Dots Studio has offered one of its smaller models, dots3-note Preview, free to use via an official application programming interface (API).

@@ -1,0 +1,21 @@
+Soaring global demand for artificial intelligence chips has helped South Korea achieve its fastest annual export growth in more than five decades, as the country ramps up investment in AI and semiconductor technology.
+South Korea recorded its fastest annual export growth in 53 years in 2026, fuelled by soaring global demand for artificial intelligence (AI) chips, government data showed on Friday.
+Exports more than doubled in December, rising by 103.3 per cent year-on-year to a record monthly value of $141.3 billion (€134 billion).
+For 2026 as a whole, exports surged by 68.2 per cent to $1.19 trillion (€1.13 trillion), the highest annual growth rate since 1973. This follows a comparatively modest increase of 3.8 per cent in 2025.
+South Korea is expected to have overtaken the Netherlands to become the world's fourth-largest exporter of goods in 2026, behind China, the United States and Germany, according to the country's trade ministry.
+The country ranked fifth globally in the first nine months of 2026, based on World Trade Organization (WTO) data.
+AI fuels South Korea's export boom
+Semiconductor exports rose by 258.5 per cent year-on-year in December to a record $74.45 billion (€70.6 billion), driven by growing demand linked to investment in AI infrastructure.
+South Korea is home to Samsung Electronics and SK hynix, which, alongside US-based Micron Technology, dominate the global memory chip market and play a crucial role in the rapidly expanding AI industry.
+The three companies accounted for 90.5 per cent of global DRAM memory chip sales in the final quarter of 2025, according to market research firm TrendForce, cited by the Center for Strategic and International Studies (CSIS).
+A specialised type of DRAM known as high-bandwidth memory (HBM) is particularly important for advanced AI systems. By stacking multiple memory chips on top of one another, the technology allows processors to access vast amounts of data more quickly and efficiently, helping to train and run increasingly sophisticated AI models.
+Growing demand despite global trade uncertainty
+The December export boom was particularly pronounced in the United States and China, with shipments to the two countries rising by 163 per cent and 147 per cent year-on-year, respectively.
+Exports to the European Union increased by 62 per cent, while shipments to the Middle East declined by 15 per cent, according to South Korea's trade ministry.
+Despite the record-breaking figures, South Korean Trade Minister Kim Jung-kwan warned that growing protectionism, geopolitical uncertainty and intensifying competition in industry and technology could create challenges for exporters in 2027.
+The government will focus "its policy efforts on addressing the remaining challenges for our exports, ensuring that the achievement of $1 trillion in exports does not remain a one-time success", Kim said in a statement.
+South Korea doubles down on AI investment
+The South Korean government is seeking to capitalise on the growing demand for artificial intelligence by increasing investment in the sector.
+In his annual budget speech to parliament on November 2, President Lee Jae Myung announced plans to invest 21.3 trillion won ($16 billion or €15.2 billion) in AI and semiconductor development in 2027, nearly doubling the previous year's allocation.
+The investment covers areas ranging from semiconductor manufacturing and AI data centres to physical AI, including robotics.
+The president also outlined plans to integrate AI, robotics and drones into the country's defence capabilities, pledging to transform its military into a "smart, elite force".
