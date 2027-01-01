@@ -27,3 +27,7 @@ The only issue was that it took 57 days to arrive.
 Clutch my pearls and off to the press! There are problems here that people NEED to know about.
 Several years ago, I had a Toshiba HDD die.
 It took longer for the replacement to arrive. Was I happy about it? No. But OMG....I did not need to inform the whole world about it. Reply
+- 
+Admin said:A Tom's Hardware reader recently sent off his Crucial MX500 SATA SSD for a warranty replacement. But after the company extended him a generous replacement offer with a newer drive, he had to embark on a monthslong adventure to actually receive a replacement.
+Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regulators to... : Read moreCan you help me get to the right person too? I shipped a 4TB MX500 to Micron in June, and they just keep giving me the run around. They started with a 4TB BX500 or cash, which is a clear downgrade. Then the BX500 is no longer available and they keep offering me budget/junk drives as alternatives, or 48k yen. I need the SATA drive for a RAID5 config. Alternately I'd take a 710 NVMe to replace my boot drive.
+/frode Reply

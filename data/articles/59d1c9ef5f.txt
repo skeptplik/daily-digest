@@ -14,6 +14,6 @@ Zoho reminds users that it will never ask for their password, one-time code, or 
 Zoho says it secured the compromised employee accounts, revoked the unauthorized access, and is currently investigating its environment for additional suspicious activity.
 The company did not specify how many customers were affected by the intrusion, but said it would notify them directly.
 Data protection agencies are also being notified of the incident, the company said.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question
+AI lets attackers impersonate your CEO on a call, a video meeting, or a text within minutes.
+Adaptive Security trains your workforce on those exact attacks with simulations built from your company's public data, instant micro-lessons when someone slips, and reportable risk scores.
+Explore Training

@@ -1,0 +1,62 @@
+NESC Leadership Award
+Janelle L. Coutts
+In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.
+Susana P. Douglas
+In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.
+Dr. Jessica A. Gaskin
+In recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress.
+Paul V. Tartabini
+In recognition of exemplary technical leadership of the Exploration Systems Modeling and Simulation Assessment in support of the Artemis Program.
+NESC Engineering Excellence Award
+Abram R. Aguilar
+In recognition of outstanding innovation in orbital decay analysis and development of tools that reduce uncertainty in reentry predictions.
+Dr. John S. Bell
+In recognition of engineering excellence for modeling and evaluation of docking loads associated with Human Landing System low-g propellant motion.
+James J. Bontempo
+In recognition of outstanding engineering rigor contributing to Commercial Crew’s VRIO Anomaly and vital support to the Science Mission Directorate SwiftLY Link Spacecraft.
+Jacob R. Fleck
+In recognition of engineering excellence on the Exploration Systems Independent Modeling and Simulation Assessment, advancing multibody ascent, liftoff clearance, and peer training.
+Brenna Y. Freeman
+In recognition of advancing mission assessment efficiency, data-driven decision-making, disposal planning, and agency priorities through exceptional technical excellence.
+Dr. Andrew Funk
+In recognition of exceptional technical rigor in spacesuit abrasion and cut resistance testing; and successfully integrating NASA standards into ASTM specification.
+Michael S. Lewandowski
+In recognition of engineering rigor in rapid model development and novel fluid property analysis that mitigated a critical safety risk through expedited analytical iteration.
+Jeremy D. Petersen
+In recognition of engineering excellence and innovation in developing advanced orbital decay analysis tools that enhance NASA’s mission planning and disposal strategy evaluation.
+Dr. James G. Ratcliffe
+In recognition of engineering excellence into understanding thermal protection system material behavior in support of Artemis-I and Crew Dragon anomaly investigations.
+Dr. Lorlyn P. Reidy
+In recognition of engineering excellence in advancing NASA contamination‑control and thermal‑chemistry testing, ensuring high‑quality data for mission success.
+Robert A. Sargent
+In recognition of outstanding cognitive workload and crew manpower modeling in support of the Trade Space Analysis: Balancing Crew and Mission Design Parameters Assessment.
+Wilfredo Torres-Pomales
+In recognition of engineering excellence and technical rigor in Gateway fault tolerance analysis, providing critical lessons learned that directly shape future Moonbase architectures.
+Thomas E. Wolters
+In recognition of engineering excellence in natural environments simulation that contributed to the success of the Exploration Systems Exterior Lighting Design Guidance Assessment.
+NESC Administrative Excellence Award
+Lisa R. Arnold
+In recognition of exceptional executive HR partnership and strategic leadership, operational excellence and mission success across the NESC.
+Tanisha R. Baines
+In recognition of administrative excellence, rapid emergency response, and proactive problem-solving that empowered the NESC to uphold NASA’s highest operational readiness.
+Wanda M. Baize
+In recognition of administrative excellence, exceptional service, and unwavering support as the STRIVES subject matter expert, ensuring operational excellence in support of the NESC. mission.
+Kristen A. Brumlow
+In recognition of administrative excellence in seamlessly coordinating and integrating critical NESC Technical Discipline Team and program meetings.
+Danelle L. Cervantes
+In recognition of administrative excellence, rapid emergency response, and proactive problem-solving that empowered the NESC to uphold NASA’s highest operational readiness.
+NESC Group Achievement Award
+NESC Artemis II ECLSS Support Team
+In recognition of exceptional 24/7 operational support, early identification of critical issues, and data-driven analyses providing sound engineering justifications for mitigation strategies during Artemis II. (Ray Pitts accepting on behalf of the team)
+NESC Artemis Resistor Failure Analysis Team
+In recognition of exceptional technical rigor and collaborative engineering in resolving critical resistor failures on the Artemis V subsystem controller circuit card assembly. (Yuan Chen accepting on behalf of the team)
+NESC HFE Cleaning and Thermal Solvent Replacement and Qualification Assessment Team
+In recognition of outstanding innovation and technical excellence in delivering complex precision cleaning and thermal analyses that significantly strengthened the NESC assessment. (Thomas Leimkeuhler accepting on behalf of the team)
+NESC Textile Development for Oxygen Enriched Atmospheres Assessment Team
+In recognition of developing a vital cross-program fire-resistant textile strategy, driven by robust market research to meet critical mission needs. (Wendy Gao accepting on behalf of the team)
+NESC Orion Separation Bolt Aeroheating Analysis Team
+In recognition of exceptional engineering effort to develop and generate timely state-of-the-art aerothermal heating computational fluid dynamics solutions supporting Orion entry. (Bil Kleb accepting on behalf of the team)
+NESC Programmable Logic Device Guidance and Standard Development Team
+In recognition of establishing NASA’s first agency-level Field Programmable Gate Array standard, significantly elevating mission assurance and technical excellence. (Angela Welters & Jonathan Boblitt accepting on behalf of the team)
+NESC ISS PrK Non-Destructive Evaluation Analysis Team
+In recognition of exceptional evaluation and analysis of ISS PrK module visual and NDE data, enabling improved safety assessments, real-time decisions, and enhanced inspection interpretation. (Dr. Peter Spaeth accepting on behalf of the team)

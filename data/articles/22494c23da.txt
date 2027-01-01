@@ -24,6 +24,6 @@ According to Google, P-256 CAs accounted for about 25% of the unexpired TLS cert
 Organizations that cannot make the transition should switch to algorithms that remain approved under NIST's revised guidelines.
 For the most vulnerable algorithms, organizations that cannot switch right away are recommended to use compensating controls or additional layers of protection.
 High-value assets should come first when the algorithm and exposure are the same. The agencies also advised considering whether systems are internet-facing, how long data must remain confidential, and whether keys support authentication or trust infrastructure.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question
+AI lets attackers impersonate your CEO on a call, a video meeting, or a text within minutes.
+Adaptive Security trains your workforce on those exact attacks with simulations built from your company's public data, instant micro-lessons when someone slips, and reportable risk scores.
+Explore Training

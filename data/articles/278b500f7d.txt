@@ -12,6 +12,6 @@ The threat group claimed to hold 270GB of data containing 120,000 employee recor
 HIBP downloaded and analyzed the data, confirming its connection to Vail Resorts and identifying 8.9 million unique email addresses. Of these, 22% were new and had not appeared in any previous data breaches.
 Vail Resorts has not published an announcement about the incident on its website as of writing.
 BleepingComputer has contacted the company for a comment, but we did not hear back by publication time.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question
+AI lets attackers impersonate your CEO on a call, a video meeting, or a text within minutes.
+Adaptive Security trains your workforce on those exact attacks with simulations built from your company's public data, instant micro-lessons when someone slips, and reportable risk scores.
+Explore Training

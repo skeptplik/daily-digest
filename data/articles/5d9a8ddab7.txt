@@ -1,0 +1,17 @@
+Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach.
+In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”.
+The company said “each of those customers will be personally contacted” and confirmed that “no personal health information [was] accessed”.
+Chemist Warehouse said its website has since been “taken offline while we complete work to enhance our security measures” and will “remain unavailable until further notice”.
+Australia’s largest tyre retailer, mycar, also said it has identified a customer data breach on 23 December.
+In a statement, the company said it identified “a cybersecurity incident involving unauthorised access to a limited part of our website and booking platform”.
+“Information that may have been accessed was limited to some customer names, contact details and partial payment card information. No full payment card numbers were accessed as this is not stored on our website,” mycar said.
+The company said it “immediately took the website offline as a precaution and the incident has since been contained”. It added that all affected customers have been contacted directly.
+Sleepwear brand Peter Alexander is also among the recent companies to notify customers of a cyber-attack, after identifying “unauthorised third party access to our systems containing personal information”.
+In a statement, it said the breach affected customers in Australia and New Zealand, who have been alerted “directly via email”.
+The company said it believes the accessed information includes first names, email addresses and, where customers provided them, last names and mobile phone numbers.
+Peter Alexander said that after becoming aware of the attack, it “took steps to lock down our systems, investigate what happened and address the issue”.
+The company said it is working with “cybersecurity experts to confirm the full extent of the incident” and has notified the relevant regulators in Australia and New Zealand.
+In Western Australia, the department of local government, industry regulation and safety (LGIRS) said it had “detected some cyber activity” on it’s fuel cost monitoring website, FuelWatch.
+In a statement on Friday afternoon, LGIRS said it had temporarily shut down the website “as a precautionary measure”, along with “some other LGIRS functions and systems over the New Year long weekend”.
+“A review is being carried out to ensure that the websites and data are secure and safe to bring back online,” the statement read. “The action taken, which affects key functions within several LGIRS websites such as the submission of forms, licence renewals and online payments, is a preventative measure,” it said.
+The department said it will “restore normal services as soon as possible” but gave no timeframe.

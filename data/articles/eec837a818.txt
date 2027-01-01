@@ -16,6 +16,6 @@ Depending on the target user's privileges, successful exploitation could allow a
 The Vim development team addressed the vulnerability by preventing terminal key-code modifications through modelines and sandboxed contexts.
 Users and system administrators are strongly advised to upgrade to Vim 9.2.1608 or later, or install a distribution-provided version containing the security fix.
 Organizations should also be cautious when handling untrusted text files, third-party source code repositories, and associated tags files.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question
+AI lets attackers impersonate your CEO on a call, a video meeting, or a text within minutes.
+Adaptive Security trains your workforce on those exact attacks with simulations built from your company's public data, instant micro-lessons when someone slips, and reportable risk scores.
+Explore Training

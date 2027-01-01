@@ -19,3 +19,5 @@ ABCDEF12345 said:Why do you tell them the names of the tools? Nintendo is famous
 I just did something similar with ugreen dock a couple weeks ago. Used Opus 5.5. Super cool.
 Just published here in case someone else wants to give it a spin.
 https://github.com/czielin/ugreen-switch2-dock Reply
+- 
+czielin said:https://github.com/czielin/ugreen-switch2-dockThis report is just one of many. Everyone who does something writes what they did and which AI agent they used. I read this kind of thing more than once. Drivers for DisplayLink docking stations and Synaptics, for example—here's an idiot. He wrote what tools he used, and they raised a fuss, and possibly to avoid similar problems, AI owners will ban AI agents from helping develop things like this. Just to avoid trouble. And I'm saying, why do you idiots write what you used to solve the problem? Why this full report about which AI helped you? Everyone who does something goes and writes a full report, like a subordinate. I'm not just talking about this case Reply

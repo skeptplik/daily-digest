@@ -13,6 +13,6 @@ These frameworks use AI agents to automate various stages of cyberattacks, inclu
 In November, the FBI warned that threat actors were weaponizing ARTEX in attacks worldwide, with some intrusions moving from initial targeting to privileged access in less than three hours.
 Earlier this month, the FBI urged organizations to automate their defenses to keep pace with the speed of these attacks.
 Last week, Cloudflare reported that its REACT Incident Response Unit had seen a staggering 3,000% increase in incident response calls since December 1, with multiple threat actors, including nation-state hackers, using agentic offensive frameworks to accelerate their attacks.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question
+AI lets attackers impersonate your CEO on a call, a video meeting, or a text within minutes.
+Adaptive Security trains your workforce on those exact attacks with simulations built from your company's public data, instant micro-lessons when someone slips, and reportable risk scores.
+Explore Training

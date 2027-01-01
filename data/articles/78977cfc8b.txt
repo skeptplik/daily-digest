@@ -16,6 +16,6 @@ When contacted by BleepingComputer, Princess Cruises confirmed that it was aware
 However, Princess Cruises did not respond to BleepingComputer's questions about how the threat actors obtained customer reservation data or sent phishing emails using the company's authenticated email infrastructure.
 It is also unclear whether the phishing campaign is related to the April 2026 Princess Cruises data breach, which affected nearly six million people.
 Princess Cruises advises customers who receive suspicious payment requests to avoid responding and instead contact the company directly using a known, legitimate phone number or visit its official website.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question
+AI lets attackers impersonate your CEO on a call, a video meeting, or a text within minutes.
+Adaptive Security trains your workforce on those exact attacks with simulations built from your company's public data, instant micro-lessons when someone slips, and reportable risk scores.
+Explore Training

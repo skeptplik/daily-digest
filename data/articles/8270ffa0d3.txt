@@ -16,6 +16,6 @@ In October, the OpenCode AI coding platform also suffered a security breach link
 The attacks come amid a surge in cyberattacks involving AI-powered offensive frameworks, such as ARTEX and Cairn, that automate vulnerability discovery, exploitation, and initial access.
 Recent AI-powered attacks have targeted the U.S. Department of Justice, semiconductor manufacturers, and technology companies.
 Neither Google nor Anthropic has disclosed whether AI-powered tools were used in the attacks targeting their systems.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question
+AI lets attackers impersonate your CEO on a call, a video meeting, or a text within minutes.
+Adaptive Security trains your workforce on those exact attacks with simulations built from your company's public data, instant micro-lessons when someone slips, and reportable risk scores.
+Explore Training
