@@ -18,3 +18,10 @@ If it's compared extensively to the RTX 5060, it should come out ahead in many a
 I can't take all the salt this news needs. RT performance is an area where Nvidia is king, it is an AI card with a massive amount of RAM, and there's just one single number. I know, one number os better than none, but the way it reads is too dangerous. Also, don't forget that China developed this card "from the ground up" (I know, caveats apply), and the fact that they reached this performance right when sanctions are trying to suffocate them is impressive. I would wait for more numbers before passing judgment.Reply
 - 
 It still impressive. The theoretical assumption base on: it have perfect driver. The hardware is capable like RTX5080, but the software (the driver) is not that good. Intel first attempt also can not made good driver.Reply
+- 
+call101010 said:No matter what, this card proves that China is only 5 years behind now ... and now they have AI ... after 3 years will be a TIE. Mark my wordsWhat does it mean to tie? Do they NEED to tie? Probably not...
+I don't think their latest nodes will be as good as TSMC's within 3-5 years.
+Something concrete would be copying ASML's EUV technology to a usable degree. Then they can reduce the quintuple patterning or whatever is going on. Reply
+- 
+call101010 said:No matter what, this card proves that China is only 5 years behind now ... and now they have AI ... after 3 years will be a TIE. Mark my wordsIt's competing against GPUs made on a 5nm-class node. Under normal circumstances, AMD and Nvidia GPUs would be on 3 nm-class nodes and in 3 years they'd be on sub-2nm nodes. As @usertests said, that is not a gap SMIC can jump, since its current EUV nodes are based on sanctioned ASML technology. They don't even have a fuly-indigenous 7nm node, much less anything better.
+However, if they had access to TSMC latest nodes, then you might well be right. Reply

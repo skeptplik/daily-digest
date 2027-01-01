@@ -1,0 +1,36 @@
+India's space program has made major strides, but turning its technological achievements into a commercially sustainable industry remains a challenge.
+The successful Chandrayaan-3 lunar landing in August 2023 raised expectations that India's scientific achievements would also drive growth in its private space industry.
+Three years on, those expectations have yet to be fully realized.
+Turning achievements into a domestic industry
+S Somanath, former chairman of the Indian Space Research Organization (ISRO), said India must strengthen its domestic space industry, reduce dependence on imports and create a larger market for space-based products to compete with established players in the US, China and Europe.
+"India faces competition from all sides. The endeavor should be to develop a strong domestic space industry and reduce dependence on imports, especially for spacecraft. We also need to develop domestic markets for the use of space products," he told DW.
+Somanath said India needed low-cost options for developing and producing space technology.
+He also called for increased government support. "The government should become an anchor customer for many of these new entrants, and this is already happening. We also need an easier regulatory regime for setting up companies, raising funds and acquiring technology."
+A growing private space industry
+According to the Indian National Space Promotion and Authorization Center (IN-SPACe), India's space economy was worth $8.4 billion (€7.1 billion) in 2022-23, around 2% of the global market. The government aims to increase this to $44 billion (€37.4 billion) by 2033, or about 8% of the projected global market.
+Opening the sector to private companies has encouraged start-ups such as Skyroot Aerospace, Agnikul Cosmos, Pixxel and Dhruva Space, which are developing launch vehicles, satellites and space-based services.
+The government said India had 477 active space start-ups by November 2026, with cumulative private investment exceeding $950 million (€808 million).
+A K Bhatt, director general of the Indian Space Association (ISpA), said India's private space industry has grown broadly in line with expectations since the sector was opened up.
+"India has all the fundamentals, including technology, drive and government backing. We have over 470 start-ups and around 20 big players," Bhatt told DW.
+But more companies and rising investment do not guarantee commercial success. The industry also needs regular customers, export contracts and sustainable revenues.
+Competing in a crowded global market
+India is operating in a market dominated by established space powers. The US has a substantial private space industry, with SpaceX transforming launch economics through reusable rockets.
+China combines state investment with an expanding commercial sector, including satellite constellations and launch services. Europe is investing in independent launch capabilities through its Ariane and Vega programs.
+The US accounted for 55% of global orbital launches in 2025, compared with 28% for China, according to the Organization for Economic Cooperation and Development (OECD). India remains a much smaller player in the global launch market.
+Vikram Nair, a senior systems engineer at a Bengaluru-based space start-up, said India has yet to demonstrate that it can deliver space missions and products at scale. "We have built one-off smaller missions at low cost. We have not cracked doing it at scale," he told DW.
+Nair said meaningful commercial growth requires an integrated system linking space data generation to the services and analysis customers need to make decisions.
+"True impact can only be delivered with a large-scale system of systems. That means there needs to be a concerted effort to build and deploy products all the way from upstream data generation capabilities to downstream insights and analytics that are necessary for an operator to make a decision," he said.
+This would involve the entire sector, from launch vehicles, satellites and payloads to ground infrastructure, data processing and analytics.
+Financing and building at scale
+India's relatively low launch costs offer an advantage, but competing on price alone will not be enough. The country also needs stronger manufacturing capabilities and higher-value businesses in satellite communications, Earth observation, navigation and space-based data services.
+Nair said access to patient capital remains a major obstacle. Space projects require substantial investment and often take years to generate returns.
+"Space is a capital-intensive industry with long gestation periods. This requires very patient risk capital that India has not been traditionally known for. This is slowly changing in recent times, but the capital isn't yet there for the kind of global ambitions our country has," he said.
+Nair also underscored the need for Indian companies to be globally competitive from the outset because the domestic market is not large enough to support several major venture capital-funded space businesses.
+A stronger domestic supply chain would also be essential. Despite ISRO's network of suppliers, India remains reliant on imports for complex components and subsystems.
+To win a larger share of the global space market, Indian companies will need to demonstrate innovation and achieve scientific breakthroughs. Without these advances, they risk being confined to competing on price.
+What's the government's space strategy?
+Chaitanya Giri, fellow at the Center for Security, Strategy and Technology at the Observer Research Foundation, said the absence of a clear, long-term national space strategy poses another major obstacle.
+"Despite a very progressive space program and now with a commercial arm to it, the nation does not know what its long-term space strategy is," he told DW.
+"A strategy document need not reveal everything, but it can tell the entire space ecosystem what long-term goals the nation is collectively aiming to achieve. Without a space strategy, a lot of our projects are reactive, ad hoc and short-sighted," he added.
+Giri said the government would remain the principal financial backer of the commercial space ecosystem.
+"The government was, is, and will be the foremost financial benefactor of the entire commercial space ecosystem. In this case, the long-standing idiom 'the government has no business to be in business' is actually counterproductive," he stressed.

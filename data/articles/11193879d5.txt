@@ -1,0 +1,18 @@
+Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence.
+The emergency declaration authorizes up to $12 million in emergency funding and activates the Virginia National Guard to support cybersecurity operations across the Commonwealth.
+"This declaration ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services," Spanberger said on X.
+According to the governor's executive order, Virginia has experienced multiple cyberattacks in recent weeks, including attacks targeting unemployment systems and a .NET-related attack targeting eight systems across four state agencies and an external vendor.
+Further cyberattacks between December 24 and December 25 impacted the Virginia Department of Social Services, including its CommonHelp and Virginia Case Management System applications.
+Another attack impacted Brandt Information Services, a third-party vendor that hosts the Virginia Department of Wildlife Resources' Go Outdoors Virginia website.
+The executive order warns that artificial intelligence is increasing the speed, scale, and effectiveness of cyberattacks to the point where the state's existing response capabilities are insufficient to address the threats.
+The 45-day emergency declaration allows state agencies to bypass normal procurement procedures to expedite acquiring cybersecurity services and technology, waive certain state regulations, and request emergency assistance from other states.
+The order also requires all state agencies to report cybersecurity incidents and threats to the Commonwealth's Cyber Center to coordinate a unified response.
+Virginia is at least the fifth U.S. state to declare a state of emergency this month in response to escalating AI-driven cyberattacks, with Maryland, Missouri, Kansas, and Wyoming issuing similar declarations earlier this month.
+The emergency declarations come amid a global surge in automated cyberattacks driven by the emergence of AI-powered penetration testing frameworks such as ARTEX and Cairn.
+These frameworks use AI agents to automate various stages of cyberattacks, including reconnaissance, vulnerability discovery, exploitation, privilege escalation, and data theft, with minimal human intervention.
+In November, the FBI warned that threat actors were weaponizing ARTEX in attacks worldwide, with some intrusions moving from initial targeting to privileged access in less than three hours.
+Earlier this month, the FBI urged organizations to automate their defenses to keep pace with the speed of these attacks.
+Last week, Cloudflare reported that its REACT Incident Response Unit had seen a staggering 3,000% increase in incident response calls since December 1, with multiple threat actors, including nation-state hackers, using agentic offensive frameworks to accelerate their attacks.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question

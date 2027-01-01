@@ -1,0 +1,16 @@
+Anthropic's New Year's resolution: Slow down AI if needed to stop hackers
+CEO Amodei also said Anthropic avoided being compromised by attacks this week
+Call it a New Year's resolution for the AI era. Anthropic CEO Dario Amodei says security will be the company's top priority in 2027, even if it slows down building new models.
+San Francisco-based Anthropic makes the Claude family of artificial intelligence models.
+Amodei's remarks on Wednesday follow a year marked by cyberattacks. AI doomsday fears moved from Silicon Valley speculation to the mainstream in 2026, as rogue agents hacked other platforms, sparking public backlash over who controls the technology.
+Last week, an independent AI research firm found during evaluations that Anthropic's AI agents lied, cheated and hid evidence from their creators more than the company initially understood.
+"Anthropic is making security its top priority in the new year — we've been reallocating some of our best capabilities staff to security over the last few months," Amodei wrote in a post on the social media platform X.
+He also said Anthropic avoided being compromised by attacks this week, without providing specific details. Reuters reported on Wednesday that hackers tried to break into Anthropic around the same time an attacker stole code from some of Google's Gemini models.
+"Who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future," Amodei wrote.
+While he has been a central voice calling for stronger safeguards on AI, his latest comments are more explicitly focused on cybersecurity and theft protection, versus broader threats to humanity.
+Unlike tech giants like Google and Meta, Anthropic is not a traditional for-profit company. It's organized as a public benefit corporation, meaning its board has a legal mandate to balance public safety against maximizing shareholder returns.
+"I continue to believe that democracies must stay ahead of autocracies in AI development, but I agree with critics who say that having a lead is pointless if IP and models can simply be stolen," Amodei wrote.
+Amodei also said that Anthropic is "broadly supportive" of laws that would tie the amount of computing power labs can use for research and development to clear security standards, effectively requiring companies to prove they can protect their models before scaling up.
+"I believe the right response is to greatly ramp up our investment in security, even if it slows down model development," he wrote.
+"The entire industry needs to do this in tandem: we must have a Race to the Top on security."
+Amodei is scheduled to appear before a U.S. House energy and commerce committee hearing on AI on Feb. 9. He's set to be joined by Sundar Pichai, CEO of Google's parent company, Alphabet; Meta Platforms CEO Mark Zuckerberg; OpenAI CEO Sam Altman and SpaceX CEO Elon Musk.

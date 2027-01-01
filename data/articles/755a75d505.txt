@@ -1,0 +1,43 @@
+In a darkened room in Johannesburg, eight drone pilots sit behind their desks, their faces illuminated by the blue glow of their monitors.
+Among them is 31-year-old Sylvester Mbuyane, who has been doing the job for two years.
+"Aviation has always been my dream," he says with a smile. "I love this, I love computer games and technology, so this is perfect for me."
+Drones are often associated with battlefields around the world. But here in South Africa, Mbuyane and his colleagues are deploying them for a different purpose: tracking suspects and helping to prevent crime.
+From the headquarters of private security company Fidelity Services Group, they operate a network of drones stationed at docking sites across the city.
+Within moments of a suspected crime being reported, a drone can take to the skies, searching for suspects and relaying live images to the pilots. Equipped with thermal imaging cameras, they can also detect movement in the dark, making it harder for suspects to escape unseen.
+Mbuyane recalls one incident in which he spotted illegal miners operating at a site covered by the company.
+He alerted a response team on the ground, helping them disrupt the operation safely.
+Standing nearby is his boss, James Ramotlou, who heads the company's drone dock division. He has been overseeing the shift towards drones operated remotely from docking stations.
+The system is much faster, he tells the BBC, than having to send an operator to a location to launch a drone manually. It also allows the aircraft to be deployed around the clock.
+Independent figures on the effectiveness of the technology are difficult to come by. But Ramotlou says his team has logged more than 200,000 flight hours and spotted about 100,000 suspects, many of whom, he says, have subsequently been apprehended.
+"A drone will never be able to throw handcuffs on a suspect," he says. "And our civil aviation rules do not allow our drones to drop anything, so what we use as a deterrent is a spotlight and a speaker mechanism to deter suspects."
+That is where men like MichelAngelo Lirumo come in.
+On the other side of Johannesburg, Lirumo loads a magazine into his semi-automatic rifle and cocks it with a metallic clatter.
+"Let's go," he says, climbing into the cab of his pick-up truck and starting the engine.
+He and his colleague, Walter Tshikosi, are members of the company's elite rapid response team.
+As the sun sets, we pull up beside a busy intersection on the edge of central Johannesburg. Lirumo and Tshikosi jump out, their weapons drawn and ready.
+"Our job is to respond to all the high-risk activities that happen around here," Lirumo says.
+"Hijackings, cash-in-transit robberies â that sort of thing. When I first started this job, I was scared like nobody's business. But as time has gone by, I don't get as nervous or scared. I've got used to it."
+As I stand with the two men, another security vehicle pulls up. But this one is different.
+Mounted on its roof is a box about a metre square. Slowly, its panels open and, within seconds, a large multi-rotor drone rises into the sky.
+I look inside the vehicle, expecting to find a pilot, but there is nobody there.
+The drone is being operated remotely by Mbuyane, from the company's control room elsewhere in Johannesburg.
+South Africa's crime levels have fallen slightly but remain stubbornly high. The country records about 60 murders a day, more than 100 rapes and 322 residential burglaries.
+The police force is stretched thin, while public confidence in it remains low. A 2025 survey found that only 22% of respondents trusted the police.
+For businesses and residents who can afford it, private security has increasingly become an alternative source of protection.
+Government data suggests that just over 8% of South Africans use private security services to protect themselves against crime. For an ordinary residential home, the cost typically ranges from 500 to 700 rand ($28-$40; Â£22-30) a month â beyond the reach of the vast majority.
+It is a vast industry. South Africa has more than 15,000 active security companies, employing over 630,000 security officers.
+Fidelity is just one of several of those companies that now employ drones to help tackle crime.
+Local municipalities are also using drone technology. In Nelson Mandela Bay, in South Africa's Eastern Cape province, seven drone docking stations have been placed in strategic locations across the town.
+And in Cape Town the city's Safety and Security Directorate is planning to increase the number of annual drone flights to 3,000 by June 2027.
+The South African Police Service also has a drone unit that works across all nine provinces and SAPS plans to purchase 17 more units in the next three months.
+But does putting more eyes in the sky necessarily make South Africans safer?
+Not everyone is convinced.
+Barbara Holtmann, a Johannesburg-based urban security specialist, argues that the country needs to focus on creating more inclusive public spaces. She believes private security companies should place greater emphasis on care, empathy and maintaining safer, cleaner urban environments.
+"I think there's no logic to the introduction of drones in a society where cameras are already ubiquitous," she says.
+"The motivation for security technology is either that people will not commit crimes in front of cameras, or that people will be caught and punished if they are seen committing crimes on camera. Neither of those things has been proven to be true in South Africa."
+Back on patrol in central Johannesburg, Lirumo and Tshikosi receive another call over their radio.
+A drone has spotted a group of men gathering on the street.
+They speed around the block and pull up, only to find a group of friends enjoying a beer and a chat.
+This time, it is a false alarm. Next time, it could be something more serious.
+But Lirumo has little doubt about the value of having an extra pair of eyes in the sky.
+Scanning the street, he says: "Since we have been flying the drones around this area, our work has become way, way easier."

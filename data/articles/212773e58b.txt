@@ -1,0 +1,21 @@
+This latest image from the European Space Agency’s Hera mission for planetary defence flips the standard view of its target Didymos and Dimorphos asteroids: underlighting from the Sun exaggerates every bump and wrinkle – like someone shining up a flashlight from under their face.
+This monochrome picture from Hera’s Asteroid Framing Camera was taken on the morning of 16 December, from a distance of 24.9 km away.
+Media modal
+Media modal
+“Researchers theorise these two asteroids are rubble pile bodies – loose collections of boulders, rocks and dust, bound together by their own weak gravity and their own cohesion, or self-stickiness,” notes Hera principal investigator Patrick Michel, Director of Research at CNRS / Observatoire de la Côte d'Azur.
+“This particular image, with sunlight coming from the bottom of the frame, gives a good sense of this characteristic. Angled shadows highlight surface boulders and irregularities across both bodies. In fact the smoothest area of the larger 730-m-diameter Didymos asteroid seen here appears to be its equatorial ridge, with apparent streams of material seen above it – perhaps the result of ongoing centrifugal motion due to its rapid 2.2 hour spin.”
+Media modal
+The smaller 151-m diameter Dimorphos asteroid, orbiting about a kilometre away from Dimorphos, casts a well-defined shadow down onto its parent body.
+“In this image the single biggest reason why Hera flew to Dimorphos is clearly in view,” adds Michael Kueppers, ESA’s Hera project scientist. “The outsized crater left by the deliberate 2022 impact of NASA’s DART spacecraft with Dimorphos is directly facing the spacecraft’s Asteroid Framing Camera, having flattened one side of the asteroid out to its entire width.
+Media modal
+“Note the enigmatic cigar-shaped object at the centre of DART’s crater protrudes far enough from the surface to cast a distinct shadow of its own. In addition, on the left side of Dimorphos can be seen a big sunlit boulder that seems to sit on top of the asteroid surface.
+“We look forward to getting even closer to find out more. The resolution in this image is a little more than 2 m per pixel. By the time Hera’s exploration of this binary asteroid system is complete next June we plan to have much of the surface mapped down to 10 cm scale, and also to have accomplished a landing by one of Hera’s CubeSats!”
+Hera is currently in its ‘detailed characterisation phase’, involving flying just 13-25 km from the asteroids.
+Media modal
+Because the gravity field of the asteroids are so low, Hera cannot orbit in the traditional sense but instead moves in a series of ‘hyperbolic arcs’ at a typical velocity of just 12 cm/s relative to the asteroids.
+The spacecraft fires its thrusters every three then four days to maintain a series of bowtie-shaped manoeuvres which include 13-km distant flybys to maximise the resolution of its images.
+During the second half of January the spacecraft will move back to deploy its pair of shoebox-sized CubeSats to fly even nearer. The Italian-made Juventas CubeSat will make the first subsurface radar probe of an asteroid before heading in for landing to perform gravity measurements. The Luxembourg-made Milani CubeSat will perform spectral imaging of the surface as well as measurements of surrounding dust.
+Media modal
+Meet the Hera Space Companion
+Do you have questions about Hera’s journey? Ask the Hera Space Companion: not just an AI chatbot but a dynamic mission-linked communication platform, designed to make the European Space Agency’s first planetary defence mission accessible to everyone!
+stay updated
